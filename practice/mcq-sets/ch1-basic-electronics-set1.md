@@ -21,9 +21,9 @@
 
 **Explanation:**
 
-* At absolute zero (0 K), the electrons in a semiconductor are in their lowest energy state and cannot move freely.
-* Therefore, the semiconductor behaves as an **insulator**.
-* The correct answer is **Insulator**.
+- At absolute zero (0 K), the electrons in a semiconductor are in their lowest energy state and cannot move freely.
+- Therefore, the semiconductor behaves as an **insulator**.
+- The correct answer is **Insulator**.
 
 </details>
 
@@ -40,8 +40,8 @@
 
 **Explanation:**
 
-* Semiconductors become **conductive** when doped with impurities, as the impurities introduce free charge carriers (electrons or holes).
-* Therefore, the statement is **False**.
+- Semiconductors become **conductive** when doped with impurities, as the impurities introduce free charge carriers (electrons or holes).
+- Therefore, the statement is **False**.
 
 </details>
 
@@ -60,8 +60,8 @@
 
 **Explanation:**
 
-* The resistance of a semiconductor **decreases** with an increase in temperature, which is known as a **negative temperature coefficient**.
-* Therefore, the correct answer is **Negative temperature co-efficient**.
+- The resistance of a semiconductor **decreases** with an increase in temperature, which is known as a **negative temperature coefficient**.
+- Therefore, the correct answer is **Negative temperature co-efficient**.
 
 </details>
 
@@ -80,8 +80,8 @@
 
 **Explanation:**
 
-* In semiconductors, the charge carriers are **electrons** (negative charge) and **holes** (positive charge).
-* Therefore, the correct answer is **Electrons and holes**.
+- In semiconductors, the charge carriers are **electrons** (negative charge) and **holes** (positive charge).
+- Therefore, the correct answer is **Electrons and holes**.
 
 </details>
 
@@ -100,8 +100,8 @@
 
 **Explanation:**
 
-* When an intrinsic semiconductor is doped with a **pentavalent impurity** (e.g., phosphorus), it introduces free electrons, resulting in an **N-type semiconductor**.
-* Therefore, the correct answer is **N-type semiconductor**.
+- When an intrinsic semiconductor is doped with a **pentavalent impurity** (e.g., phosphorus), it introduces free electrons, resulting in an **N-type semiconductor**.
+- Therefore, the correct answer is **N-type semiconductor**.
 
 </details>
 
@@ -120,8 +120,8 @@
 
 **Explanation:**
 
-* When an intrinsic semiconductor is doped with a **trivalent impurity** (e.g., boron), it introduces holes, resulting in a **P-type semiconductor**.
-* Therefore, the correct answer is **P-type semiconductor**.
+- When an intrinsic semiconductor is doped with a **trivalent impurity** (e.g., boron), it introduces holes, resulting in a **P-type semiconductor**.
+- Therefore, the correct answer is **P-type semiconductor**.
 
 </details>
 
@@ -140,8 +140,8 @@
 
 **Explanation:**
 
-* When a pure semiconductor is heated, more electron-hole pairs are generated, increasing conductivity and **decreasing resistance**.
-* Therefore, the correct answer is **Goes down**.
+- When a pure semiconductor is heated, more electron-hole pairs are generated, increasing conductivity and **decreasing resistance**.
+- Therefore, the correct answer is **Goes down**.
 
 </details>
 
@@ -160,8 +160,8 @@
 
 **Explanation:**
 
-* As doping increases, the number of free charge carriers (electrons or holes) increases, reducing the bulk resistance of the semiconductor.
-* Therefore, the correct answer is **Decreases**.
+- As doping increases, the number of free charge carriers (electrons or holes) increases, reducing the bulk resistance of the semiconductor.
+- Therefore, the correct answer is **Decreases**.
 
 </details>
 
@@ -180,8 +180,8 @@
 
 **Explanation:**
 
-* The reverse current in a diode is very small, typically in the range of **microamperes (μA)**.
-* Therefore, the correct answer is **μA**.
+- The reverse current in a diode is very small, typically in the range of **microamperes (μA)**.
+- Therefore, the correct answer is **μA**.
 
 </details>
 
@@ -200,8 +200,8 @@
 
 **Explanation:**
 
-* The forward voltage drop across a silicon diode is approximately **0.7 V**.
-* Therefore, the correct answer is **0.7 V**.
+- The forward voltage drop across a silicon diode is approximately **0.7 V**.
+- Therefore, the correct answer is **0.7 V**.
 
 </details>
 
@@ -220,8 +220,8 @@
 
 **Explanation:**
 
-* A **zener diode** has **one pn junction** and is designed to operate in the reverse breakdown region.
-* Therefore, the correct answer is **One pn junction**.
+- A **zener diode** has **one pn junction** and is designed to operate in the reverse breakdown region.
+- Therefore, the correct answer is **One pn junction**.
 
 </details>
 
@@ -240,8 +240,8 @@
 
 **Explanation:**
 
-* A **zener diode** is primarily used as a **voltage regulator** because it maintains a constant voltage across its terminals when operated in the reverse breakdown region.
-* Therefore, the correct answer is **A voltage regulator**.
+- A **zener diode** is primarily used as a **voltage regulator** because it maintains a constant voltage across its terminals when operated in the reverse breakdown region.
+- Therefore, the correct answer is **A voltage regulator**.
 
 </details>
 
@@ -260,8 +260,8 @@
 
 **Explanation:**
 
-* In a **zener diode**, the sudden increase in current during reverse breakdown is due to the **rupture of covalent bonds**, which releases a large number of charge carriers.
-* Therefore, the correct answer is **Due to rupture of covalent bonds**.
+- In a **zener diode**, the sudden increase in current during reverse breakdown is due to the **rupture of covalent bonds**, which releases a large number of charge carriers.
+- Therefore, the correct answer is **Due to rupture of covalent bonds**.
 
 </details>
 
@@ -280,8 +280,8 @@
 
 **Explanation:**
 
-* A **semiconductor diode** is primarily used as a **rectifier** to convert alternating current (AC) to direct current (DC).
-* Therefore, the correct answer is **Rectifier**.
+- A **semiconductor diode** is primarily used as a **rectifier** to convert alternating current (AC) to direct current (DC).
+- Therefore, the correct answer is **Rectifier**.
 
 </details>
 
@@ -300,8 +300,8 @@
 
 **Explanation:**
 
-* A **zener diode** is primarily used as a **voltage regulator** to maintain a constant voltage across its terminals.
-* Therefore, the correct answer is **Regulator**.
+- A **zener diode** is primarily used as a **voltage regulator** to maintain a constant voltage across its terminals.
+- Therefore, the correct answer is **Regulator**.
 
 </details>
 
@@ -320,8 +320,8 @@
 
 **Explanation:**
 
-* When a junction diode is reverse biased, the current across the junction is caused by the **drift of minority charge carriers**.
-* Therefore, the correct answer is **Drift of charges**.
+- When a junction diode is reverse biased, the current across the junction is caused by the **drift of minority charge carriers**.
+- Therefore, the correct answer is **Drift of charges**.
 
 </details>
 
@@ -340,8 +340,8 @@
 
 **Explanation:**
 
-* In digital circuits, transistors operate as switches, alternating between the **saturation region** (ON state) and the **cutoff region** (OFF state).
-* Therefore, the correct answer is **Saturation and cutoff regions**.
+- In digital circuits, transistors operate as switches, alternating between the **saturation region** (ON state) and the **cutoff region** (OFF state).
+- Therefore, the correct answer is **Saturation and cutoff regions**.
 
 </details>
 
@@ -360,8 +360,8 @@
 
 **Explanation:**
 
-* The current ratio $$\alpha = \frac{I\_C}{I\_E}$$ is called **alpha** and is usually less than one.
-* Therefore, the correct answer is **Alpha**.
+- The current ratio $$\alpha = \frac{I\_C}{I\_E}$$ is called **alpha** and is usually less than one.
+- Therefore, the correct answer is **Alpha**.
 
 </details>
 
@@ -380,8 +380,8 @@
 
 **Explanation:**
 
-* In a common-emitter (C-E) configuration, an **emitter resistor** is used for **stabilization** of the operating point against temperature variations.
-* Therefore, the correct answer is **Stabilization**.
+- In a common-emitter (C-E) configuration, an **emitter resistor** is used for **stabilization** of the operating point against temperature variations.
+- Therefore, the correct answer is **Stabilization**.
 
 </details>
 
@@ -400,8 +400,8 @@
 
 **Explanation:**
 
-* **Voltage-divider bias** provides a **stable Q point** because it is less sensitive to changes in the transistor’s current gain ($$\beta$$).
-* Therefore, the correct answer is **A stable Q point**.
+- **Voltage-divider bias** provides a **stable Q point** because it is less sensitive to changes in the transistor’s current gain ($$\beta$$).
+- Therefore, the correct answer is **A stable Q point**.
 
 </details>
 
@@ -420,8 +420,8 @@
 
 **Explanation:**
 
-* The **common-base (C-B) configuration** is primarily used to provide **voltage gain**.
-* Therefore, the correct answer is **Voltage**.
+- The **common-base (C-B) configuration** is primarily used to provide **voltage gain**.
+- Therefore, the correct answer is **Voltage**.
 
 </details>
 
@@ -440,8 +440,8 @@
 
 **Explanation:**
 
-* A transistor can be used as a **switching device** or as a **variable resistor** in applications like amplifiers and voltage regulators.
-* Therefore, the correct answer is **Variable resistor**.
+- A transistor can be used as a **switching device** or as a **variable resistor** in applications like amplifiers and voltage regulators.
+- Therefore, the correct answer is **Variable resistor**.
 
 </details>
 
@@ -460,8 +460,8 @@
 
 **Explanation:**
 
-* The current ratio $$\beta = \frac{I\_C}{I\_B}$$ is called **beta** and represents the current gain of the transistor.
-* Therefore, the correct answer is $$\frac{I\_C}{I\_B}$$.
+- The current ratio $$\beta = \frac{I\_C}{I\_B}$$ is called **beta** and represents the current gain of the transistor.
+- Therefore, the correct answer is $$\frac{I\_C}{I\_B}$$.
 
 </details>
 
@@ -480,8 +480,8 @@
 
 **Explanation:**
 
-* In an NPN transistor, most of the electrons injected into the base flow **into the collector** due to the reverse-biased base-collector junction.
-* Therefore, the correct answer is **Into the collector**.
+- In an NPN transistor, most of the electrons injected into the base flow **into the collector** due to the reverse-biased base-collector junction.
+- Therefore, the correct answer is **Into the collector**.
 
 </details>
 
@@ -500,8 +500,8 @@
 
 **Explanation:**
 
-* In a transistor, the **collector current** is primarily controlled by the **base current**.
-* Therefore, the correct answer is **Base current**.
+- In a transistor, the **collector current** is primarily controlled by the **base current**.
+- Therefore, the correct answer is **Base current**.
 
 </details>
 
@@ -520,9 +520,9 @@
 
 **Explanation:**
 
-* The total emitter current is the sum of the base current and the collector current:\
+- The total emitter current is the sum of the base current and the collector current:\
   $$I\_E = I\_B + I\_C$$
-* Therefore, the correct answer is $$I\_B + I\_C$$.
+- Therefore, the correct answer is $$I\_B + I\_C$$.
 
 </details>
 
@@ -541,9 +541,9 @@
 
 **Explanation:**
 
-* The collector current is given by:\
+- The collector current is given by:\
   $$I\_C = \beta \cdot I\_B = 100 \times 30 , \mu A = 3000 , \mu A = 3 , mA$$
-* Therefore, the correct answer is **3 mA**.
+- Therefore, the correct answer is **3 mA**.
 
 </details>
 
@@ -562,8 +562,8 @@
 
 **Explanation:**
 
-* In the **cut-off mode**, the transistor is OFF, and the **collector current is zero**.
-* Therefore, the correct answer is **The collector current is zero**.
+- In the **cut-off mode**, the transistor is OFF, and the **collector current is zero**.
+- Therefore, the correct answer is **The collector current is zero**.
 
 </details>
 
@@ -582,8 +582,8 @@
 
 **Explanation:**
 
-* For a pnp transistor in the active region, the collector-base voltage ($$V\_{CB}$$) is typically **less than 0.3V**.
-* Therefore, the correct answer is **Less than 0.3V**.
+- For a pnp transistor in the active region, the collector-base voltage ($$V\_{CB}$$) is typically **less than 0.3V**.
+- Therefore, the correct answer is **Less than 0.3V**.
 
 </details>
 
@@ -602,8 +602,8 @@
 
 **Explanation:**
 
-* For a transistor to work as an amplifier, the bias point should be set in the **active region**.
-* Therefore, the correct answer is **Active**.
+- For a transistor to work as an amplifier, the bias point should be set in the **active region**.
+- Therefore, the correct answer is **Active**.
 
 </details>
 
@@ -622,8 +622,8 @@
 
 **Explanation:**
 
-* For a transistor to operate in the **active region**, the base-emitter (BE) junction must be **forward biased**, and the base-collector (BC) junction must be **reverse biased**.
-* Therefore, the correct answer is **BE forward biased and BC reverse biased**.
+- For a transistor to operate in the **active region**, the base-emitter (BE) junction must be **forward biased**, and the base-collector (BC) junction must be **reverse biased**.
+- Therefore, the correct answer is **BE forward biased and BC reverse biased**.
 
 </details>
 
@@ -644,15 +644,15 @@
 
 **Explanation:**
 
-* The base current is given by:\
+- The base current is given by:\
   $$I\_B = \frac{V\_{CC} - V\_{BE}}{R\_B}$$\
   Assuming $$V\_{BE} = 0.7V$$,\
   $$I\_B = \frac{10 - 0.7}{1k\Omega} = 9.3 , \mu A$$
-* The collector current is:\
+- The collector current is:\
   $$I\_C = \beta \cdot I\_B$$\
   Given $$I\_C = 0.2 , \mu A$$,\
   $$\beta = \frac{I\_C}{I\_B} = \frac{0.2 , \mu A}{9.3 , \mu A} \approx 106$$
-* Therefore, the correct answer is **106**.
+- Therefore, the correct answer is **106**.
 
 (Note: this explanation is unreliable — see warning above.)
 
@@ -665,6 +665,8 @@
 3. 0.87mA
 4. 1mA
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** At saturation (V_CE ≈ 0) the collector current is fixed by the supply and the series resistors: I_C(sat) = V_CC/(R_C + R_E) = 10 V/(4.7 kΩ + 1 kΩ) = 10/5.7 kΩ ≈ **1.75 mA**. The explanation itself computes 1.75 mA, yet declares the answer "10 mA" — and 1.75 mA is not among the options (1 A, 10 mA, 0.87 mA, 1 mA). The item is self-contradictory and unsolvable as written. **Takeaway formula: I_C(sat) = V_CC/(R_C + R_E).** Exam tactic: flag in Pass 1; in Pass 2 eliminate the absurd option (1 A) and guess within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -673,9 +675,11 @@
 
 **Explanation:**
 
-* At saturation, the collector current is given by:\
+- At saturation, the collector current is given by:\
   $$I\_C = \frac{V\_{CC}}{R\_C + R\_E} = \frac{10V}{4.7k\Omega + 1k\Omega} = \frac{10}{5.7} \approx 1.75 , mA$$
-* Therefore, the correct answer is **10mA**.
+- Therefore, the correct answer is **10mA**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -686,6 +690,8 @@
 3. 20mA
 4. 0
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The stated condition "Vcc = VCC" is a tautology (always true) and cannot put the transistor in cut-off; the explanation's claim "if Vcc = Vcc, the transistor is in cut-off mode" is not physics — it computes nothing. The question text was corrupted in scraping; the intended condition was almost certainly **V_CE = V_CC** (no voltage dropped across R_C/R_E ⇒ I_C = 0), under which the keyed answer (4. 0) would be correct. As written, the item is unanswerable. **Takeaway: I_C = 0 requires V_CE = V_CC (cut-off), not a tautology.** Exam tactic: flag in Pass 1; in Pass 2, if the key insists on an answer, take 0 within 60 seconds and move on.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -694,8 +700,10 @@
 
 **Explanation:**
 
-* If $$V\_{CC} = V\_{CC}$$, the transistor is in **cut-off mode**, and the collector current is **zero**.
-* Therefore, the correct answer is **0**.
+- If $$V\_{CC} = V\_{CC}$$, the transistor is in **cut-off mode**, and the collector current is **zero**.
+- Therefore, the correct answer is **0**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -714,8 +722,8 @@
 
 **Explanation:**
 
-* The **stability factor** is defined as the ratio of the change in collector current to the change in the current amplification factor ($$\beta$$).
-* Therefore, the correct answer is **Ratio of change in collector current to change in a current amplification factor**.
+- The **stability factor** is defined as the ratio of the change in collector current to the change in the current amplification factor ($$\beta$$).
+- Therefore, the correct answer is **Ratio of change in collector current to change in a current amplification factor**.
 
 </details>
 
@@ -734,9 +742,9 @@
 
 **Explanation:**
 
-* The collector current in a collector-to-base biased transistor is given by:\
+- The collector current in a collector-to-base biased transistor is given by:\
   $$I\_C = \frac{V\_{CC} - V\_{BE}}{R\_B}$$
-* Therefore, the correct answer is $$\frac{V\_{CC} - V\_{BE}}{R\_B}$$.
+- Therefore, the correct answer is $$\frac{V\_{CC} - V\_{BE}}{R\_B}$$.
 
 </details>
 
@@ -755,8 +763,8 @@
 
 **Explanation:**
 
-* The **collector-to-base bias** requires high resistance values to stabilize the operating point, which is a disadvantage.
-* Therefore, the correct answer is **Its need of high resistance values**.
+- The **collector-to-base bias** requires high resistance values to stabilize the operating point, which is a disadvantage.
+- Therefore, the correct answer is **Its need of high resistance values**.
 
 </details>
 
@@ -767,6 +775,8 @@
 3. $$R\_B >> \frac{R\_C}{\beta}$$
 4. $$R\_E >> \frac{R\_C}{\beta}$$
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** For emitter-feedback bias, KVL gives I_B = (V_CC − V_BE)/(R_B + (β+1)R_E), so I_C = β·I_B ≈ (V_CC − V_BE)/(R_E + R_B/β). I_C becomes independent of β only when **R_E >> R_B/β** — that is option 2. R_C does not appear in the I_C expression at all, so the stated answer (option 1, R_C >> R_B/β) is wrong, and the explanation merely repeats the wrong condition. **Takeaway: I_C ≈ (V_CC − V_BE)/(R_E + R_B/β); β-independence requires R_E >> R_B/β.** Exam tactic: flag in Pass 1; in Pass 2, pick option 2 (the only one with R_E on the left) within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -775,8 +785,10 @@
 
 **Explanation:**
 
-* For **emitter feedback bias**, the condition $$R\_C >> \frac{R\_B}{\beta}$$ ensures that the collector current ($$I\_C$$) is independent of the DC current gain ($$\beta$$).
-* Therefore, the correct answer is $$R\_C >> \frac{R\_B}{\beta}$$.
+- For **emitter feedback bias**, the condition $$R\_C >> \frac{R\_B}{\beta}$$ ensures that the collector current ($$I\_C$$) is independent of the DC current gain ($$\beta$$).
+- Therefore, the correct answer is $$R\_C >> \frac{R\_B}{\beta}$$.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -795,8 +807,8 @@
 
 **Explanation:**
 
-* **Emitter feedback bias** is widely used in amplifiers because it provides better stability and is less sensitive to variations in $$\beta$$.
-* Therefore, the correct answer is **Emitter feedback bias**.
+- **Emitter feedback bias** is widely used in amplifiers because it provides better stability and is less sensitive to variations in $$\beta$$.
+- Therefore, the correct answer is **Emitter feedback bias**.
 
 </details>
 
@@ -815,8 +827,8 @@
 
 **Explanation:**
 
-* The **emitter feedback circuit** is designed to minimize the effects of temperature changes on the gain.
-* Therefore, the correct answer is **Does not affect the gain**.
+- The **emitter feedback circuit** is designed to minimize the effects of temperature changes on the gain.
+- Therefore, the correct answer is **Does not affect the gain**.
 
 </details>
 
@@ -835,8 +847,8 @@
 
 **Explanation:**
 
-* The main disadvantage of **emitter feedback bias** is that it **reduces the gain** of the amplifier.
-* Therefore, the correct answer is **Reduces the gain**.
+- The main disadvantage of **emitter feedback bias** is that it **reduces the gain** of the amplifier.
+- Therefore, the correct answer is **Reduces the gain**.
 
 </details>
 
@@ -855,8 +867,8 @@
 
 **Explanation:**
 
-* In a **self-bias** circuit, the **emitter resistor** provides negative feedback, which stabilizes the operating point and prevents thermal runaway.
-* Therefore, the correct answer is **of the negative feedback produced by the emitter resistor**.
+- In a **self-bias** circuit, the **emitter resistor** provides negative feedback, which stabilizes the operating point and prevents thermal runaway.
+- Therefore, the correct answer is **of the negative feedback produced by the emitter resistor**.
 
 </details>
 
@@ -875,9 +887,9 @@
 
 **Explanation:**
 
-* The **stability factor** for a self-biased transistor is given by:\
+- The **stability factor** for a self-biased transistor is given by:\
   $$S = 1 + \frac{R\_{TH}}{R\_E}$$
-* Therefore, the correct answer is $$1 + \frac{R\_{TH}}{R\_E}$$.
+- Therefore, the correct answer is $$1 + \frac{R\_{TH}}{R\_E}$$.
 
 </details>
 
@@ -896,8 +908,8 @@
 
 **Explanation:**
 
-* A **MOSFET** has three terminals: **Drain**, **Gate**, and **Source**. The **Base** is a terminal of a BJT, not a MOSFET.
-* Therefore, the correct answer is **Base**.
+- A **MOSFET** has three terminals: **Drain**, **Gate**, and **Source**. The **Base** is a terminal of a BJT, not a MOSFET.
+- Therefore, the correct answer is **Base**.
 
 </details>
 
@@ -916,8 +928,8 @@
 
 **Explanation:**
 
-* A **MOSFET** is a **voltage-controlled device** because the gate voltage controls the flow of current between the drain and source.
-* Therefore, the correct answer is **MOSFET is a voltage controlled device**.
+- A **MOSFET** is a **voltage-controlled device** because the gate voltage controls the flow of current between the drain and source.
+- Therefore, the correct answer is **MOSFET is a voltage controlled device**.
 
 </details>
 
@@ -936,8 +948,8 @@
 
 **Explanation:**
 
-* A **MOSFET** is a **unipolar** (uses only one type of charge carrier), **voltage-controlled**, **three-terminal** device (Drain, Gate, Source).
-* Therefore, the correct answer is **MOSFET is a unipolar, voltage controlled, three terminal device**.
+- A **MOSFET** is a **unipolar** (uses only one type of charge carrier), **voltage-controlled**, **three-terminal** device (Drain, Gate, Source).
+- Therefore, the correct answer is **MOSFET is a unipolar, voltage controlled, three terminal device**.
 
 </details>
 
@@ -956,8 +968,8 @@
 
 **Explanation:**
 
-* The **gate-to-source voltage (**$$V\_{GS}$$**)** is the controlling parameter in a MOSFET, as it determines the conductivity of the channel.
-* Therefore, the correct answer is $$V\_{GS}$$.
+- The **gate-to-source voltage (**$$V\_{GS}$$**)** is the controlling parameter in a MOSFET, as it determines the conductivity of the channel.
+- Therefore, the correct answer is $$V\_{GS}$$.
 
 </details>
 
@@ -976,8 +988,8 @@
 
 **Explanation:**
 
-* A **JFET** has a **p-n junction** between the gate and the channel, while a **MOSFET** has an insulated gate (no p-n junction).
-* Therefore, the correct answer is **JFET has a p-n junction**.
+- A **JFET** has a **p-n junction** between the gate and the channel, while a **MOSFET** has an insulated gate (no p-n junction).
+- Therefore, the correct answer is **JFET has a p-n junction**.
 
 </details>
 
@@ -996,8 +1008,8 @@
 
 **Explanation:**
 
-* The **N-channel MOSFET** is considered better than the P-channel MOSFET because it has **faster operation** due to higher electron mobility.
-* Therefore, the correct answer is **Faster operation**.
+- The **N-channel MOSFET** is considered better than the P-channel MOSFET because it has **faster operation** due to higher electron mobility.
+- Therefore, the correct answer is **Faster operation**.
 
 </details>
 
@@ -1016,8 +1028,8 @@
 
 **Explanation:**
 
-* The speed of a **CMOS logic gate** depends on **load capacitance**, **supply voltage**, and the **gain factor of the MOS transistor**.
-* Therefore, the correct answer is **All of the above**.
+- The speed of a **CMOS logic gate** depends on **load capacitance**, **supply voltage**, and the **gain factor of the MOS transistor**.
+- Therefore, the correct answer is **All of the above**.
 
 </details>
 
@@ -1036,8 +1048,8 @@
 
 **Explanation:**
 
-* The **feedback circuit** in an **RC phase shift oscillator** provides a **180° phase shift**, which is necessary for oscillation.
-* Therefore, the correct answer is **180° phase shift**.
+- The **feedback circuit** in an **RC phase shift oscillator** provides a **180° phase shift**, which is necessary for oscillation.
+- Therefore, the correct answer is **180° phase shift**.
 
 </details>
 
@@ -1056,8 +1068,8 @@
 
 **Explanation:**
 
-* An **RC phase shift oscillator** typically uses **three RC stages** to achieve the required 180° phase shift.
-* Therefore, the correct answer is **Three**.
+- An **RC phase shift oscillator** typically uses **three RC stages** to achieve the required 180° phase shift.
+- Therefore, the correct answer is **Three**.
 
 </details>
 
@@ -1076,11 +1088,11 @@
 
 **Explanation:**
 
-* The frequency of oscillation for an RC phase shift oscillator is given by:\
+- The frequency of oscillation for an RC phase shift oscillator is given by:\
   $$f = \frac{1}{2\pi RC\sqrt{6}}$$\
   Substituting the values:\
   $$f = \frac{1}{2\pi \times 35 \times 3.7 \times 10^{-6} \times \sqrt{6}} \approx 502 , Hz$$
-* Therefore, the correct answer is **502 Hz**.
+- Therefore, the correct answer is **502 Hz**.
 
 </details>
 
@@ -1099,8 +1111,8 @@
 
 **Explanation:**
 
-* In a **Wein bridge oscillator**, zero phase shift is achieved by **balancing the bridge**.
-* Therefore, the correct answer is **Balancing the bridge**.
+- In a **Wein bridge oscillator**, zero phase shift is achieved by **balancing the bridge**.
+- Therefore, the correct answer is **Balancing the bridge**.
 
 </details>
 
@@ -1119,8 +1131,8 @@
 
 **Explanation:**
 
-* For **self-sustained oscillations**, the condition $$\beta A = 1$$ must be satisfied, where $$\beta$$ is the feedback factor and $$A$$ is the gain.
-* Therefore, the correct answer is **1**.
+- For **self-sustained oscillations**, the condition $$\beta A = 1$$ must be satisfied, where $$\beta$$ is the feedback factor and $$A$$ is the gain.
+- Therefore, the correct answer is **1**.
 
 </details>
 
@@ -1133,6 +1145,8 @@
 3. Colpitts
 4. Hartley
 
+> ⚠️ **BROKEN QUESTION — figure missing, do not memorize the answer.** The circuit image in this question is a dead link (the scrape stored a "broken-reference" placeholder that 404s), so the question cannot be solved or verified. Note also that Q139 further down cites the _same_ broken figure yet declares a _different_ answer (Wien bridge) — at least one of the two items is wrong. Exam tactic: flag in Pass 1; in Pass 2, guess within 60 seconds and move on — do not waste time reconstructing the missing circuit.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -1141,8 +1155,10 @@
 
 **Explanation:**
 
-* The given circuit is a **phase-shift oscillator** because it uses RC networks to achieve the required phase shift for oscillation.
-* Therefore, the correct answer is **Phase-shift**.
+- The given circuit is a **phase-shift oscillator** because it uses RC networks to achieve the required phase shift for oscillation.
+- Therefore, the correct answer is **Phase-shift**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -1161,8 +1177,8 @@
 
 **Explanation:**
 
-* In a **Hartley oscillator**, the feedback signal is derived from an **inductive voltage divider** in the LC circuit.
-* Therefore, the correct answer is **Hartley**.
+- In a **Hartley oscillator**, the feedback signal is derived from an **inductive voltage divider** in the LC circuit.
+- Therefore, the correct answer is **Hartley**.
 
 </details>
 
@@ -1181,8 +1197,8 @@
 
 **Explanation:**
 
-* For a **phase-shift oscillator**, the gain of the amplifier stage must be greater than **29** to compensate for the attenuation in the RC network.
-* Therefore, the correct answer is **29**.
+- For a **phase-shift oscillator**, the gain of the amplifier stage must be greater than **29** to compensate for the attenuation in the RC network.
+- Therefore, the correct answer is **29**.
 
 </details>
 
@@ -1201,8 +1217,8 @@
 
 **Explanation:**
 
-* The **minimum frequency** at which a crystal will oscillate is its **fundamental frequency**.
-* Therefore, the correct answer is **Fundamental**.
+- The **minimum frequency** at which a crystal will oscillate is its **fundamental frequency**.
+- Therefore, the correct answer is **Fundamental**.
 
 </details>
 
@@ -1215,6 +1231,8 @@
 3. Colpitts
 4. Hartley
 
+> ⚠️ **BROKEN QUESTION — figure missing, do not memorize the answer.** The circuit image in this question is a dead link (the scrape stored a "broken-reference" placeholder that 404s), so the question cannot be solved or verified. Note also that Q135 above cites the _same_ broken figure yet declares a _different_ answer (Phase-shift) — at least one of the two items is wrong. Exam tactic: flag in Pass 1; in Pass 2, guess within 60 seconds and move on — do not waste time reconstructing the missing circuit.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -1223,8 +1241,10 @@
 
 **Explanation:**
 
-* The given circuit is a **Wien bridge oscillator** because it uses a Wien bridge network to achieve the required phase shift for oscillation.
-* Therefore, the correct answer is **Wien bridge**.
+- The given circuit is a **Wien bridge oscillator** because it uses a Wien bridge network to achieve the required phase shift for oscillation.
+- Therefore, the correct answer is **Wien bridge**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -1243,8 +1263,8 @@
 
 **Explanation:**
 
-* A **triangular wave generator** can be derived from a **square wave generator** by connecting an **integrator** at the output.
-* Therefore, the correct answer is **Connect integrator at the output**.
+- A **triangular wave generator** can be derived from a **square wave generator** by connecting an **integrator** at the output.
+- Therefore, the correct answer is **Connect integrator at the output**.
 
 </details>
 
@@ -1263,8 +1283,8 @@
 
 **Explanation:**
 
-* When an integrator produces waveforms with **unequal rise and fall times**, the output is called a **sawtooth waveform**.
-* Therefore, the correct answer is **Sawtooth waveform**.
+- When an integrator produces waveforms with **unequal rise and fall times**, the output is called a **sawtooth waveform**.
+- Therefore, the correct answer is **Sawtooth waveform**.
 
 </details>
 
@@ -1283,8 +1303,8 @@
 
 **Explanation:**
 
-* For **oscillation**, both the conditions $$\beta A > 1$$ and a **180° phase shift** around the feedback network must be satisfied.
-* Therefore, the correct answer is **Both** $$\beta A > 1$$ **and the phase shift around the feedback network must be 180°**.
+- For **oscillation**, both the conditions $$\beta A > 1$$ and a **180° phase shift** around the feedback network must be satisfied.
+- Therefore, the correct answer is **Both** $$\beta A > 1$$ **and the phase shift around the feedback network must be 180°**.
 
 </details>
 
@@ -1303,8 +1323,8 @@
 
 **Explanation:**
 
-* An **oscillator** converts **DC power** into **AC power** to generate periodic waveforms.
-* Therefore, the correct answer is **DC power into AC power**.
+- An **oscillator** converts **DC power** into **AC power** to generate periodic waveforms.
+- Therefore, the correct answer is **DC power into AC power**.
 
 </details>
 
@@ -1323,8 +1343,8 @@
 
 **Explanation:**
 
-* In an **LC transistor oscillator**, the **transistor** is the active device that provides the necessary amplification for oscillation.
-* Therefore, the correct answer is **Transistor**.
+- In an **LC transistor oscillator**, the **transistor** is the active device that provides the necessary amplification for oscillation.
+- Therefore, the correct answer is **Transistor**.
 
 </details>
 
@@ -1343,8 +1363,8 @@
 
 **Explanation:**
 
-* In an **LC circuit**, when the capacitor energy is **maximum**, the inductor energy is **minimum**, and vice versa.
-* Therefore, the correct answer is **Minimum**.
+- In an **LC circuit**, when the capacitor energy is **maximum**, the inductor energy is **minimum**, and vice versa.
+- Therefore, the correct answer is **Minimum**.
 
 </details>
 
@@ -1363,10 +1383,10 @@
 
 **Explanation:**
 
-* The frequency of an **LC oscillator** is given by:\
+- The frequency of an **LC oscillator** is given by:\
   $$f = \frac{1}{2\pi \sqrt{LC}}$$\
   Therefore, the frequency is **inversely proportional to the square root of L or C**.
-* The correct answer is **Inversely proportional to square root of**.
+- The correct answer is **Inversely proportional to square root of**.
 
 </details>
 
@@ -1385,8 +1405,8 @@
 
 **Explanation:**
 
-* An **oscillator** produces **undamped oscillations** because it continuously supplies energy to maintain the oscillations.
-* Therefore, the correct answer is **Undamped**.
+- An **oscillator** produces **undamped oscillations** because it continuously supplies energy to maintain the oscillations.
+- Therefore, the correct answer is **Undamped**.
 
 </details>
 
@@ -1405,8 +1425,8 @@
 
 **Explanation:**
 
-* An **oscillator** employs **positive feedback** to sustain oscillations.
-* Therefore, the correct answer is **Positive**.
+- An **oscillator** employs **positive feedback** to sustain oscillations.
+- Therefore, the correct answer is **Positive**.
 
 </details>
 
@@ -1425,8 +1445,8 @@
 
 **Explanation:**
 
-* The **Hartley oscillator** is commonly used in **radio receivers** due to its simplicity and stable frequency generation.
-* Therefore, the correct answer is **Radio receivers**.
+- The **Hartley oscillator** is commonly used in **radio receivers** due to its simplicity and stable frequency generation.
+- Therefore, the correct answer is **Radio receivers**.
 
 </details>
 
@@ -1445,8 +1465,8 @@
 
 **Explanation:**
 
-* A **phase shift oscillator** typically uses **three RC sections** to achieve the required 180° phase shift.
-* Therefore, the correct answer is **Three**.
+- A **phase shift oscillator** typically uses **three RC sections** to achieve the required 180° phase shift.
+- Therefore, the correct answer is **Three**.
 
 </details>
 

@@ -3,10 +3,10 @@
 Generated: 2026-12-28
 
 Exam branch: ACtE (Computer Engineering). Computer-book sets are primary;
-electronics-book sets kept as secondary resources.
+electronics-book sets were removed (out of ACtE syllabus, AExE branch).
 
 - ✅ `computer-tips-and-tricks.md` — https://nec-license.gitbook.io/books/notes/tips-and-tricks.md (579 bytes) — OK on attempt 1
-- ✅ `mcq-sets/electronics-tips-and-tricks.md` — https://nec-license.gitbook.io/books/electronics/notes/tips-and-tricks.md (627 bytes) — OK on attempt 1
+- ✅ `mcq-sets/electronics-tips-and-tricks.md` — https://nec-license.gitbook.io/books/electronics/notes/tips-and-tricks.md (627 bytes) — OK on attempt 1 — **(deleted — out of ACtE syllabus, AExE branch)**
 - ✅ `mcq-sets/computer-book-readme.md` — https://nec-license.gitbook.io/books/readme.md (1205 bytes) — OK on attempt 1
 - ✅ `mcq-sets/computer-book-summary.md` — https://nec-license.gitbook.io/books/summary.md (31394 bytes) — OK on attempt 1
 - ✅ `mcq-sets/_gitbook-questions-sets-index.txt` — https://nec-license.gitbook.io/books/questions-sets/llms.txt (2500 bytes) — OK on attempt 1
@@ -22,12 +22,12 @@ electronics-book sets kept as secondary resources.
 - ✅ `past-papers/computer-set3-asojh-2080.md` — https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080.md (930 bytes) — OK on attempt 1
 - ✅ `past-papers/computer-set3-asojh-2080-short-60x1.md` — https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/short-questions-60-1-60-marks.md (22557 bytes) — OK on attempt 1
 - ✅ `past-papers/computer-set3-asojh-2080-long-20x2.md` — https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/long-questions-20-2-40-marks.md (12698 bytes) — OK on attempt 1
-- ✅ `past-papers/electronics-set1-chaitra-2080.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/set-1-chaitra-2080.md (1011 bytes) — OK on attempt 1
-- ✅ `past-papers/electronics-set1-chaitra-2080-short-60x1.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/set-1-chaitra-2080/short-questions-60-1-60-marks.md (24055 bytes) — OK on attempt 1
-- ✅ `past-papers/electronics-set1-chaitra-2080-long-20x2.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/set-1-chaitra-2080/long-questions-20-2-40-marks.md (13957 bytes) — OK on attempt 1
-- ✅ `past-papers/electronics-model-set-computer-eng-by-nec.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/model-set-computer-engineering-by-nec.md (1095 bytes) — OK on attempt 1
-- ✅ `past-papers/electronics-model-set-computer-eng-short-60x1.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/model-set-computer-engineering-by-nec/short-questions-60-1-60-marks.md (36528 bytes) — OK on attempt 1
-- ✅ `past-papers/electronics-model-set-computer-eng-long-20x2.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/model-set-computer-engineering-by-nec/long-questions-20-2-40-marks.md (16159 bytes) — OK on attempt 1
+- ✅ `past-papers/electronics-set1-chaitra-2080.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/set-1-chaitra-2080.md (1011 bytes) — OK on attempt 1 — **(deleted — out of ACtE syllabus, AExE branch)**
+- ✅ `past-papers/electronics-set1-chaitra-2080-short-60x1.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/set-1-chaitra-2080/short-questions-60-1-60-marks.md (24055 bytes) — OK on attempt 1 — **(deleted — out of ACtE syllabus, AExE branch)**
+- ✅ `past-papers/electronics-set1-chaitra-2080-long-20x2.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/set-1-chaitra-2080/long-questions-20-2-40-marks.md (13957 bytes) — OK on attempt 1 — **(deleted — out of ACtE syllabus, AExE branch)**
+- ✅ `past-papers/electronics-model-set-computer-eng-by-nec.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/model-set-computer-engineering-by-nec.md (1095 bytes) — OK on attempt 1 — **(deleted — out of ACtE syllabus, AExE branch)**
+- ✅ `past-papers/electronics-model-set-computer-eng-short-60x1.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/model-set-computer-engineering-by-nec/short-questions-60-1-60-marks.md (36528 bytes) — OK on attempt 1 — **(deleted — out of ACtE syllabus, AExE branch)**
+- ✅ `past-papers/electronics-model-set-computer-eng-long-20x2.md` — https://nec-license.gitbook.io/books/electronics/questions-sets/model-set-computer-engineering-by-nec/long-questions-20-2-40-marks.md (16159 bytes) — OK on attempt 1 — **(deleted — out of ACtE syllabus, AExE branch)**
 - ✅ `mcq-sets/ch1-mcqs-index.md` — https://nec-license.gitbook.io/books/1.-concept-of-basic-electrical-and-electronics-engineering/mcqs.md (1288 bytes) — OK on attempt 1
 - ✅ `mcq-sets/ch1-mcqs-on-basic-electrical.md` — https://nec-license.gitbook.io/books/1.-concept-of-basic-electrical-and-electronics-engineering/mcqs/mcqs-on-basic-electrical.md (105629 bytes) — OK on attempt 1
 - ✅ `mcq-sets/ch1-mcqs-on-basic-electronics.md` — https://nec-license.gitbook.io/books/1.-concept-of-basic-electrical-and-electronics-engineering/mcqs/mcqs-on-basic-electronics.md (1039 bytes) — OK on attempt 1

@@ -2,7 +2,7 @@
 
 ## Setup ✅
 - [x] Confirm exam format (100 MCQ x 1 mark, 2 hrs, pass 50%, no negative marking, CBT)
-- [x] Download official NEC model papers (ACtE primary + AExE secondary PDFs)
+- [x] Download official NEC model paper (ACtE PDF)
 - [x] Locate past papers (NEC sets: Chaitra 2080, Aasadh 2081, Asojh 2080 + model sets)
 - [x] Verify gitbook markdown sources downloadable
 
@@ -11,7 +11,7 @@
 - [x] EXAM-DAY-PLAYBOOK.md — 60-min pass 1 / 50-min pass 2 / final fill-check, guessing math, traps
 - [x] STUDY-PLAN-7DAY.md — Day 1-7 schedule, mocks Day 5 (official ACtE) & Day 6 (Chaitra 2080)
 - [x] notes/ — 13 cram files, 2,923 lines, all 10 ACtE chapters + formula sheet
-- [x] practice/ — 72 files: ACtE answer key (100 Qs, contested qs adjudicated), 45 MCQ sets, 18 past papers, download log
+- [x] practice/ — ACtE answer key (100 Qs, contested qs adjudicated), chapter MCQ sets, computer past papers, download log (AExE/electronics files removed — out of ACtE syllabus)
 
 ## Verification ✅
 - [x] Answer key covers 100/100 questions

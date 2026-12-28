@@ -13,7 +13,7 @@ Prep kit for the **Nepal Engineering Council (NEC) Registration Examination** (t
 | Item | Detail |
 |---|---|
 | Exam | NEC Registration Examination ("licence exam") |
-| Branch | **Computer Engineering (NEC code ACtE)** — confirmed (papers are separate per branch; AExE materials are optional only) |
+| Branch | **Computer Engineering (NEC code ACtE)** — confirmed (papers are separate per branch) |
 | Structure | **10 questions from each of 10 syllabus chapters** (each chapter has 6 sub-topics) |
 | Format | **100 MCQs × 1 mark = 100 marks** |
 | Duration | **2 hours (120 min)** ≈ 1.2 min/question |
@@ -30,7 +30,7 @@ nepal-exam-prep/
 ├── README.md              ← you are here (overview + resources)
 ├── EXAM-DAY-PLAYBOOK.md   ← tactics for the test day
 ├── STUDY-PLAN-7DAY.md     ← day-by-day cram plan (zero prior study)
-├── official-papers/       ← official NEC model question PDFs (ACtE = primary; AExE = optional)
+├── official-papers/       ← official NEC model question PDF (ACtE)
 ├── notes/                 ← cram notes, chapter by chapter (ch. 1–5, 10-formula-sheet, 11–15)
 └── practice/              ← question banks & past papers
 ```
@@ -46,11 +46,7 @@ nepal-exam-prep/
 - **Gitbook Computer book** (complete: 10 chapters + MCQ sets + past sets — primary study source):
   https://nec-license.gitbook.io/books/readme.md
 
-### SECONDARY / OPTIONAL — AExE only (NOT needed for ACtE)
-- **Official model questions — AExE (Electronics & Communication):**
-  https://nec.gov.np/uploads/Model%20Question%20Registration/1763714764825_Model%20question%20of%20Electronics%20and%20Communication%20Engineering.pdf
-- **Gitbook Electronics book:**
-  https://nec-license.gitbook.io/books/electronics/nec-license-civil.md
+AExE (Electronics & Communication) materials were removed — outside the ACtE syllabus. They remain recoverable from git history (commit c46e7c3).
 
 ### Question banks (sorted by syllabus / practice)
 - **Old question collection (pkk.com.np):**
@@ -74,8 +70,7 @@ Study in this order:
 2. **Official ACtE model questions PDF** — your Mock #1 paper (Day 5 of the study plan).
 3. **Computer MCQ bank** — licensepreparationnepal.com (4,872 computer MCQs).
 
-**Optional — do NOT spend time on these (AExE-only, outside the ACtE syllabus):**
-AExE model questions PDF, Gitbook Electronics book, `notes/07-communication`, `notes/08-dsp`, `notes/09-electromagnetic`, electronics past sets.
+**Removed:** all AExE (Electronics & Communication) material — outside the ACtE syllabus (AExE model PDF & extracted paper, electronics past sets, electronics MCQ tips). Do not spend time on electronics-branch content; anything removed is recoverable from git history (commit c46e7c3).
 
 ---
 

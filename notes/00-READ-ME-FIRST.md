@@ -40,17 +40,6 @@
 
 ---
 
-## ⚠️ Not in the ACtE syllabus — OPTIONAL (skip unless you have spare time)
-
-These were drafted for the Electronics branch and are **not tested** on the Computer (ACtE) paper:
-- `07-communication-theory.md`
-- `08-dsp-signals.md`
-- `09-electromagnetic-antennas.md`
-
-Do **not** spend exam-prep time here. Focus on `01`–`06`, `10`–`15`.
-
----
-
 ## The Golden Rule
 
 > **Read one note → immediately solve 10 practice MCQs on that topic.**

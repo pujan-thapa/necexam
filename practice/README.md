@@ -13,10 +13,9 @@ Everything here is practice material extracted/mirrored from public NEC sources.
 |---|---|
 | `official-model-ACtE.md` | **Primary paper.** Official NEC model question for Computer (ACtE), 100 Qs, extracted from the nec.gov.np PDF. |
 | `model-ACtE-ANSWER-KEY.md` | **Primary answer key.** All 100 answers with compact options, one-line reasons, score tracker, contested-question notes. |
-| `official-model-AExE.md` | Official model question for Electronics (AExE) — **secondary**, kept for reference only. |
-| `past-papers/` | 12 computer sets (3 NEC model sets + Chaitra 2080, Aasadh 2081, Asojh 2080 past sets, each with long 20×2 / short 60×1 splits) + 6 electronics sets (**secondary**). Each file has a 3-line header (source URL, what it is, date). |
-| `mcq-sets/` | Chapter-wise MCQ banks for **ch 1, 2, 3, 4, 5, 7, 8, 9, 10**: an index page per chapter (`chN-mcqs-index.md`) + set-1/set-2 files. Electronics-flavored sets are marked "(secondary)". |
-| `computer-tips-and-tricks.md` | Exam tips for the computer branch (plus `mcq-sets/electronics-tips-and-tricks.md` for AExE). |
+| `past-papers/` | 12 computer sets (3 NEC model sets + Chaitra 2080, Aasadh 2081, Asojh 2080 past sets, each with long 20×2 / short 60×1 splits). Each file has a 3-line header (source URL, what it is, date). |
+| `mcq-sets/` | Chapter-wise MCQ banks for **ch 1, 2, 3, 4, 5, 7, 8, 9, 10**: an index page per chapter (`chN-mcqs-index.md`) + set-1/set-2 files. |
+| `computer-tips-and-tricks.md` | Exam tips for the computer branch. |
 | `DOWNLOAD-LOG.md` | Every URL attempted, success/failure, retries, 404s and HTML-instead-of-markdown notes. |
 | `extract_pdf.py`, `download_gitbook.py` | Scripts used to produce the extractions (pypdf-based; re-runnable). |
 
@@ -40,7 +39,6 @@ Everything here is practice material extracted/mirrored from public NEC sources.
 - No negative marking → **never leave a bubble blank**; attempt all 100.
 - Budget ≈ 1.2 min/question; flag and return rather than burning 5 minutes on one Q.
 - Past-paper dates are Bikram Sambat: Chaitra 2080 ≈ Mar/Apr 2023, Aasadh 2081 ≈ Jun/Jul 2024, Asojh 2080 ≈ Oct/Nov 2023 AD.
-- AExE (electronics) files are **secondary** — only use them if you're also sitting the Electronics branch.
 - 8 questions in the answer key are contested (third-party keys disagree); they're marked and adjudicated in the key's *Notes* section — worth reading once before Day 5.
 
 ---

@@ -17,7 +17,6 @@
 
 **Notes files** (ch. 6–10 are being created by another agent — use them as they land):
 `notes/11-theory-of-computation-graphics.md`, `notes/12-dsa-dbms.md`, `notes/13-software-engineering-ooad.md`, `notes/14-ai-neural-networks.md`, `notes/15-project-planning-economics.md`.
-`notes/07-communication`, `notes/08-dsp`, `notes/09-electromagnetic` are **NOT in the ACtE syllabus** — optional only; do not spend time on them.
 
 ---
 

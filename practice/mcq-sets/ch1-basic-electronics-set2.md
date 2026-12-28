@@ -6,7 +6,7 @@
 
 # set-2
 
-### 151. A Wien bridge oscillator uses \_\_\_\_\_\_ feedback.
+### 151. A Wien bridge oscillator uses ______feedback.
 
 1. Only positive
 2. Only negative
@@ -26,7 +26,7 @@
 
 </details>
 
-### 152. The piezoelectric effect in a crystal is \_\_\_\_\_\_.
+### 152. The piezoelectric effect in a crystal is ______.
 
 1. A voltage developed because of mechanical stress
 2. A change in resistance because of temperature
@@ -46,7 +46,7 @@
 
 </details>
 
-### 153. If the crystal frequency changes with temperature, we say that crystal has \_\_\_\_\_\_ temperature coefficient.
+### 153. If the crystal frequency changes with temperature, we say that crystal has ______temperature coefficient.
 
 1. Positive
 2. Zero
@@ -66,7 +66,7 @@
 
 </details>
 
-### 154. The crystal oscillator frequency is very stable due to \_\_\_\_\_\_ of the crystal.
+### 154. The crystal oscillator frequency is very stable due to ______of the crystal.
 
 1. Rigidity
 2. Vibrations
@@ -86,7 +86,7 @@
 
 </details>
 
-### 155. An oscillator differs from an amplifier because it \_\_\_\_\_\_.
+### 155. An oscillator differs from an amplifier because it ______.
 
 1. Has more gain
 2. Requires no input signal
@@ -106,7 +106,7 @@
 
 </details>
 
-### 156. For an oscillator to properly start, the gain around the feedback loop must initially be \_\_\_\_\_\_.
+### 156. For an oscillator to properly start, the gain around the feedback loop must initially be ______.
 
 1. 1
 2. Greater than 1
@@ -126,7 +126,7 @@
 
 </details>
 
-### 157. A class A power amplifier uses \_\_\_\_\_\_.
+### 157. A class A power amplifier uses ______.
 
 1. Two transistors
 2. One transistor
@@ -146,7 +146,7 @@
 
 </details>
 
-### 158. The maximum efficiency of resistance loaded class A power amplifier is \_\_\_\_\_\_.
+### 158. The maximum efficiency of resistance loaded class A power amplifier is ______.
 
 1. 5%
 2. 35%
@@ -166,7 +166,7 @@
 
 </details>
 
-### 159. The maximum efficiency of transformer coupled class A power amplifier is \_\_\_\_\_\_.
+### 159. The maximum efficiency of transformer coupled class A power amplifier is ______.
 
 1. 50%
 2. 25%
@@ -186,7 +186,7 @@
 
 </details>
 
-### 160. Power amplifiers handle \_\_\_\_\_\_ signals compare to voltage amplifiers.
+### 160. Power amplifiers handle ______signals compare to voltage amplifiers.
 
 1. Small
 2. Large
@@ -206,7 +206,7 @@
 
 </details>
 
-### 161. In class A operation, the operating point is generally located \_\_\_\_\_\_ of the D.C. load line.
+### 161. In class A operation, the operating point is generally located ______of the D.C. load line.
 
 1. At cut off point
 2. At the middle
@@ -226,7 +226,7 @@
 
 </details>
 
-### 162. A power amplifier has comparatively \_\_\_\_\_\_ β.
+### 162. A power amplifier has comparatively ______β.
 
 1. Small
 2. Large
@@ -246,7 +246,7 @@
 
 </details>
 
-### 163. A class A power amplifier is sometimes called \_\_\_\_\_\_ amplifier.
+### 163. A class A power amplifier is sometimes called ______amplifier.
 
 1. Reciprocating
 2. Single - ended
@@ -266,7 +266,7 @@
 
 </details>
 
-### 164. When no signal is applied, the approximate collector efficiency of class A power amplifier is \_\_\_\_\_\_.
+### 164. When no signal is applied, the approximate collector efficiency of class A power amplifier is ______.
 
 1. 25%
 2. 10%
@@ -306,7 +306,7 @@
 
 </details>
 
-### 166. The most costly coupling is \_\_\_\_\_\_ coupling.
+### 166. The most costly coupling is ______coupling.
 
 1. Transformer
 2. Impedance
@@ -462,7 +462,7 @@
 **Explanation:**
 
 * The efficiency is given by:\
-  $$\eta = \frac{\text{Load Power}}{\text{DC Power}} \times 100 = \frac{300}{500} \times 100 = 60%$$
+  η = (Load Power)/(DC Power) × 100 = 300/500 × 100 = 60%
 * Therefore, the correct answer is **60%**.
 
 </details>
@@ -487,7 +487,7 @@
 
 </details>
 
-### 175. A power transistor is a \_\_\_\_\_\_.
+### 175. A power transistor is a ______.
 
 1. Three layer, three junction device
 2. Three layer, two junction device
@@ -507,7 +507,7 @@
 
 </details>
 
-### 176. For a power transistor, if base current IB is increased keeping Vcc constant; then \_\_\_\_\_\_.
+### 176. For a power transistor, if base current IB is increased keeping Vcc constant; then ______.
 
 1. Ic increases
 2. Ic decreases
@@ -522,12 +522,12 @@
 
 **Explanation:**
 
-* In a power transistor, increasing the **base current (**$$I\_B$$**)** while keeping $$V\_{CC}$$ constant causes the **collector current (**$$I\_C$$**)** to increase.
+* In a power transistor, increasing the **base current (**IB**)** while keeping Vcc constant causes the **collector current (**IC**)** to increase.
 * Therefore, the correct answer is **Ic increases**.
 
 </details>
 
-### 177. Insulated-gate bipolar transistor (IGBT) has combinational advantages of \_\_\_\_\_\_.
+### 177. Insulated-gate bipolar transistor (IGBT) has combinational advantages of ______.
 
 1. BJTs and SITs
 2. BJTs and MOSFETs
@@ -547,7 +547,7 @@
 
 </details>
 
-### 178. A Gate Turn Off (GTO) can be turned on by applying \_\_\_\_\_\_.
+### 178. A Gate Turn Off (GTO) can be turned on by applying ______.
 
 1. Positive gate signal
 2. Positive drain signal
@@ -567,7 +567,7 @@
 
 </details>
 
-### 179. The turn on time of an SCR with inductive load is 20 μs. The pulse train frequency is 2.5 KHz with a mark/space ratio of 1/10, and then SCR will \_\_\_\_\_\_.
+### 179. The turn on time of an SCR with inductive load is 20 μs. The pulse train frequency is 2.5 KHz with a mark/space ratio of 1/10, and then SCR will ______.
 
 1. Turn On
 2. Not turn on
@@ -607,7 +607,7 @@
 
 </details>
 
-### 181. A thyristor can be termed as \_\_\_\_\_\_.
+### 181. A thyristor can be termed as ______.
 
 1. AC switch
 2. DC switch
@@ -627,28 +627,28 @@
 
 </details>
 
-### 182. In a series R-L-C circuit at resonance \_\_\_\_\_\_.
+### 182. In a series R-L-C circuit at resonance ______.
 
-1. $$\omega LC = 1$$
-2. $$\omega L^2 C^2 = 1$$
-3. $$\omega^2 LC = 1$$
-4. $$\omega^2 L^2 C = 1$$
+1. ω LC = 1
+2. ω L² C² = 1
+3. ω² LC = 1
+4. ω² L² C = 1
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\omega^2 LC = 1$$
+**Answer:** 3. ω² LC = 1
 
 **Explanation:**
 
 * At resonance in a series R-L-C circuit, the condition is:\
-  $$\omega^2 LC = 1$$
-* Therefore, the correct answer is $$\omega^2 LC = 1$$.
+  ω² LC = 1
+* Therefore, the correct answer is ω² LC = 1.
 
 </details>
 
-### 183. The power factor of a series R-L-C circuit at its half-power points is \_\_\_\_\_\_.
+### 183. The power factor of a series R-L-C circuit at its half-power points is ______.
 
 1. Unity
 2. Lagging

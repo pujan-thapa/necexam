@@ -125,7 +125,7 @@
 
 </details>
 
-### 86. When a pure semiconductor is heated, its resistance \_\_\_\_\_\_.
+### 86. When a pure semiconductor is heated, its resistance ______.
 
 1. Goes up
 2. Goes down
@@ -145,7 +145,7 @@
 
 </details>
 
-### 87. As the doping to a pure semiconductor increases, the bulk resistance of the semi-conductor \_\_\_\_\_\_.
+### 87. As the doping to a pure semiconductor increases, the bulk resistance of the semi-conductor ______.
 
 1. Remains the same
 2. Increases
@@ -165,7 +165,7 @@
 
 </details>
 
-### 88. The reverse current in a diode is of the order of \_\_\_\_\_\_.
+### 88. The reverse current in a diode is of the order of ______.
 
 1. kA
 2. mA
@@ -185,7 +185,7 @@
 
 </details>
 
-### 89. The forward voltage drop across a silicon diode is about \_\_\_\_\_\_.
+### 89. The forward voltage drop across a silicon diode is about ______.
 
 1. 2.5 V
 2. 3 V
@@ -205,7 +205,7 @@
 
 </details>
 
-### 90. A zener diode has \_\_\_\_\_\_.
+### 90. A zener diode has ______.
 
 1. One pn junction
 2. Two pn junctions
@@ -225,7 +225,7 @@
 
 </details>
 
-### 91. A zener diode is used as \_\_\_\_\_\_.
+### 91. A zener diode is used as ______.
 
 1. An amplifier
 2. A voltage regulator
@@ -360,7 +360,7 @@
 
 **Explanation:**
 
-- The current ratio $$\alpha = \frac{I\_C}{I\_E}$$ is called **alpha** and is usually less than one.
+- The current ratio α = IC/IE is called **alpha** and is usually less than one.
 - Therefore, the correct answer is **Alpha**.
 
 </details>
@@ -400,7 +400,7 @@
 
 **Explanation:**
 
-- **Voltage-divider bias** provides a **stable Q point** because it is less sensitive to changes in the transistor’s current gain ($$\beta$$).
+- **Voltage-divider bias** provides a **stable Q point** because it is less sensitive to changes in the transistor’s current gain (β).
 - Therefore, the correct answer is **A stable Q point**.
 
 </details>
@@ -447,21 +447,21 @@
 
 ### 102. Which is beta’s current ratio?
 
-1. $$\frac{I\_C}{I\_B}$$
-2. $$\frac{I\_C}{I\_E}$$
-3. $$\frac{I\_B}{I\_E}$$
-4. $$\frac{I\_E}{I\_B}$$
+1. IC/IB
+2. IC/IE
+3. IB/IE
+4. IE/IB
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\frac{I\_C}{I\_B}$$
+**Answer:** 1. IC/IB
 
 **Explanation:**
 
-- The current ratio $$\beta = \frac{I\_C}{I\_B}$$ is called **beta** and represents the current gain of the transistor.
-- Therefore, the correct answer is $$\frac{I\_C}{I\_B}$$.
+- The current ratio β = IC/IB is called **beta** and represents the current gain of the transistor.
+- Therefore, the correct answer is IC/IB.
 
 </details>
 
@@ -507,22 +507,22 @@
 
 ### 105. Total emitter current is:
 
-1. $$I\_E - I\_C$$
-2. $$I\_C + I\_E$$
-3. $$I\_B + I\_C$$
-4. $$I\_B - I\_C$$
+1. IE - IC
+2. IC + IE
+3. IB + IC
+4. IB - IC
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$I\_B + I\_C$$
+**Answer:** 3. IB + IC
 
 **Explanation:**
 
 - The total emitter current is the sum of the base current and the collector current:\
-  $$I\_E = I\_B + I\_C$$
-- Therefore, the correct answer is $$I\_B + I\_C$$.
+  IE = IB + IC
+- Therefore, the correct answer is IB + IC.
 
 </details>
 
@@ -542,7 +542,7 @@
 **Explanation:**
 
 - The collector current is given by:\
-  $$I\_C = \beta \cdot I\_B = 100 \times 30 , \mu A = 3000 , \mu A = 3 , mA$$
+  IC = β·IB = 100 × 30 μA = 3000 μA = 3 mA
 - Therefore, the correct answer is **3 mA**.
 
 </details>
@@ -582,7 +582,7 @@
 
 **Explanation:**
 
-- For a pnp transistor in the active region, the collector-base voltage ($$V\_{CB}$$) is typically **less than 0.3V**.
+- For a pnp transistor in the active region, the collector-base voltage (Vcb) is typically **less than 0.3V**.
 - Therefore, the correct answer is **Less than 0.3V**.
 
 </details>
@@ -634,7 +634,7 @@
 3. 125
 4. 0
 
-> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The stated data is self-contradictory: with R_B = 1 kΩ and V_CC = 10 V the circuit forces I_B = (10−0.7)/1k = 9.3 mA, not 0.2 μA; and β = I_C/I_B cannot be found because I_C is never given. The explanation below is auto-generated and arithmetically wrong (0.2/9.3 = 0.0215, not 106; 9.3 V/1 kΩ = 9.3 mA, not μA). Likely intended: R_B = 1 MΩ → I_B = 9.3 μA, Q-point mid-load-line (I_C ≈ 1 mA, V_CE ≈ 5.3 V) → β ≈ 100–107. **Takeaway formula: β = I_C/I_B.** Exam tactic: flag such broken questions in Pass 1; in Pass 2 eliminate the absurd option (0) and guess within 60 seconds.
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The stated data is self-contradictory: with RB = 1 kΩ and VCC = 10 V the circuit forces IB = (10−0.7)/1k = 9.3 mA, not 0.2 μA; and β = IC/IB cannot be found because IC is never given. The explanation below is auto-generated and arithmetically wrong (0.2/9.3 = 0.0215, not 106; 9.3 V/1 kΩ = 9.3 mA, not μA). Likely intended: RB = 1 MΩ → IB = 9.3 μA, Q-point mid-load-line (IC ≈ 1 mA, VCE ≈ 5.3 V) → β ≈ 100–107. **Takeaway formula: β = IC/IB.** Exam tactic: flag such broken questions in Pass 1; in Pass 2 eliminate the absurd option (0) and guess within 60 seconds.
 
 <details>
 
@@ -645,13 +645,13 @@
 **Explanation:**
 
 - The base current is given by:\
-  $$I\_B = \frac{V\_{CC} - V\_{BE}}{R\_B}$$\
-  Assuming $$V\_{BE} = 0.7V$$,\
-  $$I\_B = \frac{10 - 0.7}{1k\Omega} = 9.3 , \mu A$$
+  IB = (Vcc - Vbe)/(RB)\
+  Assuming Vbe = 0.7V,\
+  IB = (10 - 0.7)/(1kΩ) = 9.3 μA
 - The collector current is:\
-  $$I\_C = \beta \cdot I\_B$$\
-  Given $$I\_C = 0.2 , \mu A$$,\
-  $$\beta = \frac{I\_C}{I\_B} = \frac{0.2 , \mu A}{9.3 , \mu A} \approx 106$$
+  IC = β·IB\
+  Given IC = 0.2 μA,\
+  β = IC/IB = (0.2 μA)/(9.3 μA) ≈ 106
 - Therefore, the correct answer is **106**.
 
 (Note: this explanation is unreliable — see warning above.)
@@ -665,7 +665,7 @@
 3. 0.87mA
 4. 1mA
 
-> ⚠️ **BROKEN QUESTION — do not memorize the answer.** At saturation (V_CE ≈ 0) the collector current is fixed by the supply and the series resistors: I_C(sat) = V_CC/(R_C + R_E) = 10 V/(4.7 kΩ + 1 kΩ) = 10/5.7 kΩ ≈ **1.75 mA**. The explanation itself computes 1.75 mA, yet declares the answer "10 mA" — and 1.75 mA is not among the options (1 A, 10 mA, 0.87 mA, 1 mA). The item is self-contradictory and unsolvable as written. **Takeaway formula: I_C(sat) = V_CC/(R_C + R_E).** Exam tactic: flag in Pass 1; in Pass 2 eliminate the absurd option (1 A) and guess within 60 seconds.
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** At saturation (VCE ≈ 0) the collector current is fixed by the supply and the series resistors: IC(sat) = VCC/(RC + RE) = 10 V/(4.7 kΩ + 1 kΩ) = 10/5.7 kΩ ≈ **1.75 mA**. The explanation itself computes 1.75 mA, yet declares the answer "10 mA" — and 1.75 mA is not among the options (1 A, 10 mA, 0.87 mA, 1 mA). The item is self-contradictory and unsolvable as written. **Takeaway formula: IC(sat) = VCC/(RC + RE).** Exam tactic: flag in Pass 1; in Pass 2 eliminate the absurd option (1 A) and guess within 60 seconds.
 
 <details>
 
@@ -676,7 +676,7 @@
 **Explanation:**
 
 - At saturation, the collector current is given by:\
-  $$I\_C = \frac{V\_{CC}}{R\_C + R\_E} = \frac{10V}{4.7k\Omega + 1k\Omega} = \frac{10}{5.7} \approx 1.75 , mA$$
+  IC = Vcc/(RC + RE) = 10V/(4.7kΩ + 1kΩ) = 10/5.7 ≈ 1.75 mA
 - Therefore, the correct answer is **10mA**.
 
 (Note: this explanation is unreliable — see warning above.)
@@ -690,7 +690,7 @@
 3. 20mA
 4. 0
 
-> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The stated condition "Vcc = VCC" is a tautology (always true) and cannot put the transistor in cut-off; the explanation's claim "if Vcc = Vcc, the transistor is in cut-off mode" is not physics — it computes nothing. The question text was corrupted in scraping; the intended condition was almost certainly **V_CE = V_CC** (no voltage dropped across R_C/R_E ⇒ I_C = 0), under which the keyed answer (4. 0) would be correct. As written, the item is unanswerable. **Takeaway: I_C = 0 requires V_CE = V_CC (cut-off), not a tautology.** Exam tactic: flag in Pass 1; in Pass 2, if the key insists on an answer, take 0 within 60 seconds and move on.
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The stated condition "Vcc = VCC" is a tautology (always true) and cannot put the transistor in cut-off; the explanation's claim "if Vcc = Vcc, the transistor is in cut-off mode" is not physics — it computes nothing. The question text was corrupted in scraping; the intended condition was almost certainly **VCE = VCC** (no voltage dropped across RC/RE ⇒ IC = 0), under which the keyed answer (4. 0) would be correct. As written, the item is unanswerable. **Takeaway: IC = 0 requires VCE = VCC (cut-off), not a tautology.** Exam tactic: flag in Pass 1; in Pass 2, if the key insists on an answer, take 0 within 60 seconds and move on.
 
 <details>
 
@@ -700,7 +700,7 @@
 
 **Explanation:**
 
-- If $$V\_{CC} = V\_{CC}$$, the transistor is in **cut-off mode**, and the collector current is **zero**.
+- If Vcc = Vcc, the transistor is in **cut-off mode**, and the collector current is **zero**.
 - Therefore, the correct answer is **0**.
 
 (Note: this explanation is unreliable — see warning above.)
@@ -722,33 +722,37 @@
 
 **Explanation:**
 
-- The **stability factor** is defined as the ratio of the change in collector current to the change in the current amplification factor ($$\beta$$).
+- The **stability factor** is defined as the ratio of the change in collector current to the change in the current amplification factor (β).
 - Therefore, the correct answer is **Ratio of change in collector current to change in a current amplification factor**.
 
 </details>
 
-### 115. The collector current (IC. that is obtained in a collector to base biased transistor is \_\_\_\_\_\_.
+### 115. The collector current (IC. that is obtained in a collector to base biased transistor is ______.
 
-1. $$\frac{V\_{CC} - V\_{BE}}{R\_B}$$
-2. $$\frac{V\_{CC} + V\_{BE}}{R\_B}$$
-3. $$\frac{V\_{CE} - V\_{BE}}{R\_B}$$
-4. $$\frac{V\_{CE} + V\_{BE}}{R\_B}$$
+1. (Vcc - Vbe)/(RB)
+2. (Vcc + Vbe)/(RB)
+3. (Vce - Vbe)/(RB)
+4. (Vce + Vbe)/(RB)
+
+> ⚠️ **BROKEN/MANGLED QUESTION — do not memorize the answer.** The stem asks for collector current IC, but **no option contains β**, so strictly none of them equals IC — the stem is mangled (it almost certainly meant base current). For collector-to-base (collector-feedback) bias, RB connects collector to base, so the voltage across RB is VCE − VBE and the exact base current is **IB = (VCE − VBE)/RB** (option 3's form); then IC = β·IB = β(VCE − VBE)/RB. The file's stated answer (option 1, (VCC − VBE)/RB) is the **fixed-bias** IB formula — wrong topology for this circuit — and the explanation below merely restates the option with no derivation. Concept tested: **negative feedback stabilizes the Q-point** (IC↑ → VCE↓ → IB↓ → IC↓). Exam tactic: flag in Pass 1; in Pass 2, if the stem says collector-to-base the tested fact is the VCE feedback — pick within 60 seconds and never re-derive.
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\frac{V\_{CC} - V\_{BE}}{R\_B}$$
+**Answer:** 1. (Vcc - Vbe)/(RB)
 
 **Explanation:**
 
 - The collector current in a collector-to-base biased transistor is given by:\
-  $$I\_C = \frac{V\_{CC} - V\_{BE}}{R\_B}$$
-- Therefore, the correct answer is $$\frac{V\_{CC} - V\_{BE}}{R\_B}$$.
+  IC = (Vcc - Vbe)/(RB)
+- Therefore, the correct answer is (Vcc - Vbe)/(RB).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-### 116. The demerit of a collector to base bias is \_\_\_\_\_\_.
+### 116. The demerit of a collector to base bias is ______.
 
 1. Its need of high resistance values
 2. Its dependence on β
@@ -770,23 +774,23 @@
 
 ### 117. For emitter feedback bias, to make IC independent of DC current gain, which of the following condition is required?
 
-1. $$R\_C >> \frac{R\_B}{\beta}$$
-2. $$R\_E >> \frac{R\_B}{\beta}$$
-3. $$R\_B >> \frac{R\_C}{\beta}$$
-4. $$R\_E >> \frac{R\_C}{\beta}$$
+1. RC >> RB/(β)
+2. RE >> RB/(β)
+3. RB >> RC/(β)
+4. RE >> RC/(β)
 
-> ⚠️ **BROKEN QUESTION — do not memorize the answer.** For emitter-feedback bias, KVL gives I_B = (V_CC − V_BE)/(R_B + (β+1)R_E), so I_C = β·I_B ≈ (V_CC − V_BE)/(R_E + R_B/β). I_C becomes independent of β only when **R_E >> R_B/β** — that is option 2. R_C does not appear in the I_C expression at all, so the stated answer (option 1, R_C >> R_B/β) is wrong, and the explanation merely repeats the wrong condition. **Takeaway: I_C ≈ (V_CC − V_BE)/(R_E + R_B/β); β-independence requires R_E >> R_B/β.** Exam tactic: flag in Pass 1; in Pass 2, pick option 2 (the only one with R_E on the left) within 60 seconds.
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** For emitter-feedback bias, KVL gives IB = (VCC − VBE)/(RB + (β+1)RE), so IC = β·IB ≈ (VCC − VBE)/(RE + RB/β). IC becomes independent of β only when **RE >> RB/β** — that is option 2. RC does not appear in the IC expression at all, so the stated answer (option 1, RC >> RB/β) is wrong, and the explanation merely repeats the wrong condition. **Takeaway: IC ≈ (VCC − VBE)/(RE + RB/β); β-independence requires RE >> RB/β.** Exam tactic: flag in Pass 1; in Pass 2, pick option 2 (the only one with RE on the left) within 60 seconds.
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$R\_C >> \frac{R\_B}{\beta}$$
+**Answer:** 1. RC >> RB/(β)
 
 **Explanation:**
 
-- For **emitter feedback bias**, the condition $$R\_C >> \frac{R\_B}{\beta}$$ ensures that the collector current ($$I\_C$$) is independent of the DC current gain ($$\beta$$).
-- Therefore, the correct answer is $$R\_C >> \frac{R\_B}{\beta}$$.
+- For **emitter feedback bias**, the condition RC >> RB/(β) ensures that the collector current (IC) is independent of the DC current gain (β).
+- Therefore, the correct answer is RC >> RB/(β).
 
 (Note: this explanation is unreliable — see warning above.)
 
@@ -807,7 +811,7 @@
 
 **Explanation:**
 
-- **Emitter feedback bias** is widely used in amplifiers because it provides better stability and is less sensitive to variations in $$\beta$$.
+- **Emitter feedback bias** is widely used in amplifiers because it provides better stability and is less sensitive to variations in β.
 - Therefore, the correct answer is **Emitter feedback bias**.
 
 </details>
@@ -852,7 +856,7 @@
 
 </details>
 
-### 121. The thermal runway is avoided in a self-bias because \_\_\_\_\_\_.
+### 121. The thermal runway is avoided in a self-bias because ______.
 
 1. of its independence of β
 2. of the positive feedback produced by the emitter resistor
@@ -872,24 +876,24 @@
 
 </details>
 
-### 122. The stability factor for a self-biased transistor is \_\_\_\_\_\_.
+### 122. The stability factor for a self-biased transistor is ______.
 
-1. $$1 - \frac{R\_{TH}}{R\_E}$$
-2. $$1 + \frac{R\_{TH}}{R\_E}$$
-3. $$1 + \frac{R\_E}{R\_{TH}}$$
-4. $$1 - \frac{R\_E}{R\_{TH}}$$
+1. 1 - Rth/RE
+2. 1 + Rth/RE
+3. 1 + RE/Rth
+4. 1 - RE/Rth
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$1 + \frac{R\_{TH}}{R\_E}$$
+**Answer:** 2. 1 + Rth/RE
 
 **Explanation:**
 
 - The **stability factor** for a self-biased transistor is given by:\
-  $$S = 1 + \frac{R\_{TH}}{R\_E}$$
-- Therefore, the correct answer is $$1 + \frac{R\_{TH}}{R\_E}$$.
+  S = 1 + Rth/RE
+- Therefore, the correct answer is 1 + Rth/RE.
 
 </details>
 
@@ -955,21 +959,21 @@
 
 ### 126. The controlling parameter in MOSFET is:
 
-1. $$V\_{DS}$$
-2. $$I\_G$$
-3. $$V\_{GS}$$
-4. $$I\_S$$
+1. Vds
+2. IG
+3. Vgs
+4. IS
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$V\_{GS}$$
+**Answer:** 3. Vgs
 
 **Explanation:**
 
-- The **gate-to-source voltage (**$$V\_{GS}$$**)** is the controlling parameter in a MOSFET, as it determines the conductivity of the channel.
-- Therefore, the correct answer is $$V\_{GS}$$.
+- The **gate-to-source voltage (**Vgs**)** is the controlling parameter in a MOSFET, as it determines the conductivity of the channel.
+- Therefore, the correct answer is Vgs.
 
 </details>
 
@@ -1089,9 +1093,9 @@
 **Explanation:**
 
 - The frequency of oscillation for an RC phase shift oscillator is given by:\
-  $$f = \frac{1}{2\pi RC\sqrt{6}}$$\
+  f = 1/(2π RC√6)\
   Substituting the values:\
-  $$f = \frac{1}{2\pi \times 35 \times 3.7 \times 10^{-6} \times \sqrt{6}} \approx 502 , Hz$$
+  f = 1/(2π × 35 × 3.7 × 10⁻⁶ × √6) ≈ 502 Hz
 - Therefore, the correct answer is **502 Hz**.
 
 </details>
@@ -1116,7 +1120,7 @@
 
 </details>
 
-### 134. Only the condition $$\beta A = \underline{\qquad}$$ must be satisfied for self-sustained oscillations to result.
+### 134. Only the condition β A = ______ must be satisfied for self-sustained oscillations to result.
 
 1. 0
 2. -1
@@ -1131,12 +1135,12 @@
 
 **Explanation:**
 
-- For **self-sustained oscillations**, the condition $$\beta A = 1$$ must be satisfied, where $$\beta$$ is the feedback factor and $$A$$ is the gain.
+- For **self-sustained oscillations**, the condition β A = 1 must be satisfied, where β is the feedback factor and A is the gain.
 - Therefore, the correct answer is **1**.
 
 </details>
 
-### 135. This circuit is a \_\_\_\_\_\_ oscillator.
+### 135. This circuit is a ______ oscillator.
 
 <figure><img src="https://github.com/jeevankc17/nec-license-gitbook/blob/main/1.-concept-of-basic-electrical-and-electronics-engineering/mcqs/mcqs-on-basic-electronics/broken-reference" alt=""><figcaption></figcaption></figure>
 
@@ -1162,7 +1166,7 @@
 
 </details>
 
-### 136. The feedback signal in a(n) \_\_\_\_\_\_ oscillator is derived from an inductive voltage divider in the LC circuit.
+### 136. The feedback signal in a(n) ______ oscillator is derived from an inductive voltage divider in the LC circuit.
 
 1. Hartley
 2. Armstrong
@@ -1182,7 +1186,7 @@
 
 </details>
 
-### 137. For a phase-shift oscillator, the gain of the amplifier stage must be greater than \_\_\_\_\_\_.
+### 137. For a phase-shift oscillator, the gain of the amplifier stage must be greater than ______.
 
 1. 19
 2. 29
@@ -1222,7 +1226,7 @@
 
 </details>
 
-### 139. This circuit is a \_\_\_\_\_\_ oscillator.
+### 139. This circuit is a ______ oscillator.
 
 <figure><img src="https://github.com/jeevankc17/nec-license-gitbook/blob/main/1.-concept-of-basic-electrical-and-electronics-engineering/mcqs/mcqs-on-basic-electronics/broken-reference" alt=""><figcaption></figcaption></figure>
 
@@ -1290,25 +1294,25 @@
 
 ### 142. Which of the following is required for oscillation?
 
-1. $$\beta A > 1$$
+1. β A > 1
 2. The phase shift around the feedback network must be 180°
-3. Both $$\beta A > 1$$ and the phase shift around the feedback network must be 180°
+3. Both β A > 1 and the phase shift around the feedback network must be 180°
 4. None of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. Both $$\beta A > 1$$ and the phase shift around the feedback network must be 180°
+**Answer:** 3. Both β A > 1 and the phase shift around the feedback network must be 180°
 
 **Explanation:**
 
-- For **oscillation**, both the conditions $$\beta A > 1$$ and a **180° phase shift** around the feedback network must be satisfied.
-- Therefore, the correct answer is **Both** $$\beta A > 1$$ **and the phase shift around the feedback network must be 180°**.
+- For **oscillation**, both the conditions β A > 1 and a **180° phase shift** around the feedback network must be satisfied.
+- Therefore, the correct answer is **Both** β A > 1 **and the phase shift around the feedback network must be 180°**.
 
 </details>
 
-### 143. An oscillator converts \_\_\_\_\_\_.
+### 143. An oscillator converts ______.
 
 1. DC power into AC power
 2. AC power into DC power
@@ -1328,7 +1332,7 @@
 
 </details>
 
-### 144. In an LC transistor oscillator, the active device is \_\_\_\_\_\_.
+### 144. In an LC transistor oscillator, the active device is ______.
 
 1. LC tank circuit
 2. Biasing circuit
@@ -1348,7 +1352,7 @@
 
 </details>
 
-### 145. In an LC circuit, when the capacitor is maximum, the inductor energy is \_\_\_\_\_\_.
+### 145. In an LC circuit, when the capacitor is maximum, the inductor energy is ______.
 
 1. Minimum
 2. Maximum
@@ -1368,7 +1372,7 @@
 
 </details>
 
-### 146. In an LC oscillator, the frequency of oscillator is \_\_\_\_\_\_ L or C.
+### 146. In an LC oscillator, the frequency of oscillator is ______ L or C.
 
 1. Proportional to square of
 2. Directly proportional to
@@ -1384,13 +1388,13 @@
 **Explanation:**
 
 - The frequency of an **LC oscillator** is given by:\
-  $$f = \frac{1}{2\pi \sqrt{LC}}$$\
+  f = 1/(2π √(LC))\
   Therefore, the frequency is **inversely proportional to the square root of L or C**.
 - The correct answer is **Inversely proportional to square root of**.
 
 </details>
 
-### 147. An oscillator produces \_\_\_\_\_\_ oscillations.
+### 147. An oscillator produces ______ oscillations.
 
 1. Damped
 2. Undamped
@@ -1410,7 +1414,7 @@
 
 </details>
 
-### 148. An oscillator employs \_\_\_\_\_\_ feedback.
+### 148. An oscillator employs ______ feedback.
 
 1. Positive
 2. Negative
@@ -1430,7 +1434,7 @@
 
 </details>
 
-### 149. Hartley oscillator is commonly used in \_\_\_\_\_\_.
+### 149. Hartley oscillator is commonly used in ______.
 
 1. Radio receivers
 2. Radio transmitters
@@ -1450,7 +1454,7 @@
 
 </details>
 
-### 150. In a phase shift oscillator, we use \_\_\_\_\_\_ RC sections.
+### 150. In a phase shift oscillator, we use ______ RC sections.
 
 1. Two
 2. Three

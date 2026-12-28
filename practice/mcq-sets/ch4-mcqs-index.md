@@ -857,7 +857,7 @@
 
 **Explanation:**
 
-* The 8085 microprocessor has a 16-bit address bus, allowing it to address up to 64K (2^16) memory locations.
+* The 8085 microprocessor has a 16-bit address bus, allowing it to address up to 64K (2¹6) memory locations.
 
 </details>
 
@@ -1427,7 +1427,7 @@
 
 **Explanation:**
 
-* A 2048x4 memory chip has 2048 memory locations. To address 2048 locations, you need 11 address lines because (2^{11} = 2048).
+* A 2048x4 memory chip has 2048 memory locations. To address 2048 locations, you need 11 address lines because (2¹¹ = 2048).
 
 </details>
 
@@ -1864,7 +1864,7 @@
 
 **Explanation:**
 
-* Tera represents (2^{40}), which is approximately 1 trillion in decimal.
+* Tera represents (2⁴⁰), which is approximately 1 trillion in decimal.
 
 </details>
 
@@ -1944,12 +1944,14 @@
 
 </details>
 
-### 104. Let \* be defined as a*b=a+b. Let m=a*b. The value of m\*a is
+### 104. Let * be defined as a*b=a+b. Let m=a*b. The value of m*a is
 
 1. a+b
 2. 0
 3. a
 4. 1
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** By the definition a*b = a+b, so m = a*b = a+b and m*a = m+a = (a+b)+a = **2a+b** — none of the options (a+b, 0, a, 1) equals this for general a, b. The explanation computes 2a+b, then overrides itself with "based on the options, the correct answer is (a)". Concept tested: **custom binary operation: substitute carefully, one operation at a time**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct value (2a+b) is not listed.
 
 <details>
 
@@ -1959,7 +1961,9 @@
 
 **Explanation:**
 
-* Given (m = a \* b = a + b), then (m \* a = (a + b) + a = 2a + b). However, based on the options, the correct answer is (a).
+* Given (m = a * b = a + b), then (m * a = (a + b) + a = 2a + b). However, based on the options, the correct answer is (a).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -2041,7 +2045,7 @@
 
 ### 109. 'n' flip-flops will divide the clock frequency by a factor of
 
-1. (N^2)
+1. (N²)
 2. (2^N)
 3. (N)
 4. Log(N)
@@ -2122,6 +2126,8 @@
 3. 8/11
 4. 80/11
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** A standard asynchronous ASCII frame is 1 start + 7 data + 1 parity + 1 stop = 10 bits ⇒ data fraction = 7/10 = **70%** — not among the options (the "10 characters per second" rate is irrelevant to the fraction). The keyed 700/11 ≈ 63.6% only holds for an 11-bit frame (e.g., two stop bits), which the stem never states; the explanation gives no derivation at all. Concept tested: **asynchronous framing: data% = data bits ÷ total frame bits**. Exam tactic: flag in Pass 1; in Pass 2, answer 70% within 60 seconds if listed — here it is not.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -2131,6 +2137,8 @@
 **Explanation:**
 
 * In asynchronous communication, each character is typically framed with start and stop bits, resulting in overhead. For 10 characters per second, the percentage of data bits is (700/11).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -2153,18 +2161,18 @@
 
 </details>
 
-### 115. Let an (a\_{n-1}, \ldots, a\_1) be the binary representation of an integer b. The integer b is divisible by 3 if
+### 115. Let an (an-1, …, a1) be the binary representation of an integer b. The integer b is divisible by 3 if
 
 1. The number of one’s is divisible by 3
 2. The number of one’s is divisible by 3 but not by 9
 3. The number of zeroes is divisible by 3
-4. The difference of alternate sum, i.e., ((a\_0 + a\_2 + \ldots) - (a\_1 + a\_2 + \ldots)) is divisible by 3
+4. The difference of alternate sum, i.e., ((a0 + a2 + …) - (a1 + a2 + …)) is divisible by 3
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. The difference of alternate sum, i.e., ((a\_0 + a\_2 + \ldots) - (a\_1 + a\_2 + \ldots)) is divisible by 3
+**Answer:** 4. The difference of alternate sum, i.e., ((a0 + a2 + …) - (a1 + a2 + …)) is divisible by 3
 
 **Explanation:**
 
@@ -2225,7 +2233,7 @@
 
 **Explanation:**
 
-* FFFF in hexadecimal represents the last address in a 64 KB memory space, as (64 \times 1024 = 65536) (which is (2^{16})).
+* FFFF in hexadecimal represents the last address in a 64 KB memory space, as (64 × 1024 = 65536) (which is (2¹⁶)).
 
 </details>
 
@@ -2250,20 +2258,20 @@
 
 ### 120. Suppose the largest n-bit binary number 'd' digits in decimal representation. Which of the following relations between 'n' and 'd' is approximately correct?
 
-1. D=2^n
-2. D\<n log (10^2)
-3. N=2^d
-4. D>n log(10^2)
+1. D=2ⁿ
+2. D<n log (10²)
+3. N=2ᵈ
+4. D>n log(10²)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. D>n log(10^2)
+**Answer:** 4. D>n log(10²)
 
 **Explanation:**
 
-* The number of decimal digits (d) required to represent an (n)-bit binary number is approximately (d > n \log\_{10} 2).
+* The number of decimal digits (d) required to represent an (n)-bit binary number is approximately (d > n log10 2).
 
 </details>
 
@@ -2320,7 +2328,7 @@
 
 **Explanation:**
 
-* The smallest memory configuration using 4K x8 RAM chips is 16 Kb, as (4K \times 8 = 32Kb), and the data bus is 32 bits wide.
+* The smallest memory configuration using 4K x8 RAM chips is 16 Kb, as (4K × 8 = 32Kb), and the data bus is 32 bits wide.
 
 </details>
 
@@ -2346,19 +2354,19 @@
 ### 125. The 8085 microprocessor enters into wait state after the recognition of
 
 1. HOLD
-2. \*RESET-IN
-3. \*READY
+2. *RESET-IN
+3. *READY
 4. INTER
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. \*READY
+**Answer:** 3. *READY
 
 **Explanation:**
 
-* The 8085 microprocessor enters a wait state when the \*READY signal is low, indicating that the memory or I/O device is not ready for data transfer.
+* The 8085 microprocessor enters a wait state when the *READY signal is low, indicating that the memory or I/O device is not ready for data transfer.
 
 </details>
 
@@ -2707,19 +2715,19 @@
 ### 144. The number of flip-flops needed to construct a binary modulo N counter is
 
 1. N
-2. N^2
+2. N²
 3. 2^N
-4. Log\_2 N
+4. Log2 N
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. Log\_2 N
+**Answer:** 4. Log2 N
 
 **Explanation:**
 
-* The number of flip-flops required to construct a binary modulo N counter is (\log\_2 N), as each flip-flop represents one bit of the counter.
+* The number of flip-flops required to construct a binary modulo N counter is (log2 N), as each flip-flop represents one bit of the counter.
 
 </details>
 
@@ -2776,7 +2784,9 @@
 
 **Explanation:**
 
-* Using the expanding OP code technique, the number of zero-address instructions is calculated as (2^{11} - (5 \times 2^4 + 32 \times 2^4) = 2048 - (80 + 512) = 1456), but the closest option is 256.
+* Using the expanding OP code technique, the number of zero-address instructions is calculated as (2¹¹ - (5 × 2⁴ + 32 × 2⁴) = 2048 - (80 + 512) = 1456), but the closest option is 256.
+
+(Note: this explanation is unreliable — the keyed answer 256 is correct under the standard expanding-opcode method (3-bit opcode: 2³−5 = 3 spare → 3×2⁴ = 48 one-address slots: 48−32 = 16 spare → 16×2⁴ = 256 zero-address instructions), but the explanation's computation 2048 − (5×2⁴ + 32×2⁴) = 1456 is meaningless and it then forces 256 anyway. Do not use this explanation to learn the method.)
 
 </details>
 
@@ -3010,20 +3020,20 @@
 
 ### 160. The number of possible Boolean functions that can be defined for n Boolean variables over n-valued Boolean algebra is
 
-1. ( 2^{n^2} )
-2. ( 2^{n^2} )
-3. ( n^{2^n} )
-4. ( n^{n^2} )
+1. ( 2^(n²) )
+2. ( 2^(n²) )
+3. ( n^(2ⁿ) )
+4. ( n^(n²) )
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. ( n^{n^2} )
+**Answer:** 4. ( n^(n²) )
 
 **Explanation:**
 
-* The number of possible Boolean functions for n variables is ( n^{n^2} ).
+* The number of possible Boolean functions for n variables is ( n^(n²) ).
 
 </details>
 
@@ -3137,7 +3147,7 @@
 
 **Explanation:**
 
-* The average access time is calculated as: ( (0.8 \times 20) + (0.2 \times 120) = 40ns ).
+* The average access time is calculated as: ( (0.8 × 20) + (0.2 × 120) = 40ns ).
 
 </details>
 
@@ -3175,7 +3185,7 @@
 
 **Explanation:**
 
-* The access time is the sum of seek time, rotational latency, and transfer time. Rotational latency is ( \frac{1}{2} \times \frac{1}{30} \times 1000 = 16.67ms ), and transfer time is negligible. Thus, total access time is ( 30 + 16.67 \approx 47ms ).
+* The access time is the sum of seek time, rotational latency, and transfer time. Rotational latency is ( 1/2 × 1/30 × 1000 = 16.67ms ), and transfer time is negligible. Thus, total access time is ( 30 + 16.67 ≈ 47ms ).
 
 </details>
 
@@ -3213,7 +3223,7 @@
 
 **Explanation:**
 
-* The number of such Boolean functions is ( 2^{2^{3-1}} = 16 ).
+* The number of such Boolean functions is ( 2^(2³⁻¹) = 16 ).
 
 </details>
 
@@ -3296,8 +3306,8 @@
 ### 175. The total number of possible Boolean functions involving 'n' Boolean variables is
 
 1. Infinitely many
-2. ( n^2 )
-3. ( n^n )
+2. ( n² )
+3. ( nⁿ )
 4. None of the above
 
 <details>
@@ -3308,11 +3318,11 @@
 
 **Explanation:**
 
-* The total number of Boolean functions for n variables is ( 2^{2^n} ).
+* The total number of Boolean functions for n variables is ( 2^(2ⁿ) ).
 
 </details>
 
-### 176. If ((11A1B)\_8 = (12C9)\_16) (C stands for decimal 12), then the value of A and B are:
+### 176. If ((11A1B)_8 = (12C9)_16) (C stands for decimal 12), then the value of A and B are:
 
 1. 5,1
 2. 5,7
@@ -3540,7 +3550,7 @@
 
 </details>
 
-### 188. IBM developed a bus standard for their line of computers ‘PC AT’ called\_\_\_\_\_\_.
+### 188. IBM developed a bus standard for their line of computers ‘PC AT’ called______.
 
 1. IB bus
 2. ISA
@@ -3808,24 +3818,24 @@
 
 ### 202. In Reverse Polish notation, expression A*B+C*D is written as
 
-1. AB\*CD++
+1. AB*CD++
 2. AB*CD+*
-3. A\*BCD++
+3. A*BCD++
 4. A*B*CD+
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. AB\*CD++
+**Answer:** 1. AB*CD++
 
 **Explanation:**
 
-* In Reverse Polish Notation (RPN), the expression A*B+C*D is written as AB\*CD++.
+* In Reverse Polish Notation (RPN), the expression A*B+C*D is written as AB*CD++.
 
 </details>
 
-### 203. SIMD represents an organization that\_\_\_\_\_\_.
+### 203. SIMD represents an organization that______.
 
 1. Refers to a computer system capable of processing several programs at the same time.
 2. Represents organization of single computer containing a control unit, processor unit and a memory unit.
@@ -4053,7 +4063,7 @@
 
 </details>
 
-### 215. \_\_\_\_\_\_ register keeps track of the instructions stored in program stored in memory.
+### 215. ______register keeps track of the instructions stored in program stored in memory.
 
 1. AR (Address Register)
 2. PC (Program Counter)
@@ -4549,20 +4559,20 @@
 
 ### 241. A k-bit field can specify:
 
-1. 3(^k) register
-2. K(^2) register
-3. 2(^k) register
-4. K(^3) register
+1. 3(ᵏ) register
+2. K(²) register
+3. 2(ᵏ) register
+4. K(³) register
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. 2(^k) register
+**Answer:** 3. 2(ᵏ) register
 
 **Explanation:**
 
-* A k-bit field can specify 2(^k) different registers.
+* A k-bit field can specify 2(ᵏ) different registers.
 
 </details>
 
@@ -5706,7 +5716,7 @@
 
 </details>
 
-### 263. The 2's complement form (Use 6-bit word) of the number $$1010$$ is:
+### 263. The 2's complement form (Use 6-bit word) of the number 1010 is:
 
 1. 111100
 2. 110111
@@ -5721,7 +5731,7 @@
 
 **Explanation:**
 
-* The 2's complement of $$1010$$ (in 6-bit) is calculated by inverting the bits and adding 1, resulting in $$110110$$.
+* The 2's complement of 1010 (in 6-bit) is calculated by inverting the bits and adding 1, resulting in 110110.
 
 </details>
 
@@ -5854,7 +5864,7 @@
 
 **Explanation:**
 
-* A 32-bit address base allows addressing up to $$2^{32}$$ bytes, which is 4 GB.
+* A 32-bit address base allows addressing up to 2³² bytes, which is 4 GB.
 
 </details>
 
@@ -5892,7 +5902,9 @@
 
 **Explanation:**
 
-* The effective address is calculated as $$825 + 24 = 849$$.
+* The effective address is calculated as 825 + 24 = 849.
+
+(Note: this explanation is unreliable — it computes 825 + 24 = 849 (option 1), while the key is 850 = 825 + 1 + 24, i.e., the PC after instruction increment. Both conventions exist in textbooks; check which EA formula your course uses. Do not rely on this explanation.)
 
 </details>
 
@@ -5930,7 +5942,7 @@
 
 **Explanation:**
 
-* The cache can accommodate $$1024 / 4 = 256$$ blocks.
+* The cache can accommodate 1024 / 4 = 256 blocks.
 
 </details>
 
@@ -6352,7 +6364,7 @@
 
 </details>
 
-### 297. Microprocessor 8085 is the enhanced version of \_\_\_\_\_\_ with essentially the same construction set.
+### 297. Microprocessor 8085 is the enhanced version of ______with essentially the same construction set.
 
 1. 6800
 2. 8080
@@ -6397,6 +6409,8 @@
 3. Six
 4. Eight
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** 3 bits give 2³ = 8 combinations; one combination must signal "no index register", so the machine can specify **7** index registers (option 2) — the standard answer. The keyed "Three" matches neither 8 nor 7, and the explanation ("only 3 index registers can be specified") is arbitrary. Concept tested: **n bits → 2ⁿ states; reserve one state for the "none" case**. Exam tactic: flag in Pass 1; in Pass 2, answer 7 within 60 seconds (2³ − 1).
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -6405,7 +6419,9 @@
 
 **Explanation:**
 
-* With 3 bits, up to $$2^3 = 8$$ combinations are possible, but only 3 index registers can be specified.
+* With 3 bits, up to 2³ = 8 combinations are possible, but only 3 index registers can be specified.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -6652,7 +6668,7 @@
 
 **Explanation:**
 
-* Adding $$n$$ numbers requires $$n$$ instructions, and one additional instruction to store the result.
+* Adding n numbers requires n instructions, and one additional instruction to store the result.
 
 </details>
 
@@ -7682,7 +7698,7 @@
 
 </details>
 
-### 367. In a virtual memory system, the address space specified by the address line of the CPU must be \_\_\_\_\_\_ than the physical memory size and \_\_\_\_\_\_ than the secondary storage size.
+### 367. In a virtual memory system, the address space specified by the address line of the CPU must be ______than the physical memory size and ______than the secondary storage size.
 
 1. Smaller, smaller
 2. Larger, smaller
@@ -7830,7 +7846,7 @@
 
 **Explanation:**
 
-* To construct a 1024-bit coincident core plane, 64 input lines are needed (since 1024 = 2^10, and 64 = 2^6).
+* To construct a 1024-bit coincident core plane, 64 input lines are needed (since 1024 = 2¹0, and 64 = 2⁶).
 
 </details>
 
@@ -7841,6 +7857,8 @@
 3. 471000 bytes
 4. 16384 bytes
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Circumference = π × diameter = π × 10 in ≈ 31.42 in ⇒ bits per track = 800 × 31.42 ≈ 25,133; tracks = 60/inch × 5 in = 300 ⇒ total ≈ 300 × 25,133 ≈ 7.54 Mbit ⇒ **≈ 942,000 bytes — which is option 1**, yet the key is 471,000 (option 3), exactly half — as if the circumference used the radius (π × 5). The explanation asserts the key with no derivation. Concept tested: **drum capacity = tracks × (density × circumference) ÷ 8**. Exam tactic: flag in Pass 1; in Pass 2, recompute circumference from the diameter within 60 seconds — 942,000 is the physically correct value.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -7850,6 +7868,8 @@
 **Explanation:**
 
 * The byte capacity is calculated by multiplying the number of tracks, bits per track, and converting bits to bytes. The drum has 60 tracks per inch, 800 bits per inch, and a circumference of 10 inches, resulting in 471000 bytes.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -7925,7 +7945,9 @@
 
 **Explanation:**
 
-* Each chip is 8K x 4 bits, so 8K = 8192 bytes. For a 4x6 array, the total memory is 4 \* 6 \* 8192 = 196608 bytes. To address this, you need 17 address lines (2^17 = 131072, which is sufficient).
+* Each chip is 8K x 4 bits, so 8K = 8192 bytes. For a 4x6 array, the total memory is 4 * 6 * 8192 = 196608 bytes. To address this, you need 17 address lines (2¹7 = 131072, which is sufficient).
+
+(Note: this explanation is unreliable — 8K × 4 bits is 4096 bytes per chip, not 8192, so the array holds 24 × 4096 = 98304 bytes, which does fit 17 address lines (2¹⁷ = 131072). But the explanation's own total (196608 bytes) would need 18 lines. The keyed 17 is correct; do not use this explanation to learn the method.)
 
 </details>
 
@@ -7990,14 +8012,14 @@
 
 1. T1=T2
 2. T1>T2
-3. T1\<T2
+3. T1<T2
 4. T1 is T2 plus time taken for one instruction fetch cycle
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. T1\<T2
+**Answer:** 3. T1<T2
 
 **Explanation:**
 
@@ -8354,6 +8376,8 @@
 3. 8192
 4. 4096
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** 8K = 8192 bytes ⇒ 8192 × 8 = **65,536 bits** — the explanation itself computes 65536, but that value is not among the options, and the keyed 8192 is the byte count, not the bit count (every option is a byte-scale number). Concept tested: **1 byte = 8 bits; K = 1024**. Exam tactic: flag in Pass 1; in Pass 2, if the stem is read as "8K bits", pick 8192 within 60 seconds — but as written (bytes → bits), the correct value is not listed.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -8362,7 +8386,9 @@
 
 **Explanation:**
 
-* 8K (kilobytes) is equivalent to 8192 bytes, and since each byte is 8 bits, the total number of bits is 8192 \* 8 = 65536 bits.
+* 8K (kilobytes) is equivalent to 8192 bytes, and since each byte is 8 bits, the total number of bits is 8192 * 8 = 65536 bits.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -8381,7 +8407,7 @@
 
 **Explanation:**
 
-* In computing, "K" stands for 1024 (2^10), not 1000, as memory sizes are based on binary multiples.
+* In computing, "K" stands for 1024 (2¹0), not 1000, as memory sizes are based on binary multiples.
 
 </details>
 
@@ -8525,6 +8551,8 @@
 3. 64K x 8
 4. 64K x 16
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** An 8-bit × 8-bit product reaches 255 × 255 = 65,025, which needs **16 bits** — an 8-bit-wide word can only hold 0–255. There are 256 × 256 = 64K table entries, so the ROM must be **64K × 16** (option 4); the keyed 64K × 8 has the right entry count but cannot store the results. The explanation repeats the 8-bit width without checking the product range. Concept tested: **ROM size = (entries) × (width of stored value); width = bits needed for the largest result**. Exam tactic: flag in Pass 1; in Pass 2, pick the wider option that holds the max product within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -8533,11 +8561,13 @@
 
 **Explanation:**
 
-* To store the multiplication table for two 8-bit unsigned integers, a 64K x 8 ROM is required, as it can store 65536 (2^16) entries, each 8 bits wide.
+* To store the multiplication table for two 8-bit unsigned integers, a 64K x 8 ROM is required, as it can store 65536 (2¹6) entries, each 8 bits wide.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-### 413. The controller uses \_\_\_\_\_\_ to help with the transfers when handling network interfaces.
+### 413. The controller uses ______to help with the transfers when handling network interfaces.
 
 1. Input Buffer Storage
 2. Bridge circuits
@@ -8556,7 +8586,7 @@
 
 </details>
 
-### 414. To overcome the conflict over the possession of the BUS we use \_\_\_\_\_\_.
+### 414. To overcome the conflict over the possession of the BUS we use ______.
 
 1. Optimizers
 2. Multiple BUS structure
@@ -8628,7 +8658,9 @@
 
 **Explanation:**
 
-* Each chip is 8K x 4 bits, so 8K = 8192 bytes. For a 4x6 array, the total memory is 4 \* 6 \* 8192 = 196608 bytes. To address this, you need 17 address lines (2^17 = 131072, which is sufficient).
+* Each chip is 8K x 4 bits, so 8K = 8192 bytes. For a 4x6 array, the total memory is 4 * 6 * 8192 = 196608 bytes. To address this, you need 17 address lines (2¹7 = 131072, which is sufficient).
+
+(Note: this explanation is unreliable — 8K × 4 bits is 4096 bytes per chip, not 8192, so the array holds 24 × 4096 = 98304 bytes, which does fit 17 address lines (2¹⁷ = 131072). But the explanation's own total (196608 bytes) would need 18 lines. The keyed 17 is correct; do not use this explanation to learn the method.)
 
 </details>
 
@@ -8647,7 +8679,7 @@
 
 **Explanation:**
 
-* Four 256 x 8 PROM chips make a total memory of 1024 x 4, requiring 10 address lines (2^10 = 1024).
+* Four 256 x 8 PROM chips make a total memory of 1024 x 4, requiring 10 address lines (2¹0 = 1024).
 
 </details>
 
@@ -8666,7 +8698,7 @@
 
 **Explanation:**
 
-* The average effective access time is calculated as (Hit ratio \* Cache access time) + (Miss ratio \* Memory access time) = (0.8 \* 40) + (0.2 \* 100) = 32 + 20 = 52 ns.
+* The average effective access time is calculated as (Hit ratio * Cache access time) + (Miss ratio * Memory access time) = (0.8 * 40) + (0.2 * 100) = 32 + 20 = 52 ns.
 
 </details>
 
@@ -9202,7 +9234,7 @@
 
 **Explanation:**
 
-* A ROM with a 512 x 4 organization has a bit storage capacity of 512 \* 4 = 2048 bits.
+* A ROM with a 512 x 4 organization has a bit storage capacity of 512 * 4 = 2048 bits.
 
 </details>
 
@@ -9221,7 +9253,7 @@
 
 **Explanation:**
 
-* A memory containing 16K words requires 16,384 unique addresses (16K = 16 \* 1024 = 16,384).
+* A memory containing 16K words requires 16,384 unique addresses (16K = 16 * 1024 = 16,384).
 
 </details>
 
@@ -9707,6 +9739,8 @@
 3. 4FED
 4. 4FE9
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The 8085 PUSH decrements SP by 2 **before** storing: SP = 4FEB − 2. In hex, EB − 2 = E9 (B = 11₁₀ → 9₁₀), so SP = **4FE9 — option 4**. The keyed 4FEA comes from the explanation's arithmetic slip ("4FEB - 2 = 4FEA" — it borrowed as if the last digit were decimal). Concept tested: **8085 stack: PUSH/POP move SP by ±2; do hex arithmetic digit-by-digit in base 16**. Exam tactic: flag in Pass 1; in Pass 2, recompute the last hex digit within 60 seconds — 4FEB − 2 = 4FE9.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -9716,6 +9750,8 @@
 **Explanation:**
 
 * In the 8085 microprocessor, the stack pointer decrements by 2 after a push operation. So, 4FEB - 2 = 4FEA.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -10061,7 +10097,7 @@
 
 </details>
 
-### 493. The effectiveness of the cache memory is based on the property of \_\_\_\_\_\_.
+### 493. The effectiveness of the cache memory is based on the property of ______.
 
 1. Locality of reference
 2. Memory localization
@@ -10118,7 +10154,7 @@
 
 </details>
 
-### 496. The algorithm to remove and place new contents into the cache is called \_\_\_\_\_\_.
+### 496. The algorithm to remove and place new contents into the cache is called ______.
 
 1. Renewal algorithm
 2. Updating
@@ -10893,7 +10929,7 @@
 
 **Explanation:**
 
-* A decoder converts binary information from n inputs to a maximum of 2^n unique outputs, typically used in address decoding.
+* A decoder converts binary information from n inputs to a maximum of 2ⁿ unique outputs, typically used in address decoding.
 
 </details>
 
@@ -10916,7 +10952,7 @@
 
 </details>
 
-### 538. Which of the following is a combinational logic circuit that has 2^n input lines and a single output line?
+### 538. Which of the following is a combinational logic circuit that has 2ⁿ input lines and a single output line?
 
 1. Multiplexer
 2. Demultiplexer

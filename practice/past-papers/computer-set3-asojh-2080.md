@@ -6,5 +6,5 @@
 
 # Set 3 (Asojh, 2080)
 
-- [Long Questions (20\*2=40 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/long-questions-20-2-40-marks.md)
-- [Short Questions (60\*1=60 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/short-questions-60-1-60-marks.md)
+- [Long Questions (20*2=40 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/long-questions-20-2-40-marks.md)
+- [Short Questions (60*1=60 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/short-questions-60-1-60-marks.md)

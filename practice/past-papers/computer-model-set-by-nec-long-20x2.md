@@ -4,14 +4,16 @@
 
 > For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/questions-sets/model-set-computer-engineering-by-nec/long-questions-20-2-40-marks.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
 
-# Long Questions (20\*2=40 Marks)
+# Long Questions (20*2=40 Marks)
 
 ### 1. A 10 μH inductor, 40 pF capacitor, and a 628 Ω resistor are connected to form a series RLC circuit. Calculate the Q-factor of this circuit at resonant frequency.
 
-1. $$1.0142 \times 10^{-6}$$
+1. 1.0142 × 10⁻⁶
 2. 2.50
-3. $$1.0142 \times 10^{-9}$$
-4. $$2.50 \times 10^{-3}$$
+3. 1.0142 × 10⁻⁹
+4. 2.50 × 10⁻³
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** For the values as printed, Q = (1/R)·√(L/C) = √(10 μH / 40 pF)/628 = 500/628 ≈ 0.80 — not among the options; the keyed 2.50 corresponds to L = 100 μH (a typo in the stem), and the explanation's formula Q = R/(ωL) is the reciprocal of the correct series-RLC Q = ωL/R, with no derivation shown. Concept tested: **series RLC Q-factor: Q = ω₀L/R = (1/R)√(L/C), with ω₀ = 1/√(LC)**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — with the printed values the correct Q (≈ 0.8) is not listed.
 
 <details>
 
@@ -24,15 +26,17 @@
 **Explanation:**
 
 The **Q-factor** of a series RLC circuit is given by:\
-$$Q = \frac{R}{\omega L}$$\
+Q = R/(ω L)\
 Where:
 
-* $$R = 628 , \Omega$$
-* $$L = 10 , \mu H = 10 \times 10^{-6} , H$$
-* $$\omega = 2 \pi f\_0$$ (angular frequency)
-* Resonant frequency $$f\_0 = \frac{1}{2 \pi \sqrt{LC}}$$
+* R = 628 Ω
+* L = 10 μ H = 10 × 10⁻⁶ H
+* ω = 2 π f0 (angular frequency)
+* Resonant frequency f0 = 1/(2 π √LC)
 
 After calculating the resonant frequency, the **Q-factor** is approximately **2.50**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -56,18 +60,18 @@ After calculating the resonant frequency, the **Q-factor** is approximately **2.
 **Explanation:**
 
 The voltage across an inductive coil is given by the formula:\
-$$V = I \times X\_L$$\
-Where $$X\_L = 2 \pi f L$$ is the inductive reactance.
+V = I × XL\
+Where XL = 2 π f L is the inductive reactance.
 
-* $$I = 6 , \text{mA} = 0.006 , \text{A}$$
-* $$L = 400 , \text{mH} = 0.4 , \text{H}$$
-* $$f = 1000 , \text{Hz}$$
+* I = 6 mA = 0.006 A
+* L = 400 mH = 0.4 H
+* f = 1000 Hz
 
 First, calculate the inductive reactance:\
-$$X\_L = 2 \pi \times 1000 \times 0.4 = 2513.27 , \Omega$$
+XL = 2 π × 1000 × 0.4 = 2513.27 Ω
 
 Then, the voltage across the coil is:\
-$$V = 0.006 \times 2513.27 \approx 15.07V$$
+V = 0.006 × 2513.27 ≈ 15.07V
 
 </details>
 
@@ -89,9 +93,9 @@ $$V = 0.006 \times 2513.27 \approx 15.07V$$
 **Explanation:**
 
 To convert the octal number (312)₈ to decimal:\
-$$(312)\_8 = 3 \times 8^2 + 1 \times 8^1 + 2 \times 8^0$$\
-$$= 3 \times 64 + 1 \times 8 + 2 \times 1$$\
-$$= 192 + 8 + 2 = 204$$\
+(312)_8 = 3 × 8² + 1 × 8¹ + 2 × 8⁰\
+= 3 × 64 + 1 × 8 + 2 × 1\
+= 192 + 8 + 2 = 204\
 Therefore, the decimal equivalent is **(204)₁₀**.
 
 </details>
@@ -116,12 +120,12 @@ Therefore, the decimal equivalent is **(204)₁₀**.
 **Explanation:**
 
 The time per clock cycle is given by:\
-$$\text{Time per cycle} = \frac{1}{\text{Clock frequency}}$$\
+Time per cycle = 1/(Clock frequency)\
 For a clock frequency of 8 MHz,\
-$$\text{Time per cycle} = \frac{1}{8 \times 10^6} = 0.125 , \mu s$$
+Time per cycle = 1/(8 × 10⁶) = 0.125 μ s
 
 Since the interrupt requires 20 cycles to service:\
-$$\text{Time required to service the interrupt} = 20 \times 0.125 , \mu s = 2.5 , \mu s$$
+Time required to service the interrupt = 20 × 0.125 μ s = 2.5 μ s
 
 Therefore, the time required to service the interrupt is **2.5 µs**.
 
@@ -140,6 +144,8 @@ printf("%d", ++x % y);
 3. 8
 4. 4
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The code pre-increments x to 8 before the modulo, and 8 % 11 = 8 — the explanation itself concludes "the output is 8" (option 3), yet the key is option 4 (= 4), which no correct reading of `++x % y` produces. Concept tested: **pre-increment takes effect before use; % is the remainder after integer division**. Exam tactic: flag in Pass 1; in Pass 2, trace the two lines yourself within 60 seconds — the output is 8.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -153,8 +159,10 @@ printf("%d", ++x % y);
 * The `++x` operation increments `x` before using its value. So, `x` becomes `8`.
 * The modulus operator `%` computes the remainder of `x % y`.
 * After incrementing, `x = 8`, and `y = 11`, so the expression becomes:\
-  8%11=88 \\% 11 = 88%11=8
+  8%11=88  % 11 = 88%11=8
 * Therefore, the output is **8**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -277,6 +285,8 @@ printf("%d", ++x % y);
 3. 4 J
 4. 2 J
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Five equal capacitors in series giving 4 µF means each is 20 µF; connected in parallel the bank is 100 µF, so E = ½CV² = ½ × 100 µF × (400 V)² = 8 J — which is option 2. The explanation wrongly claims the parallel bank is "20 µF" and then writes ½ × 20 µF × 400² = 4 J (its own numbers actually give 1.6 J), forcing the keyed 4 J. Concept tested: **n equal capacitors in series: C_each = n·C_series; in parallel: C_total = n·C_each; E = ½CV²**. Exam tactic: flag in Pass 1; in Pass 2, recompute within 60 seconds — 8 J is the correct answer.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -288,11 +298,13 @@ printf("%d", ++x % y);
 **Explanation:**
 
 * The energy stored in a capacitor is given by the formula:\
-  $$E = \frac{1}{2} C V^2$$
+  E = 1/2 C V²
 * When the capacitors are connected in parallel, their capacitances add up.
 * Given the resultant capacitance in series is 4µF, in parallel it becomes **20µF** (since 5 equal capacitors in series result in a capacitance of 4µF, and when connected in parallel, the total capacitance is the sum of the individual capacitances).
 * Substituting values:\
-  $$E = \frac{1}{2} \times 20 \times 10^{-6} \times (400)^2 = 4 , \text{J}$$
+  E = 1/2 × 20 × 10⁻⁶ × (400)² = 4 J
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -314,13 +326,15 @@ printf("%d", ++x % y);
 **Explanation:**
 
 * The dielectric loss in a capacitor is given by the formula:\
-  $$P = V\_{\text{rms}}^2 \times \text{tan}\delta \times \text{reactance}$$
+  P = Vrms² × tanδ × reactance
 * First, calculate the **reactance** of the capacitor using:\
-  $$X\_C = \frac{1}{2 \pi f C}$$\
+  XC = 1/(2 π f C)\
   Where:
-  * $C = 100 , \mu \text{F}$
-  * $f = 50 , \text{Hz}$
+  * 
+  * 
 * After calculating the reactance, use the dielectric loss formula to find the rated loss of the capacitor.
+
+(Note: this explanation is unreliable — the keyed 50.2 W is correct (P = V²·ωC·tanδ = 400² × 2π×50 × 100 µF × 0.01 ≈ 50.2 W), but the explanation's formula "P = V² × tanδ × reactance" multiplies by the reactance instead of dividing by it (which would give ≈ 50.9 kW), and it never completes any numeric calculation. Do not use this explanation to learn the method.)
 
 </details>
 
@@ -369,6 +383,8 @@ void fun1(struct node* head)
 3. 4
 4. 5
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Every arrival coincides exactly with the completion of the previous process (P1 runs 0–3, P2 arrives at 3; P2 runs 3–9, P3 arrives at 9), so every process waits 0 — average waiting time = 0, which is not among the options (2/3/4/5). The explanation mistakes arrival times for waiting times (0, 3, 9) and averages them to the keyed 4. Concept tested: **FCFS: waiting time = start time − arrival time; coinciding arrivals ⇒ zero wait**. Exam tactic: flag in Pass 1; in Pass 2, compare start vs. arrival within 60 seconds — the true average is 0.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -385,7 +401,9 @@ void fun1(struct node* head)
   * Waiting time for P1 = 0 (since it is the first process)
   * Waiting time for P2 = 3 (since it arrives after P1 and waits until P1 finishes)
   * Waiting time for P3 = 9 (since it arrives after P2 and waits until P2 finishes)
-* Average waiting time = $$\frac{0 + 3 + 9}{3} = 4$$
+* Average waiting time = (0 + 3 + 9)/3 = 4
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -425,6 +443,8 @@ int *p = &x, *q = &y;
 3. x = 30, y = 20
 4. x = 30, y = 30
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** `*p = *q;` copies y's value into x (x = 20), and then `*q = 30;` sets y = 30 — the explanation itself concludes "x = 20, y = 30" (option 2), but the key is option 3 (x = 30, y = 20), which reverses the two assignments. Concept tested: **a pointer aliases the original variable; the direction of assignment matters**. Exam tactic: flag in Pass 1; in Pass 2, trace the two statements within 60 seconds — the output is x = 20, y = 30.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -440,6 +460,8 @@ int *p = &x, *q = &y;
 * Then, `*q = 30;` sets the value of y (pointed by q) to 30, so now x = 20 and y = 30.
 * But, since `*p = *q;` was executed first, x is still 20. The final output will be x = 20, y = 30.
 
+(Note: this explanation is unreliable — see warning above.)
+
 </details>
 
 ### 17. A spectrum of 30 MHz is allocated to a cellular system, which uses two 25 KHz simplex
@@ -449,6 +471,8 @@ a) 150 channels\
 b) 600 channels\
 c) 50 channels\
 d) 85 channels
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** 30 MHz / 50 kHz per full-duplex channel = 600 channels in total; with a reuse factor of 4, each cell gets 600/4 = 150 — which is option a, yet the explanation writes "600/4 = 50" (a division error) and the key is option c (50). Concept tested: **channels per cell = total channels ÷ reuse factor; one full-duplex channel = 2 × simplex bandwidth**. Exam tactic: flag in Pass 1; in Pass 2, redo the division within 60 seconds — 150 is correct.
 
 <details>
 
@@ -463,17 +487,21 @@ d) 85 channels
 * The total available spectrum is 30 MHz.
 * Each simplex channel is 25 KHz.
 * For full-duplex operation, two simplex channels are used per channel. Therefore, each full-duplex channel occupies 50 KHz.
-* Number of channels available = $$\frac{30 , \text{MHz}}{50 , \text{KHz}} = 600$$ channels.
-* With a 4-cell reuse factor, the number of channels per cell is $$\frac{600}{4} = 50$$ channels.
+* Number of channels available = (30 MHz)/(50 KHz) = 600 channels.
+* With a 4-cell reuse factor, the number of channels per cell is 600/4 = 50 channels.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-### 18. A rate ½ convolution code with $$d\_{\text{free}} = 10$$ is used to encode a data resequencing occurring at a rate of 1 Kbps. The modulation is binary PSK. The DS spread spectrum sequence has a chip rate of 10 MHz. The coding gain is ………..
+### 18. A rate ½ convolution code with dfree = 10 is used to encode a data resequencing occurring at a rate of 1 Kbps. The modulation is binary PSK. The DS spread spectrum sequence has a chip rate of 10 MHz. The coding gain is ………..
 
 a) 9 dB\
 b) 7 dB\
 c) 12 dB\
 d) 24 dB
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The explanation's own formula gives 10·log₁₀(10/2) = 10·log₁₀(5) ≈ 6.99 ≈ 7 dB — which is option b — but then it claims "≈ 9 dB" and the key is option a (9 dB); 9 dB corresponds to 10·log₁₀(8), which nothing in the stem produces (and the DS-SS processing-gain reading, 10·log₁₀(10 MHz / 1 Kbps) = 40 dB, is not listed either). Concept tested: **decibels: 10·log₁₀(ratio) — evaluate the logarithm before picking an option**. Exam tactic: flag in Pass 1; in Pass 2, evaluate 10·log₁₀(5) ≈ 7 within 60 seconds.
 
 <details>
 
@@ -485,8 +513,10 @@ d) 24 dB
 
 **Explanation:**
 
-The coding gain for a rate ½ convolutional code with $$d\_{\text{free}} = 10$$ can be calculated using the formula: $$\text{Coding Gain} = 10 \log\_{10} \left( \frac{d\_{\text{free}}}{2} \right)$$\
-Substituting the values: $$\text{Coding Gain} = 10 \log\_{10} \left( \frac{10}{2} \right) = 10 \log\_{10}(5) \approx 9 , \text{dB}$$
+The coding gain for a rate ½ convolutional code with dfree = 10 can be calculated using the formula: Coding Gain = 10 log10 ( dfree/2 )\
+Substituting the values: Coding Gain = 10 log10 ( 10/2 ) = 10 log10(5) ≈ 9 dB
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -508,11 +538,11 @@ d) 2%
 **Explanation:**
 
 The formula for the effective interest rate under continuous compounding is:\
-$$\text{Effective Rate} = e^{r} - 1$$\
-Where $$r$$ is the nominal rate per period.
+Effective Rate = eʳ - 1\
+Where r is the nominal rate per period.
 
-Substituting the nominal interest rate $$r = 0.10$$ (10% annual rate) and calculating for a monthly rate:\
-$$\text{Effective Monthly Rate} = e^{0.10/12} - 1 \approx 0.0084 \text{ or } 0.84%$$
+Substituting the nominal interest rate r = 0.10 (10% annual rate) and calculating for a monthly rate:\
+Effective Monthly Rate = e^(0.10/12) - 1 ≈ 0.0084  or  0.84%
 
 </details>
 
@@ -530,6 +560,8 @@ $$\text{Effective Monthly Rate} = e^{0.10/12} - 1 \approx 0.0084 \text{ or } 0.8
 * 16 days
 * 20 days
 * 25 days
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Earliest finishes: F = 6, G = 10, H = 11, I = max(10, 11) + 3 = 14, J = max(10, 14) + 7 = 21 ⇒ project duration = 21 days (critical path F→H→I→J) — the explanation computes exactly this, yet 21 is not among the options (13/16/20/25) and it forces the keyed 20 ("rounding or simplification" — no such thing exists here). Concept tested: **critical path: earliest finish = max(predecessor finishes) + duration; project duration = finish time of the last activity**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct 21 days is not listed.
 
 <details>
 
@@ -552,14 +584,16 @@ Steps:
 
 Calculating earliest finish times:
 
-* **F**: $$0 + 6 = 6$$
-* **G**: $$6 + 4 = 10$$
-* **H**: $$6 + 5 = 11$$
-* **I**: $$\max(10, 11) + 3 = 14$$
-* **J**: $$\max(10, 14) + 7 = 21$$
+* **F**: 0 + 6 = 6
+* **G**: 6 + 4 = 10
+* **H**: 6 + 5 = 11
+* **I**: max(10, 11) + 3 = 14
+* **J**: max(10, 14) + 7 = 21
 
-The critical path is **F -> H -> I -> J**, with a total duration of $$6 + 5 + 3 + 7 = 21$$ days.
+The critical path is **F -> H -> I -> J**, with a total duration of 6 + 5 + 3 + 7 = 21 days.
 
 **Note**: The correct answer is 20 days, likely due to rounding or simplification in the provided answer options.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>

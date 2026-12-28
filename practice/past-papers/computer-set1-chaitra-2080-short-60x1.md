@@ -4,24 +4,24 @@
 
 > For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/questions-sets/set-1-chaitra-2080/short-questions-60-1-60-marks.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
 
-# Short Questions (60\*1=60 Marks)
+# Short Questions (60*1=60 Marks)
 
 ### 1. What is the formula for no-load voltage gain in a common emitter configuration?
 
-1. $$A\_v = \frac{R\_C}{r\_e}$$
-2. $$A\_v = -\frac{\beta R\_C}{r\_e}$$
-3. $$A\_v = \frac{\beta R\_C}{r\_e}$$
-4. $$A\_v = -\frac{R\_C}{r\_e}$$
+1. Av = RC/re
+2. Av = -(β RC)/re
+3. Av = (β RC)/re
+4. Av = -RC/re
 
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. $$A\_v = -\frac{\beta R\_C}{r\_e}$$
+2. Av = -(β RC)/re
 
 **Explanation:**\
-The no-load voltage gain in a common emitter configuration is given by $$A\_v = -\frac{\beta R\_C}{r\_e}$$, where **β** is the current gain, $${R\_C}$$ is the collector resistance, and $$r\_e$$ is the intrinsic emitter resistance.
+The no-load voltage gain in a common emitter configuration is given by Av = -(β RC)/re, where **β** is the current gain, {RC} is the collector resistance, and re is the intrinsic emitter resistance.
 
 </details>
 
@@ -37,7 +37,7 @@ The no-load voltage gain in a common emitter configuration is given by $$A\_v = 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. One-point, two-point, and three-point perspective
+3. One-point, two-point, and three-point perspective
 
 **Explanation:**\
 Perspective projection can be classified into **one-point**, **two-point**, and **three-point perspectives**, depending on how many vanishing points are present.
@@ -56,7 +56,7 @@ Perspective projection can be classified into **one-point**, **two-point**, and 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. 18 wait operations and x signal operations
+2. 18 wait operations and x signal operations
 
 **Explanation:**\
 In semaphore terminology, **P** represents the wait operation, while **V** represents the signal operation. Therefore, "18P" indicates 18 wait operations.
@@ -75,7 +75,7 @@ In semaphore terminology, **P** represents the wait operation, while **V** repre
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. 2074
+3. 2074
 
 **Explanation:**\
 The latest amendment to the Labor Act was made in **2074 BS (2017 AD)**.
@@ -94,7 +94,7 @@ The latest amendment to the Labor Act was made in **2074 BS (2017 AD)**.
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. 2
+2. 2
 
 **Explanation:**\
 FTP typically uses **two parallel TCP connections**: one for control commands and the other for data transfer.
@@ -173,7 +173,7 @@ A **Class A amplifier** typically uses **one transistor** for amplification, ope
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. To minimize a function by iteratively moving in the direction of steepest descent
+2. To minimize a function by iteratively moving in the direction of steepest descent
 
 **Explanation:**\
 **Gradient Descent** is an optimization algorithm used to minimize a function by iteratively moving towards the steepest descent direction, based on the gradient of the function.
@@ -212,7 +212,7 @@ The **Waterfall model** is the oldest and most traditional approach used in **so
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. 802.11
+2. 802.11
 
 **Explanation:**\
 The IEEE **802.11** standard defines the protocols for implementing wireless local area networks (WLANs).
@@ -231,7 +231,7 @@ The IEEE **802.11** standard defines the protocols for implementing wireless loc
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Number of standard loads that the output of a logic gate can drive
+2. Number of standard loads that the output of a logic gate can drive
 
 **Explanation:**\
 **Fan-out** is the number of standard loads that a digital logic gate can drive while maintaining specified output voltage levels.
@@ -250,7 +250,7 @@ The IEEE **802.11** standard defines the protocols for implementing wireless loc
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. 61
+2. 61
 
 **Explanation:**\
 The total number of registered professional engineers in **Nepal Engineering Council (NEC)** is **61**.
@@ -269,7 +269,7 @@ The total number of registered professional engineers in **Nepal Engineering Cou
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. Visible area of a web page in a browser window
+3. Visible area of a web page in a browser window
 
 **Explanation:**\
 A **viewport** is the portion of a web page that is visible within the browser window, excluding scrollable content outside the frame.
@@ -288,7 +288,7 @@ A **viewport** is the portion of a web page that is visible within the browser w
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. 16-bit data bus
+2. 16-bit data bus
 
 **Explanation:**\
 The **8086 microprocessor** has a **16-bit data bus**, meaning it can transfer 16 bits of data simultaneously.
@@ -307,7 +307,7 @@ The **8086 microprocessor** has a **16-bit data bus**, meaning it can transfer 1
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Graphical User Interface
+2. Graphical User Interface
 
 **Explanation:**\
 **GUI** stands for **Graphical User Interface**, which allows users to interact with electronic devices through graphical icons and visual indicators.
@@ -326,7 +326,7 @@ The **8086 microprocessor** has a **16-bit data bus**, meaning it can transfer 1
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. Network and host portions
+3. Network and host portions
 
 **Explanation:**\
 An **IP address** consists of a **network portion** and a **host portion**, used to identify devices in a network.
@@ -345,7 +345,7 @@ An **IP address** consists of a **network portion** and a **host portion**, used
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. RMS (Root Mean Square) value
+3. RMS (Root Mean Square) value
 
 **Explanation:**\
 The **230V rating** on a heater refers to its **RMS voltage**, which represents the effective voltage in an AC circuit.
@@ -364,7 +364,7 @@ The **230V rating** on a heater refers to its **RMS voltage**, which represents 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. Softmax function
+3. Softmax function
 
 **Explanation:**\
 The **Softmax function** is commonly used for multi-class classification problems, where it outputs a probability distribution over multiple classes.
@@ -383,14 +383,14 @@ The **Softmax function** is commonly used for multi-class classification problem
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. A project that depends on the outcome of another project
+2. A project that depends on the outcome of another project
 
 **Explanation:**\
 A **contingent project** is one that is dependent on the completion or outcome of another project before it can proceed.
 
 </details>
 
-### 21. In dimensionality, what does the symbol $$R$$ typically refer to?
+### 21. In dimensionality, what does the symbol R typically refer to?
 
 1. Rational numbers
 2. Real numbers
@@ -402,10 +402,10 @@ A **contingent project** is one that is dependent on the completion or outcome o
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Real numbers
+2. Real numbers
 
 **Explanation:**\
-In dimensionality, $$R$$ generally refers to the set of **Real numbers**, which represents continuous values.
+In dimensionality, R generally refers to the set of **Real numbers**, which represents continuous values.
 
 </details>
 
@@ -421,7 +421,7 @@ In dimensionality, $$R$$ generally refers to the set of **Real numbers**, which 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Bresenham's algorithm
+2. Bresenham's algorithm
 
 **Explanation:**\
 **Bresenham's algorithm** is widely considered one of the fastest and most efficient line drawing algorithms due to its use of integer calculations.
@@ -440,7 +440,7 @@ In dimensionality, $$R$$ generally refers to the set of **Real numbers**, which 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Parallelogram
+2. Parallelogram
 
 **Explanation:**\
 When a **unit square** undergoes **shearing**, it transforms into a **parallelogram**.
@@ -449,20 +449,20 @@ When a **unit square** undergoes **shearing**, it transforms into a **parallelog
 
 ### 24. What is the worst-case time complexity of Shell sort?
 
-1. $$O(n)$$
-2. $$O(n \log n)$$
-3. $$O(n^2)$$
-4. $$O(n^3)$$
+1. O(n)
+2. O(n log n)
+3. O(n²)
+4. O(n³)
 
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. $$O(n^2)$$
+3. O(n²)
 
 **Explanation:**\
-The **worst-case time complexity** of **Shell sort** is $$O(n^2)$$ for the commonly used gap sequences.
+The **worst-case time complexity** of **Shell sort** is O(n²) for the commonly used gap sequences.
 
 </details>
 
@@ -478,7 +478,7 @@ The **worst-case time complexity** of **Shell sort** is $$O(n^2)$$ for the commo
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. 4 years
+3. 4 years
 
 **Explanation:**\
 The **tenure** of the registrar of the **Nepal Engineering Council (NEC)** is **4 years**.
@@ -497,7 +497,7 @@ The **tenure** of the registrar of the **Nepal Engineering Council (NEC)** is **
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. To promote development of engineering science and technology in Nepal
+2. To promote development of engineering science and technology in Nepal
 
 **Explanation:**\
 The **Nepal Engineers' Association (NEA)** aims to promote the development of engineering science and technology in Nepal.
@@ -516,7 +516,7 @@ The **Nepal Engineers' Association (NEA)** aims to promote the development of en
 <summary>Show me the answer</summary>
 
 **Answer:**\
-4\. TCP
+4. TCP
 
 **Explanation:**\
 **TCP** is a **transport layer protocol**, while **FTP**, **SMTP**, and **HTTP** are **application layer protocols**.
@@ -535,7 +535,7 @@ The **Nepal Engineers' Association (NEA)** aims to promote the development of en
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. 2
+2. 2
 
 **Explanation:**\
 A **crystal** typically has **two resonance frequencies**: series and parallel resonance frequencies.
@@ -598,7 +598,7 @@ The **8085 microprocessor** has **5 flags** (Sign, Zero, Auxiliary Carry, Parity
 1. Voltage Divider
 
 **Explanation:**\
-The **Voltage Divider Bias** configuration is most stable because it provides better stabilization of the operating point against variations in $$\beta$$ or temperature.
+The **Voltage Divider Bias** configuration is most stable because it provides better stabilization of the operating point against variations in β or temperature.
 
 </details>
 
@@ -614,7 +614,7 @@ The **Voltage Divider Bias** configuration is most stable because it provides be
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Bistable multivibrator
+2. Bistable multivibrator
 
 **Explanation:**\
 The **SR flip-flop** is a type of **bistable multivibrator** because it has two stable states.
@@ -623,20 +623,20 @@ The **SR flip-flop** is a type of **bistable multivibrator** because it has two 
 
 ### 33. Iterative Deepening DFS space complexity is:
 
-1. $$b^{d/2}$$
-2. $$O(bd)$$
-3. $$O(d)$$
-4. $$O(n)$$
+1. b^(d/2)
+2. O(bd)
+3. O(d)
+4. O(n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. $$O(d)$$
+3. O(d)
 
 **Explanation:**\
-The **space complexity** of **Iterative Deepening Depth First Search (IDDFS)** is $$O(d)$$, where $$d$$ is the depth of the solution.
+The **space complexity** of **Iterative Deepening Depth First Search (IDDFS)** is O(d), where d is the depth of the solution.
 
 </details>
 
@@ -672,7 +672,7 @@ The **space complexity** of **Iterative Deepening Depth First Search (IDDFS)** i
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. They have the same impedance regardless of the direction of current flow
+3. They have the same impedance regardless of the direction of current flow
 
 **Explanation:**\
 A **bilateral circuit** exhibits the same impedance regardless of the direction of current flow, which makes it symmetric.
@@ -681,8 +681,8 @@ A **bilateral circuit** exhibits the same impedance regardless of the direction 
 
 ### 36. Signed int are present in which C++ library?
 
-1. std\_1164
-2. std\_arth
+1. std1164
+2. stdarth
 3. cstdint
 4. iostream
 
@@ -691,7 +691,7 @@ A **bilateral circuit** exhibits the same impedance regardless of the direction 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. cstdint
+3. cstdint
 
 **Explanation:**\
 The **cstdint** library in C++ provides fixed-width integer types like **signed int** and **unsigned int**.
@@ -718,12 +718,12 @@ The correct **for loop syntax** in C++ is `for (initialization; condition; incre
 
 </details>
 
-### 38. In a program, int \*p = NULL means:
+### 38. In a program, int *p = NULL means:
 
-1. $$p$$ is a null pointer
+1. p is a null pointer
 2. Invalid assignment
-3. $$p$$ is an integer
-4. $$p$$ is a void pointer
+3. p is an integer
+4. p is a void pointer
 
 <details>
 
@@ -731,10 +731,10 @@ The correct **for loop syntax** in C++ is `for (initialization; condition; incre
 
 **Answer:**
 
-1. $$p$$ is a null pointer
+1. p is a null pointer
 
 **Explanation:**\
-`int *p = NULL` means that $$p$$ **is a null pointer**, which points to nothing.
+`int *p = NULL` means that p **is a null pointer**, which points to nothing.
 
 </details>
 
@@ -750,7 +750,7 @@ The correct **for loop syntax** in C++ is `for (initialization; condition; incre
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Constructor of base class is called first and then that of derived class
+2. Constructor of base class is called first and then that of derived class
 
 **Explanation:**\
 In C++, the **base class constructor** is always called first, followed by the **derived class constructor**.
@@ -769,7 +769,7 @@ In C++, the **base class constructor** is always called first, followed by the *
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. Non-regular language
+2. Non-regular language
 
 **Explanation:**\
 The **Pumping Lemma** is a property used to prove that a language is **non-regular** by showing that no finite state automaton can recognize it.
@@ -828,7 +828,7 @@ In a **Sequence diagram**, the vertical line represents **time progression**, wh
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. MBR
+2. MBR
 
 **Explanation:**\
 The **Memory Buffer Register (MBR)** is directly connected to the **data bus** for reading or writing data.
@@ -907,29 +907,29 @@ When an **SMTP server** sends mail to another SMTP server, it acts as an **SMTP 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\. 6
+3. 6
 
 **Explanation:**\
-A **Finite State Machine (FSM)** is defined by 6 tuples: $$(Q, \Sigma, \delta, q\_0, F, T)$$.
+A **Finite State Machine (FSM)** is defined by 6 tuples: (Q, Σ, δ, q0, F, T).
 
 </details>
 
 ### 48. Representation of composition of two TM languages:
 
-1. $$(TM\_1) \cup (TM\_2)$$
-2. $$TM\_1 + TM\_2$$
-3. $$TM\_1 \* TM\_2$$
-4. $$TM\_1 \wedge TM\_2$$
+1. (TM1) ∪ (TM2)
+2. TM1 + TM2
+3. TM1 * TM2
+4. TM1 ∧ TM2
 
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. $$TM\_1 + TM\_2$$
+2. TM1 + TM2
 
 **Explanation:**\
-The composition of two **Turing Machine languages** is represented as $$TM\_1 + TM\_2$$.
+The composition of two **Turing Machine languages** is represented as TM1 + TM2.
 
 </details>
 
@@ -945,29 +945,29 @@ The composition of two **Turing Machine languages** is represented as $$TM\_1 + 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. 2D plane
+2. 2D plane
 
 **Explanation:**\
 **2D transformations** are performed on a **2D plane** involving operations like translation, scaling, and rotation.
 
 </details>
 
-### 50. Binary tree of height $$h$$ has at most ... nodes:
+### 50. Binary tree of height h has at most ... nodes:
 
-1. $$2^h - 1$$
-2. $$2^{(h+1)} - 1$$
-3. $$2^h$$
-4. $$2^{(h-1)}$$
+1. 2ʰ - 1
+2. 2^(h+1) - 1
+3. 2ʰ
+4. 2^(h-1)
 
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-2\. $$2^{(h+1)} - 1$$
+2. 2^(h+1) - 1
 
 **Explanation:**\
-A **binary tree** of height $$h$$ can have at most $$2^{(h+1)} - 1$$ nodes, assuming the height is measured starting from 0.
+A **binary tree** of height h can have at most 2^(h+1) - 1 nodes, assuming the height is measured starting from 0.
 
 </details>
 
@@ -1100,7 +1100,7 @@ a) Relationship between classes
 c) 7
 
 **Explanation:**\
-A **Turing machine** is formally defined by 7 tuples: $$(Q, \Sigma, \delta, q\_0, F, T, \Gamma)$$, representing its states, input alphabet, transition function, start state, final states, tape alphabet, and tape movement.
+A **Turing machine** is formally defined by 7 tuples: (Q, Σ, δ, q0, F, T, Γ), representing its states, input alphabet, transition function, start state, final states, tape alphabet, and tape movement.
 
 </details>
 
@@ -1116,7 +1116,7 @@ A **Turing machine** is formally defined by 7 tuples: $$(Q, \Sigma, \delta, q\_0
 <summary>Show me the answer</summary>
 
 **Answer:**\
-3\) 3
+3) 3
 
 **Explanation:**\
 **NEC (National Education Commission)**: The NEC is the body responsible for national education policy, and it would be the most likely recipient of annual plans and programs related to educational governance and reform.

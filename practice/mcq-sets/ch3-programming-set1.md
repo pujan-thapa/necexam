@@ -113,7 +113,7 @@ Therefore, the correct classification is Unary, Binary, and Ternary.
 
 #### 5. What are the special characters in C?
 
-1. () and \[]
+1. () and []
 2. (.) and {}
 3. and #
 4. All of the Above
@@ -287,6 +287,8 @@ Therefore, the correct answer is that the `default` case, if used, should be the
 3. 6 times
 4. 2 times
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** As written, the middle clause `x=5` is an **assignment**, not a comparison — it assigns 5 and evaluates true (non-zero), so the condition is never false and the loop runs **indefinitely**. The keyed "6 times" only holds if the stem meant `x<=5` (x = 0,1,2,3,4,5). The explanation itself notices the assignment, then assumes the fix and answers 6 anyway. Concept tested: **for-loop semantics: the middle clause is the condition — assignment vs comparison**. Exam tactic: flag in Pass 1; in Pass 2, if the middle clause is an assignment the loop is infinite — pick within 60 seconds and move on.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -301,6 +303,8 @@ The `for` loop syntax is:
 * Increment: `x++`
 
 The condition `x = 5` assigns the value `5` to `x` and evaluates to `true` (non-zero). Since the condition is always `true`, the loop runs indefinitely. However, if we assume the condition is `x <= 5`, the loop runs 6 times (for `x = 0, 1, 2, 3, 4, 5`). Therefore, the correct answer is 6 times.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -494,16 +498,16 @@ Therefore, the correct answer is that an array is a collection of similar types 
 
 #### 21. Initialization of an array is done through:
 
-1. int publication\[3]={1,2,3};
-2. int publication\[3]={1,2,3};
-3. int publication\[3]={1,2,3};
-4. int publication\[3]={1,2,3}
+1. int publication[3]={1,2,3};
+2. int publication[3]={1,2,3};
+3. int publication[3]={1,2,3};
+4. int publication[3]={1,2,3}
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1) int publication\[3]={1,2,3};
+**Answer:** 1) int publication[3]={1,2,3};
 
 **Explanation:**\
 Arrays in C can be initialized at the time of declaration.
@@ -675,7 +679,7 @@ For example:
 int arr[3][4]; // 3 rows and 4 columns 
 ```
 
-Total elements = 3 \* 4 = 12.
+Total elements = 3 * 4 = 12.
 
 Therefore, the correct answer is `Multiplying the number of rows and the number of columns`.
 
@@ -825,8 +829,8 @@ Therefore, the correct answer is `Stdio.h`.
 
 #### 31. Which of the following is true in the case of pointer declaration?
 
-1. Int p\*;
-2. Int \*p;
+1. Int p*;
+2. Int *p;
 3. Int *p*;
 4. None of the Above
 
@@ -834,7 +838,7 @@ Therefore, the correct answer is `Stdio.h`.
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2) Int \*p;
+**Answer:** 2) Int *p;
 
 **Explanation:**\
 The correct syntax for declaring a pointer in C is:
@@ -963,8 +967,8 @@ Therefore, the correct answer is `A variable that stores the address of another 
 
 #### 36. The operator used to get the value at the address stored in a pointer variable is:
 
-1. \*
-2. \*\*
+1. *
+2. **
 3. &
 4. ->
 
@@ -972,7 +976,7 @@ Therefore, the correct answer is `A variable that stores the address of another 
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1) \*
+**Answer:** 1) *
 
 **Explanation:**\
 The `*` operator is used to dereference a pointer, meaning it retrieves the value stored at the memory address pointed to by the pointer.
@@ -1408,7 +1412,7 @@ Therefore, the correct answer is `Both A and B`.
 
 #### 50. Which of the following are two ways to access the members of a structure with the help of a structure pointer?
 
-1. (\*) asterisk or indirection operator and (.) dot operator
+1. (*) asterisk or indirection operator and (.) dot operator
 2. (-) asterisk or indirection operator and (.) dot operator
 3. (+) asterisk or indirection operator and (.) dot operator
 4. All of the Above
@@ -1417,12 +1421,12 @@ Therefore, the correct answer is `Both A and B`.
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1) (\*) asterisk or indirection operator and (.) dot operator
+**Answer:** 1) (*) asterisk or indirection operator and (.) dot operator
 
 **Explanation:**\
 To access the members of a structure using a structure pointer, the following operators are used:
 
-* **Indirection operator (\*)**: Dereferences the pointer.
+* **Indirection operator (*)**: Dereferences the pointer.
 * **Dot operator (.)**: Accesses the member of the structure.
 
 For example:

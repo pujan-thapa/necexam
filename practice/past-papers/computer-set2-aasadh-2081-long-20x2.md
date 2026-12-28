@@ -4,23 +4,23 @@
 
 > For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/questions-sets/set-2-aasadh-2081/long-questions-20-2-40-marks.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
 
-# Long Questions (20\*2=40 Marks)
+# Long Questions (20*2=40 Marks)
 
 ### 1. Which of the following expressions represents the logical AND operation followed by the logical OR operation in sequence?
 
-1. $$T\_{ij}(k) = T\_{ij}(k-1) , \text{OR} , (T\_{ij}(k-1) , \text{AND} , T\_{ij}(k-1))$$
-2. $$T\_{ij}(k) = (T\_{ij}(k-1) , \text{AND} , T\_{ij}(k-1)) , \text{OR} , T\_{ij}(k-1)$$
-3. $$T\_{ij}(k) = T\_{ij}(k-1) , \text{AND} , (T\_{ij}(k-1) , \text{OR} , T\_{ij}(k-1))$$
-4. $$T\_{ij}(k) = (T\_{ij}(k-1) , \text{OR} , T\_{ij}(k-1)) , \text{AND} , T\_{ij}(k-1)$$
+1. Tij(k) = Tij(k-1) OR (Tij(k-1) AND Tij(k-1))
+2. Tij(k) = (Tij(k-1) AND Tij(k-1)) OR Tij(k-1)
+3. Tij(k) = Tij(k-1) AND (Tij(k-1) OR Tij(k-1))
+4. Tij(k) = (Tij(k-1) OR Tij(k-1)) AND Tij(k-1)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1) $$T\_{ij}(k) = T\_{ij}(k-1) , \text{OR} , (T\_{ij}(k-1) , \text{AND} , T\_{ij}(k-1))$$
+**Answer:** 1) Tij(k) = Tij(k-1) OR (Tij(k-1) AND Tij(k-1))
 
 **Explanation:**\
-This expression first applies the logical AND operation on $$T\_{ij}(k-1)$$ and then applies the logical OR operation to combine the result with $$T\_{ij}(k-1)$$.
+This expression first applies the logical AND operation on Tij(k-1) and then applies the logical OR operation to combine the result with Tij(k-1).
 
 </details>
 
@@ -84,25 +84,25 @@ A one-to-many relationship is where one entity, such as a department, can be ass
 
 ***
 
-### 5: Given the vector $$(2,0,3)$$ and the scaling vector $$(2,2,4)$$, what is the result of scaling the original vector by the scaling vector?
+### 5: Given the vector (2,0,3) and the scaling vector (2,2,4), what is the result of scaling the original vector by the scaling vector?
 
-1. $$(4,0,12)$$
-2. $$(4,2,7)$$
-3. $$(2,0,7)$$
-4. $$(1,0,3)$$
+1. (4,0,12)
+2. (4,2,7)
+3. (2,0,7)
+4. (1,0,3)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** A) $$(4,0,12)$$
+**Answer:** A) (4,0,12)
 
 **Explanation:**\
-Scaling each component of the original vector by the corresponding component of the scaling vector results in $$(2 \times 2, 0 \times 2, 3 \times 4) = (4,0,12)$$.
+Scaling each component of the original vector by the corresponding component of the scaling vector results in (2 × 2, 0 × 2, 3 × 4) = (4,0,12).
 
 </details>
 
-### 6: In a genetic algorithm used to generate class routines, if the fitness function is defined as $$f(x) = \frac{1}{1 + \text{routine conflict}}$$, what does this fitness function measure?
+### 6: In a genetic algorithm used to generate class routines, if the fitness function is defined as f(x) = 1/(1 + routine conflict), what does this fitness function measure?
 
 1. The total number of classes in the schedule
 2. The number of conflicts in the schedule
@@ -127,6 +127,8 @@ The fitness function is designed to penalize routines with conflicts by incorpor
 3. 22ms
 4. 29.8ms
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** With the page table held in registers, EAT = (1−p)·ma + p·(service + ma) = 0.99×20 + 0.01×1020 = 19.8 + 10.2 = 30.0 ms — and the register-table convention that drops the restart access gives 29.8 ms (option 4); the explanation's own terms are right but it misadds them to 30.8, and the keyed 30.8 matches neither convention. Concept tested: **EAT = (1−p)·ma + p·(page-fault cost); add the two terms carefully**. Exam tactic: flag in Pass 1; in Pass 2, pick 29.8 ms (option 4) within 60 seconds — the keyed 30.8 is unreachable.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -134,23 +136,24 @@ The fitness function is designed to penalize routines with conflicts by incorpor
 **Answer:** 30.8ms
 
 **Explanation:**\
-The effective access time (EAT) can be calculated using the formula: $$EAT = \left( 1 - \text{page fault rate} \right) \times \text{memory access time} + \text{page fault rate} \times \left( \text{page fault service time} + \text{memory access time} \right)$$
+The effective access time (EAT) can be calculated using the formula: EAT = ( 1 - page fault rate ) × memory access time + page fault rate × ( page fault service time + memory access time )
 
 ***
 
 Substituting the given values:\
-$$EAT = (1 - 0.01) \times 20 , \text{ms} + 0.01 \times (1000 , \text{ms} + 20 , \text{ms})$$\
-$$EAT = 0.99 \times 20 , \text{ms} + 0.01 \times 1020 , \text{ms}$$\
-$$EAT = 19.8 , \text{ms} + 10.2 , \text{ms} = 30.8 , \text{ms}$$
+EAT = (1 - 0.01) × 20 ms + 0.01 × (1000 ms + 20 ms)\
+EAT = 0.99 × 20 ms + 0.01 × 1020 ms\
+EAT = 19.8 ms + 10.2 ms = 30.8 ms
 
 ***
 
 Thus, the effective access time is 30.8ms.
 
+(Note: this explanation is unreliable — see warning above.)
+
 </details>
 
-### 8. Capacitance is directly proportional to \_\_\_\_\_\_\_\_\_
-
+### 8. Capacitance is directly proportional to ______
 1. Area of cross section between the plates
 2. Distance of separation between the plates
 3. Both area and distance
@@ -162,12 +165,12 @@ Thus, the effective access time is 30.8ms.
 
 **Answer:**
 
-1\. Area of cross section between the plates
+1. Area of cross section between the plates
 
 **Explanation:**
 
 The relation between capacitance, area, and distance between the plates is:\
-$$( C = \epsilon \cdot \frac{A}{D} )$$.\
+( C = ε · A/D ).\
 According to this relation, the capacitance is directly proportional to the area.
 
 </details>
@@ -187,15 +190,15 @@ According to this relation, the capacitance is directly proportional to the area
 
 **Answer:**
 
-4\. 234
+4. 234
 
 **Explanation:**
 
 To convert the decimal number 156 to octal, you divide the number by 8 and keep track of the remainders:
 
-* $$( 156 \div 8 = 19 )$$ with a remainder of 4
-* $$( 19 \div 8 = 2 )$$ with a remainder of 3
-* $$( 2 \div 8 = 0 )$$ with a remainder of 2
+* ( 156 ÷ 8 = 19 ) with a remainder of 4
+* ( 19 ÷ 8 = 2 ) with a remainder of 3
+* ( 2 ÷ 8 = 0 ) with a remainder of 2
 
 Reading the remainders from bottom to top, the octal representation of 156 is **234**.
 
@@ -234,7 +237,7 @@ int main() {
 
 **Answer:**
 
-2\. Runtime Error
+2. Runtime Error
 
 **Explanation:**
 
@@ -267,6 +270,8 @@ int main() {
 3. 10 10
 4. 8 10
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** `*p = *p * 2;` doubles a to 10, then `a = a + 3;` makes a = 13; both cout statements print through the same variable, so the output is "13 13" — which is not among the options (10 13 / 8 8 / 10 10 / 8 10), and the explanation itself concludes both values are 13 while the key is "10 13". Concept tested: **a pointer aliases the variable; the prints reflect the final value of a**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct output (13 13) is not listed.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -295,15 +300,17 @@ The given code performs the following steps:
 6. `cout << a << endl;`
    * Prints the value of `a`, which is also `13`.
 
+(Note: this explanation is unreliable — see warning above.)
+
 </details>
 
 ### 12. What is the output of the following production rule?
 
 **Production Rules:**
 
-* $$S \to AB \ | \ BA$$
-* $$A \to aA \ | \ a$$
-* $$B \to bB \ | \ b$$
+* S → AB | BA
+* A → aA | a
+* B → bB | b
 
 1. abba
 2. aabb
@@ -322,14 +329,14 @@ The given code performs the following steps:
 
 To derive the string ‘aabb’:
 
-1. Start with $$S \to AB$$.
-2. Expand $$A$$:\
-   $$A \to aA \to aa$$.
-3. Expand $$B$$:\
-   $$B \to bB \to bb$$.
+1. Start with S → AB.
+2. Expand A:\
+   A → aA → aa.
+3. Expand B:\
+   B → bB → bb.
 
 So, the derivation follows:\
-$$S \to AB \to aa \ bb$$.
+S → AB → aa bb.
 
 Final string: **aabb**.
 
@@ -384,21 +391,21 @@ Twisted pair cables fall under the category of **guided media**, which refers to
 
 The shortest job next (SJN) scheduling prioritizes processes with the shortest burst time. The processes are executed in the following order:
 
-1. **P1:** Runs first from time $$0$$ to $$8$$ (completion time = $$8$$).
-2. **P3:** Next, the shortest job is $$P3$$, which runs from $$8$$ to $$10$$ (completion time = $$10$$).
-3. **P2:** Then $$P2$$ runs from $$10$$ to $$14$$ (completion time = $$14$$).
-4. **P4:** Finally, $$P4$$ runs from $$14$$ to $$20$$ (completion time = $$20$$).
+1. **P1:** Runs first from time 0 to 8 (completion time = 8).
+2. **P3:** Next, the shortest job is P3, which runs from 8 to 10 (completion time = 10).
+3. **P2:** Then P2 runs from 10 to 14 (completion time = 14).
+4. **P4:** Finally, P4 runs from 14 to 20 (completion time = 20).
 
 **Calculating Turnaround Time:**\
-$$\text{Turnaround Time} = \text{Completion Time} - \text{Arrival Time}$$
+Turnaround Time = Completion Time - Arrival Time
 
-* **P1:** $$8 - 0 = 8$$
-* **P2:** $$14 - 1 = 13$$
-* **P3:** $$10 - 2 = 8$$
-* **P4:** $$20 - 3 = 17$$
+* **P1:** 8 - 0 = 8
+* **P2:** 14 - 1 = 13
+* **P3:** 10 - 2 = 8
+* **P4:** 20 - 3 = 17
 
 **Average Turnaround Time:**\
-$$\text{Average Turnaround Time} = \frac{(8 + 13 + 8 + 17)}{4} = \frac{46}{4} = 11.5$$
+Average Turnaround Time = ((8 + 13 + 8 + 17))/4 = 46/4 = 11.5
 
 </details>
 
@@ -482,10 +489,10 @@ Supervised learning involves training a model using a dataset with labeled examp
 
 ### 18. In a full binary tree, if the number of internal nodes is ( I ), then the number of leaves ( L ) is?
 
-1. $$( L = 2 \cdot I )$$
-2. $$( L = I + 1 )$$
-3. $$( L = I - 1 )$$
-4. $$( L = 2 \cdot I - 1 )$$
+1. ( L = 2 · I )
+2. ( L = I + 1 )
+3. ( L = I - 1 )
+4. ( L = 2 · I - 1 )
 
 <details>
 
@@ -500,7 +507,7 @@ Supervised learning involves training a model using a dataset with labeled examp
 In a full binary tree:
 
 * Every internal node has exactly two children.
-* The total number of nodes ( N ) in the tree is related to the number of leaves ( L ) and internal nodes ( I ) as ( N = 2 \cdot I + 1 ).
+* The total number of nodes ( N ) in the tree is related to the number of leaves ( L ) and internal nodes ( I ) as ( N = 2 · I + 1 ).
 * Since ( L = N - I ), substituting the total nodes gives ( L = I + 1 ).
 
 </details>
@@ -539,6 +546,8 @@ In the FIFO (First-In-First-Out) page replacement algorithm:
 3. $1500
 4. $2000
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** FV = 1000 × (1 + 0.05/4)^(4×3) = 1000 × 1.0125¹² ≈ 1000 × 1.1607 ≈ $1161 — not among the options ($1130 / $1227.5 / $1500 / $2000); the explanation asserts 1.0125¹² = 1.2275 (false — the true value is ≈ 1.1607) and the key $1227.5 comes from that bad value. Concept tested: **compound interest: FV = P(1 + r/n)^(nt); evaluate the power before multiplying**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct ≈ $1161 is not listed.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -551,7 +560,7 @@ In the FIFO (First-In-First-Out) page replacement algorithm:
 
 The formula for compound interest is:
 
-$$FV = P \times \left(1 + \frac{r}{n}\right)^{n \cdot t}$$
+FV = P × (1 + r/n)^(n · t)
 
 Where:
 
@@ -563,16 +572,18 @@ Where:
 
 Substituting values:
 
-$$FV = 1000 \times \left(1 + \frac{0.05}{4}\right)^{4 \cdot 3}$$
+FV = 1000 × (1 + 0.05/4)^(4 · 3)
 
-$$FV = 1000 \times \left(1 + 0.0125\right)^{12}$$
+FV = 1000 × (1 + 0.0125)¹²
 
-$$FV = 1000 \times \left(1.0125\right)^{12}$$
+FV = 1000 × (1.0125)¹²
 
 Using a calculator:
 
-$$FV = 1000 \times 1.2275 = 1227.5$$
+FV = 1000 × 1.2275 = 1227.5
 
 The future value of the investment after 3 years is $1227.5.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>

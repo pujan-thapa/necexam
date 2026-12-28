@@ -4,7 +4,7 @@
 
 > For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/questions-sets/set-2-aasadh-2081/short-questions-60-1-60-marks.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
 
-# Short Questions (60\*1=60 Marks)
+# Short Questions (60*1=60 Marks)
 
 ### 1. What is it called when multiple threads are in execution?
 
@@ -87,7 +87,7 @@ FTP uses two TCP connections: one for control (commands) and the other for trans
 1. -β(Rc/re)
 2. β(Rc/re)
 3. -(Rc/re)
-4. (β/Rc)\*re
+4. (β/Rc)*re
 
 <details>
 
@@ -98,7 +98,7 @@ FTP uses two TCP connections: one for control (commands) and the other for trans
 
 **Explanation:**\
 The no-load voltage gain of a BJT in a fixed bias configuration is given by the formula:\
-$$A\_v = -\beta \left( \frac{R\_c}{r\_e} \right)$$\
+Av = -β ( Rc/re )\
 Where β is the current gain, Rc is the collector resistance, and re is the emitter resistance.
 
 </details>
@@ -107,43 +107,27 @@ Where β is the current gain, Rc is the collector resistance, and re is the emit
 
 1.
 
-$$
-\begin{bmatrix}
-\cos(\theta) & -\sin(\theta) & 0 \\
-\sin(\theta) & \cos(\theta) & 0 \\
-0 & 0 & 1
-\end{bmatrix}
-$$
+
+[cos(θ), -sin(θ), 0; sin(θ), cos(θ), 0; 0, 0, 1]
+
 
 2.
 
-$$
-\begin{bmatrix}
-\cos(\theta) & 0 & \sin(\theta) \\
-0 & 1 & 0 \\
--\sin(\theta) & 0 & \cos(\theta)
-\end{bmatrix}
-$$
+
+[cos(θ), 0, sin(θ); 0, 1, 0; -sin(θ), 0, cos(θ)]
+
 
 3.
 
-$$
-\begin{bmatrix}
-1 & 0 & 0 \\
-0 & \cos(\theta) & -\sin(\theta) \\
-0 & \sin(\theta) & \cos(\theta)
-\end{bmatrix}
-$$
+
+[1, 0, 0; 0, cos(θ), -sin(θ); 0, sin(θ), cos(θ)]
+
 
 4.
 
-$$
-\begin{bmatrix}
-\cos(\theta) & \sin(\theta) & 0 \\
--\sin(\theta) & \cos(\theta) & 0 \\
-0 & 0 & 1
-\end{bmatrix}
-$$
+
+[cos(θ), sin(θ), 0; -sin(θ), cos(θ), 0; 0, 0, 1]
+
 
 <details>
 
@@ -155,9 +139,9 @@ $$
 **Explanation:**\
 The correct formula for 3D rotation around the z-axis is:
 
-$$\begin{bmatrix} \cos(\theta) & -\sin(\theta) & 0 \ \sin(\theta) & \cos(\theta) & 0 \ 0 & 0 & 1 \end{bmatrix}$$
+[cos(θ), -sin(θ), 0 sin(θ), cos(θ), 0 0, 0, 1]
 
-This matrix rotates a point counterclockwise by an angle $$(\theta)$$ around the z-axis.
+This matrix rotates a point counterclockwise by an angle (θ) around the z-axis.
 
 </details>
 
@@ -184,47 +168,27 @@ In a multiprocessor environment, synchronization is typically achieved using sem
 
 1.
 
-$$
-\begin{bmatrix}
-1 & 0 & 0 & 0 \\
-m\_x & 1 & 0 & 0 \\
-m\_y & 0 & 1 & 0 \\
-0 & 0 & 0 & 1
-\end{bmatrix}
-$$
+
+[1, 0, 0, 0; mx, 1, 0, 0; my, 0, 1, 0; 0, 0, 0, 1]
+
 
 2.
 
-$$
-\begin{bmatrix}
-1 & 0 & 0 & 0 \\
-0 & 1 & m\_x & 0 \\
-0 & m\_y & 0 & 0 \\
-0 & 0 & 0 & 1
-\end{bmatrix}
-$$
+
+[1, 0, 0, 0; 0, 1, mx, 0; 0, my, 0, 0; 0, 0, 0, 1]
+
 
 3.
 
-$$
-\begin{bmatrix}
-1 & 0 & m\_x & 0 \\
-0 & 1 & m\_y & 0 \\
-0 & 0 & 0 & 1 \\
-0 & 0 & 0 & 1
-\end{bmatrix}
-$$
+
+[1, 0, mx, 0; 0, 1, my, 0; 0, 0, 0, 1; 0, 0, 0, 1]
+
 
 4.
 
-$$
-\begin{bmatrix}
-1 & m\_x & m\_y & 0 \\
-0 & 1 & 0 & 0 \\
-0 & 0 & 1 & 0 \\
-0 & 0 & 0 & 1
-\end{bmatrix}
-$$
+
+[1, mx, my, 0; 0, 1, 0, 0; 0, 0, 1, 0; 0, 0, 0, 1]
+
 
 <details>
 
@@ -233,10 +197,10 @@ $$
 **Answer:**\
 **1)**
 
-$$\begin{bmatrix} 1 & 0 & 0 & 0 \ m\_x & 1 & 0 & 0 \ m\_y & 0 & 1 & 0 \ 0 & 0 & 0 & 1 \end{bmatrix}$$
+[1, 0, 0, 0 mx, 1, 0, 0 my, 0, 1, 0 0, 0, 0, 1]
 
 **Explanation:**\
-The transformation matrix for oblique parallel projection is typically represented as shown in option 1. In this case, ( m\_x ) and ( m\_y ) represent the shear factors along the x and y axes, respectively. These shear factors cause the projection to be oblique (not perpendicular) to the projection plane.
+The transformation matrix for oblique parallel projection is typically represented as shown in option 1. In this case, ( mx ) and ( my ) represent the shear factors along the x and y axes, respectively. These shear factors cause the projection to be oblique (not perpendicular) to the projection plane.
 
 </details>
 
@@ -256,9 +220,11 @@ The transformation matrix for oblique parallel projection is typically represent
 **Explanation:**\
 When three resistors are connected in a triangle (delta configuration), the equivalent resistance between any two terminals is calculated using the formula:
 
-$$R\_{\text{eq}} = \frac{R}{2} \quad \text{where } R \text{ is the resistance of each resistor.}$$
+Req = R/2   where  R  is the resistance of each resistor.
 
-Substituting $$( R = 2 , \text{ohms} )$$gives $$( R\_{\text{eq}} = \frac{2}{3} , \text{ohms} )$$, which simplifies to approximately **1.33 ohms**.
+Substituting ( R = 2 ohms )gives ( Req = 2/3 ohms ), which simplifies to approximately **1.33 ohms**.
+
+(Note: this explanation is unreliable — the keyed 1.33 Ω is correct, but its formula "R_eq = R/2" is wrong and its own substitution contradicts it (2/2 = 1, not 2/3). Correct method: a delta of equal resistors converts to a star with each arm R/3 = 2/3 Ω, and between two terminals two arms are in series ⇒ 2R/3 = 4/3 ≈ 1.33 Ω. Do not use this explanation to learn the method.)
 
 </details>
 
@@ -278,7 +244,7 @@ Substituting $$( R = 2 , \text{ohms} )$$gives $$( R\_{\text{eq}} = \frac{2}{3} ,
 **Answer:** O(n log n)
 
 **Explanation:**\
-In the average case, quicksort's time complexity is $$( O(n \log n) )$$ due to the divide-and-conquer approach where the problem is recursively divided into smaller subproblems, and the partitioning operation takes linear time.
+In the average case, quicksort's time complexity is ( O(n log n) ) due to the divide-and-conquer approach where the problem is recursively divided into smaller subproblems, and the partitioning operation takes linear time.
 
 </details>
 
@@ -358,9 +324,9 @@ A compiler translates the entire program into machine code before execution, whi
 **Answer:** 2) Capacitive reactance decreases with increasing frequency
 
 **Explanation:**\
-The capacitive reactance $$( X\_C )$$ is inversely proportional to the frequency ( f ), as given by:
+The capacitive reactance ( XC ) is inversely proportional to the frequency ( f ), as given by:
 
-$$X\_C = \frac{1}{2 \pi f C}$$
+XC = 1/(2 π f C)
 
 Thus, as frequency increases, capacitive reactance decreases.
 
@@ -402,7 +368,7 @@ A Class A amplifier typically uses a single transistor for signal amplification.
 **Answer:** 2) A transaction
 
 **Explanation:**\
-In database systems, the notation ( Ti \<A, v1, v2> ) represents a **transaction** where ( A ) is an attribute, and ( v1 ) and ( v2 ) are the old and new values of the attribute.
+In database systems, the notation ( Ti <A, v1, v2> ) represents a **transaction** where ( A ) is an attribute, and ( v1 ) and ( v2 ) are the old and new values of the attribute.
 
 </details>
 
@@ -424,11 +390,11 @@ In database systems, the notation ( Ti \<A, v1, v2> ) represents a **transaction
 **Explanation:**\
 To calculate the capitalized worth, use the formula:
 
-$$\text{Capitalized Worth} = \frac{\text{Annual Worth}}{i}$$
+Capitalized Worth = (Annual Worth)/i
 
 where ( i ) is the interest rate (10% = 0.10). Substituting the values:
 
-$$\text{Capitalized Worth} = \frac{9000}{0.10} = 90,000$$
+Capitalized Worth = 9000/0.10 = 90,000
 
 </details>
 
@@ -528,7 +494,7 @@ The Waterfall model is the oldest approach to software engineering, where the de
 
 </details>
 
-### 23. What is admissibility in the context of the A\* algorithm?
+### 23. What is admissibility in the context of the A* algorithm?
 
 1. The heuristic overestimates the cost to the goal
 2. The heuristic never underestimates the cost to the goal
@@ -542,7 +508,7 @@ The Waterfall model is the oldest approach to software engineering, where the de
 **Answer:** 3) The heuristic never overestimates the cost to the goal
 
 **Explanation:**\
-In the A\* algorithm, a heuristic is admissible if it never overestimates the actual cost to reach the goal, ensuring the algorithm is optimal.
+In the A* algorithm, a heuristic is admissible if it never overestimates the actual cost to reach the goal, ensuring the algorithm is optimal.
 
 </details>
 
@@ -633,7 +599,7 @@ int main() {
 1. 0
 2. 1
 3. ]
-4. \[
+4. [
 
 <details>
 
@@ -921,16 +887,16 @@ Overloading occurs when two or more functions share the same name but differ in 
 
 ### 44. Which of these is a valid definition of a pointer in C?
 
-1. p = \*a
-2. p = \&a
-3. \*p = a
-4. \&p = a
+1. p = *a
+2. p = &a
+3. *p = a
+4. &p = a
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2) p = \&a
+**Answer:** 2) p = &a
 
 **Explanation:**\
 A pointer in C is defined by using the address-of operator `&`, which gives the memory address of a variable.

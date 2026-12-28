@@ -102,17 +102,17 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For $$n$$ processes, each requiring $$k$$ units of a resource, the minimum number of resources required to avoid deadlock is given by:
+* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
 
-  $$
-  \text{Minimum Resources} = \sum (\text{Maximum Demand} - 1) + 1
-  $$
+  
+  Minimum Resources = ∑ (Maximum Demand - 1) + 1
+  
 * **Calculation:** For processes A, B, and C with demands 3, 4, and 6:
 
-  $$
-  \text{Minimum Resources} = (3 - 1) + (4 - 1) + (6 - 1) + 1 = 2 + 3 + 5 + 1 = 11
-  $$
-* **Conclusion:** The minimum value of $$m$$ to avoid deadlock is 11.
+  
+  Minimum Resources = (3 - 1) + (4 - 1) + (6 - 1) + 1 = 2 + 3 + 5 + 1 = 11
+  
+* **Conclusion:** The minimum value of m to avoid deadlock is 11.
 
 </details>
 
@@ -133,16 +133,16 @@
 
 * **Deadlock Condition:** Deadlock occurs when the number of resources is insufficient to satisfy the maximum demand of all processes. Here, each process needs a maximum of 2 units, and there are 4 resources. Since:
 
-  $$
-  3 \times (2 - 1) + 1 = 4
-  $$
+  
+  3 × (2 - 1) + 1 = 4
+  
 
   The system has enough resources to avoid deadlock.
 * **Conclusion:** Deadlock can never occur in this scenario.
 
 </details>
 
-#### 57. ‘m’ processes share ‘n’ resources of the same type. The maximum need of each process does not exceed ‘n’, and the sum of all their maximum needs is always less than $$m + n$$. In this setup, deadlock:
+#### 57. ‘m’ processes share ‘n’ resources of the same type. The maximum need of each process does not exceed ‘n’, and the sum of all their maximum needs is always less than m + n. In this setup, deadlock:
 
 1. Can never occur
 2. Has to occur
@@ -157,7 +157,7 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** If the sum of the maximum needs of all processes is less than $$m + n$$, the system can always allocate resources in such a way that at least one process can complete, avoiding deadlock.
+* **Deadlock Prevention:** If the sum of the maximum needs of all processes is less than m + n, the system can always allocate resources in such a way that at least one process can complete, avoiding deadlock.
 * **Conclusion:** Deadlock can never occur under these conditions.
 
 </details>
@@ -180,16 +180,16 @@
 * **FIFO Page Replacement:** In FIFO, the oldest page in memory is replaced when a new page is loaded.
 * **Page References:** A, B, C, D, A, E, B, C, D, E.
 * **Step-by-Step:**
-  1. A (Page Fault) → Frames: \[A]
-  2. B (Page Fault) → Frames: \[A, B]
-  3. C (Page Fault) → Frames: \[A, B, C]
-  4. D (Page Fault) → Replace A → Frames: \[D, B, C]
-  5. A (Page Fault) → Replace B → Frames: \[D, A, C]
-  6. E (Page Fault) → Replace C → Frames: \[D, A, E]
-  7. B (Page Fault) → Replace D → Frames: \[B, A, E]
-  8. C (Page Fault) → Replace A → Frames: \[B, C, E]
-  9. D (Page Fault) → Replace E → Frames: \[B, C, D]
-  10. E (Page Fault) → Replace B → Frames: \[E, C, D]
+  1. A (Page Fault) → Frames: [A]
+  2. B (Page Fault) → Frames: [A, B]
+  3. C (Page Fault) → Frames: [A, B, C]
+  4. D (Page Fault) → Replace A → Frames: [D, B, C]
+  5. A (Page Fault) → Replace B → Frames: [D, A, C]
+  6. E (Page Fault) → Replace C → Frames: [D, A, E]
+  7. B (Page Fault) → Replace D → Frames: [B, A, E]
+  8. C (Page Fault) → Replace A → Frames: [B, C, E]
+  9. D (Page Fault) → Replace E → Frames: [B, C, D]
+  10. E (Page Fault) → Replace B → Frames: [E, C, D]
 * **Total Page Faults:** 9
 * **Conclusion:** The number of page faults is 9.
 
@@ -292,21 +292,21 @@
 
 * **Logical Address:** The logical address consists of a segment number and an offset. For 32 segments, the segment number requires:
 
-  $$
-  \log\_2{32} = 5 \text{ bits}
-  $$
+  
+  log2{32} = 5  bits
+  
 
   Each segment is 1 KB, so the offset requires:
 
-  $$
-  \log\_2{1024} = 10 \text{ bits}
-  $$
+  
+  log2{1024} = 10  bits
+  
 
   Total bits in the logical address:
 
-  $$
-  5 + 10 = 15 \text{ bits}
-  $$
+  
+  5 + 10 = 15  bits
+  
 * **Conclusion:** The logical address requires 15 bits.
 
 </details>
@@ -328,14 +328,14 @@
 
 * **FCFS Scheduling:** In FCFS, the disk arm moves in the order of requests. Starting from cylinder 20, the sequence is: 10, 22, 20, 2, 40, 6, 38.
 * **Seek Time Calculation:**
-  * 20 → 10: $$|20 - 10| = 10$$ cylinders → $$10 \times 6 = 60$$ ms
-  * 10 → 22: $$|10 - 22| = 12$$ cylinders → $$12 \times 6 = 72$$ ms
-  * 22 → 20: $$|22 - 20| = 2$$ cylinders → $$2 \times 6 = 12$$ ms
-  * 20 → 2: $$|20 - 2| = 18$$ cylinders → $$18 \times 6 = 108$$ ms
-  * 2 → 40: $$|2 - 40| = 38$$ cylinders → $$38 \times 6 = 228$$ ms
-  * 40 → 6: $$|40 - 6| = 34$$ cylinders → $$34 \times 6 = 204$$ ms
-  * 6 → 38: $$|6 - 38| = 32$$ cylinders → $$32 \times 6 = 192$$ ms
-  * **Total Seek Time:** $$60 + 72 + 12 + 108 + 228 + 204 + 192 = 876$$ ms
+  * 20 → 10: |20 - 10| = 10 cylinders → 10 × 6 = 60 ms
+  * 10 → 22: |10 - 22| = 12 cylinders → 12 × 6 = 72 ms
+  * 22 → 20: |22 - 20| = 2 cylinders → 2 × 6 = 12 ms
+  * 20 → 2: |20 - 2| = 18 cylinders → 18 × 6 = 108 ms
+  * 2 → 40: |2 - 40| = 38 cylinders → 38 × 6 = 228 ms
+  * 40 → 6: |40 - 6| = 34 cylinders → 34 × 6 = 204 ms
+  * 6 → 38: |6 - 38| = 32 cylinders → 32 × 6 = 192 ms
+  * **Total Seek Time:** 60 + 72 + 12 + 108 + 228 + 204 + 192 = 876 ms
 * **Conclusion:** The total seek time is 876 ms, which is not listed in the options.
 
 </details>
@@ -352,6 +352,8 @@
 3. 3.1 s
 4. 3.6 s
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** One rotation at 2400 rpm = 60/2400 = 0.025 s = 25 ms ⇒ average rotational latency = 12.5 ms — none of the options (2.5 s to 3.6 s) is within a factor of 1000 of this, and the explanation forces the key ("assuming a typo in the question"). Even adding the truncated "traversing the entire track" seek term does not land on any option in seconds. Concept tested: **average latency = ½ × (60/rpm); access time = seek + latency**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -362,16 +364,18 @@
 
 * **Average Latency Time:** The average latency time is half the time for one full rotation of the disk. The rotation speed is 2400 rpm, so the time for one rotation is:
 
-  $$
-  \text{Time per rotation} = \frac{60}{2400} = 0.025 \text{ seconds}
-  $$
+  
+  Time per rotation = 60/2400 = 0.025  seconds
+  
 
   The average latency time is:
 
-  $$
-  \frac{0.025}{2} = 0.0125 \text{ seconds} = 12.5 \text{ ms}
-  $$
+  
+  0.025/2 = 0.0125  seconds = 12.5  ms
+  
 * **Conclusion:** The average latency time is 12.5 ms, but the closest option is 2.5 s (assuming a typo in the question).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -510,6 +514,8 @@
 * **Total Page Faults:** 5
 * **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
 
+(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+
 </details>
 
 #### 72. A computer system has 4 K word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. The number of bits in SET and WORD fields of the main memory address format is:
@@ -529,21 +535,21 @@
 
 * **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
 
-  $$
-  \text{Number of Sets} = \frac{\text{Total Cache Size}}{\text{Blocks per Set} \times \text{Words per Block}} = \frac{4096}{4 \times 64} = 16
-  $$
+  
+  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
+  
 
   The number of bits for the SET field is:
 
-  $$
-  \log\_2{16} = 4 \text{ bits}
-  $$
+  
+  log2{16} = 4  bits
+  
 
   The number of bits for the WORD field is:
 
-  $$
-  \log\_2{64} = 6 \text{ bits}
-  $$
+  
+  log2{64} = 6  bits
+  
 * **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
 
 </details>
@@ -585,27 +591,27 @@
 
 * **Effective Access Time:** The effective access time (EAT) is given by:
 
-  $$
-  \text{EAT} = (1 - p) \times \text{Memory Access Time} + p \times \text{Page Fault Service Time}
-  $$
+  
+  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
+  
 
   Here, the page fault service time is:
 
-  $$
-  0.4 \times 5,\text{ms} + 0.6 \times 15,\text{ms} = 2,\text{ms} + 9,\text{ms} = 11,\text{ms}
-  $$
+  
+  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
+  
 
   The EAT equation becomes:
 
-  $$
-  2,\mu\text{s} = (1 - p) \times 1,\mu\text{s} + p \times 11000,\mu\text{s}
-  $$
+  
+  2,μs = (1 - p) × 1,μs + p × 11000,μs
+  
 
-  Solving for $$p$$:
+  Solving for p:
 
-  $$
-  2 = 1 - p + 11000p \implies 1 = 10999p \implies p \approx 0.00009 \approx 0.01%
-  $$
+  
+  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
+  
 * **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
 
 </details>
@@ -745,6 +751,8 @@
 * **Total Page Faults:** 5
 * **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
 
+(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+
 </details>
 
 #### 81. A computer system has 4 K word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. The number of bits in SET and WORD fields of the main memory address format is:
@@ -764,21 +772,21 @@
 
 * **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
 
-  $$
-  \text{Number of Sets} = \frac{\text{Total Cache Size}}{\text{Blocks per Set} \times \text{Words per Block}} = \frac{4096}{4 \times 64} = 16
-  $$
+  
+  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
+  
 
   The number of bits for the SET field is:
 
-  $$
-  \log\_2{16} = 4 \text{ bits}
-  $$
+  
+  log2{16} = 4  bits
+  
 
   The number of bits for the WORD field is:
 
-  $$
-  \log\_2{64} = 6 \text{ bits}
-  $$
+  
+  log2{64} = 6  bits
+  
 * **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
 
 </details>
@@ -820,27 +828,27 @@
 
 * **Effective Access Time:** The effective access time (EAT) is given by:
 
-  $$
-  \text{EAT} = (1 - p) \times \text{Memory Access Time} + p \times \text{Page Fault Service Time}
-  $$
+  
+  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
+  
 
   Here, the page fault service time is:
 
-  $$
-  0.4 \times 5,\text{ms} + 0.6 \times 15,\text{ms} = 2,\text{ms} + 9,\text{ms} = 11,\text{ms}
-  $$
+  
+  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
+  
 
   The EAT equation becomes:
 
-  $$
-  2,\mu\text{s} = (1 - p) \times 1,\mu\text{s} + p \times 11000,\mu\text{s}
-  $$
+  
+  2,μs = (1 - p) × 1,μs + p × 11000,μs
+  
 
-  Solving for $$p$$:
+  Solving for p:
 
-  $$
-  2 = 1 - p + 11000p \implies 1 = 10999p \implies p \approx 0.00009 \approx 0.01%
-  $$
+  
+  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
+  
 * **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
 
 </details>

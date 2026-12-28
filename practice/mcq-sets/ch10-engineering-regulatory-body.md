@@ -6,7 +6,7 @@
 
 # MCQs On Engineering Regulatory Body
 
-### 1. Nepal Engineering Council was formed under the Nepal Engineering Council Act, 2055 promulgated by His Majesty the King on \_\_\_\_\_\_.
+### 1. Nepal Engineering Council was formed under the Nepal Engineering Council Act, 2055 promulgated by His Majesty the King on ______.
 
 1. B.S. 2055/11/27
 2. B.S 2045/11/27
@@ -27,7 +27,7 @@
 
 </details>
 
-### 2. As per the Act of \_\_\_\_\_\_, is vested with statutory authority for planning, formulation of norms and standards, monitoring and evaluation and ensuring coordinated and integrated development of engineering education, engineering profession within the country.
+### 2. As per the Act of ______, is vested with statutory authority for planning, formulation of norms and standards, monitoring and evaluation and ensuring coordinated and integrated development of engineering education, engineering profession within the country.
 
 1. Nepal Engineer’s Association
 2. Nepal Engineering Council
@@ -48,7 +48,7 @@
 
 </details>
 
-### 3. The person who has not been registered in \_\_\_\_\_\_ should not perform works related to Engineering Business.
+### 3. The person who has not been registered in ______should not perform works related to Engineering Business.
 
 1. Nepal Engineer’s Association
 2. Nepal Engineering Council
@@ -69,7 +69,7 @@
 
 </details>
 
-### 4. Engineers, working with government, quasi government, private sectors, NGOs, INGOs, bilateral and multilateral agencies and consultants etc., if not registered with NEC, \_\_\_\_\_\_.
+### 4. Engineers, working with government, quasi government, private sectors, NGOs, INGOs, bilateral and multilateral agencies and consultants etc., if not registered with NEC, ______.
 
 1. Can be punished as it would be against the Law of Land.
 2. Can’t be punished as it would not be against the Law of Land.
@@ -90,7 +90,7 @@
 
 </details>
 
-### 5. NEC is \_\_\_\_\_\_ for registering engineers who complete their studies from any institute or through any engineering programs unless and until such programs are inspected /monitored & approved by NEC.
+### 5. NEC is ______for registering engineers who complete their studies from any institute or through any engineering programs unless and until such programs are inspected /monitored & approved by NEC.
 
 1. Responsible
 2. Not Responsible
@@ -111,7 +111,7 @@
 
 </details>
 
-### 6. \_\_\_\_\_\_ is not the professional code of conduct of Nepal Engineering Council.
+### 6. ______is not the professional code of conduct of Nepal Engineering Council.
 
 1. Discipline and Honesty
 2. Politeness and Confidentiality
@@ -132,7 +132,7 @@
 
 </details>
 
-### 7. \_\_\_\_\_\_ is one of the professional code of conduct of Nepal Engineering Council.
+### 7. ______is one of the professional code of conduct of Nepal Engineering Council.
 
 1. Personal Responsibility
 2. Professional Work
@@ -153,7 +153,7 @@
 
 </details>
 
-### 8. \_\_\_\_\_\_ should be made against customers on the grounds of religion, race, sex, caste or any other things while applying professional knowledge and skills.
+### 8. ______should be made against customers on the grounds of religion, race, sex, caste or any other things while applying professional knowledge and skills.
 
 1. Discrimination
 2. No Discrimination
@@ -174,7 +174,7 @@
 
 </details>
 
-### 9. All individuals \_\_\_\_\_\_ for all works performed in connection with his/her engineering profession.
+### 9. All individuals ______for all works performed in connection with his/her engineering profession.
 
 1. Must be personally responsible
 2. Must not be personally responsible
@@ -195,7 +195,7 @@
 
 </details>
 
-### 10. Engineers while signing the documents or descriptions such as the design, map, specifications and estimates etc., relating to the engineering profession, the details should include, \_\_\_\_\_\_.
+### 10. Engineers while signing the documents or descriptions such as the design, map, specifications and estimates etc., relating to the engineering profession, the details should include, ______.
 
 1. College Roll Number, Name and Designation
 2. Name, Designation and NEC Registration Number
@@ -216,7 +216,7 @@
 
 </details>
 
-### 11. To make the engineering profession effective by mobilizing its resources in more systematic and scientific manner is the objective of \_\_\_\_\_\_.
+### 11. To make the engineering profession effective by mobilizing its resources in more systematic and scientific manner is the objective of ______.
 
 1. Nepal Nursing Council
 2. Nepal Engineering Council
@@ -237,7 +237,7 @@
 
 </details>
 
-### 12. \_\_\_\_\_\_ is not the duties and responsibilities of Nepal Engineering Council.
+### 12. ______is not the duties and responsibilities of Nepal Engineering Council.
 
 1. Cancel the registration of engineer from the register list if found violation if the code of ethics.
 2. Provide unemployment allowances for all engineers who are jobless.
@@ -258,7 +258,7 @@
 
 </details>
 
-### 13. \_\_\_\_\_\_ is one of the duties and responsibilities of Nepal Engineering Council.
+### 13. ______is one of the duties and responsibilities of Nepal Engineering Council.
 
 1. Grant permission and approval to carry out engineering education to those engineering colleges that meet the required norms and standards.
 2. Set norms and standards for engineering education in Nepal.
@@ -278,7 +278,7 @@
 
 </details>
 
-### 14. Person is applicable to re-register his/her name to the engineering council only after \_\_\_\_\_\_ period of his registration that has been cancelled.
+### 14. Person is applicable to re-register his/her name to the engineering council only after ______period of his registration that has been cancelled.
 
 1. One month
 2. Three months
@@ -299,7 +299,7 @@
 
 </details>
 
-### 15. If a registered engineer violates the professional code of conduct, then NEC \_\_\_\_\_\_ the name of such engineer from the Council by fulfilling the procedures.
+### 15. If a registered engineer violates the professional code of conduct, then NEC ______the name of such engineer from the Council by fulfilling the procedures.
 
 1. Can’t remove
 2. Can remove

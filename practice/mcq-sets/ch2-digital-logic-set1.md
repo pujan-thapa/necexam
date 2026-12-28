@@ -10,36 +10,36 @@
 
 #### 1. Hexadecimal can express in one digit what is done by following binary number of binary digits:
 
-1. $$\text{One}$$
-2. $$\text{Four}$$
-3. $$\text{Two}$$
-4. $$\text{Eight}$$
+1. One
+2. Four
+3. Two
+4. Eight
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{Four}$$
+**Answer:** 2. Four
 
 **Explanation:**
 
 * Hexadecimal (base-16) uses one digit to represent 4 binary digits (bits).
-* This is because $$2^4 = 16$$, so one hexadecimal digit can represent 16 unique values, equivalent to 4 binary digits.
+* This is because 2⁴ = 16, so one hexadecimal digit can represent 16 unique values, equivalent to 4 binary digits.
 
 </details>
 
 #### 2. NAND gates are preferred over others because these have:
 
-1. $$\text{Have lower fabrication area}$$
-2. $$\text{Can be used to make any gate}$$
-3. $$\text{Consume less electronic power}$$
-4. $$\text{Provide maximum density in a chip}$$
+1. Have lower fabrication area
+2. Can be used to make any gate
+3. Consume less electronic power
+4. Provide maximum density in a chip
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{Can be used to make any gate}$$
+**Answer:** 2. Can be used to make any gate
 
 **Explanation:**
 
@@ -51,60 +51,60 @@
 
 </details>
 
-#### 3. According to De Morgan’s theorem, $$\overline{A + B} =$$
+#### 3. According to De Morgan’s theorem, (A + B)̅ =
 
-1. $$\overline{A} \cdot \overline{B}$$
-2. $$\overline{A} + \overline{B}$$
-3. $$A \cdot B$$
-4. $$A + B$$
+1. A̅ · B̅
+2. A̅ + B̅
+3. A · B
+4. A + B
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\overline{A} \cdot \overline{B}$$
+**Answer:** 1. A̅ · B̅
 
 **Explanation:**
 
 * De Morgan’s theorem states that the complement of a sum is equal to the product of the complements:\
-  $$\overline{A + B} = \overline{A} \cdot \overline{B}$$
+  (A + B)̅ = A̅ · B̅
 * This is one of the fundamental laws in Boolean algebra and is widely used in simplifying logic expressions.
 
 </details>
 
-#### 4. According to De Morgan’s theorem, $$\overline{A \cdot B} =$$
+#### 4. According to De Morgan’s theorem, (A · B)̅ =
 
-1. $$\overline{A} + \overline{B}$$
-2. $$\overline{A} \cdot \overline{B}$$
-3. $$A + B$$
-4. $$A \cdot B$$
+1. A̅ + B̅
+2. A̅ · B̅
+3. A + B
+4. A · B
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\overline{A} + \overline{B}$$
+**Answer:** 1. A̅ + B̅
 
 **Explanation:**
 
 * De Morgan’s theorem states that the complement of a product is equal to the sum of the complements:\
-  $$\overline{A \cdot B} = \overline{A} + \overline{B}$$
+  (A · B)̅ = A̅ + B̅
 * This is another fundamental law in Boolean algebra and is used to simplify complex logic expressions.
 
 </details>
 
 #### 5. The logic unit shown below is of the type:
 
-1. $$\text{AND}$$
-2. $$\text{NAND}$$
-3. $$\text{OR}$$
-4. $$\text{NOT}$$
+1. AND
+2. NAND
+3. OR
+4. NOT
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\text{AND}$$
+**Answer:** 1. AND
 
 **Explanation:**
 
@@ -123,16 +123,16 @@
 | 1       | 0       | 0                |
 | 1       | 1       | 1                |
 
-1. $$\text{NAND gate}$$
-2. $$\text{OR gate}$$
-3. $$\text{AND gate}$$
-4. $$\text{NOT gate}$$
+1. NAND gate
+2. OR gate
+3. AND gate
+4. NOT gate
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{AND gate}$$
+**Answer:** 3. AND gate
 
 **Explanation:**
 
@@ -144,16 +144,16 @@
 
 #### 7. Odd parity of a word can be conveniently tested by:
 
-1. $$\text{OR gate}$$
-2. $$\text{NOR gate}$$
-3. $$\text{AND gate}$$
-4. $$\text{XOR gate}$$
+1. OR gate
+2. NOR gate
+3. AND gate
+4. XOR gate
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$\text{XOR gate}$$
+**Answer:** 4. XOR gate
 
 **Explanation:**
 
@@ -165,16 +165,16 @@
 
 #### 8. A record at the end of a file which contains control total is:
 
-1. $$\text{Pointers}$$
-2. $$\text{Trunk}$$
-3. $$\text{Trailer}$$
-4. $$\text{Trunkey}$$
+1. Pointers
+2. Trunk
+3. Trailer
+4. Trunkey
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Trailer}$$
+**Answer:** 3. Trailer
 
 **Explanation:**
 
@@ -184,16 +184,16 @@
 
 #### 9. Binary means:
 
-1. $$\text{Three}$$
-2. $$\text{Ten}$$
-3. $$\text{Two}$$
-4. $$\text{Eight}$$
+1. Three
+2. Ten
+3. Two
+4. Eight
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Two}$$
+**Answer:** 3. Two
 
 **Explanation:**
 
@@ -203,16 +203,16 @@
 
 #### 10. The digits used in a binary number system are:
 
-1. $$9 \text{ and } 0$$
-2. $$1 \text{ and } 2$$
-3. $$0 \text{ and } 1$$
-4. $$3 \text{ and } 4$$
+1. 9  and  0
+2. 1  and  2
+3. 0  and  1
+4. 3  and  4
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$0 \text{ and } 1$$
+**Answer:** 3. 0  and  1
 
 **Explanation:**
 
@@ -222,16 +222,16 @@
 
 #### 11. Names, numbers, and other information needed to solve a problem are called:
 
-1. $$\text{Program}$$
-2. $$\text{Data}$$
-3. $$\text{Instruction}$$
-4. $$\text{Controls}$$
+1. Program
+2. Data
+3. Instruction
+4. Controls
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{Data}$$
+**Answer:** 2. Data
 
 **Explanation:**
 
@@ -241,16 +241,16 @@
 
 #### 12. The sequence of instructions that tells the computer how to process the data is called:
 
-1. $$\text{Data}$$
-2. $$\text{Controls}$$
-3. $$\text{Program}$$
-4. $$\text{Instruction}$$
+1. Data
+2. Controls
+3. Program
+4. Instruction
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Program}$$
+**Answer:** 3. Program
 
 **Explanation:**
 
@@ -260,16 +260,16 @@
 
 #### 13. Computer ICs work reliably because they are based on:
 
-1. $$\text{Top-button design}$$
-2. $$\text{Two-stage design}$$
-3. $$\text{System design}$$
-4. $$\text{Two-status design}$$
+1. Top-button design
+2. Two-stage design
+3. System design
+4. Two-status design
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{System design}$$
+**Answer:** 3. System design
 
 **Explanation:**
 
@@ -279,16 +279,16 @@
 
 #### 14. When a transistor is cut off or saturated, transistor variations have almost no effect:
 
-1. $$\text{Wave}$$
-2. $$\text{Stage}$$
-3. $$\text{Variations}$$
-4. $$\text{Circuits}$$
+1. Wave
+2. Stage
+3. Variations
+4. Circuits
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Variations}$$
+**Answer:** 3. Variations
 
 **Explanation:**
 
@@ -298,16 +298,16 @@
 
 #### 15. A group of devices that store digital data is called:
 
-1. $$\text{Circuits}$$
-2. $$\text{Variations}$$
-3. $$\text{Register}$$
-4. $$\text{Bit}$$
+1. Circuits
+2. Variations
+3. Register
+4. Bit
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Register}$$
+**Answer:** 3. Register
 
 **Explanation:**
 
@@ -317,16 +317,16 @@
 
 #### 16. The abbreviation for binary digit is:
 
-1. $$0 \text{ and } 1$$
-2. $$\text{Base}$$
-3. $$\text{Binary}$$
-4. $$\text{Bit}$$
+1. 0  and  1
+2. Base
+3. Binary
+4. Bit
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$\text{Bit}$$
+**Answer:** 4. Bit
 
 **Explanation:**
 
@@ -336,16 +336,16 @@
 
 #### 17. A byte is a string of:
 
-1. $$\text{Two bits}$$
-2. $$\text{Eight bits}$$
-3. $$\text{Four bits}$$
-4. $$\text{Ten bits}$$
+1. Two bits
+2. Eight bits
+3. Four bits
+4. Ten bits
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{Eight bits}$$
+**Answer:** 2. Eight bits
 
 **Explanation:**
 
@@ -355,16 +355,16 @@
 
 #### 18. The control and arithmetic-logic sections are called the:
 
-1. $$\text{Block diagram}$$
-2. $$\text{Input/output unit}$$
-3. $$\text{Control unit}$$
-4. $$\text{Central Processing Unit (CPU)}$$
+1. Block diagram
+2. Input/output unit
+3. Control unit
+4. Central Processing Unit (CPU)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$\text{Central Processing Unit (CPU)}$$
+**Answer:** 4. Central Processing Unit (CPU)
 
 **Explanation:**
 
@@ -374,16 +374,16 @@
 
 #### 19. A microcomputer is a computer that uses a:
 
-1. $$\text{Chips}$$
-2. $$\text{Microprocessor}$$
-3. $$\text{Registers}$$
-4. $$\text{Vacuum tube}$$
+1. Chips
+2. Microprocessor
+3. Registers
+4. Vacuum tube
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{Microprocessor}$$
+**Answer:** 2. Microprocessor
 
 **Explanation:**
 
@@ -393,16 +393,16 @@
 
 #### 20. The hexadecimal number system is widely used in analyzing and programming:
 
-1. $$\text{Registers}$$
-2. $$\text{Microprocessors}$$
-3. $$\text{Chips}$$
-4. $$\text{Vacuum tubes}$$
+1. Registers
+2. Microprocessors
+3. Chips
+4. Vacuum tubes
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{Microprocessors}$$
+**Answer:** 2. Microprocessors
 
 **Explanation:**
 
@@ -412,16 +412,16 @@
 
 #### 21. The hexadecimal digits are 0 to 9 and A to:
 
-1. $$\text{E}$$
-2. $$\text{G}$$
-3. $$\text{F}$$
-4. $$\text{D}$$
+1. E
+2. G
+3. F
+4. D
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{F}$$
+**Answer:** 3. F
 
 **Explanation:**
 
@@ -431,16 +431,16 @@
 
 #### 22. The main advantage of hexadecimal numbers is the ease of conversion from hexadecimal to:
 
-1. $$\text{Decimal}$$
-2. $$\text{ASCII}$$
-3. $$\text{Binary}$$
-4. $$\text{BCD}$$
+1. Decimal
+2. ASCII
+3. Binary
+4. BCD
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Binary}$$
+**Answer:** 3. Binary
 
 **Explanation:**
 
@@ -450,16 +450,16 @@
 
 #### 23. A typical microcomputer may have up to 65,536 registers in its memory. Each of these registers is usually called:
 
-1. $$\text{Address}$$
-2. $$\text{Chip}$$
-3. $$\text{Registers}$$
-4. $$\text{Memory location}$$
+1. Address
+2. Chip
+3. Registers
+4. Memory location
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$\text{Memory location}$$
+**Answer:** 4. Memory location
 
 **Explanation:**
 
@@ -469,16 +469,16 @@
 
 #### 24. Binary-Coded Decimal (BCD) numbers express each digit as a:
 
-1. $$\text{Byte}$$
-2. $$\text{Bit}$$
-3. $$\text{Nibble}$$
-4. $$\text{All of the above}$$
+1. Byte
+2. Bit
+3. Nibble
+4. All of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Nibble}$$
+**Answer:** 3. Nibble
 
 **Explanation:**
 
@@ -488,16 +488,16 @@
 
 #### 25. BCD numbers are useful whenever decimal information is transferred into or out of a digital system:
 
-1. $$\text{Decimal}$$
-2. $$\text{ASCII}$$
-3. $$\text{Binary}$$
-4. $$\text{Hexadecimal}$$
+1. Decimal
+2. ASCII
+3. Binary
+4. Hexadecimal
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\text{Decimal}$$
+**Answer:** 1. Decimal
 
 **Explanation:**
 
@@ -507,16 +507,16 @@
 
 #### 26. The ASCII code is a 7-bit code for:
 
-1. $$\text{Letters}$$
-2. $$\text{Other symbols}$$
-3. $$\text{Numbers}$$
-4. $$\text{All of the above}$$
+1. Letters
+2. Other symbols
+3. Numbers
+4. All of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$\text{All of the above}$$
+**Answer:** 4. All of the above
 
 **Explanation:**
 
@@ -526,16 +526,16 @@
 
 #### 27. The binary number 1100 0101 has:
 
-1. $$1 \text{ byte}$$
-2. $$4 \text{ bytes}$$
-3. $$2 \text{ bytes}$$
-4. $$8 \text{ bytes}$$
+1. 1  byte
+2. 4  bytes
+3. 2  bytes
+4. 8  bytes
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$1 \text{ byte}$$
+**Answer:** 1. 1  byte
 
 **Explanation:**
 
@@ -545,16 +545,16 @@
 
 #### 28. How many bytes are there in 1011 1001 0110 1110?
 
-1. $$1$$
-2. $$4$$
-3. $$2$$
-4. $$8$$
+1. 1
+2. 4
+3. 2
+4. 8
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$2$$
+**Answer:** 3. 2
 
 **Explanation:**
 
@@ -564,16 +564,16 @@
 
 #### 29. What is the base of F4C3₁₆ numbers?
 
-1. $$2$$
-2. $$8$$
-3. $$4$$
-4. $$16$$
+1. 2
+2. 8
+3. 4
+4. 16
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$16$$
+**Answer:** 4. 16
 
 **Explanation:**
 
@@ -583,54 +583,58 @@
 
 #### 30. What is the decimal equivalent of 2⁹?
 
-1. $$4096$$
-2. $$1000$$
-3. $$1024$$
-4. $$16$$
+1. 4096
+2. 1000
+3. 1024
+4. 16
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** 2⁹ = 512 — and 512 is not among the options; the keyed 1024 is 2¹⁰, not 2⁹. The explanation itself admits the discrepancy ("There seems to be a discrepancy in the question"). Concept tested: **powers of two: 2⁹ = 512, 2¹⁰ = 1024**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct value (512) is not listed.
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$1024$$
+**Answer:** 3. 1024
 
 **Explanation:**
 
-* $$2^9 = 512$$, but the correct answer is 1024, which is $$2^{10}$$. (Note: There seems to be a discrepancy in the question.)
+* 2⁹ = 512, but the correct answer is 1024, which is 2¹⁰. (Note: There seems to be a discrepancy in the question.)
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
 #### 31. What does 4k represent?
 
-1. $$4000$$
-2. $$40$$
-3. $$4096$$
-4. $$400$$
+1. 4000
+2. 40
+3. 4096
+4. 400
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$4096$$
+**Answer:** 3. 4096
 
 **Explanation:**
 
-* In computing, 4k typically refers to $$2^{12} = 4096$$.
+* In computing, 4k typically refers to 2¹² = 4096.
 
 </details>
 
 #### 32. Express 8192 in K units:
 
-1. $$8 \times 10^3 \text{K}$$
-2. $$8\text{K}$$
-3. $$8.192\text{K}$$
-4. $$\text{All of the above}$$
+1. 8 × 10³ K
+2. 8K
+3. 8.192K
+4. All of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$8\text{K}$$
+**Answer:** 2. 8K
 
 **Explanation:**
 
@@ -638,78 +642,78 @@
 
 </details>
 
-#### 33. Solve the following equation for X: $$X\_{10} = 11001001\_2$$
+#### 33. Solve the following equation for X: X10 = 110010012
 
-1. $$201$$
-2. $$214$$
-3. $$132$$
-4. $$64$$
+1. 201
+2. 214
+3. 132
+4. 64
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$201$$
+**Answer:** 1. 201
 
 **Explanation:**
 
 * Converting the binary number 11001001 to decimal:\
-  $$1 \times 2^7 + 1 \times 2^6 + 0 \times 2^5 + 0 \times 2^4 + 1 \times 2^3 + 0 \times 2^2 + 0 \times 2^1 + 1 \times 2^0 = 201$$.
+  1 × 2⁷ + 1 × 2⁶ + 0 × 2⁵ + 0 × 2⁴ + 1 × 2³ + 0 × 2² + 0 × 2¹ + 1 × 2⁰ = 201.
 
 </details>
 
 #### 34. A microprocessor has memory locations from 0000 to 3FFF. Each memory location stores 1 byte. How many bytes can the memory store? Express this in kilobytes.
 
-1. $$4095, 4\text{K}$$
-2. $$32740, 32\text{K}$$
-3. $$16384, 16\text{K}$$
-4. $$46040, 46\text{K}$$
+1. 4095, 4K
+2. 32740, 32K
+3. 16384, 16K
+4. 46040, 46K
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$16384, 16\text{K}$$
+**Answer:** 3. 16384, 16K
 
 **Explanation:**
 
-* The range 0000 to 3FFF in hexadecimal is $$3FFF\_{16} + 1 = 16384\_{10}$$ memory locations.
+* The range 0000 to 3FFF in hexadecimal is 3FFF16 + 1 = 1638410 memory locations.
 * Since each location stores 1 byte, the total memory is 16384 bytes, which is 16K (1K = 1024 bytes).
 
 </details>
 
 #### 35. If a microcomputer has 64K memory, what are the hexadecimal notations for the first and last memory locations?
 
-1. $$0000, \text{EEEE}$$
-2. $$0000, \text{FFFF}$$
-3. $$0, 64$$
-4. $$0000, 9999$$
+1. 0000, EEEE
+2. 0000, FFFF
+3. 0, 64
+4. 0000, 9999
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$0000, \text{FFFF}$$
+**Answer:** 2. 0000, FFFF
 
 **Explanation:**
 
-* 64K memory corresponds to $$2^{16} = 65536$$ memory locations.
+* 64K memory corresponds to 2¹⁶ = 65536 memory locations.
 * The hexadecimal range for 65536 locations is 0000 to FFFF.
 
 </details>
 
 #### 36. How many nibbles are there in 1001 0000 0011?
 
-1. $$\text{Two}$$
-2. $$\text{One}$$
-3. $$\text{Three}$$
-4. $$\text{Eight}$$
+1. Two
+2. One
+3. Three
+4. Eight
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{Three}$$
+**Answer:** 3. Three
 
 **Explanation:**
 
@@ -719,16 +723,16 @@
 
 #### 37. What is the ASCII code for 'T'?
 
-1. $$1010100$$
-2. $$1011100$$
-3. $$1011010$$
-4. $$1011111$$
+1. 1010100
+2. 1011100
+3. 1011010
+4. 1011111
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$1010100$$
+**Answer:** 1. 1010100
 
 **Explanation:**
 
@@ -738,16 +742,16 @@
 
 #### 38. A gate is a logic circuit with one or more input signals but:
 
-1. $$\text{Two output signals}$$
-2. $$\text{One output signal}$$
-3. $$\text{Double output signal}$$
-4. $$\text{More than one output signal}$$
+1. Two output signals
+2. One output signal
+3. Double output signal
+4. More than one output signal
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{One output signal}$$
+**Answer:** 2. One output signal
 
 **Explanation:**
 
@@ -757,16 +761,16 @@
 
 #### 39. An inverter is a gate with only:
 
-1. $$\text{One input}$$
-2. $$\text{More than one input}$$
-3. $$\text{Two inputs}$$
-4. $$\text{All of the above}$$
+1. One input
+2. More than one input
+3. Two inputs
+4. All of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\text{One input}$$
+**Answer:** 1. One input
 
 **Explanation:**
 
@@ -776,16 +780,16 @@
 
 #### 40. An inverter is also called a:
 
-1. $$\text{NOT gate}$$
-2. $$\text{OR gate}$$
-3. $$\text{AND gate}$$
-4. $$\text{NAND gate}$$
+1. NOT gate
+2. OR gate
+3. AND gate
+4. NAND gate
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\text{NOT gate}$$
+**Answer:** 1. NOT gate
 
 **Explanation:**
 
@@ -795,16 +799,16 @@
 
 #### 41. The OR gate has two or more input signals. If any input is high, the output is:
 
-1. $$\text{Low}$$
-2. $$0$$
-3. $$\text{High}$$
-4. $$\text{All of the above}$$
+1. Low
+2. 0
+3. High
+4. All of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{High}$$
+**Answer:** 3. High
 
 **Explanation:**
 
@@ -814,35 +818,35 @@
 
 #### 42. The number of input words in a truth table always equals:
 
-1. $$10^n$$
-2. $$4^n$$
-3. $$2^n$$
-4. $$8^n$$
+1. 10ⁿ
+2. 4ⁿ
+3. 2ⁿ
+4. 8ⁿ
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$2^n$$
+**Answer:** 3. 2ⁿ
 
 **Explanation:**
 
-* For n input variables, the truth table has $$2^n$$ input combinations.
+* For n input variables, the truth table has 2ⁿ input combinations.
 
 </details>
 
 #### 43. The gate that has two or more input signals and requires all inputs to be high to get a high output is:
 
-1. $$\text{OR gate}$$
-2. $$\text{AND gate}$$
-3. $$\text{NAND gate}$$
-4. $$\text{NOR gate}$$
+1. OR gate
+2. AND gate
+3. NAND gate
+4. NOR gate
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\text{AND gate}$$
+**Answer:** 2. AND gate
 
 **Explanation:**
 
@@ -852,16 +856,16 @@
 
 #### 44. In Boolean algebra, the overbar stands for the NOT operation, and the plus sign stands for the:
 
-1. $$\text{AND operation}$$
-2. $$\text{NAND operation}$$
-3. $$\text{OR operation}$$
-4. $$\text{NOR operation}$$
+1. AND operation
+2. NAND operation
+3. OR operation
+4. NOR operation
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{OR operation}$$
+**Answer:** 3. OR operation
 
 **Explanation:**
 
@@ -871,16 +875,16 @@
 
 #### 45. In Boolean algebra, the dot sign stands for the:
 
-1. $$\text{AND operation}$$
-2. $$\text{NAND operation}$$
-3. $$\text{OR operation}$$
-4. $$\text{NOR operation}$$
+1. AND operation
+2. NAND operation
+3. OR operation
+4. NOR operation
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\text{AND operation}$$
+**Answer:** 1. AND operation
 
 **Explanation:**
 
@@ -890,16 +894,16 @@
 
 #### 46. The inverter, OR gate, and AND gate are called decision-making elements because they can recognize some input words while disregarding others. A gate recognizes a word when its output is:
 
-1. $$\text{Words, high}$$
-2. $$\text{Bytes, high}$$
-3. $$\text{Bytes, low}$$
-4. $$\text{Character, low}$$
+1. Words, high
+2. Bytes, high
+3. Bytes, low
+4. Character, low
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\text{Words, high}$$
+**Answer:** 1. Words, high
 
 **Explanation:**
 
@@ -909,16 +913,16 @@
 
 #### 47. How many input signals can a gate have?
 
-1. $$\text{One}$$
-2. $$\text{Two only}$$
-3. $$\text{More than one}$$
-4. $$\text{Both (A) and (B)}$$
+1. One
+2. Two only
+3. More than one
+4. Both (A) and (B)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\text{More than one}$$
+**Answer:** 3. More than one
 
 **Explanation:**
 
@@ -928,16 +932,16 @@
 
 #### 48. How many output signals can a gate have?
 
-1. $$\text{One}$$
-2. $$\text{Two only}$$
-3. $$\text{More than one}$$
-4. $$\text{Both (A) and (B)}$$
+1. One
+2. Two only
+3. More than one
+4. Both (A) and (B)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\text{One}$$
+**Answer:** 1. One
 
 **Explanation:**
 
@@ -947,16 +951,16 @@
 
 #### 49. The binary equivalent of the octal number 13.54 is:
 
-1. $$1011.1011$$
-2. $$1001.1110$$
-3. $$1101.1110$$
-4. $$\text{All of the above}$$
+1. 1011.1011
+2. 1001.1110
+3. 1101.1110
+4. All of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$1101.1110$$
+**Answer:** 3. 1101.1110
 
 **Explanation:**
 
@@ -968,16 +972,18 @@
 
 #### 50. The octal equivalent of 111010 is:
 
-1. $$81$$
-2. $$71$$
-3. $$12$$
-4. $$\text{All of the above}$$
+1. 81
+2. 71
+3. 12
+4. All of the above
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Grouping 111010₂ in threes from the right: 111 010 → 7 2 → **72₈** — the explanation itself computes 72₈, but 72 is not among the options and the keyed 71₈ equals 111001₂. Concept tested: **binary→octal: group bits in threes from the right; each group → one octal digit**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct value (72₈) is not listed.
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$71$$
+**Answer:** 2. 71
 
 **Explanation:**
 
@@ -985,5 +991,7 @@
   * Group the binary digits into sets of three: 111 010
   * 111₂ = 7₈, 010₂ = 2₈
   * Thus, 111010₂ = 72₈.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>

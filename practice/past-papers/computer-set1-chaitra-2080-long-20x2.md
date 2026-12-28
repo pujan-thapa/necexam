@@ -4,7 +4,7 @@
 
 > For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/questions-sets/set-1-chaitra-2080/long-questions-20-2-40-marks.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
 
-# Long Questions (20\*2=40 Marks)
+# Long Questions (20*2=40 Marks)
 
 ### 1. In an alpha-beta pruning problem, what are the values of alpha and beta?
 
@@ -59,7 +59,7 @@ The correct order in **computer vision** starts with **image acquisition**, foll
 a) 45
 
 **Explanation:**\
-The formula for **duplex connections** in a **mesh topology** is $$\frac{n(n-1)}{2}$$, where **n** is the number of nodes. For **10 nodes**, the number of duplex connections is $$\frac{10(10-1)}{2} = 45$$.
+The formula for **duplex connections** in a **mesh topology** is (n(n-1))/2, where **n** is the number of nodes. For **10 nodes**, the number of duplex connections is (10(10-1))/2 = 45.
 
 </details>
 
@@ -173,7 +173,7 @@ Since the function `sayHello()` exists in the `Second` namespace, the correct sy
 a) 75W
 
 **Explanation:**\
-Here, V = 250V and I = 0.3A. The formula for power is P = VI, so P = 250 \* 0.3 = 75W.
+Here, V = 250V and I = 0.3A. The formula for power is P = VI, so P = 250 * 0.3 = 75W.
 
 </details>
 
@@ -213,8 +213,8 @@ a) 01010011
 **Explanation:**\
 To find the 2's complement:
 
-1. First, invert all the bits of the binary number $$10101101$$, which results in $$01010010$$.
-2. Then, add $$1$$ to the result:
+1. First, invert all the bits of the binary number 10101101, which results in 01010010.
+2. Then, add 1 to the result:
 
 </details>
 
@@ -222,11 +222,11 @@ To find the 2's complement:
 
 Given the CFG:
 
-$$
-S \rightarrow aS \ | \ Sb \ | \ AB \ | \ \epsilon \\
-A \rightarrow aA \ | \ a \\
-B \rightarrow bB \ | \ b
-$$
+
+S → aS | Sb | AB | ε \
+A → aA | a \
+B → bB | b
+
 
 1. aababb
 2. aaabbb
@@ -241,14 +241,14 @@ $$
 a) aababb
 
 **Explanation:**\
-Starting with the start symbol $$S$$:
+Starting with the start symbol S:
 
-* $$S \rightarrow aS$$
-* $$S \rightarrow aSb$$
-* Then, use $$S \rightarrow AB$$:\
-  $$aSb \rightarrow aABb$$
-* Now apply $$A \rightarrow aa$$ and $$B \rightarrow bb$$:\
-  $$aABb \rightarrow aababb$$.
+* S → aS
+* S → aSb
+* Then, use S → AB:\
+  aSb → aABb
+* Now apply A → aa and B → bb:\
+  aABb → aababb.
 
 </details>
 
@@ -273,20 +273,20 @@ C) Round Robin (RR)
 
 ### 12. What is the formula for the sigmoid activation function?
 
-1. $$f(x) = \frac{1}{1 + e^{-x}}$$
-2. $$f(x) = \frac{e^{x}}{1 + e^{x}}$$
-3. $$f(x) = 1 + e^{-x}$$
-4. $$f(x) = \frac{e^{x}}{1 - e^{x}}$$
+1. f(x) = 1/(1 + e⁻ˣ)
+2. f(x) = eˣ/(1 + eˣ)
+3. f(x) = 1 + e⁻ˣ
+4. f(x) = eˣ/(1 - eˣ)
 
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:**\
-A) $$f(x) = \frac{1}{1 + e^{-x}}$$
+A) f(x) = 1/(1 + e⁻ˣ)
 
 **Explanation:**\
-The **sigmoid activation function** is commonly used in neural networks and has the formula $$f(x) = \frac{1}{1 + e^{-x}}$$, where $$e$$ is Euler's number and $$x$$ is the input value. It maps any input to a value between 0 and 1.
+The **sigmoid activation function** is commonly used in neural networks and has the formula f(x) = 1/(1 + e⁻ˣ), where e is Euler's number and x is the input value. It maps any input to a value between 0 and 1.
 
 </details>
 
@@ -298,7 +298,7 @@ The **sigmoid activation function** is commonly used in neural networks and has 
 1)  5 
    / \
   3   8
- / \  / \
+ /  / \
 2  4 7   9
 ```
 
@@ -316,7 +316,7 @@ The **sigmoid activation function** is commonly used in neural networks and has 
 3)  5
    / \
   3   9
- / \  /
+ /  /
 2  4 7
 ```
 
@@ -324,7 +324,7 @@ The **sigmoid activation function** is commonly used in neural networks and has 
 4)  5
    / \
   3   9
- / \    \
+ /    \
 2   4    8
          /
         7
@@ -363,11 +363,11 @@ The elements to the left of the root in the **inorder** sequence form the left s
 **Explanation:**\
 The frequency at which resonance occurs is called the **resonant frequency**. The formula for resonant frequency is:
 
-$$f\_r = \frac{1}{2\pi \sqrt{LC}}$$
+fr = 1/(2π √LC)
 
 Substituting the given values:
 
-$$f\_r = \frac{1}{2\pi \sqrt{(0.1 \times 10 \times 10^{-6})}} = 159.2 , \text{Hz}$$
+fr = 1/(2π √(0.1 × 10 × 10⁻⁶)) = 159.2 Hz
 
 Thus, the resonant frequency is approximately **159 Hz**.
 
@@ -428,11 +428,11 @@ In an ideal operational amplifier with negative feedback, the voltage difference
 **Explanation:**\
 The total cache size is calculated as:
 
-$$\text{Total size in bits} = 16 , \text{words} \times 32 , \text{bits/word} = 512 , \text{bits}$$
+Total size in bits = 16 words × 32 bits/word = 512 bits
 
 Converting to bytes:
 
-$$\text{Total size in bytes} = \frac{512 , \text{bits}}{8 , \text{bits/byte}} = 64 , \text{bytes}$$
+Total size in bytes = (512 bits)/(8 bits/byte) = 64 bytes
 
 </details>
 
@@ -450,6 +450,8 @@ $$\text{Total size in bytes} = \frac{512 , \text{bits}}{8 , \text{bits/byte}} = 
 2. 16 days
 3. 20 days
 4. 25 days
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Earliest finishes: F = 6, G = 10, H = 11, I = max(10, 11) + 3 = 14, J = max(10, 14) + 7 = 21 ⇒ project duration = 21 days (critical path F→H→I→J) — the explanation computes exactly this, yet 21 is not among the options (13/16/20/25) and it forces the keyed 20 ("rounding or simplification" — no such thing exists here). Concept tested: **critical path: earliest finish = max(predecessor finishes) + duration; project duration = finish time of the last activity**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct 21 days is not listed.
 
 <details>
 
@@ -478,6 +480,8 @@ The critical path is F -> H -> I -> J, with a total duration of 6 + 5 + 3 + 7 = 
 
 Therefore, the correct answer is **20 days**. The discrepancy in the question likely comes from a rounding or simplification in the provided answer options.
 
+(Note: this explanation is unreliable — see warning above.)
+
 </details>
 
 ### 19. A bank advertises a nominal annual interest rate of 8% compounded quarterly on a savings account. What is the effective annual interest rate?
@@ -497,7 +501,7 @@ Therefore, the correct answer is **20 days**. The discrepancy in the question li
 **Explanation:**\
 To find the effective annual interest rate, we use the formula:
 
-$$\text{Effective Annual Rate} = \left(1 + \frac{r}{n}\right)^n - 1$$
+Effective Annual Rate = (1 + r/n)ⁿ - 1
 
 Where:
 
@@ -506,7 +510,7 @@ Where:
 
 Substituting the values:
 
-$$\text{Effective Annual Rate} = \left(1 + \frac{0.08}{4}\right)^4 - 1 = 0.0824 \text{ or } 8.24%$$
+Effective Annual Rate = (1 + 0.08/4)⁴ - 1 = 0.0824  or  8.24%
 
 </details>
 

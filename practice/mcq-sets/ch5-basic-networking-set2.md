@@ -25,7 +25,7 @@
 
 </details>
 
-#### 52. An \_\_\_\_\_\_ is a network security tool that monitors network traffic for suspicious activity and issues alerts when such activity is discovered.
+#### 52. An ______is a network security tool that monitors network traffic for suspicious activity and issues alerts when such activity is discovered.
 
 1. Intrusion Detection System (IDS)
 2. Intrusion Prevention System (IPS)
@@ -139,7 +139,7 @@
 
 </details>
 
-#### 58. In information security, asymmetric cryptography uses\_\_\_\_\_\_.
+#### 58. In information security, asymmetric cryptography uses______.
 
 1. Public and private keys for encryption and decryption
 2. Same key for both encryption and decryption
@@ -234,7 +234,7 @@
 
 </details>
 
-#### 63. In OSI model, \_\_\_\_\_\_ layer is responsible for getting packets from source node to the destination node.
+#### 63. In OSI model, ______layer is responsible for getting packets from source node to the destination node.
 
 1. Transport layer
 2. Network layer
@@ -291,7 +291,7 @@
 
 </details>
 
-#### 66. Firewalls cannot prevent \_\_\_\_\_\_ attack.
+#### 66. Firewalls cannot prevent ______attack.
 
 1. Denial of Service (DoS)
 2. Distributed Denial of Service (DDoS)
@@ -424,7 +424,7 @@
 
 </details>
 
-#### 73. In Local Area Network (LAN), \_\_\_\_ protocol maps a dynamic IP address to a permanent physical media access control (MAC) address.
+#### 73. In Local Area Network (LAN), ______protocol maps a dynamic IP address to a permanent physical media access control (MAC) address.
 
 1. Address Resolution protocol
 2. Point to Point protocol
@@ -443,7 +443,7 @@
 
 </details>
 
-#### 74. While transmitting signal in the data link layer, \_\_\_\_\_ is correct in case of CSMA/CD.
+#### 74. While transmitting signal in the data link layer, ______is correct in case of CSMA/CD.
 
 1. CSMA/CD is effective before a collision
 2. CSMA/CD is effective after a collision
@@ -481,7 +481,7 @@
 
 </details>
 
-#### 76. While transmitting signal in the data link layer, \_\_\_\_\_\_ method has the highest number of collisions observed.
+#### 76. While transmitting signal in the data link layer, ______method has the highest number of collisions observed.
 
 1. 1-Persistent CSMA
 2. P-Persistent CSMA
@@ -519,7 +519,7 @@
 
 </details>
 
-#### 78. \_\_\_\_\_\_ is the feature of NAT in Internet connectivity.
+#### 78. ______is the feature of NAT in Internet connectivity.
 
 1. It connects a large number of hosts to the global Internet using a smaller number of public IP address, thereby conserving IP address space
 2. It enhances security for private networks by keeping internal addressing private from the external network
@@ -595,7 +595,7 @@
 
 </details>
 
-#### 82. \_\_\_\_\_\_ is a network server that automatically assigns IP addresses, default gateways and other network parameters to client devices.
+#### 82. ______is a network server that automatically assigns IP addresses, default gateways and other network parameters to client devices.
 
 1. DNS
 2. DHCP
@@ -652,7 +652,7 @@
 
 </details>
 
-#### 85. \_\_\_\_\_\_ VPN allows users to connect remotely to an entire network and all its applications.
+#### 85. ______VPN allows users to connect remotely to an entire network and all its applications.
 
 1. IPSec VPN
 2. SSL VPN
@@ -709,7 +709,7 @@
 
 </details>
 
-#### 88. In computer networks, \_\_\_ refers to a gateway protocol that enables the internet to exchange routing information between autonomous systems (ASs).
+#### 88. In computer networks, ______refers to a gateway protocol that enables the internet to exchange routing information between autonomous systems (ASs).
 
 1. Open Shortest Path First
 2. Routing Information Protocol
@@ -728,7 +728,7 @@
 
 </details>
 
-#### 89. In computer networks, \_\_\_ is not a remote access protocol.
+#### 89. In computer networks, ______is not a remote access protocol.
 
 1. SSH
 2. RDP
@@ -823,7 +823,7 @@
 
 </details>
 
-#### 94. While transmitting signal in the data link layer, CSMA/CA is effective \_\_\_.
+#### 94. While transmitting signal in the data link layer, CSMA/CA is effective ______.
 
 1. Before a collision
 2. After a collision
@@ -880,7 +880,7 @@
 
 </details>
 
-#### 97. In \_\_\_, receiver’s data is prevented from being overwhelmed.
+#### 97. In ______, receiver’s data is prevented from being overwhelmed.
 
 1. Flow control
 2. Congestion control
@@ -918,7 +918,7 @@
 
 </details>
 
-#### 99. In the cryptography world, RSA algorithm is used for \_\_\_\_\_.
+#### 99. In the cryptography world, RSA algorithm is used for ______.
 
 1. Symmetric cryptography
 2. Asymmetric cryptography
@@ -937,7 +937,7 @@
 
 </details>
 
-#### 100. A digital signature is a mathematical technique which validates \_\_\_\_\_ of the message, software or digital documents.
+#### 100. A digital signature is a mathematical technique which validates ______of the message, software or digital documents.
 
 1. Authenticity
 2. Message Integrity

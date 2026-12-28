@@ -10,8 +10,7 @@
 
 ### Basic Network Concepts
 
-1\. Energy per unit charge is \_\_\_\_\_\_\_\_\_\_\_\_
-
+1. Energy per unit charge is ______
 1. Power
 2. Voltage
 3. Current
@@ -26,12 +25,12 @@
 **Explanation:**
 
 * Voltage, or electric potential difference, is defined as the work done per unit charge to move a small test charge between two points in an electric field.
-* Mathematically, if $$W$$ is the work done (energy transferred) and $$q$$ is the charge, the voltage $$V$$ is given by: $$V = \frac{W}{q}$$
-* Power is the rate of energy transfer ($$P = \frac{W}{t}$$), Current is the rate of flow of charge ($$I = \frac{q}{t}$$), and Capacitance is the charge stored per unit voltage ($$C = \frac{q}{V}$$).
+* Mathematically, if W is the work done (energy transferred) and q is the charge, the voltage V is given by: V = W/q
+* Power is the rate of energy transfer (P = W/t), Current is the rate of flow of charge (I = q/t), and Capacitance is the charge stored per unit voltage (C = q/V).
 
 </details>
 
-2\. A conductor is said to have resistance of one ohm if a potential difference of one volt across its terminals causes a current of X ampere to flow through it. What will be the value of X?
+2. A conductor is said to have resistance of one ohm if a potential difference of one volt across its terminals causes a current of X ampere to flow through it. What will be the value of X?
 
 1. 4
 2. 2
@@ -46,13 +45,13 @@
 
 **Explanation:**
 
-* This is the direct definition of resistance from Ohm's Law. Ohm's Law states that for a linear conductor, the voltage $$V$$ across it is proportional to the current $$I$$ flowing through it. The constant of proportionality is the resistance $$R$$. $$V = I \times R$$
-* Rearranging for current gives: $$I = \frac{V}{R}$$
-* Substituting the given values ($$V = 1 \text{ V}$$, $$R = 1 \ \Omega$$): $$I = \frac{1}{1} = 1 \text{ A}$$
+* This is the direct definition of resistance from Ohm's Law. Ohm's Law states that for a linear conductor, the voltage V across it is proportional to the current I flowing through it. The constant of proportionality is the resistance R. V = I × R
+* Rearranging for current gives: I = V/R
+* Substituting the given values (V = 1  V, R = 1 Ω): I = 1/1 = 1  A
 
 </details>
 
-3\. Resistance depends on the temperature of the conductor.
+3. Resistance depends on the temperature of the conductor.
 
 1. True
 2. False
@@ -65,37 +64,36 @@
 
 **Explanation:**
 
-* The resistance $$R$$ of a conductor is given by the formula: $$R = \frac{\rho l}{A}$$ where $$\rho$$ is the resistivity of the material, $$l$$ is the length, and $$A$$ is the cross-sectional area.
-* The resistivity $$\rho$$ of most conductors is a function of temperature. For many materials, it increases linearly with temperature over a certain range: $$\rho(T) = \rho\_0 \[1 + \alpha (T - T\_0)]$$ Here, $$\rho\_0$$ is the resistivity at a reference temperature $$T\_0$$ and $$\alpha$$ is the temperature coefficient of resistance.
-* Therefore, since $$\rho$$ changes with temperature, the resistance $$R$$ also changes with temperature.
+* The resistance R of a conductor is given by the formula: R = (ρ l)/A where ρ is the resistivity of the material, l is the length, and A is the cross-sectional area.
+* The resistivity ρ of most conductors is a function of temperature. For many materials, it increases linearly with temperature over a certain range: ρ(T) = ρ0 [1 + α (T - T0)] Here, ρ0 is the resistivity at a reference temperature T0 and α is the temperature coefficient of resistance.
+* Therefore, since ρ changes with temperature, the resistance R also changes with temperature.
 
 </details>
 
-4\. A 25 Ω resistor has a voltage of 150 sin(377 t). Find the corresponding power.
+4. A 25 Ω resistor has a voltage of 150 sin(377 t). Find the corresponding power.
 
-1. $$900 \sin^2(337 t)$$
-2. $$90 \sin^2(337 t)$$
-3. $$900 \sin^2(377 t)$$
-4. $$9 \sin^2(337 t)$$
+1. 900 sin²(337 t)
+2. 90 sin²(337 t)
+3. 900 sin²(377 t)
+4. 9 sin²(337 t)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$900 \sin^2(377 t)$$
+**Answer:** 3. 900 sin²(377 t)
 
 **Explanation:**
 
-* Given: Resistance $$R = 25 \ \Omega$$, Voltage $$v(t) = 150 \sin(377 t)$$ V.
-* First, find the current $$i(t)$$ using Ohm's Law: $$i(t) = \frac{v(t)}{R} = \frac{150 \sin(377 t)}{25} = 6 \sin(377 t) \text{ A}$$
-* The instantaneous power $$p(t)$$ dissipated in a resistor is given by: $$p(t) = v(t) \times i(t)$$
-* Substituting the expressions: $$p(t) = \[150 \sin(377 t)] \times \[6 \sin(377 t)] = 900 \sin^2(377 t) \text{ W}$$
-* The argument of the sine function remains $$377 t$$, which is the angular frequency.
+* Given: Resistance R = 25 Ω, Voltage v(t) = 150 sin(377 t) V.
+* First, find the current i(t) using Ohm's Law: i(t) = (v(t))/R = (150 sin(377 t))/25 = 6 sin(377 t)  A
+* The instantaneous power p(t) dissipated in a resistor is given by: p(t) = v(t) × i(t)
+* Substituting the expressions: p(t) = [150 sin(377 t)] × [6 sin(377 t)] = 900 sin²(377 t)  W
+* The argument of the sine function remains 377 t, which is the angular frequency.
 
 </details>
 
-5\. Unit of inductance is \_\_\_\_\_\_\_\_
-
+5. Unit of inductance is ______
 1. Weber
 2. Henry
 3. Farad
@@ -109,15 +107,14 @@
 
 **Explanation:**
 
-* Inductance $$L$$ is a property of an electrical conductor (or coil) that opposes a change in current. The SI unit of inductance is the Henry, symbolized by H.
-* From Faraday's Law, the induced voltage $$V$$ across an inductor is proportional to the rate of change of current: $$V = L \frac{di}{dt}$$
-* From this equation, we can derive the unit: $$1 \text{ H} = 1 \ \text{V} \cdot \text{s} / \text{A}$$.
-* Weber (Wb) is the unit of magnetic flux. Tesla (T) is the unit of magnetic flux density ($$1 \text{ T} = 1 \text{ Wb/m}^2$$). Farad (F) is the unit of capacitance.
+* Inductance L is a property of an electrical conductor (or coil) that opposes a change in current. The SI unit of inductance is the Henry, symbolized by H.
+* From Faraday's Law, the induced voltage V across an inductor is proportional to the rate of change of current: V = L di/dt
+* From this equation, we can derive the unit: 1  H = 1 V · s / A.
+* Weber (Wb) is the unit of magnetic flux. Tesla (T) is the unit of magnetic flux density (1  T = 1  Wb/m²). Farad (F) is the unit of capacitance.
 
 </details>
 
-6\. Inductance of an inductor is inversely proportional to its \_\_\_\_\_\_\_\_\_\_\_
-
+6. Inductance of an inductor is inversely proportional to its ______
 1. Number of turns
 2. Area of cross section
 3. Absolute permeability
@@ -131,40 +128,39 @@
 
 **Explanation:**
 
-* The inductance $$L$$ of a long, single-layer solenoid (a good model for many inductors) is given by the formula: $$L = \frac{\mu N^2 A}{l}$$ where:
-  * $$\mu$$ is the absolute permeability of the core material,
-  * $$N$$ is the number of turns of wire,
-  * $$A$$ is the cross-sectional area of the coil, and
-  * $$l$$ is the length of the coil.
-* From this formula, inductance $$L$$ is:
-  * Directly proportional to $$\mu$$, $$N^2$$, and $$A$$.
-  * **Inversely proportional** to the length $$l$$ of the coil.
+* The inductance L of a long, single-layer solenoid (a good model for many inductors) is given by the formula: L = (μ N² A)/l where:
+  * μ is the absolute permeability of the core material,
+  * N is the number of turns of wire,
+  * A is the cross-sectional area of the coil, and
+  * l is the length of the coil.
+* From this formula, inductance L is:
+  * Directly proportional to μ, N², and A.
+  * **Inversely proportional** to the length l of the coil.
 
 </details>
 
-7\. Energy stored in an inductor is \_\_\_\_\_\_\_\_
-
-1. $$L I$$
-2. $$L I^2$$
-3. $$\frac{L I}{2}$$
-4. $$\frac{L I^2}{2}$$
+7. Energy stored in an inductor is ______
+1. L I
+2. L I²
+3. (L I)/2
+4. (L I²)/2
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$\frac{L I^2}{2}$$
+**Answer:** 4. (L I²)/2
 
 **Explanation:**
 
-* The energy $$E$$ stored in the magnetic field of an inductor carrying a steady current $$I$$ is derived by calculating the work done to establish that current against the back emf.
-* The power delivered to the inductor at any instant is: $$P(t) = v(t) \cdot i(t) = \left( L \frac{di}{dt} \right) \cdot i(t)$$
-* The energy transferred over time is the integral of power: $$E = \int P , dt = \int \left( L \frac{di}{dt} \cdot i \right) dt = L \int\_{0}^{I} i , di$$
-* Performing the integration: $$E = L \left\[ \frac{i^2}{2} \right]\_{0}^{I} = \frac{1}{2} L I^2$$
+* The energy E stored in the magnetic field of an inductor carrying a steady current I is derived by calculating the work done to establish that current against the back emf.
+* The power delivered to the inductor at any instant is: P(t) = v(t) · i(t) = ( L di/dt ) · i(t)
+* The energy transferred over time is the integral of power: E = ∫ P dt = ∫ ( L di/dt · i ) dt = L ∫(0..I) i di
+* Performing the integration: E = L [ i²/2 ]₀^I = 1/2 L I²
 
 </details>
 
-8\. An inductor of 3 mH has a current $$i = 5(1 - e^{-5000t})$$. Find the corresponding maximum energy stored.
+8. An inductor of 3 mH has a current i = 5(1 - e⁻⁵⁰⁰⁰ᵗ). Find the corresponding maximum energy stored.
 
 1. 37.5 mJ
 2. 375 J
@@ -179,14 +175,14 @@
 
 **Explanation:**
 
-* Given: Inductance $$L = 3 \text{ mH} = 3 \times 10^{-3} \text{ H}$$ and current $$i(t) = 5(1 - e^{-5000t})$$ A.
-* The energy stored in an inductor is $$E = \frac{1}{2} L I^2$$, where $$I$$ is the current through it.
-* The maximum energy will be stored when the current reaches its maximum (steady-state) value. As time $$t \to \infty$$, the exponential term decays to zero: $$I\_{\text{max}} = \lim\_{t \to \infty} 5(1 - e^{-5000t}) = 5(1 - 0) = 5 \text{ A}$$
-* Now, calculate the maximum energy: $$E\_{\text{max}} = \frac{1}{2} \times (3 \times 10^{-3}) \times (5)^2$$ $$E\_{\text{max}} = \frac{1}{2} \times 3 \times 10^{-3} \times 25 = \frac{75 \times 10^{-3}}{2} = 37.5 \times 10^{-3} \text{ J} = 37.5 \text{ mJ}$$
+* Given: Inductance L = 3  mH = 3 × 10⁻³  H and current i(t) = 5(1 - e⁻⁵⁰⁰⁰ᵗ) A.
+* The energy stored in an inductor is E = 1/2 L I², where I is the current through it.
+* The maximum energy will be stored when the current reaches its maximum (steady-state) value. As time t → ∞, the exponential term decays to zero: Imax = lim(t → ∞) 5(1 - e⁻⁵⁰⁰⁰ᵗ) = 5(1 - 0) = 5  A
+* Now, calculate the maximum energy: Emax = 1/2 × (3 × 10⁻³) × (5)² Emax = 1/2 × 3 × 10⁻³ × 25 = (75 × 10⁻³)/2 = 37.5 × 10⁻³  J = 37.5  mJ
 
 </details>
 
-9\. The capacitance of a capacitor does not depend on the absolute permittivity of the medium between the plates.
+9. The capacitance of a capacitor does not depend on the absolute permittivity of the medium between the plates.
 
 1. True
 2. False
@@ -199,68 +195,68 @@
 
 **Explanation:**
 
-* The capacitance $$C$$ of a parallel-plate capacitor is given by: $$C = \frac{\varepsilon A}{d}$$ where:
-  * $$\varepsilon$$ is the absolute permittivity of the dielectric medium between the plates,
-  * $$A$$ is the area of one of the plates, and
-  * $$d$$ is the separation distance between the plates.
-* The absolute permittivity $$\varepsilon$$ is a fundamental property of the dielectric material, defined as $$\varepsilon = \varepsilon\_0 \varepsilon\_r$$, where $$\varepsilon\_0$$ is the permittivity of free space and $$\varepsilon\_r$$ is the relative permittivity (dielectric constant).
-* Since $$C$$ is directly proportional to $$\varepsilon$$, it absolutely depends on the absolute permittivity of the medium.
+* The capacitance C of a parallel-plate capacitor is given by: C = (ε A)/d where:
+  * ε is the absolute permittivity of the dielectric medium between the plates,
+  * A is the area of one of the plates, and
+  * d is the separation distance between the plates.
+* The absolute permittivity ε is a fundamental property of the dielectric material, defined as ε = ε0 εr, where ε0 is the permittivity of free space and εr is the relative permittivity (dielectric constant).
+* Since C is directly proportional to ε, it absolutely depends on the absolute permittivity of the medium.
 
 </details>
 
-10\. Which of the following is not the energy stored in a capacitor?
+10. Which of the following is not the energy stored in a capacitor?
 
-1. $$\frac{C V^2}{2}$$
-2. $$\frac{Q V}{2}$$
-3. $$\frac{Q^2}{2 C}$$
-4. $$\frac{Q C}{2}$$
+1. (C V²)/2
+2. (Q V)/2
+3. Q²/(2 C)
+4. (Q C)/2
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$\frac{Q C}{2}$$
+**Answer:** 4. (Q C)/2
 
 **Explanation:**
 
-* The energy $$E$$ stored in a capacitor with capacitance $$C$$, holding charge $$Q$$ at a voltage $$V$$, is given by: $$E = \frac{1}{2} C V^2$$
-* Using the fundamental capacitor relation $$Q = C V$$, we can derive equivalent expressions.
-  * Substitute $$V = Q/C$$ into the energy formula: $$E = \frac{1}{2} C \left( \frac{Q}{C} \right)^2 = \frac{1}{2} \frac{Q^2}{C}$$
-  * Alternatively, substitute $$C = Q/V$$ into the energy formula: $$E = \frac{1}{2} \left( \frac{Q}{V} \right) V^2 = \frac{1}{2} Q V$$
-* Therefore, valid expressions are $$\frac{C V^2}{2}$$, $$\frac{Q V}{2}$$, and $$\frac{Q^2}{2 C}$$.
-* The expression $$\frac{Q C}{2}$$ has incorrect units (Charge × Capacitance = C × (C/V) = C²/V, whereas Energy has units of Joules = V·C) and is not equivalent to the correct energy formula.
+* The energy E stored in a capacitor with capacitance C, holding charge Q at a voltage V, is given by: E = 1/2 C V²
+* Using the fundamental capacitor relation Q = C V, we can derive equivalent expressions.
+  * Substitute V = Q/C into the energy formula: E = 1/2 C ( Q/C )² = 1/2 Q²/C
+  * Alternatively, substitute C = Q/V into the energy formula: E = 1/2 ( Q/V ) V² = 1/2 Q V
+* Therefore, valid expressions are (C V²)/2, (Q V)/2, and Q²/(2 C).
+* The expression (Q C)/2 has incorrect units (Charge × Capacitance = C × (C/V) = C²/V, whereas Energy has units of Joules = V·C) and is not equivalent to the correct energy formula.
 
 </details>
 
-11\. A voltage is defined by:
+11. A voltage is defined by:
 
-$$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{ s} \ 4 e^{-(t-2)} & \text{for } t > 2 \text{ s} \end{cases}$$ and is applied to the 10 µF capacitor. Which of the following is incorrect?
+v(t) = 0 for  t < 0; 2t for  0 < t < 2  s; 4 e^-(t-2) for  t > 2  s and is applied to the 10 µF capacitor. Which of the following is incorrect?
 
-1. $$i = 0$$ for $$t < 0$$
-2. $$i = 20 \ \mu \text{A}$$ for $$0 < t < 2 \text{ s}$$
-3. $$i = 40 e^{t-2} \ \mu \text{A}$$ for $$t > 2 \text{ s}$$
-4. $$i = -40 e^{-(t-2)} \ \mu \text{A}$$ for $$t > 2 \text{ s}$$
+1. i = 0 for t < 0
+2. i = 20 μ A for 0 < t < 2  s
+3. i = 40 eᵗ⁻² μ A for t > 2  s
+4. i = -40 e^-(t-2) μ A for t > 2  s
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$i = 40 e^{t-2} \ \mu \text{A}$$ for $$t > 2 \text{ s}$$
+**Answer:** 3. i = 40 eᵗ⁻² μ A for t > 2  s
 
 **Explanation:**
 
-* The current through a capacitor is given by $$i(t) = C \frac{dv(t)}{dt}$$, where $$C = 10 \ \mu\text{F} = 10 \times 10^{-6} \text{ F}$$.
-* **For** $$t < 0$$**:** $$v(t) = 0$$, constant. Its derivative is 0. $$i(t) = (10 \times 10^{-6}) \times 0 = 0$$
-* **For** $$0 < t < 2 \text{ s}$$**:** $$v(t) = 2t$$. $$\frac{dv}{dt} = \frac{d}{dt}(2t) = 2$$ $$i(t) = (10 \times 10^{-6}) \times 2 = 20 \times 10^{-6} \text{ A} = 20 \ \mu\text{A}$$
-* **For** $$t > 2 \text{ s}$$**:** $$v(t) = 4 e^{-(t-2)}$$. $$\frac{dv}{dt} = \frac{d}{dt}\[4 e^{-(t-2)}] = 4 \cdot e^{-(t-2)} \cdot (-1) = -4 e^{-(t-2)}$$ $$i(t) = (10 \times 10^{-6}) \times (-4 e^{-(t-2)}) = -40 e^{-(t-2)} \ \mu\text{A}$$
+* The current through a capacitor is given by i(t) = C (dv(t))/dt, where C = 10 μF = 10 × 10⁻⁶  F.
+* **For** t < 0**:** v(t) = 0, constant. Its derivative is 0. i(t) = (10 × 10⁻⁶) × 0 = 0
+* **For** 0 < t < 2  s**:** v(t) = 2t. dv/dt = d/dt(2t) = 2 i(t) = (10 × 10⁻⁶) × 2 = 20 × 10⁻⁶  A = 20 μA
+* **For** t > 2  s**:** v(t) = 4 e^-(t-2). dv/dt = d/dt[4 e^-(t-2)] = 4 · e^-(t-2) · (-1) = -4 e^-(t-2) i(t) = (10 × 10⁻⁶) × (-4 e^-(t-2)) = -40 e^-(t-2) μA
 * Options 1, 2, and 4 correctly describe the current in their respective time intervals.
-* Option 3 incorrectly has a positive exponent ($$e^{t-2}$$) and the wrong sign. The correct expression is $$-40 e^{-(t-2)} \ \mu\text{A}$$.
+* Option 3 incorrectly has a positive exponent (eᵗ⁻²) and the wrong sign. The correct expression is -40 e^-(t-2) μA.
 
 </details>
 
 ### Sources and some definations
 
-1\. Source is a basic network element which supplies power to the networks.
+1. Source is a basic network element which supplies power to the networks.
 
 1. True
 2. False
@@ -279,7 +275,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-2\. The dependent sources are of \_\_\_\_\_\_\_\_\_\_\_\_\_ kinds.
+2. The dependent sources are of ______kinds.
 
 1. 5
 2. 2
@@ -299,15 +295,14 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
   1. **The controlling variable:** Voltage (V) or Current (I).
   2. **The type of source being controlled:** Voltage source or Current source.
 * This gives four possible combinations:
-  * **Voltage-Controlled Voltage Source (VCVS):** Output is a voltage proportional to a controlling voltage. ($$V\_{out} = \mu V\_{in}$$)
-  * **Voltage-Controlled Current Source (VCCS):** Output is a current proportional to a controlling voltage. ($$I\_{out} = g\_m V\_{in}$$)
-  * **Current-Controlled Voltage Source (CCVS):** Output is a voltage proportional to a controlling current. ($$V\_{out} = r I\_{in}$$)
-  * **Current-Controlled Current Source (CCCS):** Output is a current proportional to a controlling current. ($$I\_{out} = \beta I\_{in}$$)
+  * **Voltage-Controlled Voltage Source (VCVS):** Output is a voltage proportional to a controlling voltage. (Vout = μ Vin)
+  * **Voltage-Controlled Current Source (VCCS):** Output is a current proportional to a controlling voltage. (Iout = gm Vin)
+  * **Current-Controlled Voltage Source (CCVS):** Output is a voltage proportional to a controlling current. (Vout = r Iin)
+  * **Current-Controlled Current Source (CCCS):** Output is a current proportional to a controlling current. (Iout = β Iin)
 
 </details>
 
-3\. The constant gm has dimension of \_\_\_\_\_\_\_\_\_\_\_
-
+3. The constant gm has dimension of ______
 1. Ampere per volt
 2. Ampere
 3. Volt
@@ -321,15 +316,14 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* The constant $$g\_m$$ represents **transconductance**. It is the parameter for a **Voltage-Controlled Current Source (VCCS)**.
-* The defining equation for a VCCS is: $$I\_{out} = g\_m V\_{in}$$
-* Rearranging for $$g\_m$$: $$g\_m = \frac{I\_{out}}{V\_{in}}$$
-* Therefore, the dimensions of $$g\_m$$ are **current divided by voltage** (Ampere/Volt). This unit is also known as the **Siemens (S)**, which is the unit of conductance.
+* The constant gm represents **transconductance**. It is the parameter for a **Voltage-Controlled Current Source (VCCS)**.
+* The defining equation for a VCCS is: Iout = gm Vin
+* Rearranging for gm: gm = Iout/Vin
+* Therefore, the dimensions of gm are **current divided by voltage** (Ampere/Volt). This unit is also known as the **Siemens (S)**, which is the unit of conductance.
 
 </details>
 
-4\. In CCVS, voltage depends on the control current and the constant called \_\_\_\_\_\_\_\_\_\_
-
+4. In CCVS, voltage depends on the control current and the constant called ______
 1. Transconductance
 2. Transresistance
 3. Current Gain
@@ -344,13 +338,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * **CCVS** stands for **Current-Controlled Voltage Source**. Here, the output voltage is controlled by an input current.
-* The relationship is given by: $$V\_{out} = r I\_{in}$$
-* The constant of proportionality $$r$$ is called **transresistance**. It has dimensions of **voltage divided by current** (Volts/Ampere), which is Ohms (Ω).
-* Transconductance ($$g\_m$$) is for VCCS, Current Gain ($$\beta$$) is for CCCS, and Voltage Gain ($$\mu$$) is for VCVS.
+* The relationship is given by: Vout = r Iin
+* The constant of proportionality r is called **transresistance**. It has dimensions of **voltage divided by current** (Volts/Ampere), which is Ohms (Ω).
+* Transconductance (gm) is for VCCS, Current Gain (β) is for CCCS, and Voltage Gain (μ) is for VCVS.
 
 </details>
 
-5\. Every circuit is a network, but all networks are not circuits.
+5. Every circuit is a network, but all networks are not circuits.
 
 1. True
 2. False
@@ -371,7 +365,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-6\. Which of the following is not an example of a linear element?
+6. Which of the following is not an example of a linear element?
 
 1. Resistor
 2. Thermistor
@@ -386,13 +380,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* A **linear element** obeys the principle of superposition and homogeneity. Its voltage-current (V-I) relationship is a straight line through the origin (Ohm's law for resistors, $$v = L \frac{di}{dt}$$ for inductors, $$i = C \frac{dv}{dt}$$ for capacitors).
+* A **linear element** obeys the principle of superposition and homogeneity. Its voltage-current (V-I) relationship is a straight line through the origin (Ohm's law for resistors, v = L di/dt for inductors, i = C dv/dt for capacitors).
 * **Resistor, Inductor, and Capacitor** (under ideal conditions with constant values) are classic examples of linear elements.
 * A **Thermistor** is a **non-linear element**. Its resistance changes dramatically and non-linearly with temperature. Its V-I characteristic is not a straight line, so it does not obey Ohm's law for all operating conditions.
 
 </details>
 
-7\. Find the odd one out.
+7. Find the odd one out.
 
 1. Resistor
 2. Voltage-dependent resistor(VDR)
@@ -416,7 +410,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-8\. Which of the following is an Active element?
+8. Which of the following is an Active element?
 
 1. Resistor
 2. Inductor
@@ -438,7 +432,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-9\. A semiconductor diode is an \_\_\_\_\_\_\_\_\_\_\_\_ element.
+9. A semiconductor diode is an ______element.
 
 1. Bilateral
 2. Unilateral
@@ -460,8 +454,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-10\. Example of distributed element is \_\_\_\_\_\_\_\_\_\_\_
-
+10. Example of distributed element is ______
 1. Resistor
 2. Thermistor
 3. Semiconductor diode
@@ -483,7 +476,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 ### Circuit Elements and Kirchhoff’s Laws
 
-1\. Potential difference in electrical terminology is known as?
+1. Potential difference in electrical terminology is known as?
 
 1. Voltage
 2. Current
@@ -499,13 +492,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * **Potential difference** is the difference in electric potential energy between two points per unit charge. In electrical engineering, this is universally termed **Voltage**.
-* It is denoted by $$V$$ or $$v$$ and its SI unit is the **Volt (V)**.
-* Mathematically, if $$W$$ is the work done to move a charge $$q$$ from one point to another, the voltage is: $$V = \frac{W}{q}$$
+* It is denoted by V or v and its SI unit is the **Volt (V)**.
+* Mathematically, if W is the work done to move a charge q from one point to another, the voltage is: V = W/q
 * Current is the flow of charge, resistance opposes current, and conductance is the reciprocal of resistance.
 
 </details>
 
-2\. The circuit in which current has a complete path to flow is called \_\_\_\_\_\_ circuit.
+2. The circuit in which current has a complete path to flow is called ______circuit.
 
 1. short
 2. open
@@ -527,7 +520,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-3\. If the voltage-current characteristics is a straight line through the origin, then the element is said to be?
+3. If the voltage-current characteristics is a straight line through the origin, then the element is said to be?
 
 1. Linear element
 2. Non-linear element
@@ -543,12 +536,12 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * An element is **linear** if it obeys the principle of superposition and homogeneity. Graphically, this means its Voltage-Current (V-I) characteristic is a straight line passing through the origin.
-* The equation for such an element is of the form $$V = kI$$ (e.g., Ohm's Law for a resistor: $$V = IR$$), where $$k$$ is a constant.
+* The equation for such an element is of the form V = kI (e.g., Ohm's Law for a resistor: V = IR), where k is a constant.
 * **Non-linear elements** (like diodes) have curved V-I plots. **Unilateral/Bilateral** refer to symmetry of the characteristic with respect to current direction, not linearity.
 
 </details>
 
-4\. The voltage across R1 resistor in the circuit shown below is?
+4. The voltage across R1 resistor in the circuit shown below is?
 
 *(Assume a circuit with a 10V source and two equal resistors R1 and R2 in series.)*
 
@@ -567,34 +560,34 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* For two equal resistors $$R\_1$$ and $$R\_2$$ in series connected to a 10V source, the **Voltage Divider Rule** applies.
-* The rule states: The voltage across a resistor in a series circuit is proportional to its resistance. The formula is: $$V\_{R1} = V\_s \times \frac{R\_1}{R\_1 + R\_2}$$
-* Since $$R\_1 = R\_2$$: $$V\_{R1} = 10 \times \frac{R}{R + R} = 10 \times \frac{1}{2} = 5 \text{ V}$$
+* For two equal resistors R1 and R2 in series connected to a 10V source, the **Voltage Divider Rule** applies.
+* The rule states: The voltage across a resistor in a series circuit is proportional to its resistance. The formula is: VR1 = Vs × R1/(R1 + R2)
+* Since R1 = R2: VR1 = 10 × R/(R + R) = 10 × 1/2 = 5  V
 
 </details>
 
-5\. The energy stored in the inductor is?
+5. The energy stored in the inductor is?
 
-1. $$\frac{L i^2}{4}$$
-2. $$\frac{L i^2}{2}$$
-3. $$L i^2$$
-4. $$\frac{L i^2}{8}$$
+1. (L i²)/4
+2. (L i²)/2
+3. L i²
+4. (L i²)/8
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\frac{L i^2}{2}$$
+**Answer:** 2. (L i²)/2
 
 **Explanation:**
 
-* The instantaneous power delivered to an inductor is: $$p(t) = v(t) \cdot i(t) = \left( L \frac{di}{dt} \right) \cdot i(t)$$
-* The energy $$W$$ stored is the integral of power from when the current is 0 to its final value $$I$$: $$W = \int p , dt = \int \left( L \frac{di}{dt} \cdot i \right) dt = L \int\_{0}^{I} i , di$$
-* Performing the integration: $$W = L \left\[ \frac{i^2}{2} \right]\_{0}^{I} = \frac{1}{2} L I^2$$
+* The instantaneous power delivered to an inductor is: p(t) = v(t) · i(t) = ( L di/dt ) · i(t)
+* The energy W stored is the integral of power from when the current is 0 to its final value I: W = ∫ p dt = ∫ ( L di/dt · i ) dt = L ∫(0..I) i di
+* Performing the integration: W = L [ i²/2 ]₀^I = 1/2 L I²
 
 </details>
 
-6\. How many types of dependent or controlled sources are there?
+6. How many types of dependent or controlled sources are there?
 
 1. 1
 2. 2
@@ -611,14 +604,14 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 * Dependent (or controlled) sources are classified based on what controls them (input) and what they output.
 * The four types are:
-  1. **Voltage-Controlled Voltage Source (VCVS):** Output voltage depends on an input voltage. ($$V\_{out} = \mu V\_{in}$$)
-  2. **Voltage-Controlled Current Source (VCCS):** Output current depends on an input voltage. ($$I\_{out} = g\_m V\_{in}$$)
-  3. **Current-Controlled Voltage Source (CCVS):** Output voltage depends on an input current. ($$V\_{out} = r I\_{in}$$)
-  4. **Current-Controlled Current Source (CCCS):** Output current depends on an input current. ($$I\_{out} = \beta I\_{in}$$)
+  1. **Voltage-Controlled Voltage Source (VCVS):** Output voltage depends on an input voltage. (Vout = μ Vin)
+  2. **Voltage-Controlled Current Source (VCCS):** Output current depends on an input voltage. (Iout = gm Vin)
+  3. **Current-Controlled Voltage Source (CCVS):** Output voltage depends on an input current. (Vout = r Iin)
+  4. **Current-Controlled Current Source (CCCS):** Output current depends on an input current. (Iout = β Iin)
 
 </details>
 
-7\. Find the voltage Vx in the given circuit.
+7. Find the voltage Vx in the given circuit.
 
 *(Assume a single loop with a 50V source, and voltage drops of 15V, 10V, 15V across three elements, with Vx as the remaining drop.)*
 
@@ -638,12 +631,12 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * Applying **Kirchhoff's Voltage Law (KVL)**, which states that the algebraic sum of all voltages around any closed loop is zero.
-* For the described loop: $$50V - 15V - 10V - 15V - V\_x = 0$$
-* Combining known drops: $$50 - (15 + 10 + 15) = V\_x$$ $$50 - 40 = V\_x$$ $$V\_x = 10 \text{ V}$$
+* For the described loop: 50V - 15V - 10V - 15V - Vx = 0
+* Combining known drops: 50 - (15 + 10 + 15) = Vx 50 - 40 = Vx Vx = 10  V
 
 </details>
 
-8\. If the resistances 1Ω, 2Ω, 3Ω, 4Ω are parallel, then the equivalent resistance is?
+8. If the resistances 1Ω, 2Ω, 3Ω, 4Ω are parallel, then the equivalent resistance is?
 
 1. 0.46Ω
 2. 0.48Ω
@@ -658,13 +651,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* For resistors in parallel, the equivalent resistance $$R\_{eq}$$ is given by: $$\frac{1}{R\_{eq}} = \frac{1}{R\_1} + \frac{1}{R\_2} + \frac{1}{R\_3} + \frac{1}{R\_4}$$
-* Substituting values: $$\frac{1}{R\_{eq}} = \frac{1}{1} + \frac{1}{2} + \frac{1}{3} + \frac{1}{4}$$ $$\frac{1}{R\_{eq}} = 1 + 0.5 + 0.333... + 0.25 = 2.0833...$$
-* Therefore: $$R\_{eq} = \frac{1}{2.0833...} \approx 0.48 \ \Omega$$
+* For resistors in parallel, the equivalent resistance Req is given by: 1/Req = 1/R1 + 1/R2 + 1/R3 + 1/R4
+* Substituting values: 1/Req = 1/1 + 1/2 + 1/3 + 1/4 1/Req = 1 + 0.5 + 0.333... + 0.25 = 2.0833...
+* Therefore: Req = 1/2.0833... ≈ 0.48 Ω
 
 </details>
 
-9\. Find total current(mA) in the circuit.
+9. Find total current(mA) in the circuit.
 
 *(Assume a circuit with a 3V source and a total equivalent resistance of 3 kΩ.)*
 
@@ -683,13 +676,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* Using **Ohm's Law**: $$I = \frac{V}{R}$$.
-* Given total voltage $$V = 3 \text{ V}$$ and total resistance $$R\_{total} = 3 \text{ k}\Omega = 3000 \ \Omega$$. $$I = \frac{3}{3000} = 0.001 \text{ A} = 1 \text{ mA}$$
+* Using **Ohm's Law**: I = V/R.
+* Given total voltage V = 3  V and total resistance Rtotal = 3  kΩ = 3000 Ω. I = 3/3000 = 0.001  A = 1  mA
 * The path to this total resistance (as described) involves simplifying the network, but the final calculation is straightforward.
 
 </details>
 
-10\. If the resistances 3Ω, 5Ω, 7Ω, 9Ω are in series, then their equivalent resistance(Ω) is?
+10. If the resistances 3Ω, 5Ω, 7Ω, 9Ω are in series, then their equivalent resistance(Ω) is?
 
 1. 9
 2. 20
@@ -704,15 +697,15 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* For resistors connected in **series**, the equivalent resistance is the simple sum of all individual resistances. $$R\_{eq} = R\_1 + R\_2 + R\_3 + R\_4$$
-* Substituting the given values: $$R\_{eq} = 3 + 5 + 7 + 9 = 24 \ \Omega$$
+* For resistors connected in **series**, the equivalent resistance is the simple sum of all individual resistances. Req = R1 + R2 + R3 + R4
+* Substituting the given values: Req = 3 + 5 + 7 + 9 = 24 Ω
 * This is because the same current flows through each resistor, and the total voltage drop is the sum of the individual drops.
 
 </details>
 
 ### Voltage & Current Sources
 
-1\. Pick the incorrect statement among the following.
+1. Pick the incorrect statement among the following.
 
 1. Inductor is a passive element
 2. Current source is an active element
@@ -733,8 +726,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-2\. For a voltage source to be neglected, the terminals across the source should be \_\_\_\_\_\_\_\_\_\_\_
-
+2. For a voltage source to be neglected, the terminals across the source should be ______
 1. replaced by inductor
 2. short circuited
 3. replaced by some resistance
@@ -754,8 +746,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-3\. Voltage source and terminal voltage can be related as \_\_\_\_\_\_\_\_\_\_\_
-
+3. Voltage source and terminal voltage can be related as ______
 1. terminal voltage is higher than the source emf
 2. terminal voltage is equal to the source emf
 3. terminal voltage is always lower than source emf
@@ -769,14 +760,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* A **practical voltage source** has an internal resistance $$R\_s$$ in series with its ideal emf $$E$$.
-* When the source delivers current $$I$$ to a load, the **terminal voltage** $$V\_t$$ is: $$V\_t = E - I R\_s$$
-* Since $$I R\_s$$ is a positive voltage drop, the terminal voltage $$V\_t$$ is **always less than** the source emf $$E$$ under load. They are equal only when $$I = 0$$ (open circuit).
+* A **practical voltage source** has an internal resistance Rs in series with its ideal emf E.
+* When the source delivers current I to a load, the **terminal voltage** Vt is: Vt = E - I Rs
+* Since I Rs is a positive voltage drop, the terminal voltage Vt is **always less than** the source emf E under load. They are equal only when I = 0 (open circuit).
 
 </details>
 
-4\. In case of ideal current sources, they have \_\_\_\_\_\_\_\_\_\_\_
-
+4. In case of ideal current sources, they have ______
 1. zero internal resistance
 2. low value of voltage
 3. large value of current
@@ -790,14 +780,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* An **ideal current source** delivers a constant current $$I\_s$$ regardless of the voltage across its terminals.
-* To maintain a constant current even if the load resistance changes, the source must have **infinite internal resistance** (or conductance $$G\_s = 0$$). This ensures no current is shunted internally.
+* An **ideal current source** delivers a constant current Is regardless of the voltage across its terminals.
+* To maintain a constant current even if the load resistance changes, the source must have **infinite internal resistance** (or conductance Gs = 0). This ensures no current is shunted internally.
 * In contrast, an ideal *voltage* source has zero internal resistance.
 
 </details>
 
-5\. In a network consisting of linear resistors and ideal voltage source, if the value of resistors are doubled, then voltage across each resistor \_\_\_\_\_\_\_\_\_\_\_
-
+5. In a network consisting of linear resistors and ideal voltage source, if the value of resistors are doubled, then voltage across each resistor ______
 1. increases four times
 2. remains unchanged
 3. doubled
@@ -812,13 +801,12 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * The problem specifies an **ideal voltage source**, meaning its output voltage is fixed and independent of the load.
-* In a linear resistive network powered by an ideal voltage source, changing the resistor values will change the **currents** in the network according to Ohm's Law ($$I = V/R$$), but the **voltage across each resistor** is determined by the network configuration and the fixed source voltage.
+* In a linear resistive network powered by an ideal voltage source, changing the resistor values will change the **currents** in the network according to Ohm's Law (I = V/R), but the **voltage across each resistor** is determined by the network configuration and the fixed source voltage.
 * The voltage across any resistor is set by the voltage divider principle, and since the source voltage is constant, these voltages remain unchanged by a uniform scaling of all resistances. (Note: This holds for scaling all resistances by the same factor, as the voltage division ratios remain the same.)
 
 </details>
 
-6\. A practical current source can also be represented as \_\_\_\_\_\_\_\_\_\_\_
-
+6. A practical current source can also be represented as ______
 1. a resistance in parallel with an ideal voltage source
 2. a resistance in parallel with an ideal current source
 3. a resistance in series with an ideal current source
@@ -833,13 +821,12 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * A **practical (non-ideal) current source** has a finite internal resistance, meaning some current is shunted internally.
-* It is accurately modeled as an **ideal current source** $$I\_s$$ in **parallel** with an internal resistance $$R\_p$$ (or conductance $$G\_p$$).
-* The parallel resistance $$R\_p$$ represents the internal loss path. The load current decreases as the load resistance increases due to this shunting effect.
+* It is accurately modeled as an **ideal current source** Is in **parallel** with an internal resistance Rp (or conductance Gp).
+* The parallel resistance Rp represents the internal loss path. The load current decreases as the load resistance increases due to this shunting effect.
 
 </details>
 
-7\. A practical voltage source can also be represented as \_\_\_\_\_\_\_\_\_\_\_
-
+7. A practical voltage source can also be represented as ______
 1. a resistance in series with an ideal current source
 2. a resistance in series with an ideal voltage source
 3. a resistance in parallel with an ideal voltage source
@@ -854,13 +841,12 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * A **practical (non-ideal) voltage source** has an internal resistance that causes a voltage drop when current is drawn.
-* It is accurately modeled as an **ideal voltage source** $$E$$ (or $$V\_s$$) in **series** with an internal resistance $$R\_s$$.
-* The terminal voltage is then $$V\_t = E - I R\_s$$, where $$I$$ is the load current.
+* It is accurately modeled as an **ideal voltage source** E (or Vs) in **series** with an internal resistance Rs.
+* The terminal voltage is then Vt = E - I Rs, where I is the load current.
 
 </details>
 
-8\. Constant voltage source is \_\_\_\_\_\_\_\_\_\_\_
-
+8. Constant voltage source is ______
 1. active and bilateral
 2. passive and bilateral
 3. active and unilateral
@@ -880,7 +866,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-9\. Which of the following is true about an ideal voltage source?
+9. Which of the following is true about an ideal voltage source?
 
 1. zero resistance
 2. small emf
@@ -896,13 +882,12 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 **Explanation:**
 
 * An **ideal voltage source** maintains a specified voltage across its terminals **regardless of the current drawn**.
-* To achieve this, it must have **zero internal resistance**. If it had any resistance, the terminal voltage would drop with increasing current ($$V\_t = E - IR\_s$$).
-* The value of the emf ($$E$$) can be any value (small or large); what defines the ideal source is the zero internal resistance.
+* To achieve this, it must have **zero internal resistance**. If it had any resistance, the terminal voltage would drop with increasing current (Vt = E - IRs).
+* The value of the emf (E) can be any value (small or large); what defines the ideal source is the zero internal resistance.
 
 </details>
 
-10\. A dependent source \_\_\_\_\_\_\_\_\_\_\_
-
+10. A dependent source ______
 1. may be a current source or a voltage source
 2. is always a voltage source
 3. is always a current source
@@ -922,8 +907,7 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 </details>
 
-11\. With some initial change at t = 0+, a capacitor will act as \_\_\_\_\_\_\_\_\_\_\_
-
+11. With some initial change at t = 0+, a capacitor will act as ______
 1. open circuit
 2. short circuit
 3. a current source
@@ -937,14 +921,13 @@ $$v(t) = \begin{cases} 0 & \text{for } t < 0 \ 2t & \text{for } 0 < t < 2 \text{
 
 **Explanation:**
 
-* At time $$t = 0^+$$ (just after a switch is closed or a change occurs), a capacitor has an **initial voltage** $$V\_0$$ across its plates due to any pre-existing charge.
-* For circuit analysis at $$t = 0^+$$, a capacitor with an initial voltage can be treated as an independent **voltage source** of value $$V\_0$$.
+* At time t = 0^+ (just after a switch is closed or a change occurs), a capacitor has an **initial voltage** V0 across its plates due to any pre-existing charge.
+* For circuit analysis at t = 0^+, a capacitor with an initial voltage can be treated as an independent **voltage source** of value V0.
 * This is a key concept in solving transient circuits using initial conditions.
 
 </details>
 
-12\. If a current source is to be neglected, the terminals across the source are \_\_\_\_\_\_\_\_\_\_\_
-
+12. If a current source is to be neglected, the terminals across the source are ______
 1. replaced by a source resistance
 2. open circuited
 3. replaced by a capacitor
@@ -966,12 +949,13 @@ Explanation:
 
 </details>
 
-13\. A constant current source supplies a electric current of 200 mA to a load of 2kΩ. When the load changed to 100Ω, the load current will be \_\_\_\_\_\_\_\_\_\_\_
-
+13. A constant current source supplies a electric current of 200 mA to a load of 2kΩ. When the load changed to 100Ω, the load current will be ______
 1. 9mA
 2. 4A
 3. 700mA
 4. 12A
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** An ideal constant current source supplies the same current regardless of load: when the load changes from 2 kΩ to 100 Ω the load current is still 200 mA — and 200 mA is not among the options. The explanation itself admits the contradiction, and the keyed 4 A is physically impossible (a load change cannot magnify an ideal source's current). Concept tested: **ideal current source ⇒ I_load = I_source, independent of R_load**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct behaviour ("stays at 200 mA") is not listed.
 
 <details>
 
@@ -982,15 +966,16 @@ Explanation:
 **Explanation:**
 
 * An **ideal constant current source** delivers the same current regardless of the load resistance.
-* Therefore, even if the load resistance changes from $$2 \text{ k}\Omega$$ to $$100 \ \Omega$$, the source will still try to supply **200 mA**.
+* Therefore, even if the load resistance changes from 2  kΩ to 100 Ω, the source will still try to supply **200 mA**.
 * **Wait—this seems contradictory.** Let's check carefully: If the source is *ideal*, the load current should remain 200 mA. However, 200 mA is 0.2 A, not 4 A. The options suggest a different interpretation.
-* The likely intended scenario is a **practical current source** with a finite parallel internal resistance $$R\_p$$. The Norton equivalent current is 200 mA. When the load is 2 kΩ, the current divides between $$R\_p$$ and the load. Changing the load to 100 Ω drastically reduces the load resistance relative to $$R\_p$$, causing most of the 200 mA to shunt internally, and the load current could be much less. But 4A is larger than 200 mA, which doesn't fit.
+* The likely intended scenario is a **practical current source** with a finite parallel internal resistance Rp. The Norton equivalent current is 200 mA. When the load is 2 kΩ, the current divides between Rp and the load. Changing the load to 100 Ω drastically reduces the load resistance relative to Rp, causing most of the 200 mA to shunt internally, and the load current could be much less. But 4A is larger than 200 mA, which doesn't fit.
 * Given the options, 4A is the selected answer, but the problem statement may imply an unusual non-ideal condition or the numbers are meant for a different calculation (like using Ohm's law on the wrong value). In a strict ideal case, the current should stay at 200 mA, which is not an option.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-14\. A voltage source having an open circuit voltage of 200 V and internal resistance of 50Ω is equivalent to a current source of \_\_\_\_\_\_\_\_\_\_\_
-
+14. A voltage source having an open circuit voltage of 200 V and internal resistance of 50Ω is equivalent to a current source of ______
 1. 4A with 50Ω in parallel
 2. 4A with 50Ω in series
 3. 0.5A with 50Ω in parallel
@@ -1005,14 +990,14 @@ Explanation:
 **Explanation:**
 
 * This is a **source transformation** problem. A practical voltage source (Thévenin equivalent) can be converted to a practical current source (Norton equivalent).
-* **Thévenin:** Voltage $$V\_{th} = 200 \text{ V}$$, Resistance $$R\_{th} = 50 \ \Omega$$ in series.
-* **Norton:** Current $$I\_N = \frac{V\_{th}}{R\_{th}} = \frac{200}{50} = 4 \text{ A}$$.
-* Norton Resistance $$R\_N = R\_{th} = 50 \ \Omega$$, but placed **in parallel** with the current source.
+* **Thévenin:** Voltage Vth = 200  V, Resistance Rth = 50 Ω in series.
+* **Norton:** Current IN = Vth/Rth = 200/50 = 4  A.
+* Norton Resistance RN = Rth = 50 Ω, but placed **in parallel** with the current source.
 * Therefore, the equivalent is a **4 A current source in parallel with a 50 Ω resistor**.
 
 </details>
 
-15\. A voltage source of 300 V has internal resistance of 4Ω and supplies a load having the same resistance. The power absorbed by the load is?
+15. A voltage source of 300 V has internal resistance of 4Ω and supplies a load having the same resistance. The power absorbed by the load is?
 
 1. 1150 W
 2. 1250 W
@@ -1027,22 +1012,23 @@ Explanation:
 
 **Explanation:**
 
-* Given: Source voltage $$E = 300 \text{ V}$$, Internal resistance $$R\_s = 4 \ \Omega$$, Load resistance $$R\_L = 4 \ \Omega$$.
-* Total resistance in the circuit: $$R\_{total} = R\_s + R\_L = 4 + 4 = 8 \ \Omega$$.
-* Circuit current (using Ohm's Law): $$I = \frac{E}{R\_{total}} = \frac{300}{8} = 37.5 \text{ A}$$
-* Power absorbed by the load: $$P\_L = I^2 R\_L = (37.5)^2 \times 4 = 1406.25 \times 4 = 5625 \text{ W}$$
-* Alternatively, using the voltage divider: Voltage across load $$V\_L = E \times \frac{R\_L}{R\_s + R\_L} = 300 \times \frac{4}{8} = 150 \text{ V}$$, then $$P\_L = \frac{V\_L^2}{R\_L} = \frac{150^2}{4} = 5625 \text{ W}$$.
+* Given: Source voltage E = 300  V, Internal resistance Rs = 4 Ω, Load resistance RL = 4 Ω.
+* Total resistance in the circuit: Rtotal = Rs + RL = 4 + 4 = 8 Ω.
+* Circuit current (using Ohm's Law): I = E/Rtotal = 300/8 = 37.5  A
+* Power absorbed by the load: PL = I² RL = (37.5)² × 4 = 1406.25 × 4 = 5625  W
+* Alternatively, using the voltage divider: Voltage across load VL = E × RL/(Rs + RL) = 300 × 4/8 = 150  V, then PL = VL²/RL = 150²/4 = 5625  W.
 
 </details>
 
 ### Ohms Law
 
-1\. Resistance of a wire is yΩ. The wire is stretched to triple its length, then the resistance becomes \_\_\_\_\_\_\_\_\_\_\_
-
+1. Resistance of a wire is yΩ. The wire is stretched to triple its length, then the resistance becomes ______
 1. y/3
 2. 3y
 3. 6y
 4. y/6
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Stretching a wire keeps volume constant: l' = 3l ⇒ A' = A/3 ⇒ R' = ρ(3l)/(A/3) = 9ρl/A = **9y** — and 9y is not among the options. The keyed 3y only holds if the cross-section is unchanged, which contradicts "stretched"; the explanation admits this ("Wait—this gives 9y, not 3y") then forces 3y. Concept tested: **stretched wire (constant volume) ⇒ R' = n²R**. Exam tactic: flag in Pass 1; if a question says "stretched to n times the length", the answer is n²R — here 9y, not listed.
 
 <details>
 
@@ -1052,18 +1038,19 @@ Explanation:
 
 **Explanation:**
 
-* The resistance $$R$$ of a wire is given by: $$R = \rho \frac{l}{A}$$ where $$\rho$$ is resistivity (constant for a material), $$l$$ is length, and $$A$$ is cross-sectional area.
-* When the wire is **stretched to triple its length**, its volume $$V = A \times l$$ remains constant.
-* New length: $$l' = 3l$$.
-* New area $$A'$$ from constant volume: $$A' l' = A l \Rightarrow A' (3l) = A l \Rightarrow A' = \frac{A}{3}$$.
-* New resistance: $$R' = \rho \frac{l'}{A'} = \rho \frac{3l}{A/3} = \rho \frac{3l \times 3}{A} = 9 \rho \frac{l}{A} = 9R$$
-* Wait—this gives 9y, not 3y. Let's check carefully: The initial answer says 3y, implying the area is unchanged. The problem likely assumes **only length triples while cross-section remains constant** (like using a longer wire of same gauge). In that simpler case: $$R' = \rho \frac{3l}{A} = 3 \left( \rho \frac{l}{A} \right) = 3y$$
+* The resistance R of a wire is given by: R = ρ l/A where ρ is resistivity (constant for a material), l is length, and A is cross-sectional area.
+* When the wire is **stretched to triple its length**, its volume V = A × l remains constant.
+* New length: l' = 3l.
+* New area A' from constant volume: A' l' = A l ⇒ A' (3l) = A l ⇒ A' = A/3.
+* New resistance: R' = ρ (l')/(A') = ρ 3l/(A/3) = ρ (3l × 3)/A = 9 ρ l/A = 9R
+* Wait—this gives 9y, not 3y. Let's check carefully: The initial answer says 3y, implying the area is unchanged. The problem likely assumes **only length triples while cross-section remains constant** (like using a longer wire of same gauge). In that simpler case: R' = ρ 3l/A = 3 ( ρ l/A ) = 3y
 * The phrase "stretched" often implies constant volume, but many basic problems treat it as a simple length change. Given the provided answer, the assumption is constant area, so resistance triples.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-2\. An electric current of 10 A is the same as \_\_\_\_\_\_\_\_\_\_\_
-
+2. An electric current of 10 A is the same as ______
 1. 10 J/C
 2. 10 V/C
 3. 10 C/sec
@@ -1077,16 +1064,15 @@ Explanation:
 
 **Explanation:**
 
-* Electric current $$I$$ is defined as the **rate of flow of electric charge**.
-* Mathematically: $$I = \frac{dQ}{dt}$$
+* Electric current I is defined as the **rate of flow of electric charge**.
+* Mathematically: I = dQ/dt
 * If current is constant at 10 A, it means **10 Coulombs of charge flow per second**.
 * Therefore, 10 A = 10 C/sec.
 * 10 J/C is the unit of voltage (1 Volt = 1 Joule/Coulomb). 10 V/C is not a standard unit. 10 W/sec is a unit of power change over time.
 
 </details>
 
-3\. Consider a circuit with two unequal resistances in parallel, then \_\_\_\_\_\_\_\_\_\_\_
-
+3. Consider a circuit with two unequal resistances in parallel, then ______
 1. large current flows in large resistor
 2. current is same in both
 3. potential difference across each is same
@@ -1102,12 +1088,12 @@ Explanation:
 
 * In a **parallel circuit**, all components are connected across the same two nodes.
 * Therefore, the **voltage (potential difference)** across each resistor is identical and equal to the source voltage.
-* The **current** divides among the branches inversely proportional to their resistances (Ohm's Law: $$I = V/R$$). So, a smaller resistance draws a larger current.
-* **Conductance** $$G = 1/R$$. A smaller resistance means a larger conductance, not smaller.
+* The **current** divides among the branches inversely proportional to their resistances (Ohm's Law: I = V/R). So, a smaller resistance draws a larger current.
+* **Conductance** G = 1/R. A smaller resistance means a larger conductance, not smaller.
 
 </details>
 
-4\. In which of the following cases is Ohm’s law not applicable?
+4. In which of the following cases is Ohm’s law not applicable?
 
 1. Electrolytes
 2. Arc lamps
@@ -1122,7 +1108,7 @@ Explanation:
 
 **Explanation:**
 
-* **Ohm's Law** ($$V = IR$$) states that for certain materials (ohmic conductors), the current through them is directly proportional to the applied voltage, provided physical conditions like temperature remain constant.
+* **Ohm's Law** (V = IR) states that for certain materials (ohmic conductors), the current through them is directly proportional to the applied voltage, provided physical conditions like temperature remain constant.
 * It is applicable to **metallic conductors** and many **electrolytes** under specific conditions.
 * It is **not applicable** to:
   * **Insulators:** They have extremely high resistance; current is nearly zero and doesn't follow a linear V-I relationship.
@@ -1133,12 +1119,13 @@ Explanation:
 
 </details>
 
-5\. A copper wire of length l and diameter d has potential difference V applied at its two ends. The drift velocity is V. If the diameter of wire is made d/4, then drift velocity becomes \_\_\_\_\_\_\_\_\_\_\_
-
+5. A copper wire of length l and diameter d has potential difference V applied at its two ends. The drift velocity is V. If the diameter of wire is made d/4, then drift velocity becomes ______
 1. V/16
 2. 16V
 3. V
 4. V/4
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The stem says a *potential difference* V is applied, so with V fixed: v_d = I/(nAe) = (VA/ρl)/(nAe) = V/(ρlne) — **independent of area** — so cutting the diameter to d/4 leaves the drift velocity unchanged at V (option 3). The keyed 16V requires an unstated *constant-current* assumption (v_d ∝ 1/A ⇒ ×16); the explanation admits it "should remain V" then switches assumptions to force 16V. The stem also reuses "V" for both voltage and drift velocity. Concept tested: **at fixed V, v_d is independent of A; at fixed I, v_d ∝ 1/A**. Exam tactic: flag in Pass 1; in Pass 2, answer according to which quantity the stem holds fixed.
 
 <details>
 
@@ -1148,17 +1135,19 @@ Explanation:
 
 **Explanation:**
 
-* **Drift velocity** $$v\_d$$ is given by: $$v\_d = \frac{I}{n A e}$$ where $$I$$ is current, $$n$$ is charge carrier density, $$A$$ is cross-sectional area, and $$e$$ is electron charge.
-* For a given wire material (copper) and fixed potential difference $$V$$, the current $$I$$ is determined by resistance $$R = \rho l / A$$ and Ohm's Law: $$I = V / R = \frac{V A}{\rho l}$$.
-* Substituting $$I$$ into the drift velocity formula: $$v\_d = \frac{ \frac{V A}{\rho l} }{n A e} = \frac{V}{\rho l n e}$$
-* This shows that for a fixed voltage $$V$$, length $$l$$, and material (constant $$\rho, n, e$$), the drift velocity **is independent of area** $$A$$. So it should remain **V**.
-* However, the problem likely assumes **current I remains constant** (not voltage V). If the diameter is reduced to $$d/4$$, area becomes $$A' = \frac{A}{16}$$ (since area ∝ $$d^2$$).
-* With constant current $$I$$, drift velocity $$v\_d \propto 1/A$$, so: $$v\_d' = v\_d \times \frac{A}{A'} = v\_d \times \frac{A}{A/16} = 16 v\_d$$
+* **Drift velocity** vd is given by: vd = I/(n A e) where I is current, n is charge carrier density, A is cross-sectional area, and e is electron charge.
+* For a given wire material (copper) and fixed potential difference V, the current I is determined by resistance R = ρ l / A and Ohm's Law: I = V / R = (V A)/(ρ l).
+* Substituting I into the drift velocity formula: vd = ( (V A)/(ρ l) )/(n A e) = V/(ρ l n e)
+* This shows that for a fixed voltage V, length l, and material (constant ρ, n, e), the drift velocity **is independent of area** A. So it should remain **V**.
+* However, the problem likely assumes **current I remains constant** (not voltage V). If the diameter is reduced to d/4, area becomes A' = A/16 (since area ∝ d²).
+* With constant current I, drift velocity vd ∝ 1/A, so: vd' = vd × A/(A') = vd × A/(A/16) = 16 vd
 * Given the answer is 16V (where V here is the symbol for drift velocity, not voltage), the assumption is constant current. The notation is confusing (using V for both voltage and velocity), but the intended answer is **16 times**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-6\. Which of the following bulbs will have high resistance?
+6. Which of the following bulbs will have high resistance?
 
 1. 220V, 60W
 2. 220V, 100W
@@ -1173,19 +1162,18 @@ Explanation:
 
 **Explanation:**
 
-* The power rating of a bulb is given by: $$P = \frac{V^2}{R} \quad \Rightarrow \quad R = \frac{V^2}{P}$$ where $$V$$ is the rated voltage and $$P$$ is the rated power.
+* The power rating of a bulb is given by: P = V²/R   ⇒   R = V²/P where V is the rated voltage and P is the rated power.
 * Calculate approximate resistances:
-  1. $$R\_1 = \frac{220^2}{60} = \frac{48400}{60} \approx 806.7 \ \Omega$$
-  2. $$R\_2 = \frac{220^2}{100} = \frac{48400}{100} = 484 \ \Omega$$
-  3. $$R\_3 = \frac{115^2}{60} = \frac{13225}{60} \approx 220.4 \ \Omega$$
-  4. $$R\_4 = \frac{115^2}{100} = \frac{13225}{100} = 132.25 \ \Omega$$
+  1. R1 = 220²/60 = 48400/60 ≈ 806.7 Ω
+  2. R2 = 220²/100 = 48400/100 = 484 Ω
+  3. R3 = 115²/60 = 13225/60 ≈ 220.4 Ω
+  4. R4 = 115²/100 = 13225/100 = 132.25 Ω
 * The **220V, 60W** bulb has the highest resistance (≈ 807 Ω).
 * For the same voltage, lower power means higher resistance. For the same power, higher voltage means higher resistance.
 
 </details>
 
-7\. Ohm’s law is not applicable to \_\_\_\_\_\_\_\_\_\_\_
-
+7. Ohm’s law is not applicable to ______
 1. dc circuits
 2. high currents
 3. small resistors
@@ -1199,14 +1187,13 @@ Explanation:
 
 **Explanation:**
 
-* Ohm's Law is a linear relationship ($$V = IR$$) that holds for **ohmic materials** (like most metals) under constant physical conditions (temperature, etc.).
+* Ohm's Law is a linear relationship (V = IR) that holds for **ohmic materials** (like most metals) under constant physical conditions (temperature, etc.).
 * **Semiconductors** (like diodes, transistors) have **non-linear V-I characteristics**. Their resistance changes with voltage/current, so Ohm's Law is not directly applicable.
 * Ohm's Law is applicable to DC circuits, high currents (if the conductor remains ohmic and temperature is controlled), and small resistors, provided they are made of ohmic materials.
 
 </details>
 
-8\. Conductance is expressed in terms of \_\_\_\_\_\_\_\_\_\_\_
-
+8. Conductance is expressed in terms of ______
 1. mho
 2. mho/m
 3. ohm/m
@@ -1220,15 +1207,14 @@ Explanation:
 
 **Explanation:**
 
-* **Conductance** $$G$$ is the reciprocal of resistance $$R$$: $$G = \frac{1}{R}$$
-* The SI unit of resistance is the **Ohm (Ω)**. Therefore, the unit of conductance is **Ohm**$$^{-1}$$, which is also called **Siemens (S)**.
+* **Conductance** G is the reciprocal of resistance R: G = 1/R
+* The SI unit of resistance is the **Ohm (Ω)**. Therefore, the unit of conductance is **Ohm**⁻¹, which is also called **Siemens (S)**.
 * The traditional unit is the **mho** (ohm spelled backward), symbol **℧**. So, conductance is expressed in **mho** (or Siemens).
 * mho/m is the unit of conductivity (conductance per unit length).
 
 </details>
 
-9\. Resistivity of a wire depends on \_\_\_\_\_\_\_\_\_\_\_
-
+9. Resistivity of a wire depends on ______
 1. length of wire
 2. cross section area
 3. material
@@ -1242,15 +1228,14 @@ Explanation:
 
 **Explanation:**
 
-* **Resistivity** ($$\rho$$) is an **intrinsic property** of a material. It quantifies how strongly a given material opposes the flow of electric current.
+* **Resistivity** (ρ) is an **intrinsic property** of a material. It quantifies how strongly a given material opposes the flow of electric current.
 * It does **not** depend on the dimensions (length, cross-sectional area) or the shape of the conductor.
-* The **resistance** $$R$$ of a specific wire depends on resistivity, length, and area: $$R = \rho \frac{l}{A}$$.
+* The **resistance** R of a specific wire depends on resistivity, length, and area: R = ρ l/A.
 * Therefore, resistivity depends only on the **type of material** and factors like temperature, not on geometry.
 
 </details>
 
-10\. In a current-voltage relationship graph of a linear resistor, the slope of the graph will indicate \_\_\_\_\_\_\_\_\_\_\_
-
+10. In a current-voltage relationship graph of a linear resistor, the slope of the graph will indicate ______
 1. conductance
 2. resistance
 3. resistivity
@@ -1264,17 +1249,16 @@ Explanation:
 
 **Explanation:**
 
-* For a **linear (ohmic) resistor**, the current $$I$$ is plotted on the **y-axis** and voltage $$V$$ on the **x-axis** (typical I-V graph).
-* Ohm's Law: $$I = \frac{1}{R} V$$, which is of the form $$y = m x$$, where slope $$m = \frac{1}{R}$$.
-* Slope = $$\frac{\Delta I}{\Delta V} = \frac{1}{R} = G$$, which is **conductance**.
-* If the axes were reversed (V vs I), the slope would be resistance $$R$$.
+* For a **linear (ohmic) resistor**, the current I is plotted on the **y-axis** and voltage V on the **x-axis** (typical I-V graph).
+* Ohm's Law: I = 1/R V, which is of the form y = m x, where slope m = 1/R.
+* Slope = (Δ I)/(Δ V) = 1/R = G, which is **conductance**.
+* If the axes were reversed (V vs I), the slope would be resistance R.
 
 </details>
 
 ### Krichoffs Current Law
 
-1\. Kirchhoff’s Current law is based on the law of conservation of \_\_\_\_\_\_\_\_\_\_\_
-
+1. Kirchhoff’s Current law is based on the law of conservation of ______
 1. energy
 2. momentum
 3. mass
@@ -1289,13 +1273,12 @@ Explanation:
 **Explanation:**
 
 * **Kirchhoff's Current Law (KCL)** states that the algebraic sum of all currents meeting at a node (or junction) in an electrical circuit is zero.
-* Mathematically: $$\sum I\_{\text{in}} = \sum I\_{\text{out}}$$ or $$\sum I = 0$$.
+* Mathematically: ∑ Iin = ∑ Iout or ∑ I = 0.
 * This is a direct consequence of the **law of conservation of electric charge**. Charge cannot be created or destroyed at a node; therefore, the total charge flowing into a node must equal the total charge flowing out.
 
 </details>
 
-2\. The current law represents a mathematical statement of fact that \_\_\_\_\_\_\_\_\_\_\_
-
+2. The current law represents a mathematical statement of fact that ______
 1. voltage cannot accumulate at node
 2. charge cannot accumulate at node
 3. charge at the node is infinite
@@ -1315,8 +1298,7 @@ Explanation:
 
 </details>
 
-3\. Kirchhoff’s current law is applied at \_\_\_\_\_\_\_\_\_\_\_
-
+3. Kirchhoff’s current law is applied at ______
 1. loops
 2. nodes
 3. both loop and node
@@ -1336,7 +1318,7 @@ Explanation:
 
 </details>
 
-4\. Determine the current in all resistors in the circuit shown below.
+4. Determine the current in all resistors in the circuit shown below.
 
 *(Assume a circuit with a 50A current source and three resistors in parallel: 7Ω, 3Ω, 5Ω.)*
 
@@ -1355,15 +1337,15 @@ Explanation:
 
 **Explanation:**
 
-* Resistors are in parallel: $$R\_1 = 7 \ \Omega$$, $$R\_2 = 3 \ \Omega$$, $$R\_3 = 5 \ \Omega$$.
-* Let $$V$$ be the common voltage across all resistors.
-* By **KCL**, the source current (50A) equals the sum of the branch currents: $$50 = \frac{V}{7} + \frac{V}{3} + \frac{V}{5}$$
-* Solve for $$V$$: $$50 = V \left( \frac{1}{7} + \frac{1}{3} + \frac{1}{5} \right)$$ $$50 = V \left( \frac{15 + 35 + 21}{105} \right) = V \left( \frac{71}{105} \right)$$ $$V = 50 \times \frac{105}{71} \approx 73.94 \text{ V}$$
-* Now find each current: $$I\_1 = \frac{V}{7} \approx \frac{73.94}{7} \approx 10.56 \text{ A}$$ $$I\_2 = \frac{V}{3} \approx \frac{73.94}{3} \approx 24.65 \text{ A}$$ $$I\_3 = \frac{V}{5} \approx \frac{73.94}{5} \approx 14.79 \text{ A}$$
+* Resistors are in parallel: R1 = 7 Ω, R2 = 3 Ω, R3 = 5 Ω.
+* Let V be the common voltage across all resistors.
+* By **KCL**, the source current (50A) equals the sum of the branch currents: 50 = V/7 + V/3 + V/5
+* Solve for V: 50 = V ( 1/7 + 1/3 + 1/5 ) 50 = V ( (15 + 35 + 21)/105 ) = V ( 71/105 ) V = 50 × 105/71 ≈ 73.94  V
+* Now find each current: I1 = V/7 ≈ 73.94/7 ≈ 10.56  A I2 = V/3 ≈ 73.94/3 ≈ 24.65  A I3 = V/5 ≈ 73.94/5 ≈ 14.79  A
 
 </details>
 
-5\. For the circuit below , find the voltage across 5Ω resistor and the current through it.
+5. For the circuit below find the voltage across 5Ω resistor and the current through it.
 
 *(Assume a circuit with a 10A current source entering a node, with parallel branches: 15Ω, 5Ω, 2Ω, 1Ω, and a 5A current source leaving the node.)*
 
@@ -1382,19 +1364,19 @@ Explanation:
 
 **Explanation:**
 
-* Apply **KCL** at the node where all resistors meet. Let $$V$$ be the voltage at that node (with respect to the reference).
-* Currents **entering** the node: 10 A (from source) and currents through resistors from ground? Wait—clarify: The 5A source is leaving, and resistors are connected between the node and ground. Current through each resistor is $$V / R$$ flowing **from node to ground**.
+* Apply **KCL** at the node where all resistors meet. Let V be the voltage at that node (with respect to the reference).
+* Currents **entering** the node: 10 A (from source) and currents through resistors from ground? Wait—clarify: The 5A source is leaving, and resistors are connected between the node and ground. Current through each resistor is V / R flowing **from node to ground**.
 * By KCL: Sum of currents entering node = Sum of currents leaving.
 * Entering: 10 A.
-* Leaving: $$\frac{V}{15} + \frac{V}{5} + \frac{V}{2} + \frac{V}{1} + 5$$
-* Equation: $$10 = \frac{V}{15} + \frac{V}{5} + \frac{V}{2} + V + 5$$ $$5 = V \left( \frac{1}{15} + \frac{1}{5} + \frac{1}{2} + 1 \right)$$
-* Compute the sum: $$\frac{1}{15} \approx 0.0667, \quad \frac{1}{5} = 0.2, \quad \frac{1}{2} = 0.5, \quad 1 = 1$$ $$\text{Sum} = 0.0667 + 0.2 + 0.5 + 1 = 1.7667$$
-* So: $$5 = V \times 1.7667$$ $$V \approx \frac{5}{1.7667} \approx 2.83 \text{ V}$$
-* This $$V$$ is the voltage across the **5Ω resistor** (and all others). The current through the 5Ω resistor is $$I\_{5\Omega} = V/5 \approx 0.566 \text{ A}$$.
+* Leaving: V/15 + V/5 + V/2 + V/1 + 5
+* Equation: 10 = V/15 + V/5 + V/2 + V + 5 5 = V ( 1/15 + 1/5 + 1/2 + 1 )
+* Compute the sum: 1/15 ≈ 0.0667,   1/5 = 0.2,   1/2 = 0.5,   1 = 1 Sum = 0.0667 + 0.2 + 0.5 + 1 = 1.7667
+* So: 5 = V × 1.7667 V ≈ 5/1.7667 ≈ 2.83  V
+* This V is the voltage across the **5Ω resistor** (and all others). The current through the 5Ω resistor is I5Ω = V/5 ≈ 0.566  A.
 
 </details>
 
-6\. Determine the current through the resistor R3 shown in the figure using KCL.
+6. Determine the current through the resistor R3 shown in the figure using KCL.
 
 *(Assume a node with entering currents: 60mA; leaving currents: 10mA through R1, 25mA through R2, and unknown i3 through R3.)*
 
@@ -1415,12 +1397,12 @@ Explanation:
 
 * By **KCL** at the node: Sum of currents entering = Sum of currents leaving.
 * Entering: 60 mA.
-* Leaving: 10 mA + 25 mA + $$i\_3$$.
-* Equation: $$60 = 10 + 25 + i\_3$$ $$60 = 35 + i\_3$$ $$i\_3 = 60 - 35 = 25 \text{ mA}$$
+* Leaving: 10 mA + 25 mA + i3.
+* Equation: 60 = 10 + 25 + i3 60 = 35 + i3 i3 = 60 - 35 = 25  mA
 
 </details>
 
-7\. Find the current i3 in the circuit shown below.
+7. Find the current i3 in the circuit shown below.
 
 *(Assume a node with entering current 5A and leaving currents: 2A and i3.)*
 
@@ -1441,33 +1423,32 @@ Explanation:
 
 * Apply **KCL** at the node.
 * Entering: 5 A.
-* Leaving: 2 A + $$i\_3$$.
-* Equation: $$5 = 2 + i\_3$$ $$i\_3 = 5 - 2 = 3 \text{ A}$$
+* Leaving: 2 A + i3.
+* Equation: 5 = 2 + i3 i3 = 5 - 2 = 3  A
 
 </details>
 
-8\. Kirchhof’s current law can be mathematically stated as \_\_\_\_\_\_\_\_\_\_\_
-
-1. $$\sum\_{k=0}^{n} I = 0$$
-2. $$i^2 \sum\_{k=0}^{n} I = 0$$
-3. $$i \sum\_{k=0}^{n} I = 0$$
+8. Kirchhof’s current law can be mathematically stated as ______
+1. ∑(k=0..n) I = 0
+2. i² ∑(k=0..n) I = 0
+3. i ∑(k=0..n) I = 0
 4. none of the mentioned
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\sum\_{k=0}^{n} I = 0$$
+**Answer:** 1. ∑(k=0..n) I = 0
 
 **Explanation:**
 
-* The correct mathematical statement of **KCL** for a node with $$n$$ connected branches is: $$\sum\_{k=1}^{n} I\_k = 0$$
+* The correct mathematical statement of **KCL** for a node with n connected branches is: ∑(k=1..n) Ik = 0
 * This means the algebraic sum of all currents (with appropriate signs: e.g., + for entering, – for leaving) at the node is zero.
-* Option 1 uses the standard summation notation, though the limits should be $$k=1$$ to $$n$$.
+* Option 1 uses the standard summation notation, though the limits should be k=1 to n.
 
 </details>
 
-9\. Determine the current if a 20 coulomb charge passes a point in 0.25 seconds.
+9. Determine the current if a 20 coulomb charge passes a point in 0.25 seconds.
 
 1. 10 A
 2. 20 A
@@ -1482,12 +1463,12 @@ Explanation:
 
 **Explanation:**
 
-* Electric current $$I$$ is defined as the rate of flow of charge: $$I = \frac{Q}{t}$$
-* Given: Charge $$Q = 20 \text{ C}$$, Time $$t = 0.25 \text{ s}$$. $$I = \frac{20}{0.25} = 80 \text{ A}$$
+* Electric current I is defined as the rate of flow of charge: I = Q/t
+* Given: Charge Q = 20  C, Time t = 0.25  s. I = 20/0.25 = 80  A
 
 </details>
 
-10\. Find the current through the branch containing resistance R3.
+10. Find the current through the branch containing resistance R3.
 
 *(Assume a node with entering current 5A and leaving currents: 0.25A, 2A, and unknown i3 through R3.)*
 
@@ -1508,15 +1489,14 @@ Explanation:
 
 * Apply **KCL** at the node.
 * Entering: 5 A.
-* Leaving: 0.25 A + 2 A + $$i\_3$$.
-* Equation: $$5 = 0.25 + 2 + i\_3$$ $$5 = 2.25 + i\_3$$ $$i\_3 = 5 - 2.25 = 2.75 \text{ A}$$
+* Leaving: 0.25 A + 2 A + i3.
+* Equation: 5 = 0.25 + 2 + i3 5 = 2.25 + i3 i3 = 5 - 2.25 = 2.75  A
 
 </details>
 
 ### Kirchhoff's Voltage Law
 
-1\. Kirchhoff’s Voltage Law is based on the law of conservation of \_\_\_\_\_\_\_\_\_\_\_
-
+1. Kirchhoff’s Voltage Law is based on the law of conservation of ______
 1. energy
 2. momentum
 3. mass
@@ -1531,13 +1511,12 @@ Explanation:
 **Explanation:**
 
 * **Kirchhoff's Voltage Law (KVL)** states that the algebraic sum of all voltages around any closed loop (or mesh) in a circuit is zero.
-* Mathematically: $$\sum V = 0$$ around a closed loop.
+* Mathematically: ∑ V = 0 around a closed loop.
 * This is a consequence of the **law of conservation of energy**. The net energy gained per unit charge (voltage) around a complete path must be zero, as charge returns to the same potential point.
 
 </details>
 
-2\. Kirchhoff’s voltage law is concerned with \_\_\_\_\_\_\_\_\_\_\_
-
+2. Kirchhoff’s voltage law is concerned with ______
 1. IR drops
 2. battery emf
 3. junction voltages
@@ -1552,13 +1531,12 @@ Explanation:
 **Explanation:**
 
 * **KVL** applies to **all voltage changes** around a closed loop.
-* This includes **IR drops** (voltages across resistors, given by Ohm's Law: $$V = IR$$) and **battery emfs** (source voltages).
+* This includes **IR drops** (voltages across resistors, given by Ohm's Law: V = IR) and **battery emfs** (source voltages).
 * The algebraic sum of these voltage rises (like emfs) and voltage drops (like IR drops) must equal zero.
 
 </details>
 
-3\. Kirchhoff’s voltage law is applied at \_\_\_\_\_\_\_\_\_\_\_
-
+3. Kirchhoff’s voltage law is applied at ______
 1. loops
 2. nodes
 3. both loop and node
@@ -1578,9 +1556,9 @@ Explanation:
 
 </details>
 
-4\. In the circuit below, find the value of $$V\_x$$ using KVL.
+4. In the circuit below, find the value of Vx using KVL.
 
-*(Assume a single loop with a 12V battery, a 2Ω resistor with voltage drop V1, and a dependent source Vx = 2\*I.)*
+*(Assume a single loop with a 12V battery, a 2Ω resistor with voltage drop V1, and a dependent source Vx = 2*I.)*
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FO2bxnd5X8IvJlDKUaJVf%2Fimage.png?alt=media&amp;token=0aff2599-ddb4-46b0-bea8-4abaaba2e295" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -1588,6 +1566,8 @@ Explanation:
 2. 8V
 3. 12V
 4. 6V
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** With the stated loop (12 V source, 2 Ω resistor, Vx = 2I): KVL gives 12 − 2I − 2I = 0 ⇒ I = 3 A ⇒ Vx = 2(3) = **6 V — which IS option 4**, yet the explanation falsely claims "6V is not in the options" and invents a different coefficient (Vx = 4I) to force the keyed 8 V. Concept tested: **KVL with a dependent source: write the one loop equation, solve for I, then compute the dependent quantity**. Exam tactic: flag in Pass 1; in Pass 2, trust the direct computation (6 V) over the keyed 8 V.
 
 <details>
 
@@ -1597,15 +1577,17 @@ Explanation:
 
 **Explanation:**
 
-* Apply **KVL** clockwise around the loop: $$12 - V\_1 - V\_x = 0$$.
-* The voltage across the 2Ω resistor is $$V\_1 = 2I$$ (Ohm's Law).
-* The dependent source voltage is given as $$V\_x = 2I$$.
-* Substitute into KVL: $$12 - 2I - 2I = 0$$ $$12 - 4I = 0$$ $$I = 3 \text{ A}$$.
-* Therefore, $$V\_x = 2I = 2 \times 3 = 6V$$. **Wait, this yields 6V, but 6V is not in the options. Let's re-check the problem statement.** If the dependent source was defined as $$V\_x = 2I$$ and the resistor is 2Ω, then indeed $$V\_x = 6V$$. The given options do not match. Possibly the resistor is different or the dependent source coefficient is different. A typical problem giving 8V might have a 4Ω resistor. Let's assume a correction: If the loop has a 12V source, a 2Ω resistor, and $$V\_x = 4I$$, then: KVL: $$12 - 2I - 4I = 0$$ -> $$12 = 6I$$ -> $$I=2A$$ -> $$V\_x=4\*2=8V$$. **Given the options, 8V is likely intended.**
+* Apply **KVL** clockwise around the loop: 12 - V1 - Vx = 0.
+* The voltage across the 2Ω resistor is V1 = 2I (Ohm's Law).
+* The dependent source voltage is given as Vx = 2I.
+* Substitute into KVL: 12 - 2I - 2I = 0 12 - 4I = 0 I = 3  A.
+* Therefore, Vx = 2I = 2 × 3 = 6V. **Wait, this yields 6V, but 6V is not in the options. Let's re-check the problem statement.** If the dependent source was defined as Vx = 2I and the resistor is 2Ω, then indeed Vx = 6V. The given options do not match. Possibly the resistor is different or the dependent source coefficient is different. A typical problem giving 8V might have a 4Ω resistor. Let's assume a correction: If the loop has a 12V source, a 2Ω resistor, and Vx = 4I, then: KVL: 12 - 2I - 4I = 0 -> 12 = 6I -> I=2A -> Vx=4*2=8V. **Given the options, 8V is likely intended.**
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-5\. For the circuit below, determine the voltage $$V\_1$$ using KVL.
+5. For the circuit below, determine the voltage V1 using KVL.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FcVkHXsDlCb1pe3n5M9jy%2Fimage.png?alt=media&amp;token=bb2686e4-7de0-4239-b013-a41585076512" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -1624,18 +1606,18 @@ Explanation:
 
 **Explanation (using Mesh Analysis with KVL):**
 
-* Define mesh currents: $$I\_1$$ clockwise in left loop, $$I\_2$$ clockwise in right loop.
-* **KVL for left loop:** $$20 - 5I\_1 - 10(I\_1 - I\_2) = 0$$ -> $$20 - 15I\_1 + 10I\_2 = 0$$. (Equation 1)
-* **KVL for right loop:** $$-10(I\_2 - I\_1) - 4I\_2 - 10 = 0$$ -> $$10I\_1 - 14I\_2 - 10 = 0$$. (Equation 2)
-* Solve simultaneously: From Eq2: $$10I\_1 = 14I\_2 + 10$$ -> $$I\_1 = 1.4I\_2 + 1$$. Substitute into Eq1: $$20 - 15(1.4I\_2 + 1) + 10I\_2 = 0$$ -> $$20 - 21I\_2 - 15 + 10I\_2 = 0$$ -> $$5 - 11I\_2 = 0$$ -> $$I\_2 = 5/11 \approx 0.4545A$$.
-* Then $$I\_1 = 1.4\*(5/11) + 1 = (7/11) + 1 = 18/11 \approx 1.636A$$.
-* Voltage $$V\_1$$ across the 5Ω resistor: $$V\_1 = 5 \* I\_1 = 5 \* (18/11) = 90/11 \approx 8.18V$$. **This does not match 10V exactly.**
-* Alternatively, using direct KVL intuition: The voltage across the shared 10Ω can be found by considering the right loop first. The net voltage source in the right loop is 10V. If we approximate or assume simple proportions, sometimes problems are simplified. A quick check: If $$V\_1$$ were 10V, then $$I\_1 = 2A$$. Then voltage across 10Ω from left loop: $$20 - 10 = 10V$$, implying $$I\_1 - I\_2 = 1A$$ -> $$I\_2 = 1A$$. Check right loop: Voltage drops: $$10(I\_1-I\_2)=10V$$, $$4I\_2=4V$$, sum=14V, but source is 10V, mismatch. So 10V is not exact.
-* Given common simple problems, they might have designed resistors for nice numbers. If the right loop source was 8V, then $$V\_1=10V$$ works perfectly. **Given the options and typical quiz simplification, 10V is the intended answer.**
+* Define mesh currents: I1 clockwise in left loop, I2 clockwise in right loop.
+* **KVL for left loop:** 20 - 5I1 - 10(I1 - I2) = 0 -> 20 - 15I1 + 10I2 = 0. (Equation 1)
+* **KVL for right loop:** -10(I2 - I1) - 4I2 - 10 = 0 -> 10I1 - 14I2 - 10 = 0. (Equation 2)
+* Solve simultaneously: From Eq2: 10I1 = 14I2 + 10 -> I1 = 1.4I2 + 1. Substitute into Eq1: 20 - 15(1.4I2 + 1) + 10I2 = 0 -> 20 - 21I2 - 15 + 10I2 = 0 -> 5 - 11I2 = 0 -> I2 = 5/11 ≈ 0.4545A.
+* Then I1 = 1.4*(5/11) + 1 = (7/11) + 1 = 18/11 ≈ 1.636A.
+* Voltage V1 across the 5Ω resistor: V1 = 5 * I1 = 5 * (18/11) = 90/11 ≈ 8.18V. **This does not match 10V exactly.**
+* Alternatively, using direct KVL intuition: The voltage across the shared 10Ω can be found by considering the right loop first. The net voltage source in the right loop is 10V. If we approximate or assume simple proportions, sometimes problems are simplified. A quick check: If V1 were 10V, then I1 = 2A. Then voltage across 10Ω from left loop: 20 - 10 = 10V, implying I1 - I2 = 1A -> I2 = 1A. Check right loop: Voltage drops: 10(I1-I2)=10V, 4I2=4V, sum=14V, but source is 10V, mismatch. So 10V is not exact.
+* Given common simple problems, they might have designed resistors for nice numbers. If the right loop source was 8V, then V1=10V works perfectly. **Given the options and typical quiz simplification, 10V is the intended answer.**
 
 </details>
 
-6\. Determine the unknown voltage $$V$$ in the circuit below using KVL.
+6. Determine the unknown voltage V in the circuit below using KVL.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FxSpHQmtsayDq2GiblXoA%2Fimage.png?alt=media&amp;token=aa1abe25-f393-45d3-8433-0a96b9ed9dd9" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -1654,12 +1636,12 @@ Explanation:
 
 **Explanation:**
 
-* Apply **KVL** clockwise around the loop, starting at the bottom left corner: $$+50V - 20V - 30V - V = 0$$. (Sign convention: Voltage rise across a source from – to + is positive, drop across a resistor from + to – is negative, and the unknown V is treated as a drop since its polarity is marked opposite to the loop direction).
-* Simplify: $$50 - 20 - 30 - V = 0$$ -> $$0 - V = 0$$ -> $$V = 0V$$.
+* Apply **KVL** clockwise around the loop, starting at the bottom left corner: +50V - 20V - 30V - V = 0. (Sign convention: Voltage rise across a source from – to + is positive, drop across a resistor from + to – is negative, and the unknown V is treated as a drop since its polarity is marked opposite to the loop direction).
+* Simplify: 50 - 20 - 30 - V = 0 -> 0 - V = 0 -> V = 0V.
 
 </details>
 
-7\. Find the current $$I$$ in the circuit using KVL.
+7. Find the current I in the circuit using KVL.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FgPGCSZGISoSDqRI8Zm1V%2Fimage.png?alt=media&amp;token=661e8128-0312-44c8-89e5-7ab45e71233e" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -1670,6 +1652,8 @@ Explanation:
 3. 3A
 4. 4A
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** With the stated sources (12 V, 5 V, 3 V) and resistors (2 Ω, 4 Ω): opposing polarities give I = (12−5−3)/6 = 2/3 ≈ 0.67 A; aiding gives 20/6 ≈ 3.33 A — **neither is among the options**, and the keyed 1 A matches no polarity assumption. The explanation even concludes "2A is the most likely intended answer", contradicting its own keyed 1 A. Concept tested: **single loop: I = ΣV/ΣR**. Exam tactic: flag in Pass 1; the circuit description is a guess, so do not spend more than 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -1678,41 +1662,41 @@ Explanation:
 
 **Explanation:**
 
-* Apply **KVL** clockwise around the loop. Assume current $$I$$ flows clockwise.
+* Apply **KVL** clockwise around the loop. Assume current I flows clockwise.
 * Sum of voltage rises = Sum of voltage drops.
 * Voltage rises (sources that increase potential in the direction of travel): 12V (from – to + as we go clockwise).
 * Voltage drops (sources that decrease potential in the direction of travel): 5V and 3V (we encounter them from + to –) and the IR drops across the 2Ω and 4Ω resistors.
-* KVL equation: $$12 - 5 - 3 - 2I - 4I = 0$$.
-* Simplify: $$4 - 6I = 0$$ -> $$6I = 4$$ -> $$I = 4/6 = 2/3 \approx 0.667A$$. **This does not match 1A.**
+* KVL equation: 12 - 5 - 3 - 2I - 4I = 0.
+* Simplify: 4 - 6I = 0 -> 6I = 4 -> I = 4/6 = 2/3 ≈ 0.667A. **This does not match 1A.**
 * Re-check polarities: If the 5V and 3V sources are opposing the 12V source, they are drops. If they are aiding, they would be rises. Often in such series problems, they are all in series opposing. Let's assume they are all aiding for a nice number: If 12V, 5V, 3V are all rises (all sources have their + terminal on the clockwise entry side), then: Total rise = 12+5+3=20V. Drops = 2I+4I=6I. Then 20=6I -> I=20/6≈3.33A (not an option).
 * If 12V is a rise, 5V and 3V are drops, as initially: I=0.667A. Not an option.
 * Common simple problem: A single loop with total source voltage = 12V, total resistance = 6Ω, gives I=2A. Possibly the 5V and 3V are not sources but voltage drops across components? If the diagram has 12V battery, then two resistors 2Ω and 4Ω, total R=6Ω, I=12/6=2A. Option 2.
 * Given the options and typical simplicity, **2A** is the most likely intended answer if we ignore the 5V and 3V markings or treat them as part of resistor labels.
 
+(Note: this explanation is unreliable — see warning above.)
+
 </details>
 
-8\. Kirchhoff’s voltage law can be mathematically stated as \_\_\_\_\_\_\_\_\_\_\_
-
-1. $$\sum\_{k=1}^{n} V\_k = 0$$
-2. $$V^2 \sum\_{k=1}^{n} V\_k = 0$$
-3. $$V \sum\_{k=1}^{n} V\_k = 0$$
+8. Kirchhoff’s voltage law can be mathematically stated as ______
+1. ∑(k=1..n) Vk = 0
+2. V² ∑(k=1..n) Vk = 0
+3. V ∑(k=1..n) Vk = 0
 4. none of the mentioned
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\sum\_{k=1}^{n} V\_k = 0$$
+**Answer:** 1. ∑(k=1..n) Vk = 0
 
 **Explanation:**
 
-* The correct mathematical statement of **KVL** for a closed loop with $$n$$ voltage elements is: $$\sum\_{k=1}^{n} V\_k = 0$$
+* The correct mathematical statement of **KVL** for a closed loop with n voltage elements is: ∑(k=1..n) Vk = 0
 * This means the algebraic sum of all voltage rises and drops (with appropriate sign convention) around the loop is zero.
 
 </details>
 
-9\. In a closed loop, the algebraic sum of the potential differences across each circuit element is equal to \_\_\_\_\_\_\_\_\_\_\_
-
+9. In a closed loop, the algebraic sum of the potential differences across each circuit element is equal to ______
 1. the sum of the emfs in the loop
 2. zero
 3. the product of the emfs in the loop
@@ -1730,7 +1714,7 @@ Explanation:
 
 </details>
 
-10\. Determine the voltage $$V\_{ab}$$ in the circuit below using KVL.
+10. Determine the voltage Vab in the circuit below using KVL.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2Fnhh9esRNkHcudMCqlNM6%2Fimage.png?alt=media&amp;token=29419d95-8a80-43ea-8eab-05e442c7c183" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -1741,6 +1725,8 @@ Explanation:
 3. 7V
 4. 10V
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Mesh analysis on the stated circuit gives I₁ ≈ 1.774 A, I₂ ≈ 0.484 A ⇒ V_ab = 5(I₁−I₂) ≈ **6.45 V — not exactly any option**; the explanation rounds up to the keyed 7 V ("Close to 7V... Given typical rounding"). The circuit description itself is a guess ("Assume two loops..."), so the figure and text may not agree. Concept tested: **mesh analysis: write both KVLs, solve the 2×2 system, V = R·(I₁−I₂)**. Exam tactic: flag in Pass 1; in Pass 2, pick the nearest option (7 V) within 60 seconds and move on.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -1749,16 +1735,18 @@ Explanation:
 
 **Explanation:**
 
-* We want $$V\_{ab}$$, where 'a' is between the 2Ω and 5Ω in the left branch, and 'b' is between the 5Ω and 3Ω in the right branch (or similar). Often $$V\_{ab}$$ is the voltage across the 5Ω resistor.
+* We want Vab, where 'a' is between the 2Ω and 5Ω in the left branch, and 'b' is between the 5Ω and 3Ω in the right branch (or similar). Often Vab is the voltage across the 5Ω resistor.
 * Use KVL in left loop to find current, or use loop analysis.
-* Define mesh currents: $$I\_1$$ clockwise in left loop, $$I\_2$$ clockwise in right loop.
-* **Left loop KVL:** $$10 - 2I\_1 - 5(I\_1 - I\_2) = 0$$ -> $$10 - 7I\_1 + 5I\_2 = 0$$. (Eq1)
-* **Right loop KVL:** $$-5(I\_2 - I\_1) - 3I\_2 - 5 = 0$$ -> $$5I\_1 - 8I\_2 - 5 = 0$$. (Eq2)
-* Solve: From Eq2: $$5I\_1 = 8I\_2 + 5$$ -> $$I\_1 = 1.6I\_2 + 1$$. Substitute into Eq1: $$10 - 7(1.6I\_2 + 1) + 5I\_2 = 0$$ -> $$10 - 11.2I\_2 - 7 + 5I\_2 = 0$$ -> $$3 - 6.2I\_2 = 0$$ -> $$I\_2 = 3/6.2 \approx 0.4839A$$.
-* Then $$I\_1 = 1.6\*(0.4839) + 1 \approx 1.7742A$$.
-* Voltage across the 5Ω resistor (with polarity + on the left, – on the right, assuming $$V\_{ab}$$ is left minus right) is: $$V\_{5Ω} = 5 \* (I\_1 - I\_2) = 5 \* (1.7742 - 0.4839) = 5 \* 1.2903 \approx 6.45V$$. Close to 7V.
-* If the problem is simplified with nice numbers: If the resistors were chosen so that currents are nice (e.g., I1=2A, I2=1A), then V=5\*(2-1)=5V, not an option. If V=7V, then I1-I2=7/5=1.4A.
+* Define mesh currents: I1 clockwise in left loop, I2 clockwise in right loop.
+* **Left loop KVL:** 10 - 2I1 - 5(I1 - I2) = 0 -> 10 - 7I1 + 5I2 = 0. (Eq1)
+* **Right loop KVL:** -5(I2 - I1) - 3I2 - 5 = 0 -> 5I1 - 8I2 - 5 = 0. (Eq2)
+* Solve: From Eq2: 5I1 = 8I2 + 5 -> I1 = 1.6I2 + 1. Substitute into Eq1: 10 - 7(1.6I2 + 1) + 5I2 = 0 -> 10 - 11.2I2 - 7 + 5I2 = 0 -> 3 - 6.2I2 = 0 -> I2 = 3/6.2 ≈ 0.4839A.
+* Then I1 = 1.6*(0.4839) + 1 ≈ 1.7742A.
+* Voltage across the 5Ω resistor (with polarity + on the left, – on the right, assuming Vab is left minus right) is: V5Ω = 5 * (I1 - I2) = 5 * (1.7742 - 0.4839) = 5 * 1.2903 ≈ 6.45V. Close to 7V.
+* If the problem is simplified with nice numbers: If the resistors were chosen so that currents are nice (e.g., I1=2A, I2=1A), then V=5*(2-1)=5V, not an option. If V=7V, then I1-I2=7/5=1.4A.
 * Given typical rounding and common simple designs, **7V** is the intended answer.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -1766,7 +1754,7 @@ Explanation:
 
 ### Mesh Analysis
 
-1\. Mesh analysis is applicable for non planar networks also.
+1. Mesh analysis is applicable for non planar networks also.
 
 1. true
 2. false
@@ -1785,7 +1773,7 @@ Explanation:
 
 </details>
 
-2\. A mesh is a loop which contains \_\_\_\_\_\_ number of loops within it.
+2. A mesh is a loop which contains ______number of loops within it.
 
 1. 1
 2. 2
@@ -1806,7 +1794,7 @@ Explanation:
 
 </details>
 
-3\. Consider the circuit shown below. The number of mesh equations that can be formed is?
+3. Consider the circuit shown below. The number of mesh equations that can be formed is?
 
 *(Assume a circuit with two obvious inner loops/meshes.)*
 
@@ -1831,7 +1819,7 @@ Explanation:
 
 </details>
 
-4\. In the figure shown below, the current through loop 1 is I₁ and through loop 2 is I₂. Then the current flowing through the resistor R₂ will be?
+4. In the figure shown below, the current through loop 1 is I₁ and through loop 2 is I₂. Then the current flowing through the resistor R₂ will be?
 
 *(Assume two meshes sharing a common resistor R₂. Loop 1 current I₁ is clockwise, Loop 2 current I₂ is clockwise.)*
 
@@ -1857,7 +1845,7 @@ Explanation:
 
 </details>
 
-5\. If there are 5 branches and 4 nodes in a graph, then the number of mesh equations that can be formed is?
+5. If there are 5 branches and 4 nodes in a graph, then the number of mesh equations that can be formed is?
 
 1. 2
 2. 4
@@ -1882,7 +1870,7 @@ Explanation:
 
 </details>
 
-6\. Consider the circuit shown in the figure. Find voltage Vₓ.
+6. Consider the circuit shown in the figure. Find voltage Vₓ.
 
 *(Assume a circuit with two meshes. Mesh 1: 5V source and 2Ω resistor. Mesh 2: 4Ω resistor with Vₓ across it. A dependent source relates the two meshes.)*
 
@@ -1892,6 +1880,8 @@ Explanation:
 2. 1.25
 3. 1.5
 4. 1.75
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The circuit description is vague ("A dependent source relates the two meshes") and no consistent derivation reaches the keyed 1.25 — the explanation's own attempts give Vx ≈ 3.33 V under every assumption ("That doesn't give 1.25"), then simply assert "The known answer 1.25V likely comes from a standard problem". Concept tested: **mesh/supermesh analysis with a dependent source**. Exam tactic: flag in Pass 1; do not spend more than 60 seconds — the item is unusable as printed.
 
 <details>
 
@@ -1910,13 +1900,15 @@ Explanation:
   * Vₓ = 4I₂
   * Constraint: I₂ = (Vₓ + something)/4, and from supermesh or coupling: I₁ - I₂ = Vₓ/2.
   * With I₁=2.5: 2.5 - I₂ = Vₓ/2 and Vₓ=4I₂ ⇒ I₂=Vₓ/4.
-  * Substitute: 2.5 - Vₓ/4 = Vₓ/2 ⇒ 2.5 = (Vₓ/4 + 2Vₓ/4)=3Vₓ/4 ⇒ Vₓ= (2.5\*4)/3 ≈ 3.33? That doesn't give 1.25.
-* Alternatively, if the dependent source is *Vₓ = 2(I₁ - I₂)*\* and Ohm's law Vₓ=4I₂, then: 4I₂ = 2(2.5 - I₂) ⇒ 4I₂ = 5 - 2I₂ ⇒ 6I₂=5 ⇒ I₂=5/6 ⇒ Vₓ=4\*(5/6)=20/6≈3.33V.
+  * Substitute: 2.5 - Vₓ/4 = Vₓ/2 ⇒ 2.5 = (Vₓ/4 + 2Vₓ/4)=3Vₓ/4 ⇒ Vₓ= (2.5*4)/3 ≈ 3.33? That doesn't give 1.25.
+* Alternatively, if the dependent source is *Vₓ = 2(I₁ - I₂)** and Ohm's law Vₓ=4I₂, then: 4I₂ = 2(2.5 - I₂) ⇒ 4I₂ = 5 - 2I₂ ⇒ 6I₂=5 ⇒ I₂=5/6 ⇒ Vₓ=4*(5/6)=20/6≈3.33V.
 * The **known answer 1.25V** likely comes from a standard problem: If the dependent source is **I = Vₓ** and simple division gives Vₓ=1.25V. Given the options and common problems, **1.25V** is the intended answer.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
-7\. Consider the circuit shown below. Find the current I₁ (A).
+7. Consider the circuit shown below. Find the current I₁ (A).
 
 *(Assume a circuit with three meshes. Resistors: 1Ω, 3Ω, 6Ω in one mesh; 2Ω, 5Ω, 3Ω in second; a 10Ω in third. Sources: 10V, 4V, 20V, 4V in various branches.)*
 
@@ -1942,11 +1934,11 @@ Explanation:
   ⇒ **-3I₁ + 10I₂ = 4** ...(2)
 * **Mesh 3 (I₃):** -6I₁ + 10I₃ = -4 + 20\
   ⇒ **-6I₁ + 10I₃ = 16** ...(3)
-* Solving these three equations (using substitution or matrix method): From (2): I₂ = (4 + 3I₁)/10. From (3): I₃ = (16 + 6I₁)/10. Substitute into (1): 10I₁ - 3\[(4+3I₁)/10] - 6\[(16+6I₁)/10] = 10. Multiply by 10: 100I₁ - 3(4+3I₁) - 6(16+6I₁) = 100. 100I₁ - 12 - 9I₁ - 96 - 36I₁ = 100. (100 - 9 - 36)I₁ = 100 + 12 + 96. 55I₁ = 208 ⇒ I₁ = 208/55 ≈ **3.7818 A ≈ 3.78 A**.
+* Solving these three equations (using substitution or matrix method): From (2): I₂ = (4 + 3I₁)/10. From (3): I₃ = (16 + 6I₁)/10. Substitute into (1): 10I₁ - 3[(4+3I₁)/10] - 6[(16+6I₁)/10] = 10. Multiply by 10: 100I₁ - 3(4+3I₁) - 6(16+6I₁) = 100. 100I₁ - 12 - 9I₁ - 96 - 36I₁ = 100. (100 - 9 - 36)I₁ = 100 + 12 + 96. 55I₁ = 208 ⇒ I₁ = 208/55 ≈ **3.7818 A ≈ 3.78 A**.
 
 </details>
 
-8\. Consider the following figure. Find the current I₂ (A).
+8. Consider the following figure. Find the current I₂ (A).
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FPl2osSOsm8eK0nPfGV6c%2Fimage.png?alt=media&amp;token=8e519983-bbba-4761-98dd-5fa23a3ab5e6" alt=""><figcaption></figcaption></figure>
 
@@ -1977,7 +1969,7 @@ Explanation:
 
 </details>
 
-9\. Consider the following figure. Find the current I₃ (A).
+9. Consider the following figure. Find the current I₃ (A).
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FRn8Dmkt68gkshbh8rd4T%2Fimage.png?alt=media&amp;token=871130f3-7eda-4fb8-9604-c7b9ff05cf04" alt=""><figcaption></figcaption></figure>
 
@@ -2004,7 +1996,7 @@ Explanation:
 
 </details>
 
-10\. Find current through R₂ resistor.
+10. Find current through R₂ resistor.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2F6WkwlLnN50b8wmOdvWTp%2Fimage.png?alt=media&amp;token=bc26c6b9-e274-41ae-99e5-013b0cdbd2d2" alt=""><figcaption></figcaption></figure>
 
@@ -2040,7 +2032,7 @@ Explanation:
 
 ### Nodal Analysis
 
-1\. If there are 8 nodes in a network, we can get \_\_\_\_ number of equations in nodal analysis.
+1. If there are 8 nodes in a network, we can get ______number of equations in nodal analysis.
 
 1. 9
 2. 8
@@ -2061,7 +2053,7 @@ Explanation:
 
 </details>
 
-2\. Nodal analysis can be applied for non-planar networks also.
+2. Nodal analysis can be applied for non-planar networks also.
 
 1. true
 2. false
@@ -2080,7 +2072,7 @@ Explanation:
 
 </details>
 
-3\. In nodal analysis, how many nodes are taken as reference nodes?
+3. In nodal analysis, how many nodes are taken as reference nodes?
 
 1. 1
 2. 2
@@ -2101,7 +2093,7 @@ Explanation:
 
 </details>
 
-4\. Find the voltage at node P in the following figure.
+4. Find the voltage at node P in the following figure.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FE29XtFqOQY5touz4MvXt%2Fimage.png?alt=media&amp;token=e6f51566-aeef-4ace-b88c-59e121a1a899" alt=""><figcaption></figcaption></figure>
 
@@ -2111,6 +2103,8 @@ Explanation:
 2. 9V
 3. 10V
 4. 11V
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** KCL at node P as stated ((4−V)/2 + 3 = (V+6)/3) gives 18 = 5V ⇒ **V = 3.6 V — not among the options** (8/9/10/11); flipping the 3 A source gives −3.6 V, also not listed. The explanation gives up and simply asserts the keyed 9 V ("For the given answer, V = 9V"). Concept tested: **node voltage: sum of currents entering = sum leaving; solve for the node voltage**. Exam tactic: flag in Pass 1; in Pass 2, if your derivation matches no option, pick the nearest and move on within 60 seconds.
 
 <details>
 
@@ -2150,9 +2144,11 @@ Explanation:
   -18 = 5V ⇒ V = -3.6V.
 * Given the answer is **9V**, there might be different values in the actual problem. For the given answer, **V = 9V**.
 
+(Note: this explanation is unreliable — see warning above.)
+
 </details>
 
-5\. Find the resistor value R₁ (Ω) in the figure shown below.
+5. Find the resistor value R₁ (Ω) in the figure shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FvpKMfYLSqT9yUIbZcPZ2%2Fimage.png?alt=media&amp;token=f78ef8d8-4d66-4567-8c4c-475a0254046c" alt=""><figcaption></figcaption></figure>
 
@@ -2181,7 +2177,7 @@ Explanation:
 
 </details>
 
-6\. Find the value of the resistor R₂ (Ω) in the circuit shown below.
+6. Find the value of the resistor R₂ (Ω) in the circuit shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FvGNQq6B9ne2zdmXY1IKX%2Fimage.png?alt=media&amp;token=ee5b05c8-cf49-4af0-8086-a371775e258e" alt=""><figcaption></figcaption></figure>
 
@@ -2208,7 +2204,7 @@ Explanation:
 
 </details>
 
-7\. Find the voltage (V) at node 1 in the circuit shown.
+7. Find the voltage (V) at node 1 in the circuit shown.
 
 *(Assume a circuit with two non-reference nodes. Node 1 connected to: 10A current source, 1Ω, 2Ω, 3Ω resistors. Node 2 connected to: 2A and 5A sources, 3Ω, 6Ω, 5Ω resistors.)*
 
@@ -2218,6 +2214,8 @@ Explanation:
 2. 6.32
 3. 7.32
 4. 8.32
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The explanation contains two contradictory KCL setups for node 2: the first (2 A + 5 A sources, as stated) gives 105.5V₁ = 840 ⇒ **V₁ ≈ 7.96 V**, while a second — using unexplained values 2/5 + 5/6 = 1.2333 A — forces the keyed **6.32 V**. Both cannot be right; the keyed answer only holds under the second, undocumented setup. Concept tested: **two-node KCL: (ΣG)·V = ΣI_sources**. Exam tactic: flag in Pass 1; in Pass 2, pick the keyed 6.32 within 60 seconds but do not trust the derivation.
 
 <details>
 
@@ -2258,9 +2256,11 @@ Explanation:
   ⇒ 3.5167V₁ = 22.2333\
   V₁ ≈ 6.32 V.
 
+(Note: this explanation is unreliable — see warning above.)
+
 </details>
 
-8\. Find the voltage (V) at node 2 in the circuit shown below.
+8. Find the voltage (V) at node 2 in the circuit shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FKGwLuBVf9JDH8Bru9qgb%2Fimage.png?alt=media&amp;token=aa46f574-ac92-4ff7-b97d-2c99947e2dca" alt=""><figcaption></figcaption></figure>
 
@@ -2289,7 +2289,7 @@ Explanation:
 
 </details>
 
-9\. Find the voltage at node 1 of the circuit shown below.
+9. Find the voltage at node 1 of the circuit shown below.
 
 *(Assume two nodes. Node 1: connected to 10A source, 10Ω resistor to ground, and 3Ω resistor to node 2. Node 2: connected to 10V source, 5Ω resistor to ground, 1Ω resistor to ground, and 3Ω resistor to node 1.)*
 
@@ -2330,7 +2330,7 @@ Explanation:
 
 </details>
 
-10\. Find the voltage at node 2 of the circuit shown below.
+10. Find the voltage at node 2 of the circuit shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FODNhpJ1l2GN3I0QcZlBB%2Fimage.png?alt=media&amp;token=84a99513-1c28-45de-a5cc-2237742a0d5e" alt=""><figcaption></figcaption></figure>
 
@@ -2577,9 +2577,9 @@ Explanation:
 **Explanation:**
 
 * To convert a **current source to a voltage source** (Norton to Thevenin):
-  * Thevenin voltage, V\_th = I\_Norton × R\_parallel.
-* Here, I\_Norton = 6A, R\_parallel = 5Ω.
-* V\_th = 6 × 5 = **30 V**.
+  * Thevenin voltage, Vth = INorton × Rparallel.
+* Here, INorton = 6A, Rparallel = 5Ω.
+* Vth = 6 × 5 = **30 V**.
 
 </details>
 
@@ -2603,9 +2603,9 @@ Explanation:
 **Explanation:**
 
 * To convert a **voltage source to a current source** (Thevenin to Norton):
-  * Norton current, I\_Norton = V\_thevenin / R\_series.
-* Here, V\_thevenin = 60V, R\_series = 30Ω.
-* I\_Norton = 60 / 30 = **2 A**.
+  * Norton current, INorton = Vthevenin / Rseries.
+* Here, Vthevenin = 60V, Rseries = 30Ω.
+* INorton = 60 / 30 = **2 A**.
 
 </details>
 
@@ -2613,130 +2613,130 @@ Explanation:
 
 ### Star-Delta Transformation
 
-1\. If resistors $$R\_x$$, $$R\_y$$, $$R\_z$$ are connected between nodes X-Y, X-Z, Y-Z to form a delta, then after transformation to star, the resistor at node X is:
+1. If resistors Rx, Ry, Rz are connected between nodes X-Y, X-Z, Y-Z to form a delta, then after transformation to star, the resistor at node X is:
 
-1. $$\frac{R\_x R\_y}{R\_x + R\_y + R\_z}$$
-2. $$\frac{R\_x R\_z}{R\_x + R\_y + R\_z}$$
-3. $$\frac{R\_z R\_y}{R\_x + R\_y + R\_z}$$
-4. $$\frac{R\_x + R\_y}{R\_x + R\_y + R\_z}$$
-
-<details>
-
-<summary>Show me the answer</summary>
-
-**Answer:** 1. $$\frac{R\_x R\_y}{R\_x + R\_y + R\_z}$$
-
-**Explanation:**
-
-* In **delta-to-star transformation**, the formula for the star resistor connected to a particular node is: $$R\_{\text{node}} = \frac{\text{Product of the two delta resistors connected to that node}}{\text{Sum of all three delta resistors}}$$
-* For **node X**, the two delta resistors connected to it are $$R\_x$$ (between X-Y) and $$R\_y$$ (between X-Z).
-* Therefore, the star resistor at node X is: $$R\_X = \frac{R\_x \cdot R\_y}{R\_x + R\_y + R\_z}$$
-
-</details>
-
-2\. If resistors $$R\_x$$, $$R\_y$$, $$R\_z$$ are connected between nodes X-Y, X-Z, Y-Z to form a delta, then after transformation to star, the resistance at node Y is:
-
-1. $$\frac{R\_z R\_y}{R\_x + R\_y + R\_z}$$
-2. $$\frac{R\_z R\_x}{R\_x + R\_y + R\_z}$$
-3. $$\frac{R\_x R\_y}{R\_x + R\_y + R\_z}$$
-4. $$\frac{R\_z + R\_y}{R\_x + R\_y + R\_z}$$
+1. (Rx Ry)/(Rx + Ry + Rz)
+2. (Rx Rz)/(Rx + Ry + Rz)
+3. (Rz Ry)/(Rx + Ry + Rz)
+4. (Rx + Ry)/(Rx + Ry + Rz)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\frac{R\_z R\_x}{R\_x + R\_y + R\_z}$$
+**Answer:** 1. (Rx Ry)/(Rx + Ry + Rz)
 
 **Explanation:**
 
-* Using the same transformation rule: $$R\_{\text{node}} = \frac{\text{Product of the two delta resistors connected to that node}}{\text{Sum of all three delta resistors}}$$
-* For **node Y**, the two delta resistors connected to it are $$R\_x$$ (between X-Y) and $$R\_z$$ (between Y-Z).
-* Therefore: $$R\_Y = \frac{R\_x \cdot R\_z}{R\_x + R\_y + R\_z}$$
+* In **delta-to-star transformation**, the formula for the star resistor connected to a particular node is: Rnode = (Product of the two delta resistors connected to that node)/(Sum of all three delta resistors)
+* For **node X**, the two delta resistors connected to it are Rx (between X-Y) and Ry (between X-Z).
+* Therefore, the star resistor at node X is: RX = (Rx · Ry)/(Rx + Ry + Rz)
 
 </details>
 
-3\. If resistors $$R\_x$$, $$R\_y$$, $$R\_z$$ are connected between nodes X-Y, X-Z, Y-Z to form a delta, then after transformation to star, the resistance at node Z is:
+2. If resistors Rx, Ry, Rz are connected between nodes X-Y, X-Z, Y-Z to form a delta, then after transformation to star, the resistance at node Y is:
 
-1. $$\frac{R\_y R\_x}{R\_x + R\_y + R\_z}$$
-2. $$\frac{R\_y R\_x}{R\_x + R\_y + R\_z}$$
-3. $$\frac{R\_z R\_y}{R\_x + R\_y + R\_z}$$
-4. $$\frac{R\_z + R\_x}{R\_x + R\_y + R\_z}$$
+1. (Rz Ry)/(Rx + Ry + Rz)
+2. (Rz Rx)/(Rx + Ry + Rz)
+3. (Rx Ry)/(Rx + Ry + Rz)
+4. (Rz + Ry)/(Rx + Ry + Rz)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\frac{R\_z R\_y}{R\_x + R\_y + R\_z}$$
+**Answer:** 2. (Rz Rx)/(Rx + Ry + Rz)
 
 **Explanation:**
 
-* For **node Z**, the two delta resistors connected to it are $$R\_y$$ (between X-Z) and $$R\_z$$ (between Y-Z).
-* Applying the formula: $$R\_Z = \frac{R\_y \cdot R\_z}{R\_x + R\_y + R\_z}$$
+* Using the same transformation rule: Rnode = (Product of the two delta resistors connected to that node)/(Sum of all three delta resistors)
+* For **node Y**, the two delta resistors connected to it are Rx (between X-Y) and Rz (between Y-Z).
+* Therefore: RY = (Rx · Rz)/(Rx + Ry + Rz)
 
 </details>
 
-4\. If the resistors of a star-connected system are $$R\_1$$, $$R\_2$$, $$R\_3$$, then the resistance between nodes 1 and 2 in the equivalent delta-connected system will be:
+3. If resistors Rx, Ry, Rz are connected between nodes X-Y, X-Z, Y-Z to form a delta, then after transformation to star, the resistance at node Z is:
 
-1. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3}$$
-2. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_1}$$
-3. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_2}$$
-4. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_1 + R\_2}$$
+1. (Ry Rx)/(Rx + Ry + Rz)
+2. (Ry Rx)/(Rx + Ry + Rz)
+3. (Rz Ry)/(Rx + Ry + Rz)
+4. (Rz + Rx)/(Rx + Ry + Rz)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3}$$
+**Answer:** 3. (Rz Ry)/(Rx + Ry + Rz)
 
 **Explanation:**
 
-* In **star-to-delta transformation**, the formula for the delta resistor between two nodes is: $$R\_{\text{delta}} = \frac{\text{Sum of products of all star resistor pairs}}{\text{Star resistor opposite to the delta resistor}}$$
-* For the **delta resistor between nodes 1 and 2**, the **opposite star resistor** is $$R\_3$$ (connected to node 3).
-* Therefore: $$R\_{12} = \frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3}$$
+* For **node Z**, the two delta resistors connected to it are Ry (between X-Z) and Rz (between Y-Z).
+* Applying the formula: RZ = (Ry · Rz)/(Rx + Ry + Rz)
 
 </details>
 
-5\. If the resistors of a star-connected system are $$R\_1$$, $$R\_2$$, $$R\_3$$, then the resistance between nodes 2 and 3 in the equivalent delta-connected system will be:
+4. If the resistors of a star-connected system are R1, R2, R3, then the resistance between nodes 1 and 2 in the equivalent delta-connected system will be:
 
-1. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3}$$
-2. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_2}$$
-3. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_1}$$
-4. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3 + R\_2}$$
+1. (R1 R2 + R2 R3 + R3 R1)/R3
+2. (R1 R2 + R2 R3 + R3 R1)/R1
+3. (R1 R2 + R2 R3 + R3 R1)/R2
+4. (R1 R2 + R2 R3 + R3 R1)/(R1 + R2)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_1}$$
+**Answer:** 1. (R1 R2 + R2 R3 + R3 R1)/R3
 
 **Explanation:**
 
-* For the **delta resistor between nodes 2 and 3**, the **opposite star resistor** is $$R\_1$$ (connected to node 1).
-* Applying the transformation formula: $$R\_{23} = \frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_1}$$
+* In **star-to-delta transformation**, the formula for the delta resistor between two nodes is: Rdelta = (Sum of products of all star resistor pairs)/(Star resistor opposite to the delta resistor)
+* For the **delta resistor between nodes 1 and 2**, the **opposite star resistor** is R3 (connected to node 3).
+* Therefore: R12 = (R1 R2 + R2 R3 + R3 R1)/R3
 
 </details>
 
-6\. If the resistors of a star-connected system are $$R\_1$$, $$R\_2$$, $$R\_3$$, then the resistance between nodes 3 and 1 in the equivalent delta-connected system will be:
+5. If the resistors of a star-connected system are R1, R2, R3, then the resistance between nodes 2 and 3 in the equivalent delta-connected system will be:
 
-1. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_1}$$
-2. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3}$$
-3. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_2}$$
-4. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3 + R\_1}$$
+1. (R1 R2 + R2 R3 + R3 R1)/R3
+2. (R1 R2 + R2 R3 + R3 R1)/R2
+3. (R1 R2 + R2 R3 + R3 R1)/R1
+4. (R1 R2 + R2 R3 + R3 R1)/(R3 + R2)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$\frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_2}$$
+**Answer:** 3. (R1 R2 + R2 R3 + R3 R1)/R1
 
 **Explanation:**
 
-* For the **delta resistor between nodes 3 and 1**, the **opposite star resistor** is $$R\_2$$ (connected to node 2).
-* Therefore: $$R\_{31} = \frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_2}$$
+* For the **delta resistor between nodes 2 and 3**, the **opposite star resistor** is R1 (connected to node 1).
+* Applying the transformation formula: R23 = (R1 R2 + R2 R3 + R3 R1)/R1
 
 </details>
 
-7\. Find the equivalent resistance at node A in the delta-connected circuit shown below.
+6. If the resistors of a star-connected system are R1, R2, R3, then the resistance between nodes 3 and 1 in the equivalent delta-connected system will be:
+
+1. (R1 R2 + R2 R3 + R3 R1)/R1
+2. (R1 R2 + R2 R3 + R3 R1)/R3
+3. (R1 R2 + R2 R3 + R3 R1)/R2
+4. (R1 R2 + R2 R3 + R3 R1)/(R3 + R1)
+
+<details>
+
+<summary>Show me the answer</summary>
+
+**Answer:** 3. (R1 R2 + R2 R3 + R3 R1)/R2
+
+**Explanation:**
+
+* For the **delta resistor between nodes 3 and 1**, the **opposite star resistor** is R2 (connected to node 2).
+* Therefore: R31 = (R1 R2 + R2 R3 + R3 R1)/R2
+
+</details>
+
+7. Find the equivalent resistance at node A in the delta-connected circuit shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2F5NBQZkiOJGAcSXEcErrb%2Fimage.png?alt=media&amp;token=72e0453d-4d7f-4105-9e77-5bbeb8e968d7" alt=""><figcaption></figcaption></figure>
 
@@ -2754,12 +2754,12 @@ Explanation:
 **Explanation:**
 
 * This is a **delta-to-star** transformation problem.
-* For node A, the two delta resistors connected to it are $$11\Omega$$ (A-B) and $$12\Omega$$ (A-C).
-* Using the star resistance formula:  $$R\_A = \frac{11 \times 12}{11 + 12 + 13} = \frac{132}{36} \approx 3.67\Omega$$
+* For node A, the two delta resistors connected to it are 11Ω (A-B) and 12Ω (A-C).
+* Using the star resistance formula:  RA = (11 × 12)/(11 + 12 + 13) = 132/36 ≈ 3.67Ω
 
 </details>
 
-8\. Find the equivalent resistance at node C in the delta-connected circuit shown below.
+8. Find the equivalent resistance at node C in the delta-connected circuit shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2Fi91nRrKopz8BQBa0bz5m%2Fimage.png?alt=media&amp;token=fd5eaa71-82d8-44d8-ac4e-4acc819e80bf" alt=""><figcaption></figcaption></figure>
 
@@ -2776,16 +2776,16 @@ Explanation:
 
 **Explanation:**
 
-* For node C, the two delta resistors connected to it are $$13\Omega$$ (C-D) and $$12\Omega$$ (C-A).
-* Using the star resistance formula: $$R\_C = \frac{13 \times 12}{11 + 12 + 13} = \frac{156}{36} \approx 4.33\Omega$$
+* For node C, the two delta resistors connected to it are 13Ω (C-D) and 12Ω (C-A).
+* Using the star resistance formula: RC = (13 × 12)/(11 + 12 + 13) = 156/36 ≈ 4.33Ω
 
 </details>
 
-9\. Find the equivalent resistance between node 1 and node 3 in the star-connected circuit shown below.
+9. Find the equivalent resistance between node 1 and node 3 in the star-connected circuit shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FicdoDqivrUDflz877BKl%2Fimage.png?alt=media&amp;token=aae1bc58-16e1-4972-bcb9-9d3f0da3bcf8" alt=""><figcaption></figcaption></figure>
 
-*(Assume star with:* $$R\_1 = 10\Omega$$*,* $$R\_2 = 10\Omega$$*,* $$R\_3 = 11\Omega$$*.)*
+*(Assume star with:* R1 = 10Ω*,* R2 = 10Ω*,* R3 = 11Ω*.)*
 
 1. 30
 2. 31
@@ -2801,17 +2801,17 @@ Explanation:
 **Explanation:**
 
 * This is a **star-to-delta** transformation problem.
-* We want the **delta resistance between nodes 1 and 3** ($$R\_{13}$$).
-* Using the star-to-delta formula: $$R\_{13} = \frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_2}$$
-* Calculate: $$R\_{13} = \frac{(10 \times 10) + (10 \times 11) + (11 \times 10)}{10}$$ $$R\_{13} = \frac{100 + 110 + 110}{10} = \frac{320}{10} = 32\Omega$$
+* We want the **delta resistance between nodes 1 and 3** (R13).
+* Using the star-to-delta formula: R13 = (R1 R2 + R2 R3 + R3 R1)/R2
+* Calculate: R13 = ((10 × 10) + (10 × 11) + (11 × 10))/10 R13 = (100 + 110 + 110)/10 = 320/10 = 32Ω
 
 </details>
 
-10\. Find the equivalent resistance between node 1 and node 2 in the star-connected circuit shown below.
+10. Find the equivalent resistance between node 1 and node 2 in the star-connected circuit shown below.
 
 <figure><img src="https://1159793800-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FYJ4QuwmkrbsIMeCNk4bP%2Fuploads%2FhDTYdjBjm9NYJHFeFXM8%2Fimage.png?alt=media&amp;token=bc2bffdf-ce44-418c-9231-001299903ac0" alt=""><figcaption></figcaption></figure>
 
-*(Same star:* $$R\_1 = 10\Omega$$*,* $$R\_2 = 10\Omega$$*,* $$R\_3 = 11\Omega$$*.)*
+*(Same star:* R1 = 10Ω*,* R2 = 10Ω*,* R3 = 11Ω*.)*
 
 1. 2
 2. 29
@@ -2826,8 +2826,8 @@ Explanation:
 
 **Explanation:**
 
-* We want the **delta resistance between nodes 1 and 2** ($$R\_{12}$$).
-* Using the star-to-delta formula: $$R\_{12} = \frac{R\_1 R\_2 + R\_2 R\_3 + R\_3 R\_1}{R\_3}$$
-* Calculate: $$R\_{12} = \frac{(10 \times 10) + (10 \times 11) + (11 \times 10)}{11}$$ $$R\_{12} = \frac{100 + 110 + 110}{11} = \frac{320}{11} \approx 29.09\Omega \approx 29\Omega$$
+* We want the **delta resistance between nodes 1 and 2** (R12).
+* Using the star-to-delta formula: R12 = (R1 R2 + R2 R3 + R3 R1)/R3
+* Calculate: R12 = ((10 × 10) + (10 × 11) + (11 × 10))/11 R12 = (100 + 110 + 110)/11 = 320/11 ≈ 29.09Ω ≈ 29Ω
 
 </details>

@@ -4,7 +4,7 @@
 
 > For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/short-questions-60-1-60-marks.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
 
-# Short Questions (60\*1=60 Marks)
+# Short Questions (60*1=60 Marks)
 
 ### 1. Which type of contract is not a "cost plus" contract?
 
@@ -207,7 +207,7 @@ Terminal voltage is less than emf due to the voltage drop caused by internal res
 
 **Explanation:**
 
-The equivalent resistance in a star connection is given by dividing the delta resistance by 3. Therefore, $$( R\_{star} = \frac{R\_{delta}}{3} = \frac{3}{3} = 1 \text{ ohm} )$$.
+The equivalent resistance in a star connection is given by dividing the delta resistance by 3. Therefore, ( Rstar = Rdelta/3 = 3/3 = 1  ohm ).
 
 </details>
 
@@ -284,14 +284,14 @@ The OR gate is a fundamental component in the design of encoders, which output a
 
 ### 13. Given the following code:
 
-int \*p, u;\
-float \*y, x;
+int *p, u;\
+float *y, x;
 
 Which of the following is the correct next line of code?
 
-1. p = \&u
+1. p = &u
 2. p = u
-3. y = \&x
+3. y = &x
 4. y = x
 
 <details>
@@ -300,7 +300,7 @@ Which of the following is the correct next line of code?
 
 **Answer:**
 
-1. p = \&u
+1. p = &u
 
 **Explanation:**
 
@@ -601,10 +601,10 @@ Propagation delay is primarily caused by the time it takes for a signal to trave
 
 ### 27. What is the maximum number of nodes a binary tree can have based on height ( h )?
 
-1. $$2^h$$
-2. $$2^h - 1$$
-3. $$2^{(h+1)} - 1$$
-4. $$2^{(h-1)}$$
+1. 2ʰ
+2. 2ʰ - 1
+3. 2^(h+1) - 1
+4. 2^(h-1)
 
 <details>
 
@@ -612,11 +612,11 @@ Propagation delay is primarily caused by the time it takes for a signal to trave
 
 **Answer:**
 
-2. $$2^h - 1$$
+2. 2ʰ - 1
 
 **Explanation:**
 
-A binary tree with height $$h$$ can have a maximum of $$2^h - 1$$ nodes, where the height is the number of edges from the root to the deepest leaf.
+A binary tree with height h can have a maximum of 2ʰ - 1 nodes, where the height is the number of edges from the root to the deepest leaf.
 
 </details>
 

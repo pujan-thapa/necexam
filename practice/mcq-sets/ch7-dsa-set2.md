@@ -28,22 +28,22 @@
 
 #### 52. What is the time complexity of quicksort?
 
-1. $$O(n)$$
-2. $$O(\log n)$$
-3. $$O(n^2)$$
-4. $$O(n \log n)$$
+1. O(n)
+2. O(log n)
+3. O(n²)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$O(n \log n)$$
+**Answer:** 4. O(n log n)
 
 **Explanation:**
 
 * **Quicksort:** Quicksort is a divide-and-conquer algorithm that works by selecting a pivot element and partitioning the array into two subarrays, one with elements less than the pivot and one with elements greater than the pivot. It then recursively sorts the subarrays.
-* **Time Complexity:** The average-case time complexity of quicksort is $$O(n \log n)$$. However, in the worst case (e.g., when the pivot is always the smallest or largest element), the time complexity can degrade to $$O(n^2)$$.
-* **Conclusion:** The average-case time complexity of quicksort is $$O(n \log n)$$.
+* **Time Complexity:** The average-case time complexity of quicksort is O(n log n). However, in the worst case (e.g., when the pivot is always the smallest or largest element), the time complexity can degrade to O(n²).
+* **Conclusion:** The average-case time complexity of quicksort is O(n log n).
 
 </details>
 
@@ -90,22 +90,22 @@
 
 #### 55. What is the total number of comparisons in a bubble sort?
 
-1. $$O(n \log n)$$
-2. $$O(2n)$$
-3. $$O(n^2)$$
-4. $$O(n)$$
+1. O(n log n)
+2. O(2n)
+3. O(n²)
+4. O(n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(n^2)$$
+**Answer:** 3. O(n²)
 
 **Explanation:**
 
 * **Bubble Sort:** Bubble sort is a simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. This process is repeated until the list is sorted.
-* **Number of Comparisons:** In the worst case, bubble sort makes $$n(n-1)/2$$ comparisons, which is $$O(n^2)$$.
-* **Conclusion:** The total number of comparisons in bubble sort is $$O(n^2)$$.
+* **Number of Comparisons:** In the worst case, bubble sort makes n(n-1)/2 comparisons, which is O(n²).
+* **Conclusion:** The total number of comparisons in bubble sort is O(n²).
 
 </details>
 
@@ -426,101 +426,101 @@
 
 #### 71. What is the average time complexity of searching for an element in a binary search tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(\log n)$$
+**Answer:** 3. O(log n)
 
 **Explanation:**
 
-* **Binary Search Tree (BST):** In a balanced BST, the height of the tree is $$\log n$$, where $$n$$ is the number of nodes. Searching for an element involves traversing from the root to a leaf, which takes $$O(\log n)$$ time on average.
-* **Conclusion:** The average time complexity of searching for an element in a binary search tree is $$O(\log n)$$.
+* **Binary Search Tree (BST):** In a balanced BST, the height of the tree is log n, where n is the number of nodes. Searching for an element involves traversing from the root to a leaf, which takes O(log n) time on average.
+* **Conclusion:** The average time complexity of searching for an element in a binary search tree is O(log n).
 
 </details>
 
 #### 72. What is the worst-case time complexity of searching for an element in a binary search tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **Worst-Case Scenario:** In the worst case, a binary search tree can degenerate into a linked list (e.g., when elements are inserted in sorted order). In this case, the height of the tree becomes $$n$$, and searching for an element takes $$O(n)$$ time.
-* **Conclusion:** The worst-case time complexity of searching for an element in a binary search tree is $$O(n)$$.
+* **Worst-Case Scenario:** In the worst case, a binary search tree can degenerate into a linked list (e.g., when elements are inserted in sorted order). In this case, the height of the tree becomes n, and searching for an element takes O(n) time.
+* **Conclusion:** The worst-case time complexity of searching for an element in a binary search tree is O(n).
 
 </details>
 
 #### 73. What is the average time complexity of inserting an element into a binary search tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(\log n)$$
+**Answer:** 3. O(log n)
 
 **Explanation:**
 
-* **Binary Search Tree (BST):** In a balanced BST, the height of the tree is $$\log n$$, where $$n$$ is the number of nodes. Inserting an element involves traversing from the root to the appropriate leaf, which takes $$O(\log n)$$ time on average.
-* **Conclusion:** The average time complexity of inserting an element into a binary search tree is $$O(\log n)$$.
+* **Binary Search Tree (BST):** In a balanced BST, the height of the tree is log n, where n is the number of nodes. Inserting an element involves traversing from the root to the appropriate leaf, which takes O(log n) time on average.
+* **Conclusion:** The average time complexity of inserting an element into a binary search tree is O(log n).
 
 </details>
 
 #### 74. In a linked list, what is the time complexity of inserting an element at the beginning of the list?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(1)$$
+**Answer:** 1. O(1)
 
 **Explanation:**
 
-* **Insertion at the Beginning:** In a linked list, inserting an element at the beginning involves updating the head pointer, which takes constant time, $$O(1)$$.
-* **Conclusion:** The time complexity of inserting an element at the beginning of a linked list is $$O(1)$$.
+* **Insertion at the Beginning:** In a linked list, inserting an element at the beginning involves updating the head pointer, which takes constant time, O(1).
+* **Conclusion:** The time complexity of inserting an element at the beginning of a linked list is O(1).
 
 </details>
 
 #### 75. What is the time complexity of deleting an element from the middle of a linked list?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **Deletion from the Middle:** To delete an element from the middle of a linked list, you must first traverse the list to find the element, which takes $$O(n)$$ time in the worst case.
-* **Conclusion:** The time complexity of deleting an element from the middle of a linked list is $$O(n)$$.
+* **Deletion from the Middle:** To delete an element from the middle of a linked list, you must first traverse the list to find the element, which takes O(n) time in the worst case.
+* **Conclusion:** The time complexity of deleting an element from the middle of a linked list is O(n).
 
 </details>
 
@@ -586,161 +586,161 @@
 
 #### 79. What is the time complexity of reversing a linked list?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **Reversing a Linked List:** To reverse a linked list, you must traverse the entire list and update the pointers of each node, which takes $$O(n)$$ time.
-* **Conclusion:** The time complexity of reversing a linked list is $$O(n)$$.
+* **Reversing a Linked List:** To reverse a linked list, you must traverse the entire list and update the pointers of each node, which takes O(n) time.
+* **Conclusion:** The time complexity of reversing a linked list is O(n).
 
 </details>
 
 #### 80. What is the time complexity of finding an element in a binary tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(\log n)$$
+**Answer:** 3. O(log n)
 
 **Explanation:**
 
-* **Binary Tree Search:** In a balanced binary tree, the height of the tree is $$\log n$$, where $$n$$ is the number of nodes. Searching for an element involves traversing from the root to a leaf, which takes $$O(\log n)$$ time on average.
-* **Conclusion:** The time complexity of finding an element in a binary tree is $$O(\log n)$$.
+* **Binary Tree Search:** In a balanced binary tree, the height of the tree is log n, where n is the number of nodes. Searching for an element involves traversing from the root to a leaf, which takes O(log n) time on average.
+* **Conclusion:** The time complexity of finding an element in a binary tree is O(log n).
 
 </details>
 
 #### 81. What is the time complexity of inserting an element in a binary tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(\log n)$$
+**Answer:** 3. O(log n)
 
 **Explanation:**
 
-* **Binary Tree Insertion:** In a balanced binary tree, the height of the tree is $$\log n$$, where $$n$$ is the number of nodes. Inserting an element involves traversing from the root to the appropriate leaf, which takes $$O(\log n)$$ time on average.
-* **Conclusion:** The time complexity of inserting an element in a binary tree is $$O(\log n)$$.
+* **Binary Tree Insertion:** In a balanced binary tree, the height of the tree is log n, where n is the number of nodes. Inserting an element involves traversing from the root to the appropriate leaf, which takes O(log n) time on average.
+* **Conclusion:** The time complexity of inserting an element in a binary tree is O(log n).
 
 </details>
 
 #### 82. What is the time complexity of deleting an element in a binary tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(\log n)$$
+**Answer:** 3. O(log n)
 
 **Explanation:**
 
-* **Binary Tree Deletion:** In a balanced binary tree, the height of the tree is $$\log n$$, where $$n$$ is the number of nodes. Deleting an element involves traversing from the root to the appropriate node, which takes $$O(\log n)$$ time on average.
-* **Conclusion:** The time complexity of deleting an element in a binary tree is $$O(\log n)$$.
+* **Binary Tree Deletion:** In a balanced binary tree, the height of the tree is log n, where n is the number of nodes. Deleting an element involves traversing from the root to the appropriate node, which takes O(log n) time on average.
+* **Conclusion:** The time complexity of deleting an element in a binary tree is O(log n).
 
 </details>
 
 #### 83. What is the time complexity of searching for the minimum element in a binary tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **Minimum Element in Binary Tree:** In a binary tree, the minimum element is typically found in the leftmost node. However, in the worst case (e.g., a skewed tree), you may need to traverse all $$n$$ nodes to find the minimum element.
-* **Conclusion:** The time complexity of searching for the minimum element in a binary tree is $$O(n)$$.
+* **Minimum Element in Binary Tree:** In a binary tree, the minimum element is typically found in the leftmost node. However, in the worst case (e.g., a skewed tree), you may need to traverse all n nodes to find the minimum element.
+* **Conclusion:** The time complexity of searching for the minimum element in a binary tree is O(n).
 
 </details>
 
 #### 84. What is the time complexity of searching for the maximum element in a binary tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **Maximum Element in Binary Tree:** In a binary tree, the maximum element is typically found in the rightmost node. However, in the worst case (e.g., a skewed tree), you may need to traverse all $$n$$ nodes to find the maximum element.
-* **Conclusion:** The time complexity of searching for the maximum element in a binary tree is $$O(n)$$.
+* **Maximum Element in Binary Tree:** In a binary tree, the maximum element is typically found in the rightmost node. However, in the worst case (e.g., a skewed tree), you may need to traverse all n nodes to find the maximum element.
+* **Conclusion:** The time complexity of searching for the maximum element in a binary tree is O(n).
 
 </details>
 
 #### 85. What is the time complexity of performing an in-order traversal of a binary tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **In-order Traversal:** In-order traversal visits each node of the binary tree exactly once. Since there are $$n$$ nodes, the time complexity is $$O(n)$$.
-* **Conclusion:** The time complexity of performing an in-order traversal of a binary tree is $$O(n)$$.
+* **In-order Traversal:** In-order traversal visits each node of the binary tree exactly once. Since there are n nodes, the time complexity is O(n).
+* **Conclusion:** The time complexity of performing an in-order traversal of a binary tree is O(n).
 
 </details>
 
 #### 86. What is the time complexity of performing a pre-order traversal of a binary tree?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **Pre-order Traversal:** Pre-order traversal visits each node of the binary tree exactly once. Since there are $$n$$ nodes, the time complexity is $$O(n)$$.
-* **Conclusion:** The time complexity of performing a pre-order traversal of a binary tree is $$O(n)$$.
+* **Pre-order Traversal:** Pre-order traversal visits each node of the binary tree exactly once. Since there are n nodes, the time complexity is O(n).
+* **Conclusion:** The time complexity of performing a pre-order traversal of a binary tree is O(n).
 
 </details>
 
@@ -845,7 +845,7 @@
 
 **Explanation:**
 
-* **Merge Sort:** Merge sort has a worst-case time complexity of $$O(n \log n)$$, which is the best among the given options.
+* **Merge Sort:** Merge sort has a worst-case time complexity of O(n log n), which is the best among the given options.
 * **Conclusion:** Merge sort achieves the best time complexity in the worst-case scenario.
 
 </details>
@@ -870,43 +870,43 @@
 
 </details>
 
-#### 93. What is the maximum number of non-zero values that can exist in an adjacency matrix of a simple graph with $$n$$ vertices?
+#### 93. What is the maximum number of non-zero values that can exist in an adjacency matrix of a simple graph with n vertices?
 
-1. $$\frac{n(n+1)}{2}$$
-2. $$\frac{n(n-1)}{2}$$
-3. $$n(n-1)$$
-4. $$n(n+1)$$
+1. (n(n+1))/2
+2. (n(n-1))/2
+3. n(n-1)
+4. n(n+1)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$n(n-1)$$
+**Answer:** 3. n(n-1)
 
 **Explanation:**
 
-* **Adjacency Matrix:** In a simple graph with $$n$$ vertices, the adjacency matrix is an $$n \times n$$ matrix. The maximum number of non-zero values (edges) is $$n(n-1)$$, as each vertex can be connected to every other vertex except itself.
-* **Conclusion:** The maximum number of non-zero values in an adjacency matrix of a simple graph with $$n$$ vertices is $$n(n-1)$$.
+* **Adjacency Matrix:** In a simple graph with n vertices, the adjacency matrix is an n × n matrix. The maximum number of non-zero values (edges) is n(n-1), as each vertex can be connected to every other vertex except itself.
+* **Conclusion:** The maximum number of non-zero values in an adjacency matrix of a simple graph with n vertices is n(n-1).
 
 </details>
 
 #### 94. What is the time complexity of the selection sort algorithm in the best and worst cases?
 
-1. Best: $$O(n^2)$$, Worst: $$O(n)$$
-2. Best: $$O(n \log n)$$, Worst: $$O(n^2)$$
-3. Best: $$O(n)$$, Worst: $$O(n^2)$$
-4. Best: $$O(n^2)$$, Worst: $$O(n^2)$$
+1. Best: O(n²), Worst: O(n)
+2. Best: O(n log n), Worst: O(n²)
+3. Best: O(n), Worst: O(n²)
+4. Best: O(n²), Worst: O(n²)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. Best: $$O(n^2)$$, Worst: $$O(n^2)$$
+**Answer:** 4. Best: O(n²), Worst: O(n²)
 
 **Explanation:**
 
-* **Selection Sort:** Selection sort has a time complexity of $$O(n^2)$$ in both the best and worst cases because it always performs $$n(n-1)/2$$ comparisons, regardless of the input.
-* **Conclusion:** The time complexity of selection sort is $$O(n^2)$$ in both the best and worst cases.
+* **Selection Sort:** Selection sort has a time complexity of O(n²) in both the best and worst cases because it always performs n(n-1)/2 comparisons, regardless of the input.
+* **Conclusion:** The time complexity of selection sort is O(n²) in both the best and worst cases.
 
 </details>
 
@@ -932,41 +932,41 @@
 
 #### 96. What is the space complexity of the merge sort algorithm?
 
-1. $$O(n)$$
-2. $$O(1)$$
-3. $$O(n \log n)$$
-4. $$O(n^2)$$
+1. O(n)
+2. O(1)
+3. O(n log n)
+4. O(n²)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(n)$$
+**Answer:** 1. O(n)
 
 **Explanation:**
 
-* **Merge Sort:** Merge sort requires additional space proportional to the input size $$n$$ to store temporary arrays during the merging process.
-* **Conclusion:** The space complexity of merge sort is $$O(n)$$.
+* **Merge Sort:** Merge sort requires additional space proportional to the input size n to store temporary arrays during the merging process.
+* **Conclusion:** The space complexity of merge sort is O(n).
 
 </details>
 
 #### 97. What is the time complexity of the quick sort algorithm in the average case?
 
-1. $$O(n)$$
-2. $$O(n^2)$$
-3. $$O(n \log n)$$
-4. $$O(1)$$
+1. O(n)
+2. O(n²)
+3. O(n log n)
+4. O(1)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(n \log n)$$
+**Answer:** 3. O(n log n)
 
 **Explanation:**
 
-* **Quick Sort:** In the average case, quick sort has a time complexity of $$O(n \log n)$$ because it divides the array into two subarrays and recursively sorts them.
-* **Conclusion:** The average-case time complexity of quick sort is $$O(n \log n)$$.
+* **Quick Sort:** In the average case, quick sort has a time complexity of O(n log n) because it divides the array into two subarrays and recursively sorts them.
+* **Conclusion:** The average-case time complexity of quick sort is O(n log n).
 
 </details>
 
@@ -1012,20 +1012,20 @@
 
 #### 100. What is the time complexity of the insertion sort algorithm in the best case?
 
-1. $$O(n^2)$$
-2. $$O(n \log n)$$
-3. $$O(n)$$
-4. $$O(1)$$
+1. O(n²)
+2. O(n log n)
+3. O(n)
+4. O(1)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(n)$$
+**Answer:** 3. O(n)
 
 **Explanation:**
 
-* **Insertion Sort Best Case:** In the best case (when the input is already sorted), insertion sort only needs to make $$n-1$$ comparisons and no swaps, resulting in a time complexity of $$O(n)$$.
-* **Conclusion:** The best-case time complexity of insertion sort is $$O(n)$$.
+* **Insertion Sort Best Case:** In the best case (when the input is already sorted), insertion sort only needs to make n-1 comparisons and no swaps, resulting in a time complexity of O(n).
+* **Conclusion:** The best-case time complexity of insertion sort is O(n).
 
 </details>

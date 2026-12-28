@@ -6,8 +6,7 @@
 
 # set-1
 
-#### 1. Intelligence is defined as: \_\_\_\_\_\_
-
+#### 1. Intelligence is defined as: ______
 1. The capacity to acquire and apply knowledge.
 2. The faculty of thought and reason.
 3. Superior powers of mind.
@@ -26,8 +25,7 @@
 
 </details>
 
-#### 2. Artificial Intelligence (AI) is the simulation of human intelligence by machines. AI has ability to \_\_\_\_\_\_
-
+#### 2. Artificial Intelligence (AI) is the simulation of human intelligence by machines. AI has ability to ______
 1. Solve Problems
 2. Act Rationally
 3. Act like Humans
@@ -46,8 +44,7 @@
 
 </details>
 
-#### 3. The central principle of AI includes \_\_\_\_\_\_
-
+#### 3. The central principle of AI includes ______
 1. Reasoning, knowledge, planning, learning and communication
 2. Perception and the ability to move and manipulate objects.
 3. It is the science and engineering of making intelligent machines, especially intelligent computer programs
@@ -67,7 +64,7 @@
 
 </details>
 
-#### 4. \_\_\_\_\_\_ is about AI
+#### 4. ______is about AI
 
 1. Making a machine Intelligent
 2. Putting your intelligence in Machine
@@ -107,7 +104,7 @@
 
 </details>
 
-#### 6. \_\_\_\_\_\_ is the father of Artificial Intelligence
+#### 6. ______is the father of Artificial Intelligence
 
 1. Alan Turing
 2. John McCarthy
@@ -127,8 +124,7 @@
 
 </details>
 
-#### 7. If a machine can change its course of action based on the external environment on its own, the machine is called \_\_\_\_\_\_
-
+#### 7. If a machine can change its course of action based on the external environment on its own, the machine is called ______
 1. Ideal
 2. Intelligent
 3. Both A and B
@@ -147,7 +143,7 @@
 
 </details>
 
-#### 8. \_\_\_\_\_\_ is the branch of Artificial Intelligence.
+#### 8. ______is the branch of Artificial Intelligence.
 
 1. Network Architecture
 2. Full Stack Developer
@@ -167,7 +163,7 @@
 
 </details>
 
-#### 9. \_\_\_\_\_\_ is the goal of an AI
+#### 9. ______is the goal of an AI
 
 1. To extract scientific causes
 2. To solve artificial problems
@@ -187,7 +183,7 @@
 
 </details>
 
-#### 10. \_\_\_\_\_\_ is an application of AI
+#### 10. ______is an application of AI
 
 1. It helps to exploit vulnerabilities to secure the firm
 2. Easy to create a website
@@ -227,7 +223,7 @@
 
 </details>
 
-#### 12. Based on \_\_\_\_\_\_ parameter Artificial Intelligence is categorized.
+#### 12. Based on ______parameter Artificial Intelligence is categorized.
 
 1. Functionality
 2. Durability
@@ -247,7 +243,7 @@
 
 </details>
 
-#### 13. \_\_\_\_\_\_ is not an application of artificial intelligence
+#### 13. ______is not an application of artificial intelligence
 
 1. Computer Vision
 2. Natural Language Processing
@@ -267,7 +263,7 @@
 
 </details>
 
-#### 14. \_\_\_\_\_\_ is the challenges of AI
+#### 14. ______is the challenges of AI
 
 1. Black box problem
 2. AI Algorithm Bias
@@ -308,7 +304,7 @@
 
 </details>
 
-#### 16. \_\_\_\_\_\_ is the opensource Open-source AI software.
+#### 16. ______is the opensource Open-source AI software.
 
 1. Acumos AI
 2. ClearML
@@ -348,7 +344,7 @@
 
 </details>
 
-#### 18. An \_\_\_\_\_\_ is anything that can be viewed as perceiving its environment through sensors and acting upon that environment through actuators.
+#### 18. An ______is anything that can be viewed as perceiving its environment through sensors and acting upon that environment through actuators.
 
 1. Agent
 2. Re-agent
@@ -368,7 +364,7 @@
 
 </details>
 
-#### 19. \_\_\_\_\_\_ maps from percept histories to actions: $$f: P^\* \rightarrow A$$
+#### 19. ______maps from percept histories to actions: f: P^* → A
 
 1. Perceptor function
 2. Agent function
@@ -388,7 +384,7 @@
 
 </details>
 
-#### 20. The \_\_\_\_\_\_ runs on the physical architecture to produce ‘f’ in this relation $$f: P^\* \rightarrow A$$
+#### 20. The ______runs on the physical architecture to produce ‘f’ in this relation f: P^* → A
 
 1. Actuator Program
 2. Environment Program
@@ -403,12 +399,12 @@
 
 **Explanation:**
 
-* The **agent program** runs on the physical architecture to implement the agent function $$f: P^\* \rightarrow A$$.
+* The **agent program** runs on the physical architecture to implement the agent function f: P^* → A.
 * It determines how the agent behaves based on its percepts.
 
 </details>
 
-#### 21. A \_\_\_\_\_\_ should select an action that is expected to maximize its performance measure, based on the evidence provided by the percept sequence and whatever built-in knowledge the agent has.
+#### 21. A ______should select an action that is expected to maximize its performance measure, based on the evidence provided by the percept sequence and whatever built-in knowledge the agent has.
 
 1. Agent
 2. Rational Agent
@@ -448,7 +444,7 @@
 
 </details>
 
-#### 23. Agents behavior can be best described by \_\_\_\_\_\_.
+#### 23. Agents behavior can be best described by ______.
 
 1. Perception sequence
 2. Environment in which agent is performing
@@ -468,8 +464,7 @@
 
 </details>
 
-#### 24. An agent is composed of \_\_\_/Agent’s structure can be viewed as \_\_\_
-
+#### 24. An agent is composed of ______/Agent’s structure can be viewed as ______
 1. Architecture
 2. Agent Function
 3. Perception Sequence
@@ -548,7 +543,7 @@
 
 </details>
 
-#### 28. \_\_\_\_\_\_ following is rational at any given time depends on
+#### 28. ______following is rational at any given time depends on
 
 1. The actions that the agent can do
 2. The agent’s previous knowledge of the environment
@@ -568,7 +563,7 @@
 
 </details>
 
-#### 29. \_\_\_\_\_\_ is the act of task environment and Rational Agents in AI?
+#### 29. ______is the act of task environment and Rational Agents in AI?
 
 1. Observation and Solution
 2. Problem and Solution
@@ -588,7 +583,7 @@
 
 </details>
 
-#### 30. PEAS Stands for \_\_\_\_\_\_ in task Environment.
+#### 30. PEAS Stands for ______in task Environment.
 
 1. Prediction, Environment, Augmentation, Sensors
 2. Perceiving, Entertainment, Actuators, Sense
@@ -608,7 +603,7 @@
 
 </details>
 
-#### 31. \_\_\_\_\_\_ is used to select a particular environment when we want to run the agent
+#### 31. ______is used to select a particular environment when we want to run the agent
 
 1. Environment creator
 2. Environment Generator
@@ -688,7 +683,7 @@
 
 </details>
 
-#### 35. \_\_\_\_\_\_ types of observing environments are there in AI.
+#### 35. ______types of observing environments are there in AI.
 
 1. 1
 2. 4
@@ -708,7 +703,7 @@
 
 </details>
 
-#### 36. There are \_\_\_\_\_\_ basic types/structures of Agents in AI.
+#### 36. There are ______basic types/structures of Agents in AI.
 
 1. 3
 2. 5
@@ -958,7 +953,7 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 </details>
 
-#### 46. The action of the Simple reflex agent completely depends upon \_\_\_\_\_\_.
+#### 46. The action of the Simple reflex agent completely depends upon ______.
 
 1. Perception history
 2. Current perception
@@ -978,7 +973,7 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 </details>
 
-#### 47. \_\_\_\_\_\_ kind of agent architecture should an agent can use.
+#### 47. ______kind of agent architecture should an agent can use.
 
 1. Relaxed
 2. Relational
@@ -998,7 +993,7 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 </details>
 
-#### 48. An agent’s sensors give it access to complete state of the environment at each point in time, then we say that the task environment is \_\_\_\_\_\_.
+#### 48. An agent’s sensors give it access to complete state of the environment at each point in time, then we say that the task environment is ______.
 
 1. Partially observable
 2. Fully observable

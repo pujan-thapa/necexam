@@ -62,7 +62,7 @@
 **Explanation:**
 
 * For an OR gate with **6 inputs**, the number of input words in its truth table is:\
-  $$2^6 = 64$$
+  2⁶ = 64
 * Therefore, the correct answer is **64**.
 
 </details>
@@ -103,7 +103,7 @@
 **Explanation:**
 
 * For an AND gate with **7 inputs**, the number of input words in its truth table is:\
-  $$2^7 = 128$$
+  2⁷ = 128
 * Therefore, the correct answer is **128**.
 
 </details>
@@ -404,7 +404,7 @@
 **Explanation:**
 
 * The **1's complement** of **0000 1111 0010 1101** is obtained by flipping all the bits:\
-  $$1111 0000 1101 0010$$
+  1111 0000 1101 0010
 * Therefore, the correct answer is **1111 0000 1101 0010**.
 
 </details>
@@ -511,21 +511,21 @@
 
 #### 76. The 7400-series devices are guaranteed to work reliably over a temperature range of 0 to .... and over a voltage range of 4.75 to 5.25 V
 
-1. 80(^\circ)C
-2. 100(^\circ)C
-3. 70(^\circ)C
-4. 90(^\circ)C
+1. 80°C
+2. 100°C
+3. 70°C
+4. 90°C
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. 70(^\circ)C
+**Answer:** 3. 70°C
 
 **Explanation:**
 
-* The **7400-series devices** are guaranteed to work reliably over a temperature range of **0 to 70(^\circ)C**.
-* Therefore, the correct answer is **70(^\circ)C**.
+* The **7400-series devices** are guaranteed to work reliably over a temperature range of **0 to 70°C**.
+* Therefore, the correct answer is **70°C**.
 
 </details>
 

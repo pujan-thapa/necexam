@@ -91,16 +91,16 @@ Therefore, the correct answer is `fprintf(), fscanf()`.
 
 #### 54. Correct syntax for opening a file:
 
-1. FILE \*fopen(const char \*filename, const char \*mode);
-2. FILE \*fopen(const char filename, const char mode);
-3. FILE \*open(const \*filename, const char \*mode);
+1. FILE *fopen(const char *filename, const char *mode);
+2. FILE *fopen(const char filename, const char mode);
+3. FILE *open(const *filename, const char *mode);
 4. All of the Above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1) FILE \*fopen(const char \*filename, const char \*mode);
+**Answer:** 1) FILE *fopen(const char *filename, const char *mode);
 
 **Explanation:**\
 The correct syntax for opening a file in C is:
@@ -350,7 +350,7 @@ Therefore, the correct answer is `The overloaded operator contains at least one 
 #### 64. Which of the following operators cannot be overloaded?
 
 1. Scope operator (::) and Sizeof
-2. Member selector(.) and member pointer selector(\*)
+2. Member selector(.) and member pointer selector(*)
 3. Ternary operator(?:)
 4. All of the Above
 
@@ -938,7 +938,7 @@ Therefore, the correct answer is `All private constructors`.
 
 1. @
 2. &
-3. \#
+3. #
 4. %
 
 <details>

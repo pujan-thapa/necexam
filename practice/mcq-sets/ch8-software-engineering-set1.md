@@ -80,7 +80,7 @@
 
 </details>
 
-#### 5. In software engineering, Software project management \*SPM (contains of a number of activities, which contains \_\_\_\_\_\_).
+#### 5. In software engineering, Software project management *SPM (contains of a number of activities, which contains ______).
 
 1. Project planning
 2. Scope management
@@ -175,7 +175,7 @@
 
 </details>
 
-#### 10. A Software consists of \_\_\_\_\_\_.
+#### 10. A Software consists of ______.
 
 1. Set of instructions + operating procedures
 2. Programs + documentation + operating procedures
@@ -213,7 +213,7 @@
 
 </details>
 
-#### 12. If every requirement stated in the Software Requirement Specification (SRS, has only one interpretation, SRS is said to be correct \_\_\_\_\_\_.
+#### 12. If every requirement stated in the Software Requirement Specification (SRS, has only one interpretation, SRS is said to be correct ______.
 
 1. Unambiguous
 2. Consistent
@@ -232,7 +232,7 @@
 
 </details>
 
-#### 13. \_\_\_\_\_\_ is not a step of Requirement Engineering?
+#### 13. ______is not a step of Requirement Engineering?
 
 1. Requirements elicitation
 2. Requirements analysis
@@ -308,7 +308,7 @@
 
 </details>
 
-#### 17. \_\_\_\_\_\_ is the first step of SDLC?
+#### 17. ______is the first step of SDLC?
 
 1. Coding
 2. Testing
@@ -365,7 +365,7 @@
 
 </details>
 
-#### 20. For \_\_\_\_\_\_ reasons, the waterfall model not suitable.
+#### 20. For ______reasons, the waterfall model not suitable.
 
 1. Small projects
 2. Toughness projects
@@ -384,7 +384,7 @@
 
 </details>
 
-#### 21. \_\_\_\_\_\_ Model, which does not relate to the Evolutionary Process Model?
+#### 21. ______Model, which does not relate to the Evolutionary Process Model?
 
 1. Concurrent Development Model
 2. WINWIN Spiral Model
@@ -403,7 +403,7 @@
 
 </details>
 
-#### 22. \_\_\_\_\_\_ is also known as Verification and Validation Model?
+#### 22. ______is also known as Verification and Validation Model?
 
 1. Boehm model.
 2. V-model
@@ -536,7 +536,7 @@
 
 </details>
 
-#### 29. The \_\_\_\_\_\_ is also known as \_\_\_\_\_\_.
+#### 29. The ______is also known as ______.
 
 1. System requirement specification Document, Black box Specification
 2. Functional Requirement Document, White box Specification
@@ -574,7 +574,7 @@
 
 </details>
 
-#### 31. \_\_\_\_\_\_ option which does not apply to agile software development model?
+#### 31. ______option which does not apply to agile software development model?
 
 1. Just developing essential work product
 2. Recent and Relative Application Development
@@ -593,7 +593,7 @@
 
 </details>
 
-#### 32. \_\_\_\_\_\_ is the correct option, which is involved in the system planning and designing phase of the Software Development Life Cycle (SDLC)?
+#### 32. ______is the correct option, which is involved in the system planning and designing phase of the Software Development Life Cycle (SDLC)?
 
 1. Parallel run
 2. Sizing
@@ -612,8 +612,7 @@
 
 </details>
 
-#### 33. The study of an existing system refer to \_\_\_\_\_\_
-
+#### 33. The study of an existing system refer to ______
 1. Study of UML Diagram
 2. Feasibility Study
 3. System Analysis
@@ -631,7 +630,7 @@
 
 </details>
 
-#### 34. \_\_\_\_\_\_ is the major drawback of RAD model.
+#### 34. ______is the major drawback of RAD model.
 
 1. It requires highly skilled developers/designers.
 2. It necessitates customer feedbacks.
@@ -650,8 +649,7 @@
 
 </details>
 
-#### 35. Model selection is based on \_\_\_\_\_\_
-
+#### 35. Model selection is based on ______
 1. Requirements
 2. Development team & users
 3. Project type & associated risk
@@ -669,7 +667,7 @@
 
 </details>
 
-#### 36. \_\_\_\_\_\_ option is correct.
+#### 36. ______option is correct.
 
 1. The prototyping model facilitates the reusability of components.
 2. RAD Model facilitates reusability of components
@@ -726,7 +724,7 @@
 
 </details>
 
-#### 39. The agile software development model is built based on \_\_\_\_\_\_ option.
+#### 39. The agile software development model is built based on ______option.
 
 1. Linear Development
 2. Incremental Development
@@ -745,7 +743,7 @@
 
 </details>
 
-#### 40. On \_\_\_\_\_\_ basis, the plan-driven development different from that of the software development process?
+#### 40. On ______basis, the plan-driven development different from that of the software development process?
 
 1. Based on the iterations that occurred within the activities.
 2. Based on the output, which is derived after negotiating in the software development process.
@@ -764,7 +762,7 @@
 
 </details>
 
-#### 41. \_\_\_\_\_\_ framework activities are carried out in Adaptive Software Development (ASD)?
+#### 41. ______framework activities are carried out in Adaptive Software Development (ASD)?
 
 1. Assumption, Association, Learning
 2. The investment, Strategy, Coding
@@ -802,7 +800,7 @@
 
 </details>
 
-#### 43. Build & Fix Model is suitable for programming exercises of \_\_\_\_\_\_ LOC (Line of Code)
+#### 43. Build & Fix Model is suitable for programming exercises of ______LOC (Line of Code)
 
 1. Between 100-200
 2. > 200
@@ -840,7 +838,7 @@
 
 </details>
 
-#### 45. \_\_\_\_\_\_ is known as Agile serum methodology.
+#### 45. ______is known as Agile serum methodology.
 
 1. Project management that emphasizes incremental progress
 2. Project management that emphasizes decremental progress
@@ -878,7 +876,7 @@
 
 </details>
 
-#### 47. \_\_\_\_\_\_ is one of the important attributes of good software.
+#### 47. ______is one of the important attributes of good software.
 
 1. Development
 2. Maintainability & functionality
@@ -897,7 +895,7 @@
 
 </details>
 
-#### 48. \_\_\_\_\_\_ is the founder of the spiral model?
+#### 48. ______is the founder of the spiral model?
 
 1. Barry Boehm
 2. Roger S. Pressman
@@ -916,7 +914,7 @@
 
 </details>
 
-#### 49. \_\_\_\_\_\_ suits the Manifesto for Agile Software Development.
+#### 49. ______suits the Manifesto for Agile Software Development.
 
 1. Customer collaboration
 2. Individuals and interactions
@@ -935,7 +933,7 @@
 
 </details>
 
-#### 50. Those engineers who develops the quality software should not \_\_\_\_\_\_.
+#### 50. Those engineers who develops the quality software should not ______.
 
 1. Be dependent on their colleagues
 2. Maintain integrity and independence in their professional judgment

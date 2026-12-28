@@ -50,7 +50,7 @@
 
 </details>
 
-#### 3. In the big O notation, $$O(1)$$ represents:
+#### 3. In the big O notation, O(1) represents:
 
 1. A constant time algorithm
 2. A linear time algorithm
@@ -66,8 +66,8 @@
 **Explanation:**
 
 * **Big O Notation:** Big O notation is used to describe the time complexity of an algorithm, i.e., how the runtime of an algorithm grows as the input size increases.
-* $$O(1)$$**:** This represents constant time complexity, meaning the algorithm takes the same amount of time to execute regardless of the input size. For example, accessing an element in an array by index is an $$O(1)$$ operation.
-* **Conclusion:** $$O(1)$$ indicates that the algorithm's runtime is constant and does not depend on the input size.
+* O(1)**:** This represents constant time complexity, meaning the algorithm takes the same amount of time to execute regardless of the input size. For example, accessing an element in an array by index is an O(1) operation.
+* **Conclusion:** O(1) indicates that the algorithm's runtime is constant and does not depend on the input size.
 
 </details>
 
@@ -92,7 +92,7 @@
 
 </details>
 
-#### 5. What does a big O notation of $$O(n)$$ indicate about an algorithm?
+#### 5. What does a big O notation of O(n) indicate about an algorithm?
 
 1. The algorithm takes a constant amount of time regardless of the size of the input.
 2. The algorithm takes a linear amount of time proportional to the size of the input.
@@ -107,35 +107,35 @@
 
 **Explanation:**
 
-* $$O(n)$$**:** This represents linear time complexity, meaning the runtime of the algorithm grows linearly with the size of the input. For example, iterating through an array of size $$n$$ takes $$O(n)$$ time.
+* O(n)**:** This represents linear time complexity, meaning the runtime of the algorithm grows linearly with the size of the input. For example, iterating through an array of size n takes O(n) time.
 * **Linear Growth:** If the input size doubles, the runtime also doubles.
-* **Conclusion:** $$O(n)$$ indicates that the algorithm's runtime is directly proportional to the input size.
+* **Conclusion:** O(n) indicates that the algorithm's runtime is directly proportional to the input size.
 
 </details>
 
 #### 6. What is the big O notation for a binary search algorithm?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 3. $$O(\log n)$$
+**Answer:** 3. O(log n)
 
 **Explanation:**
 
 * **Binary Search:** Binary search is an efficient algorithm for finding an item in a sorted list. It works by repeatedly dividing the search interval in half.
-* **Time Complexity:** The time complexity of binary search is $$O(\log n)$$, where $$n$$ is the number of elements in the list. This is because the search space is halved with each step.
-* **Mathematical Explanation:** If the list has $$n$$ elements, the maximum number of steps required to find the target is $$\log\_2 n$$.
+* **Time Complexity:** The time complexity of binary search is O(log n), where n is the number of elements in the list. This is because the search space is halved with each step.
+* **Mathematical Explanation:** If the list has n elements, the maximum number of steps required to find the target is log2 n.
 * **Conclusion:** Binary search has a logarithmic time complexity, making it very efficient for large datasets.
 
 </details>
 
-#### 7. Which of the following algorithms has a big O notation of $$O(n^2)$$?
+#### 7. Which of the following algorithms has a big O notation of O(n²)?
 
 1. Binary search
 2. Quick sort
@@ -151,7 +151,7 @@
 **Explanation:**
 
 * **Bubble Sort:** Bubble sort is a simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. This process is repeated until the list is sorted.
-* **Time Complexity:** The worst-case time complexity of bubble sort is $$O(n^2)$$, where $$n$$ is the number of elements in the list. This is because, in the worst case, the algorithm may need to make $$n \times n$$ comparisons.
+* **Time Complexity:** The worst-case time complexity of bubble sort is O(n²), where n is the number of elements in the list. This is because, in the worst case, the algorithm may need to make n × n comparisons.
 * **Conclusion:** Bubble sort is an example of an algorithm with quadratic time complexity, making it inefficient for large datasets.
 
 </details>
@@ -242,43 +242,43 @@
 
 #### 12. What is the time complexity of inserting or deleting an element from the beginning of a singly linked list?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
-* **Singly Linked List:** In a singly linked list, each node points to the next node in the sequence. To insert or delete an element at the beginning of the list, you need to update the head pointer, which takes $$O(1)$$ time.
-* **Insertion/Deletion at the Beginning:** However, if you need to insert or delete an element at the beginning of the list, you must traverse the entire list to update the pointers, which takes $$O(n)$$ time in the worst case.
-* **Conclusion:** The time complexity of inserting or deleting an element from the beginning of a singly linked list is $$O(n)$$.
+* **Singly Linked List:** In a singly linked list, each node points to the next node in the sequence. To insert or delete an element at the beginning of the list, you need to update the head pointer, which takes O(1) time.
+* **Insertion/Deletion at the Beginning:** However, if you need to insert or delete an element at the beginning of the list, you must traverse the entire list to update the pointers, which takes O(n) time in the worst case.
+* **Conclusion:** The time complexity of inserting or deleting an element from the beginning of a singly linked list is O(n).
 
 </details>
 
 #### 13. What is the time complexity of inserting or deleting an element from the end of a linked list?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$O(n)$$
+**Answer:** 2. O(n)
 
 **Explanation:**
 
 * **Linked List:** In a linked list, each node points to the next node in the sequence. To insert or delete an element at the end of the list, you need to traverse the entire list to reach the last node.
-* **Traversal:** Traversing the list to reach the last node takes $$O(n)$$ time, where $$n$$ is the number of elements in the list.
-* **Conclusion:** The time complexity of inserting or deleting an element from the end of a linked list is $$O(n)$$.
+* **Traversal:** Traversing the list to reach the last node takes O(n) time, where n is the number of elements in the list.
+* **Conclusion:** The time complexity of inserting or deleting an element from the end of a linked list is O(n).
 
 </details>
 
@@ -411,43 +411,43 @@
 
 #### 20. What is the time complexity of pushing an element onto a stack?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(1)$$
+**Answer:** 1. O(1)
 
 **Explanation:**
 
 * **Push Operation:** The push operation in a stack involves adding an element to the top of the stack. This operation takes constant time because it only requires updating the top pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is $$O(1)$$.
-* **Conclusion:** Pushing an element onto a stack is an $$O(1)$$ operation.
+* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
+* **Conclusion:** Pushing an element onto a stack is an O(1) operation.
 
 </details>
 
 #### 21. What is the time complexity of popping an element from a stack?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(1)$$
+**Answer:** 1. O(1)
 
 **Explanation:**
 
 * **Pop Operation:** The pop operation in a stack involves removing the top element from the stack. This operation takes constant time because it only requires updating the top pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is $$O(1)$$.
-* **Conclusion:** Popping an element from a stack is an $$O(1)$$ operation.
+* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
+* **Conclusion:** Popping an element from a stack is an O(1) operation.
 
 </details>
 
@@ -698,43 +698,43 @@
 
 #### 34. What is the time complexity of inserting an element into a queue?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(1)$$
+**Answer:** 1. O(1)
 
 **Explanation:**
 
 * **Enqueue Operation:** The enqueue operation in a queue involves adding an element to the rear of the queue. This operation takes constant time because it only requires updating the rear pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is $$O(1)$$.
-* **Conclusion:** Inserting an element into a queue is an $$O(1)$$ operation.
+* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
+* **Conclusion:** Inserting an element into a queue is an O(1) operation.
 
 </details>
 
 #### 35. What is the time complexity of removing an element from a queue?
 
-1. $$O(1)$$
-2. $$O(n)$$
-3. $$O(\log n)$$
-4. $$O(n \log n)$$
+1. O(1)
+2. O(n)
+3. O(log n)
+4. O(n log n)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(1)$$
+**Answer:** 1. O(1)
 
 **Explanation:**
 
 * **Dequeue Operation:** The dequeue operation in a queue involves removing an element from the front of the queue. This operation takes constant time because it only requires updating the front pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is $$O(1)$$.
-* **Conclusion:** Removing an element from a queue is an $$O(1)$$ operation.
+* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
+* **Conclusion:** Removing an element from a queue is an O(1) operation.
 
 </details>
 
@@ -985,48 +985,48 @@
 
 </details>
 
-#### 48. What is the number of edges in a complete graph of $$n$$ vertices?
+#### 48. What is the number of edges in a complete graph of n vertices?
 
-1. $$\frac{n(n+1)}{2}$$
-2. $$\frac{n(n-1)}{2}$$
-3. $$\frac{n^2}{2}$$
-4. $$n$$
+1. (n(n+1))/2
+2. (n(n-1))/2
+3. n²/2
+4. n
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$\frac{n(n-1)}{2}$$
+**Answer:** 2. (n(n-1))/2
 
 **Explanation:**
 
-* **Complete Graph:** In a complete graph, every pair of distinct vertices is connected by a unique edge. The number of edges in a complete graph with $$n$$ vertices is given by the formula:
+* **Complete Graph:** In a complete graph, every pair of distinct vertices is connected by a unique edge. The number of edges in a complete graph with n vertices is given by the formula:
 
-  $$
-  \frac{n(n-1)}{2}
-  $$
-* **Conclusion:** The number of edges in a complete graph of $$n$$ vertices is $$\frac{n(n-1)}{2}$$.
+  
+  (n(n-1))/2
+  
+* **Conclusion:** The number of edges in a complete graph of n vertices is (n(n-1))/2.
 
 </details>
 
 #### 49. What is the space complexity of bubble sort?
 
-1. $$O(1)$$
-2. $$O(n^2)$$
-3. $$O(2)$$
+1. O(1)
+2. O(n²)
+3. O(2)
 4. None of the above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(1)$$
+**Answer:** 1. O(1)
 
 **Explanation:**
 
 * **Bubble Sort:** Bubble sort is an in-place sorting algorithm, meaning it does not require additional memory proportional to the input size. It sorts the array by swapping adjacent elements.
-* **Space Complexity:** The space complexity of bubble sort is $$O(1)$$ because it uses a constant amount of extra space.
-* **Conclusion:** The space complexity of bubble sort is $$O(1)$$.
+* **Space Complexity:** The space complexity of bubble sort is O(1) because it uses a constant amount of extra space.
+* **Conclusion:** The space complexity of bubble sort is O(1).
 
 </details>
 

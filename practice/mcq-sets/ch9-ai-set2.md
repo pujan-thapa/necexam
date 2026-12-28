@@ -6,7 +6,7 @@
 
 # set-2
 
-#### 51. If the next state of the environment is completely determined by the current state and the actions of the agent, then the environment is \_\_\_\_\_\_.
+#### 51. If the next state of the environment is completely determined by the current state and the actions of the agent, then the environment is ______.
 
 1. Deterministic
 2. Non-Deterministic
@@ -26,7 +26,7 @@
 
 </details>
 
-#### 52. Tic-Tac-Toe game is the example of \_\_\_\_\_\_ environment.
+#### 52. Tic-Tac-Toe game is the example of ______environment.
 
 1. Random
 2. Dynamic
@@ -46,7 +46,7 @@
 
 </details>
 
-#### 53. Self-driving vehicles are an example of \_\_\_\_\_\_ AI processes.
+#### 53. Self-driving vehicles are an example of ______AI processes.
 
 1. Non-deterministic/Stochastic
 2. Deterministic
@@ -66,7 +66,7 @@
 
 </details>
 
-#### 54. In Episodic Environment, Experience is divided into \_\_\_\_\_\_ of agents perceiving then acting. Action taken in one \_\_\_\_\_\_ does not affect next one at all.
+#### 54. In Episodic Environment, Experience is divided into ______of agents perceiving then acting. Action taken in one ______does not affect next one at all.
 
 1. Epochs
 2. Episodes
@@ -86,7 +86,7 @@
 
 </details>
 
-#### 55. E-mail sorting system is an example of \_\_\_\_\_\_.
+#### 55. E-mail sorting system is an example of ______.
 
 1. Episodic Environment
 2. Static Environment
@@ -106,7 +106,7 @@
 
 </details>
 
-#### 56. Chess Game is an example of \_\_\_\_\_\_.
+#### 56. Chess Game is an example of ______.
 
 1. Episodic Environment
 2. Static Environment
@@ -126,7 +126,7 @@
 
 </details>
 
-#### 57. The environment is \_\_\_\_\_\_ if current decisions affect future decisions, or rely on previous ones.
+#### 57. The environment is ______if current decisions affect future decisions, or rely on previous ones.
 
 1. Sequential/Non-Episodic
 2. Static
@@ -146,7 +146,7 @@
 
 </details>
 
-#### 58. If the environment does not change while an agent is acting, then it is \_\_\_\_\_\_; otherwise, it is \_\_\_\_\_\_.
+#### 58. If the environment does not change while an agent is acting, then it is ______; otherwise, it is ______.
 
 1. Static, Dynamic
 2. Static, Deterministic
@@ -181,7 +181,7 @@
 
 **Explanation:**
 
-* The equation $$2 + 2 = 4$$ is a **static environment** because it does not change over time.
+* The equation 2 + 2 = 4 is a **static environment** because it does not change over time.
 * The result is always the same, regardless of when or how it is calculated.
 
 </details>
@@ -206,7 +206,7 @@
 
 </details>
 
-#### 61. If there are a limited number of distinct, clearly defined, states of the environment, the environment is \_\_\_\_\_\_.
+#### 61. If there are a limited number of distinct, clearly defined, states of the environment, the environment is ______.
 
 1. Discrete
 2. Continuous
@@ -246,7 +246,7 @@
 
 </details>
 
-#### 63. Signals constantly coming into sensors, actions continually changing is \_\_\_\_\_\_ environment.
+#### 63. Signals constantly coming into sensors, actions continually changing is ______environment.
 
 1. Discrete
 2. Continuous
@@ -286,7 +286,7 @@
 
 </details>
 
-#### 65. \_\_\_\_\_\_ is not Properties of Environment.
+#### 65. ______is not Properties of Environment.
 
 1. Discrete / Continuous
 2. Static / Dynamic
@@ -326,7 +326,7 @@
 
 </details>
 
-#### 67. \_\_\_\_\_\_ environment is called as semi dynamic.
+#### 67. ______environment is called as semi dynamic.
 
 1. Environment does not change with the passage of time
 2. Agent performance changes
@@ -346,7 +346,7 @@
 
 </details>
 
-#### 68. An agent's sensors give it access to the complete state of the environment at each point in time is \_\_\_\_\_\_.
+#### 68. An agent's sensors give it access to the complete state of the environment at each point in time is ______.
 
 1. Fully observable environment
 2. Partially observable environment
@@ -366,7 +366,7 @@
 
 </details>
 
-#### 69. Environment can change while agent is thinking is \_\_\_\_\_\_.
+#### 69. Environment can change while agent is thinking is ______.
 
 1. Static Environment
 2. Dynamic Environment
@@ -386,7 +386,7 @@
 
 </details>
 
-#### 70. Environment does not change with time but, but performance score does is \_\_\_\_\_\_.
+#### 70. Environment does not change with time but, but performance score does is ______.
 
 1. Dynamic Environment
 2. Semi-Dynamic Environment
@@ -406,7 +406,7 @@
 
 </details>
 
-#### 71. An agent operating by itself in an environment is \_\_\_\_\_\_.
+#### 71. An agent operating by itself in an environment is ______.
 
 1. Single Agent
 2. Multi-Agent
@@ -446,7 +446,7 @@
 
 </details>
 
-#### 73. \_\_\_\_\_\_ is the main task of a problem-solving agent.
+#### 73. ______is the main task of a problem-solving agent.
 
 1. Solve the given problem and reach to goal
 2. To find out which sequence of action will get it to the goal state
@@ -466,7 +466,7 @@
 
 </details>
 
-#### 74. \_\_\_\_\_\_ is a process of generating solution from an observed data.
+#### 74. ______is a process of generating solution from an observed data.
 
 1. Problem generating
 2. Problem Solving
@@ -486,7 +486,7 @@
 
 </details>
 
-#### 75. Problem solving is characterized by \_\_\_\_\_\_.
+#### 75. Problem solving is characterized by ______.
 
 1. A set of goals
 2. Set of objects
@@ -506,7 +506,7 @@
 
 </details>
 
-#### 76. Problem space is an \_\_\_\_\_\_ space.
+#### 76. Problem space is an ______space.
 
 1. Virtual
 2. Abstract
@@ -526,7 +526,7 @@
 
 </details>
 
-#### 77. The solution to the problem space is \_\_\_\_\_\_.
+#### 77. The solution to the problem space is ______.
 
 1. Combination of operations and objects that achieve the goals.
 2. Combination of Abstract space and objects that achieve the goals.
@@ -546,7 +546,7 @@
 
 </details>
 
-#### 78. Search refers to the search for a \_\_\_\_\_\_ in a problem space.
+#### 78. Search refers to the search for a ______in a problem space.
 
 1. Problem
 2. Solution
@@ -566,7 +566,7 @@
 
 </details>
 
-#### 79. To build a system to solve a particular problem, we need to \_\_\_\_\_\_.
+#### 79. To build a system to solve a particular problem, we need to ______.
 
 1. Define the problem
 2. Analyze the problem
@@ -587,7 +587,7 @@
 
 </details>
 
-#### 80. A \_\_\_\_\_\_ is defined by its elements and their relations.
+#### 80. A ______is defined by its elements and their relations.
 
 1. Solution
 2. Problem
@@ -607,7 +607,7 @@
 
 </details>
 
-#### 81. \_\_\_\_\_\_ is a representation of element at given moment.
+#### 81. ______is a representation of element at given moment.
 
 1. State
 2. Space
@@ -627,7 +627,7 @@
 
 </details>
 
-#### 82. \_\_\_\_\_\_ is needed for state change.
+#### 82. ______is needed for state change.
 
 1. Successor function
 2. Compressor function
@@ -647,7 +647,7 @@
 
 </details>
 
-#### 83. A \_\_\_\_\_\_ is a set of all states, reachable from initial state.
+#### 83. A ______is a set of all states, reachable from initial state.
 
 1. Search space
 2. State space
@@ -667,7 +667,7 @@
 
 </details>
 
-#### 84. The structure of state space is \_\_\_\_\_\_ and \_\_\_\_\_\_.
+#### 84. The structure of state space is ______and ______.
 
 1. Root node and leaf nodes
 2. Tree and Graph
@@ -687,7 +687,7 @@
 
 </details>
 
-#### 85. \_\_\_\_\_\_ explores the state space.
+#### 85. ______explores the state space.
 
 1. State process
 2. Search process
@@ -707,7 +707,7 @@
 
 </details>
 
-#### 86. In \_\_\_\_\_\_ the search explores, all possible path between the initial state and the goal state.
+#### 86. In ______the search explores, all possible path between the initial state and the goal state.
 
 1. Best case
 2. Worst case
@@ -727,7 +727,7 @@
 
 </details>
 
-#### 87. In the state space, a \_\_\_\_\_\_ is a path from the initial state to the goal state or sometime just the goal state.
+#### 87. In the state space, a ______is a path from the initial state to the goal state or sometime just the goal state.
 
 1. Problem
 2. Solution
@@ -747,7 +747,7 @@
 
 </details>
 
-#### 88. A problem consists of description of \_\_\_\_\_\_.
+#### 88. A problem consists of description of ______.
 
 1. Current state
 2. Action
@@ -807,7 +807,7 @@
 
 </details>
 
-#### 91. A \_\_\_\_\_\_ is Deterministic, fully observable, known, discrete in nature.
+#### 91. A ______is Deterministic, fully observable, known, discrete in nature.
 
 1. Search space problem
 2. State space problem
@@ -827,7 +827,7 @@
 
 </details>
 
-#### 92. A \_\_\_\_\_\_ is non-observable in nature.
+#### 92. A ______is non-observable in nature.
 
 1. Search space problem
 2. State space problem
@@ -847,7 +847,7 @@
 
 </details>
 
-#### 93. A \_\_\_\_\_\_ is non-deterministic and/or partially observable in nature.
+#### 93. A ______is non-deterministic and/or partially observable in nature.
 
 1. Search space problem
 2. State space problem
@@ -867,7 +867,7 @@
 
 </details>
 
-#### 94. A \_\_\_\_\_\_ is unknown state space.
+#### 94. A ______is unknown state space.
 
 1. Exploration problem
 2. State space problem
@@ -887,7 +887,7 @@
 
 </details>
 
-#### 95. \_\_\_\_\_\_ are the components of well-defined problems.
+#### 95. ______are the components of well-defined problems.
 
 1. Initial state and available actions given by the successor functions.
 2. Goal test
@@ -927,7 +927,7 @@
 
 </details>
 
-#### 97. \_\_\_\_\_\_ and \_\_\_\_\_\_ complexity is measured in terms of:
+#### 97. ______and ______complexity is measured in terms of:
 
 b- max branching factor of the search tree\
 d- depth of the least-cost solution\
@@ -951,7 +951,7 @@ m- maximum depth of the search tree
 
 </details>
 
-#### 98. A \_\_\_\_\_\_ is a searching technique that has no additional information about the distance from the current state to the goal.
+#### 98. A ______is a searching technique that has no additional information about the distance from the current state to the goal.
 
 1. Informed Search
 2. Uninformed Search
@@ -971,7 +971,7 @@ m- maximum depth of the search tree
 
 </details>
 
-#### 99. A \_\_\_\_\_\_ is a searching technique that has additional information about the estimate distance from the current state to the goal.
+#### 99. A ______is a searching technique that has additional information about the estimate distance from the current state to the goal.
 
 1. Informed Search
 2. Uninformed Search
@@ -986,12 +986,12 @@ m- maximum depth of the search tree
 
 **Explanation:**
 
-* **Informed search** techniques, such as A\* search, use additional information (heuristics) to estimate the distance to the goal.
+* **Informed search** techniques, such as A* search, use additional information (heuristics) to estimate the distance to the goal.
 * This helps guide the search more efficiently.
 
 </details>
 
-#### 100. \_\_\_\_\_\_ search uses knowledge to find out the steps to the solutions
+#### 100. ______search uses knowledge to find out the steps to the solutions
 
 1. Informed Search
 2. Uninformed Search

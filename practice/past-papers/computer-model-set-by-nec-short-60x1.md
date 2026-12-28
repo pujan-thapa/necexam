@@ -4,14 +4,16 @@
 
 > For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/questions-sets/model-set-computer-engineering-by-nec/short-questions-60-1-60-marks.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
 
-# Short Questions (60\*1=60 Marks)
+# Short Questions (60*1=60 Marks)
 
 ### 1. Decibel relation for power gain is:
 
-1. $$N\_{dB} = 20 \log\_{10}\left(\frac{V\_2^2}{V\_1^2}\right) + 20 \log\_{10}\left(\frac{Z\_1}{Z\_2}\right)$$
-2. $$N\_{dB} = 10 \log\_{10}\left(\frac{V\_2^2}{V\_1^2}\right) + 10 \log\_{10}\left(\frac{Z\_1}{Z\_2}\right)$$
-3. $$N\_{dB} = 20 \log\_{10}\left(\frac{V\_2}{V\_1}\right) + 10 \log\_{10}\left(\frac{Z\_2}{Z\_1}\right)$$
-4. $$N\_{dB} = 10 \log\_{10}\left(\frac{V\_2}{V\_1}\right) + 10 \log\_{10}\left(\frac{Z\_2}{Z\_1}\right)$$
+1. NdB = 20 log10(V2²/V1²) + 20 log10(Z1/Z2)
+2. NdB = 10 log10(V2²/V1²) + 10 log10(Z1/Z2)
+3. NdB = 20 log10(V2/V1) + 10 log10(Z2/Z1)
+4. NdB = 10 log10(V2/V1) + 10 log10(Z2/Z1)
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** With P = V²/Z, N_dB = 10·log₁₀(P₂/P₁) = 10·log₁₀(V₂²/V₁²) + 10·log₁₀(Z₁/Z₂) — which is option 2, and the explanation's own "Simplifying" line derives exactly this. Its final "rewrite" to option 4 is doubly invalid: 10·log₁₀(V₂²/V₁²) = 20·log₁₀(V₂/V₁), not 10·log₁₀(V₂/V₁), and the Z-ratio flips sign (Z₁/Z₂ becomes Z₂/Z₁). Concept tested: **power gain in decibels: N = 10·log₁₀(P₂/P₁); substitute P = V²/Z and apply the log rules carefully**. Exam tactic: flag in Pass 1; in Pass 2, derive within 60 seconds — option 2 is the only algebraically correct form.
 
 <details>
 
@@ -19,22 +21,24 @@
 
 **Answer:**
 
-**4)** $$N\_{dB} = 10 \log\_{10}\left(\frac{V\_2}{V\_1}\right) + 10 \log\_{10}\left(\frac{Z\_2}{Z\_1}\right)$$
+**4)** NdB = 10 log10(V2/V1) + 10 log10(Z2/Z1)
 
 **Explanation:**
 
 The decibel power gain is derived from the power ratio:\
-$$P = \frac{V^2}{Z}$$
+P = V²/Z
 
 Substituting this into the decibel formula for power gain:\
-$$N\_{dB} = 10 \log\_{10}\left(\frac{P\_2}{P\_1}\right)$$\
-$$N\_{dB} = 10 \log\_{10}\left(\frac{V\_2^2 / Z\_2}{V\_1^2 / Z\_1}\right)$$
+NdB = 10 log10(P2/P1)\
+NdB = 10 log10((V2² / Z2)/(V1² / Z1))
 
 Simplifying:\
-$$N\_{dB} = 10 \log\_{10}\left(\frac{V\_2^2}{V\_1^2}\right) + 10 \log\_{10}\left(\frac{Z\_1}{Z\_2}\right)$$
+NdB = 10 log10(V2²/V1²) + 10 log10(Z1/Z2)
 
 This is rewritten using the voltage ratio:\
-$$N\_{dB} = 10 \log\_{10}\left(\frac{V\_2}{V\_1}\right) + 10 \log\_{10}\left(\frac{Z\_2}{Z\_1}\right)$$
+NdB = 10 log10(V2/V1) + 10 log10(Z2/Z1)
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -57,12 +61,12 @@ $$N\_{dB} = 10 \log\_{10}\left(\frac{V\_2}{V\_1}\right) + 10 \log\_{10}\left(\fr
 
 According to the Maximum Power Transfer Theorem:
 
-* Maximum power is transferred when the load resistance $$( R\_L )$$ equals the source resistance $$( R\_S )$$.
+* Maximum power is transferred when the load resistance ( RL ) equals the source resistance ( RS ).
 * At this point, 50% of the total power is dissipated in the load, and the remaining 50% is lost in the source resistance.
 
 </details>
 
-### 3. Power factor $$( \frac{R}{Z} )$$ has maximum value of:
+### 3. Power factor ( R/Z ) has maximum value of:
 
 1. 0.0
 2. 0.5
@@ -80,7 +84,7 @@ According to the Maximum Power Transfer Theorem:
 **Explanation:**
 
 The power factor is defined as the ratio:\
-$$\text{Power Factor} = \frac{\text{Real Power}}{\text{Apparent Power}} = \frac{R}{Z}$$
+Power Factor = (Real Power)/(Apparent Power) = R/Z
 
 * The maximum value of the power factor is 1.0, which occurs when the circuit is purely resistive (( Z = R ), no reactive components like inductance or capacitance).
 
@@ -127,8 +131,8 @@ $$\text{Power Factor} = \frac{\text{Real Power}}{\text{Apparent Power}} = \frac{
 
 According to the Heisenberg Uncertainty Principle:
 
-* The uncertainty in time $$(( \Delta t ))$$ and frequency $$(( \Delta f ))$$ is related as:\
-  $$\Delta t \cdot \Delta f \geq \frac{1}{2\pi}$$
+* The uncertainty in time (( Δ t )) and frequency (( Δ f )) is related as:\
+  Δ t · Δ f ≥ 1/(2π)
 * This implies that precise signals cannot be generated at a single frequency, but rather within a band of frequencies. Hence, a signal band of 100MHz-105MHz is feasible.
 
 </details>
@@ -163,6 +167,8 @@ According to the Heisenberg Uncertainty Principle:
 3. 11000101
 4. 11110001
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Two's complement = invert then add 1: 00011011 → 11100100 → +1 = 11100101 — which is option 2, and the explanation's own steps compute 11100101, yet it then asserts "the result is 11100100" (the one's complement) and the key is option 1. Concept tested: **two's complement: ~x + 1; one's complement is the inversion alone**. Exam tactic: flag in Pass 1; in Pass 2, invert-and-add-1 within 60 seconds — 11100101 is correct.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -174,9 +180,11 @@ According to the Heisenberg Uncertainty Principle:
 **Explanation:**
 
 * To calculate the two’s complement of a binary number:
-  1. Invert all the bits of the number: ( 00011011 \to 11100100 ).
+  1. Invert all the bits of the number: ( 00011011 → 11100100 ).
   2. Add 1 to the result: ( 11100100 + 1 = 11100101 ).
 * The result is ( 11100100 ), representing the negative equivalent in two’s complement notation.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -964,7 +972,7 @@ According to the Heisenberg Uncertainty Principle:
 
 </details>
 
-### 43. The process to gather the software requirements from client, analyze and document them is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
+### 43. The process to gather the software requirements from client, analyze and document them is known as ______.
 
 1. Feasibility Study
 2. Requirement Gathering
@@ -1120,8 +1128,7 @@ According to the Heisenberg Uncertainty Principle:
 
 </details>
 
-### 50. Actual radio coverage of a cell is called \_\_\_\_\_\_\_\_\_\_
-
+### 50. Actual radio coverage of a cell is called ______
 1. Fingerprint
 2. Footprint
 3. Imprint
@@ -1166,8 +1173,7 @@ According to the Heisenberg Uncertainty Principle:
 
 </details>
 
-### 52. The bit rate of personal communication is \_\_\_\_\_\_\_\_\_\_
-
+### 52. The bit rate of personal communication is ______
 1. 300 to 9600 bits/sec
 2. 300 to 3400 bits/sec
 3. 400 to 9600 bits/sec
@@ -1188,7 +1194,7 @@ According to the Heisenberg Uncertainty Principle:
 
 </details>
 
-### 53. The ATM is an example for \_\_\_\_\_\_\_\_\_\_\_\_\_ circuit network.
+### 53. The ATM is an example for ______circuit network.
 
 1. Datagram subnet
 2. Virtual circuit subnet

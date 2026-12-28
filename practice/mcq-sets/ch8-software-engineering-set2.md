@@ -6,7 +6,7 @@
 
 # set-2
 
-#### 51. \_\_\_\_\_\_ is non-functional requirements of software?
+#### 51. ______is non-functional requirements of software?
 
 1. Functionality
 2. Performance
@@ -25,7 +25,7 @@
 
 </details>
 
-#### 52. Good software design should exhibit \_\_\_\_\_\_.
+#### 52. Good software design should exhibit ______.
 
 1. Firmness
 2. Commodity
@@ -101,7 +101,7 @@
 
 </details>
 
-#### 56. Software design defines \_\_\_\_\_\_.
+#### 56. Software design defines ______.
 
 1. Software design is an activity subjected to constraints
 2. Software Design satisfies clients changing requirements
@@ -120,7 +120,7 @@
 
 </details>
 
-#### 57. \_\_\_\_\_\_ solves the Structural design of the software.
+#### 57. ______solves the Structural design of the software.
 
 1. The specification model following the data flow diagram
 2. Specification model is a structure chart showing procedure calling hierarchy and flow of data in and out of procedures
@@ -175,7 +175,7 @@
 
 </details>
 
-#### 60. A \_\_\_\_\_\_ view shows the system hardware and how software components are distributed across the processors in the system.
+#### 60. A ______view shows the system hardware and how software components are distributed across the processors in the system.
 
 1. Physical
 2. Logical
@@ -194,7 +194,7 @@
 
 </details>
 
-#### 61. \_\_\_\_\_\_ is an architectural conflict.
+#### 61. ______is an architectural conflict.
 
 1. Using large-grain components improves performance but reduces maintainability
 2. Introducing redundant data improves availability but makes security more difficult
@@ -213,7 +213,7 @@
 
 </details>
 
-#### 62. \_\_\_\_\_\_ is not included in Architectural design decisions?
+#### 62. ______is not included in Architectural design decisions?
 
 1. Application types
 2. System distribution
@@ -270,7 +270,7 @@
 
 </details>
 
-#### 65. \_\_\_\_\_\_ is a type of Architectural Model.
+#### 65. ______is a type of Architectural Model.
 
 1. Static structural model
 2. Dynamic process model
@@ -289,7 +289,7 @@
 
 </details>
 
-#### 66. The advantage of Explicit Architecture is \_\_\_\_\_\_.
+#### 66. The advantage of Explicit Architecture is ______.
 
 1. Stakeholder communication
 2. System Analysis
@@ -308,7 +308,7 @@
 
 </details>
 
-#### 67. The architecture and system characteristics is \_\_\_\_\_\_.
+#### 67. The architecture and system characteristics is ______.
 
 1. Performance
 2. Latency
@@ -327,7 +327,7 @@
 
 </details>
 
-#### 68. \_\_\_\_\_\_ is the system organization styles which is widely used today.
+#### 68. ______is the system organization styles which is widely used today.
 
 1. A shared data repository style
 2. A shared services and servers style
@@ -365,7 +365,7 @@
 
 </details>
 
-#### 70. \_\_\_\_\_\_ is one of the important characteristics of repository model.
+#### 70. ______is one of the important characteristics of repository model.
 
 1. Hascle free to share large amounts of data;
 2. Sub-systems need not be concerned with how data is produced Centralised management e.g. backup, security, etc.
@@ -384,7 +384,7 @@
 
 </details>
 
-#### 71. \_\_\_\_\_\_ is the major components of the client server model?
+#### 71. ______is the major components of the client server model?
 
 1. A set of servers that offer services to other subsystems such as retrieving content, data management, web contents etc.
 2. A set of clients that call on services offered by the servers
@@ -403,7 +403,7 @@
 
 </details>
 
-#### 72. \_\_\_\_\_\_ is not included in Architectural design decisions?
+#### 72. ______is not included in Architectural design decisions?
 
 1. Type of application
 2. Distribution of the system
@@ -422,7 +422,7 @@
 
 </details>
 
-#### 73. \_\_\_\_\_\_ is not real-time architectural patterns that are commonly used.
+#### 73. ______is not real-time architectural patterns that are commonly used.
 
 1. Asynchronous communication
 2. Observe and React
@@ -479,7 +479,7 @@
 
 </details>
 
-#### 76. \_\_\_\_\_\_ steps are followed in architectural design process.
+#### 76. ______steps are followed in architectural design process.
 
 1. Analyze SRS
 2. Evaluate Candidate Architectures
@@ -498,7 +498,7 @@
 
 </details>
 
-#### 77. \_\_\_\_\_\_ is the content for Software Architecture and Design (SAD)?
+#### 77. ______is the content for Software Architecture and Design (SAD)?
 
 1. Product Overview
 2. Architectural Models
@@ -517,7 +517,7 @@
 
 </details>
 
-#### 78. \_\_\_\_\_\_ is a feature of CBSE?
+#### 78. ______is a feature of CBSE?
 
 1. It increases quality of software
 2. CBSE shortens delivery time
@@ -574,7 +574,7 @@
 
 </details>
 
-#### 81. A \_\_\_\_\_\_ defines a set of standards for components, including interface standards, usage standards, and deployment standards.
+#### 81. A ______defines a set of standards for components, including interface standards, usage standards, and deployment standards.
 
 1. CBSE
 2. CASE Tools
@@ -593,7 +593,7 @@
 
 </details>
 
-#### 82. \_\_\_\_\_\_ is a Reference Model?
+#### 82. ______is a Reference Model?
 
 1. It is a division of functionality together with data flow between the pieces
 2. It is a description of component types
@@ -612,7 +612,7 @@
 
 </details>
 
-#### 83. \_\_\_\_\_\_ Reference architecture?
+#### 83. ______Reference architecture?
 
 1. It is a reference model in which software components are mapped
 2. It provided data flow with comments
@@ -631,7 +631,7 @@
 
 </details>
 
-#### 84. \_\_\_\_\_\_ is incorrect for Reference model, architectural styles and reference architecture?
+#### 84. ______is incorrect for Reference model, architectural styles and reference architecture?
 
 1. They are not architectures
 2. They are useful steps towards an architecture
@@ -688,7 +688,7 @@
 
 </details>
 
-#### 87. \_\_\_\_\_\_ is not a design heuristic.
+#### 87. ______is not a design heuristic.
 
 1. Evaluate Last iteration to reduce coupling & improve cohesion
 2. Minimize structures with high fan-out
@@ -726,7 +726,7 @@
 
 </details>
 
-#### 89. \_\_\_\_\_\_ term describes testing.
+#### 89. ______term describes testing.
 
 1. Finding incomplete code
 2. Evaluating deliverable to find errors
@@ -745,7 +745,7 @@
 
 </details>
 
-#### 90. \_\_\_\_\_\_ is also known as Cyclomatic complexity.
+#### 90. ______is also known as Cyclomatic complexity.
 
 1. Black box testing
 2. White box testing
@@ -764,7 +764,7 @@
 
 </details>
 
-#### 91. In \_\_\_\_\_\_ chart, lower and upper limits are present.
+#### 91. In ______chart, lower and upper limits are present.
 
 1. Run chart
 2. Bar chart
@@ -783,7 +783,7 @@
 
 </details>
 
-#### 92. Maintenance testing is performed using \_\_\_\_\_\_.
+#### 92. Maintenance testing is performed using ______.
 
 1. Retesting
 2. Integration testing
@@ -802,7 +802,7 @@
 
 </details>
 
-#### 93. \_\_\_\_\_\_ testing is related to the boundary value analysis.
+#### 93. ______testing is related to the boundary value analysis.
 
 1. White box and black box testing
 2. White-box testing
@@ -821,7 +821,7 @@
 
 </details>
 
-#### 94. Functional testing is a \_\_\_\_\_\_?
+#### 94. Functional testing is a ______?
 
 1. Random testing
 2. Test level
@@ -878,7 +878,7 @@
 
 </details>
 
-#### 97. \_\_\_\_\_\_ is a Sanity testing.
+#### 97. ______is a Sanity testing.
 
 1. Test specification
 2. Test Execution Level
@@ -897,7 +897,7 @@
 
 </details>
 
-#### 98. Exhaustive testing can be \_\_\_\_\_\_.
+#### 98. Exhaustive testing can be ______.
 
 1. Practically possible
 2. Impractical but possible
@@ -933,7 +933,7 @@
 
 </details>
 
-#### 100. \_\_\_\_\_\_ techniques is applied for usability testing.
+#### 100. ______techniques is applied for usability testing.
 
 1. White box
 2. Black box

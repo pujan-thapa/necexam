@@ -6,7 +6,7 @@
 
 # set-1
 
-#### 1. \_\_\_\_\_\_ is not true in case of OSI and TCP/IP model.
+#### 1. ______is not true in case of OSI and TCP/IP model.
 
 1. The OSI Model is a logical and conceptual model that defines how communication needs to be done
 2. TCP/IP model depends on standard protocols that assigns the network of hosts over the Internet.
@@ -158,7 +158,7 @@
 
 </details>
 
-#### 9. In web applications, \_\_\_\_\_\_ is the correct order to form URLs.
+#### 9. In web applications, ______is the correct order to form URLs.
 
 1. Protocol name, File name, DNS name
 2. DNS name, Protocol name, File name
@@ -215,7 +215,7 @@
 
 </details>
 
-#### 12. The most commonly used network media for small local area network is \_\_\_\_\_\_.
+#### 12. The most commonly used network media for small local area network is ______.
 
 1. Twisted pair cable
 2. Co-axial cable
@@ -291,7 +291,7 @@
 
 </details>
 
-#### 16. In computer networking, the commonly used topology for LAN is \_\_\_\_\_\_.
+#### 16. In computer networking, the commonly used topology for LAN is ______.
 
 1. Star topology
 2. Ring topology
@@ -576,7 +576,7 @@
 
 </details>
 
-#### 31. In computer networks, \_\_\_\_\_\_ is categorized in the computer related threats.
+#### 31. In computer networks, ______is categorized in the computer related threats.
 
 1. Phishing
 2. Spyware
@@ -595,7 +595,7 @@
 
 </details>
 
-#### 32. A universe of network-accessible information where web resources are identified by URLs and accessible via the Internet is called\_\_\_\_\_\_.
+#### 32. A universe of network-accessible information where web resources are identified by URLs and accessible via the Internet is called______.
 
 1. Local Area Network (LAN)
 2. Wide Area Network (WAN)
@@ -614,7 +614,7 @@
 
 </details>
 
-#### 33. In computer networking, \_\_\_\_\_\_ is not any network type.
+#### 33. In computer networking, ______is not any network type.
 
 1. Metropolitan Area Network
 2. Public Area Network
@@ -766,7 +766,7 @@
 
 </details>
 
-#### 41. An \_\_\_\_\_\_ is a network security tool that continuously monitors a network for harmful activity and takes corrective action to block it.
+#### 41. An ______is a network security tool that continuously monitors a network for harmful activity and takes corrective action to block it.
 
 1. Intrusion Detection System (IDS)
 2. Intrusion Prevention System (IPS)
@@ -823,7 +823,7 @@
 
 </details>
 
-#### 44. \_\_\_ command can be used to check network connectivity between the host and the server/host when troubleshooting computer networks?
+#### 44. ______command can be used to check network connectivity between the host and the server/host when troubleshooting computer networks?
 
 1. IPCONFIG
 2. PING
@@ -842,7 +842,7 @@
 
 </details>
 
-#### 45. An \_\_\_ is a private network that provides controlled access to authorized customers, vendors, partners, or others outside the company.
+#### 45. An ______is a private network that provides controlled access to authorized customers, vendors, partners, or others outside the company.
 
 1. Internet
 2. Intranet
@@ -937,7 +937,7 @@
 
 </details>
 
-#### 50. \_\_\_is not a valid subnet mask in computer networking.
+#### 50. ______is not a valid subnet mask in computer networking.
 
 1. 255.0.255.0
 2. 255.255.255.248

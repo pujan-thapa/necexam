@@ -176,24 +176,24 @@
 
 ### 9. Compound interest is calculated as
 
-1. $$P(1+i)^{N-1} i$$
-2. $$P(1+i)N-1 i$$
-3. $$P(1+i)N-1$$
+1. P(1+i)^(N-1) i
+2. P(1+i)N-1 i
+3. P(1+i)N-1
 4. None of the Above
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$P(1+i)^{N-1} i$$
+**Answer:** 1. P(1+i)^(N-1) i
 
 **Explanation:**
 
-* Compound interest is calculated using the formula $$A = P(1 + i)^N$$, where:
-  * $$A$$ is the amount of money accumulated after N years, including interest.
-  * $$P$$ is the principal amount.
-  * $$i$$ is the annual interest rate.
-  * $$N$$ is the number of years.
+* Compound interest is calculated using the formula A = P(1 + i)^N, where:
+  * A is the amount of money accumulated after N years, including interest.
+  * P is the principal amount.
+  * i is the annual interest rate.
+  * N is the number of years.
 * The formula provided in option 1 is a variation of the compound interest formula.
 
 </details>
@@ -234,12 +234,12 @@
 
 **Explanation:**
 
-* The formula for compound interest is $$A = P(1 + r)^n$$, where:
-  * $$A$$ is the amount after interest.
-  * $$P$$ is the principal amount (Rs 100).
-  * $$r$$ is the annual interest rate (10% or 0.10).
-  * $$n$$ is the number of years (3).
-* Plugging in the values: $$A = 100(1 + 0.10)^3 = 100(1.331) = 133.10$$.
+* The formula for compound interest is A = P(1 + r)ⁿ, where:
+  * A is the amount after interest.
+  * P is the principal amount (Rs 100).
+  * r is the annual interest rate (10% or 0.10).
+  * n is the number of years (3).
+* Plugging in the values: A = 100(1 + 0.10)³ = 100(1.331) = 133.10.
 * Therefore, the total amount after 3 years is Rs. 133.10.
 
 </details>
@@ -309,21 +309,21 @@
 
 ### 15. What is the formula for calculating future value?
 
-1. $$PV = FV / (1 + r)^n$$
-2. $$FV = PV \times (1 + r)^n$$
-3. $$FV = PV / (1 + r)^n$$
-4. $$PV = FV \times (1 + r)^n$$
+1. PV = FV / (1 + r)ⁿ
+2. FV = PV × (1 + r)ⁿ
+3. FV = PV / (1 + r)ⁿ
+4. PV = FV × (1 + r)ⁿ
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$FV = PV \times (1 + r)^n$$
+**Answer:** 2. FV = PV × (1 + r)ⁿ
 
 **Explanation:**
 
 * The future value (FV) formula calculates the value of an investment at a future date based on the present value (PV), interest rate (r), and time period (n).
-* The correct formula is $$FV = PV \times (1 + r)^n$$.
+* The correct formula is FV = PV × (1 + r)ⁿ.
 * The other options either represent the present value formula or are incorrect variations.
 
 </details>
@@ -439,21 +439,21 @@
 
 ### 21. The relationship between effective interest rate 'i' and nominal interest rate 'r' is
 
-1. $$i = (1 + r/M)^M - 1$$
-2. $$i = (1 + M/r)^M - 1$$
-3. $$i = (1 + r/M)^M$$
-4. $$i = (1 + r/M) - 1$$
+1. i = (1 + r/M)^M - 1
+2. i = (1 + M/r)^M - 1
+3. i = (1 + r/M)^M
+4. i = (1 + r/M) - 1
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$i = (1 + r/M)^M - 1$$
+**Answer:** 1. i = (1 + r/M)^M - 1
 
 **Explanation:**
 
 * The effective interest rate (i) is calculated using the nominal interest rate (r) and the number of compounding periods per year (M).
-* The formula is $$i = (1 + r/M)^M - 1$$.
+* The formula is i = (1 + r/M)^M - 1.
 * This formula accounts for the effect of compounding on the nominal rate.
 
 </details>
@@ -494,7 +494,7 @@
 
 **Explanation:**
 
-* End of period cash flows include operational and maintenance (O\&M) costs, salvage values, revenues, and overhauls.
+* End of period cash flows include operational and maintenance (O&M) costs, salvage values, revenues, and overhauls.
 * These are typically recorded at the end of a financial period.
 * Therefore, all the options are correct.
 
@@ -953,42 +953,42 @@
 
 ### 45. The future worth is calculated as
 
-1. $$FW(i%) = \sum\_{k=0}^{N} F\_k (1+i)^{N-k}$$
-2. $$FW(i%) = \sum\_{k=0}^{N} F\_k (1-i)^{N-k}$$
-3. $$FW(i%) = \sum\_{k=0}^{N} F\_k (1+i)^{k-N}$$
-4. $$FW(i%) = \sum\_{k=0}^{N} F\_k (1+i)^{k-k}$$
+1. FW(i%) = ∑(k=0..N) Fk (1+i)^(N-k)
+2. FW(i%) = ∑(k=0..N) Fk (1-i)^(N-k)
+3. FW(i%) = ∑(k=0..N) Fk (1+i)^(k-N)
+4. FW(i%) = ∑(k=0..N) Fk (1+i)ᵏ⁻ᵏ
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$FW(i%) = \sum\_{k=0}^{N} F\_k (1+i)^{N-k}$$
+**Answer:** 1. FW(i%) = ∑(k=0..N) Fk (1+i)^(N-k)
 
 **Explanation:**
 
 * The future worth (FW) is calculated by summing the future values of all cash flows, discounted at the interest rate (i).
-* The correct formula is $$FW(i%) = \sum\_{k=0}^{N} F\_k (1+i)^{N-k}$$.
+* The correct formula is FW(i%) = ∑(k=0..N) Fk (1+i)^(N-k).
 * The other options are incorrect variations of the formula.
 
 </details>
 
 ### 46. The Annual Worth is calculated as
 
-1. $$E-R-CR(1%)$$
-2. $$R-E-CR(1%)$$
-3. $$I-E-CR(1%)$$
-4. $$R-I-CR(1%)$$
+1. E-R-CR(1%)
+2. R-E-CR(1%)
+3. I-E-CR(1%)
+4. R-I-CR(1%)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 2. $$R-E-CR(1%)$$
+**Answer:** 2. R-E-CR(1%)
 
 **Explanation:**
 
 * The Annual Worth (AW) is calculated by subtracting expenses (E) and capital recovery (CR) from revenues (R).
-* The formula is $$AW = R - E - CR(1%)$$.
+* The formula is AW = R - E - CR(1%).
 * This formula helps in determining the net annual benefit of a project or investment.
 
 </details>

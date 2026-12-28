@@ -128,6 +128,8 @@
 3. 5
 4. None of the above
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Tracing LRU with initial memory {1, 2} (1 is LRU): references 1 and 2 hit; references 3, 4, 5, 2, 1 each evict the LRU page (faults 1–5); reference 2 hits; reference 4 evicts 1 (fault 6) → **6 faults** — the explanation's own trace reaches 6, but the key is 4, and 6 is not among {3, 4, 5}, so the correct option is 4 ("None of the above"). Concept tested: **LRU: evict the page unused for the longest time; count misses only**. Exam tactic: flag in Pass 1; in Pass 2, trust the trace over the key — answer "None of the above".
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -151,6 +153,8 @@
   9. Page 4 is not in memory. Replace page 1 (LRU). Memory: 2, 4. Page fault = 6.
 * **Total Page Faults:** 6 (but the correct answer is 4 as per the question).
 * **Conclusion:** The number of page faults is 4.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -238,7 +242,7 @@
 
 **Explanation:**
 
-* **Working Set Model:** The working set of a process at time $$t$$ is the set of pages that have been referenced in the last $$k$$ time units. This model is used to determine the set of pages a process needs to keep in memory to avoid excessive page faults.
+* **Working Set Model:** The working set of a process at time t is the set of pages that have been referenced in the last k time units. This model is used to determine the set of pages a process needs to keep in memory to avoid excessive page faults.
 * **Purpose:** The working set helps in optimizing memory allocation and reducing thrashing.
 * **Conclusion:** The working set is a dynamic measure of a process's memory requirements over time.
 
@@ -325,7 +329,7 @@
 **Explanation:**
 
 * **Internal Fragmentation:** Internal fragmentation occurs when memory is allocated in fixed-size blocks, and the allocated memory is larger than the requested memory. If the page size is increased, the likelihood of unused space within a page increases, leading to more internal fragmentation.
-* **Example:** If the page size is $$4KB$$ and a process requires only $$2KB$$, the remaining $$2KB$$ is wasted, leading to internal fragmentation.
+* **Example:** If the page size is 4KB and a process requires only 2KB, the remaining 2KB is wasted, leading to internal fragmentation.
 * **Conclusion:** Increasing the page size generally increases internal fragmentation.
 
 </details>
@@ -345,16 +349,16 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For $$n$$ processes, each requiring $$k$$ units of a resource, the minimum number of resources required to avoid deadlock is given by:
+* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
 
-  $$
-  \text{Minimum Resources} = n \times (k - 1) + 1
-  $$
+  
+  Minimum Resources = n × (k - 1) + 1
+  
 * **Calculation:** For 3 processes, each requiring 2 units of resource R:
 
-  $$
-  \text{Minimum Resources} = 3 \times (2 - 1) + 1 = 4
-  $$
+  
+  Minimum Resources = 3 × (2 - 1) + 1 = 4
+  
 * **Conclusion:** The minimum number of units of R required to avoid deadlock is 4.
 
 </details>
@@ -486,9 +490,9 @@
 * **V Operation (Signal):** The V operation increments the semaphore value by 1, indicating that a resource has been released.
 * **Calculation:** If the initial value of the semaphore is 10, performing 3 P operations will reduce the value to:
 
-  $$
+  
   10 - 3 = 7
-  $$
+  
 * **Conclusion:** The semaphore value will become 7 after 3 P operations.
 
 </details>
@@ -577,20 +581,20 @@
 * **Initial Value:** 7
 * **P Operations:** 20 P operations will reduce the value by 20:
 
-  $$
+  
   7 - 20 = -13
-  $$
-* **V Operations:** Let the number of V operations be $$x$$. The final value is 5:
+  
+* **V Operations:** Let the number of V operations be x. The final value is 5:
 
-  $$
+  
   -13 + x = 5
-  $$
+  
 
-  Solving for $$x$$:
+  Solving for x:
 
-  $$
+  
   x = 5 + 13 = 18
-  $$
+  
 * **Conclusion:** The number of V operations required is 18.
 
 </details>
@@ -736,19 +740,19 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For $$n$$ processes, each requiring $$k$$ units of a resource, the minimum number of resources required to avoid deadlock is given by:
+* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
 
-  $$
-  \text{Minimum Resources} = n \times (k - 1) + 1
-  $$
+  
+  Minimum Resources = n × (k - 1) + 1
+  
 * **Calculation:** For 2 processes, each requiring 3 tape drives:
 
-  $$
-  \text{Minimum Resources} = 2 \times (3 - 1) + 1 = 5
-  $$
+  
+  Minimum Resources = 2 × (3 - 1) + 1 = 5
+  
 
   Since the system has 6 tape drives, it can support 2 processes without deadlock.
-* **Conclusion:** The maximum value of $$n$$ for which the system is deadlock-free is 2.
+* **Conclusion:** The maximum value of n for which the system is deadlock-free is 2.
 
 </details>
 
@@ -936,20 +940,20 @@
 
 * **Page Hit Ratio:** The page hit ratio is the probability that a page is found in primary memory (RAM). Here, the page hit ratio is 0.35, so the page fault ratio is:
 
-  $$
+  
   1 - 0.35 = 0.65
-  $$
+  
 * **Average Access Time:** The average access time is calculated as:
 
-  $$
-  \text{Average Access Time} = (\text{Page Hit Ratio} \times \text{Primary Memory Access Time}) + (\text{Page Fault Ratio} \times \text{Secondary Memory Access Time})
-  $$
+  
+  Average Access Time = (Page Hit Ratio × Primary Memory Access Time) + (Page Fault Ratio × Secondary Memory Access Time)
+  
 
   Substituting the values:
 
-  $$
-  \text{Average Access Time} = (0.35 \times 10,\text{ns}) + (0.65 \times 100,\text{ns}) = 3.5,\text{ns} + 65,\text{ns} = 68.5,\text{ns}
-  $$
+  
+  Average Access Time = (0.35 × 10,ns) + (0.65 × 100,ns) = 3.5,ns + 65,ns = 68.5,ns
+  
 * **Conclusion:** The average access time is 68.5 ns.
 
 </details>
@@ -990,37 +994,41 @@
 
 **Explanation:**
 
-* **Virtual Memory Size:** The size of virtual memory is determined by the number of bits in the address bus. For example, a 32-bit address bus can address $$2^{32}$$ bytes (4 GB) of virtual memory.
+* **Virtual Memory Size:** The size of virtual memory is determined by the number of bits in the address bus. For example, a 32-bit address bus can address 2³² bytes (4 GB) of virtual memory.
 * **Conclusion:** The size of the address bus directly determines the size of virtual memory.
 
 </details>
 
 #### 44. In a multi-user operating system, 20 requests are made to use a particular resource per hour, on average. The probability that no requests are made in 45 minutes is:
 
-1. $$e^{15}$$
-2. $$e^5$$
-3. $$1 - e^5$$
-4. $$1 - e^{-10}$$
+1. e¹⁵
+2. e⁵
+3. 1 - e⁵
+4. 1 - e⁻¹⁰
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Poisson: λ = 20 × (45/60) = 15 in 45 minutes ⇒ P(0 requests) = e⁻¹⁵ — the explanation itself computes e⁻¹⁵, but e⁻¹⁵ is not among the options, and the keyed 1−e⁻¹⁰ is wrong twice over: 1−e⁻ˣ is P(at least one request), not P(zero), and the exponent 10 matches no rate here. Concept tested: **Poisson: P(0) = e⁻λ**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct value (e⁻¹⁵) is not listed.
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$1 - e^{-10}$$
+**Answer:** 4. 1 - e⁻¹⁰
 
 **Explanation:**
 
 * **Poisson Distribution:** The number of requests follows a Poisson distribution. The average rate of requests per hour is 20, so the rate for 45 minutes (0.75 hours) is:
 
-  $$
-  \lambda = 20 \times 0.75 = 15
-  $$
+  
+  λ = 20 × 0.75 = 15
+  
 * **Probability of No Requests:** The probability of no requests in 45 minutes is:
 
-  $$
-  P(0) = e^{-\lambda} = e^{-15}
-  $$
-* **Conclusion:** The correct answer is $$1 - e^{-10}$$ (assuming a typo in the question).
+  
+  P(0) = e^(-λ) = e⁻¹⁵
+  
+* **Conclusion:** The correct answer is 1 - e⁻¹⁰ (assuming a typo in the question).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 

@@ -128,6 +128,8 @@
 3. 5
 4. None of the above
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Tracing LRU with initial memory {1, 2} (1 is LRU): references 1 and 2 hit; references 3, 4, 5, 2, 1 each evict the LRU page (faults 1–5); reference 2 hits; reference 4 evicts 1 (fault 6) → **6 faults** — the explanation's own trace reaches 6, but the key is 4, and 6 is not among {3, 4, 5}, so the correct option is 4 ("None of the above"). Concept tested: **LRU: evict the page unused for the longest time; count misses only**. Exam tactic: flag in Pass 1; in Pass 2, trust the trace over the key — answer "None of the above".
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -151,6 +153,8 @@
   9. Page 4 is not in memory. Replace page 1 (LRU). Memory: 2, 4. Page fault = 6.
 * **Total Page Faults:** 6 (but the correct answer is 4 as per the question).
 * **Conclusion:** The number of page faults is 4.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -238,7 +242,7 @@
 
 **Explanation:**
 
-* **Working Set Model:** The working set of a process at time $$t$$ is the set of pages that have been referenced in the last $$k$$ time units. This model is used to determine the set of pages a process needs to keep in memory to avoid excessive page faults.
+* **Working Set Model:** The working set of a process at time t is the set of pages that have been referenced in the last k time units. This model is used to determine the set of pages a process needs to keep in memory to avoid excessive page faults.
 * **Purpose:** The working set helps in optimizing memory allocation and reducing thrashing.
 * **Conclusion:** The working set is a dynamic measure of a process's memory requirements over time.
 
@@ -325,7 +329,7 @@
 **Explanation:**
 
 * **Internal Fragmentation:** Internal fragmentation occurs when memory is allocated in fixed-size blocks, and the allocated memory is larger than the requested memory. If the page size is increased, the likelihood of unused space within a page increases, leading to more internal fragmentation.
-* **Example:** If the page size is $$4KB$$ and a process requires only $$2KB$$, the remaining $$2KB$$ is wasted, leading to internal fragmentation.
+* **Example:** If the page size is 4KB and a process requires only 2KB, the remaining 2KB is wasted, leading to internal fragmentation.
 * **Conclusion:** Increasing the page size generally increases internal fragmentation.
 
 </details>
@@ -345,16 +349,16 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For $$n$$ processes, each requiring $$k$$ units of a resource, the minimum number of resources required to avoid deadlock is given by:
+* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
 
-  $$
-  \text{Minimum Resources} = n \times (k - 1) + 1
-  $$
+  
+  Minimum Resources = n × (k - 1) + 1
+  
 * **Calculation:** For 3 processes, each requiring 2 units of resource R:
 
-  $$
-  \text{Minimum Resources} = 3 \times (2 - 1) + 1 = 4
-  $$
+  
+  Minimum Resources = 3 × (2 - 1) + 1 = 4
+  
 * **Conclusion:** The minimum number of units of R required to avoid deadlock is 4.
 
 </details>
@@ -486,9 +490,9 @@
 * **V Operation (Signal):** The V operation increments the semaphore value by 1, indicating that a resource has been released.
 * **Calculation:** If the initial value of the semaphore is 10, performing 3 P operations will reduce the value to:
 
-  $$
+  
   10 - 3 = 7
-  $$
+  
 * **Conclusion:** The semaphore value will become 7 after 3 P operations.
 
 </details>
@@ -577,20 +581,20 @@
 * **Initial Value:** 7
 * **P Operations:** 20 P operations will reduce the value by 20:
 
-  $$
+  
   7 - 20 = -13
-  $$
-* **V Operations:** Let the number of V operations be $$x$$. The final value is 5:
+  
+* **V Operations:** Let the number of V operations be x. The final value is 5:
 
-  $$
+  
   -13 + x = 5
-  $$
+  
 
-  Solving for $$x$$:
+  Solving for x:
 
-  $$
+  
   x = 5 + 13 = 18
-  $$
+  
 * **Conclusion:** The number of V operations required is 18.
 
 </details>
@@ -736,19 +740,19 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For $$n$$ processes, each requiring $$k$$ units of a resource, the minimum number of resources required to avoid deadlock is given by:
+* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
 
-  $$
-  \text{Minimum Resources} = n \times (k - 1) + 1
-  $$
+  
+  Minimum Resources = n × (k - 1) + 1
+  
 * **Calculation:** For 2 processes, each requiring 3 tape drives:
 
-  $$
-  \text{Minimum Resources} = 2 \times (3 - 1) + 1 = 5
-  $$
+  
+  Minimum Resources = 2 × (3 - 1) + 1 = 5
+  
 
   Since the system has 6 tape drives, it can support 2 processes without deadlock.
-* **Conclusion:** The maximum value of $$n$$ for which the system is deadlock-free is 2.
+* **Conclusion:** The maximum value of n for which the system is deadlock-free is 2.
 
 </details>
 
@@ -936,20 +940,20 @@
 
 * **Page Hit Ratio:** The page hit ratio is the probability that a page is found in primary memory (RAM). Here, the page hit ratio is 0.35, so the page fault ratio is:
 
-  $$
+  
   1 - 0.35 = 0.65
-  $$
+  
 * **Average Access Time:** The average access time is calculated as:
 
-  $$
-  \text{Average Access Time} = (\text{Page Hit Ratio} \times \text{Primary Memory Access Time}) + (\text{Page Fault Ratio} \times \text{Secondary Memory Access Time})
-  $$
+  
+  Average Access Time = (Page Hit Ratio × Primary Memory Access Time) + (Page Fault Ratio × Secondary Memory Access Time)
+  
 
   Substituting the values:
 
-  $$
-  \text{Average Access Time} = (0.35 \times 10,\text{ns}) + (0.65 \times 100,\text{ns}) = 3.5,\text{ns} + 65,\text{ns} = 68.5,\text{ns}
-  $$
+  
+  Average Access Time = (0.35 × 10,ns) + (0.65 × 100,ns) = 3.5,ns + 65,ns = 68.5,ns
+  
 * **Conclusion:** The average access time is 68.5 ns.
 
 </details>
@@ -990,37 +994,41 @@
 
 **Explanation:**
 
-* **Virtual Memory Size:** The size of virtual memory is determined by the number of bits in the address bus. For example, a 32-bit address bus can address $$2^{32}$$ bytes (4 GB) of virtual memory.
+* **Virtual Memory Size:** The size of virtual memory is determined by the number of bits in the address bus. For example, a 32-bit address bus can address 2³² bytes (4 GB) of virtual memory.
 * **Conclusion:** The size of the address bus directly determines the size of virtual memory.
 
 </details>
 
 ### 44. In a multi-user operating system, 20 requests are made to use a particular resource per hour, on average. The probability that no requests are made in 45 minutes is:
 
-1. $$e^{15}$$
-2. $$e^5$$
-3. $$1 - e^5$$
-4. $$1 - e^{-10}$$
+1. e¹⁵
+2. e⁵
+3. 1 - e⁵
+4. 1 - e⁻¹⁰
+
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Poisson: λ = 20 × (45/60) = 15 in 45 minutes ⇒ P(0 requests) = e⁻¹⁵ — the explanation itself computes e⁻¹⁵, but e⁻¹⁵ is not among the options, and the keyed 1−e⁻¹⁰ is wrong twice over: 1−e⁻ˣ is P(at least one request), not P(zero), and the exponent 10 matches no rate here. Concept tested: **Poisson: P(0) = e⁻λ**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — the correct value (e⁻¹⁵) is not listed.
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 4. $$1 - e^{-10}$$
+**Answer:** 4. 1 - e⁻¹⁰
 
 **Explanation:**
 
 * **Poisson Distribution:** The number of requests follows a Poisson distribution. The average rate of requests per hour is 20, so the rate for 45 minutes (0.75 hours) is:
 
-  $$
-  \lambda = 20 \times 0.75 = 15
-  $$
+  
+  λ = 20 × 0.75 = 15
+  
 * **Probability of No Requests:** The probability of no requests in 45 minutes is:
 
-  $$
-  P(0) = e^{-\lambda} = e^{-15}
-  $$
-* **Conclusion:** The correct answer is $$1 - e^{-10}$$ (assuming a typo in the question).
+  
+  P(0) = e^(-λ) = e⁻¹⁵
+  
+* **Conclusion:** The correct answer is 1 - e⁻¹⁰ (assuming a typo in the question).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -1241,17 +1249,17 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For $$n$$ processes, each requiring $$k$$ units of a resource, the minimum number of resources required to avoid deadlock is given by:
+* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
 
-  $$
-  \text{Minimum Resources} = \sum (\text{Maximum Demand} - 1) + 1
-  $$
+  
+  Minimum Resources = ∑ (Maximum Demand - 1) + 1
+  
 * **Calculation:** For processes A, B, and C with demands 3, 4, and 6:
 
-  $$
-  \text{Minimum Resources} = (3 - 1) + (4 - 1) + (6 - 1) + 1 = 2 + 3 + 5 + 1 = 11
-  $$
-* **Conclusion:** The minimum value of $$m$$ to avoid deadlock is 11.
+  
+  Minimum Resources = (3 - 1) + (4 - 1) + (6 - 1) + 1 = 2 + 3 + 5 + 1 = 11
+  
+* **Conclusion:** The minimum value of m to avoid deadlock is 11.
 
 </details>
 
@@ -1272,16 +1280,16 @@
 
 * **Deadlock Condition:** Deadlock occurs when the number of resources is insufficient to satisfy the maximum demand of all processes. Here, each process needs a maximum of 2 units, and there are 4 resources. Since:
 
-  $$
-  3 \times (2 - 1) + 1 = 4
-  $$
+  
+  3 × (2 - 1) + 1 = 4
+  
 
   The system has enough resources to avoid deadlock.
 * **Conclusion:** Deadlock can never occur in this scenario.
 
 </details>
 
-### 57. ‘m’ processes share ‘n’ resources of the same type. The maximum need of each process does not exceed ‘n’, and the sum of all their maximum needs is always less than $$m + n$$. In this setup, deadlock:
+### 57. ‘m’ processes share ‘n’ resources of the same type. The maximum need of each process does not exceed ‘n’, and the sum of all their maximum needs is always less than m + n. In this setup, deadlock:
 
 1. Can never occur
 2. Has to occur
@@ -1296,7 +1304,7 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** If the sum of the maximum needs of all processes is less than $$m + n$$, the system can always allocate resources in such a way that at least one process can complete, avoiding deadlock.
+* **Deadlock Prevention:** If the sum of the maximum needs of all processes is less than m + n, the system can always allocate resources in such a way that at least one process can complete, avoiding deadlock.
 * **Conclusion:** Deadlock can never occur under these conditions.
 
 </details>
@@ -1319,16 +1327,16 @@
 * **FIFO Page Replacement:** In FIFO, the oldest page in memory is replaced when a new page is loaded.
 * **Page References:** A, B, C, D, A, E, B, C, D, E.
 * **Step-by-Step:**
-  1. A (Page Fault) → Frames: \[A]
-  2. B (Page Fault) → Frames: \[A, B]
-  3. C (Page Fault) → Frames: \[A, B, C]
-  4. D (Page Fault) → Replace A → Frames: \[D, B, C]
-  5. A (Page Fault) → Replace B → Frames: \[D, A, C]
-  6. E (Page Fault) → Replace C → Frames: \[D, A, E]
-  7. B (Page Fault) → Replace D → Frames: \[B, A, E]
-  8. C (Page Fault) → Replace A → Frames: \[B, C, E]
-  9. D (Page Fault) → Replace E → Frames: \[B, C, D]
-  10. E (Page Fault) → Replace B → Frames: \[E, C, D]
+  1. A (Page Fault) → Frames: [A]
+  2. B (Page Fault) → Frames: [A, B]
+  3. C (Page Fault) → Frames: [A, B, C]
+  4. D (Page Fault) → Replace A → Frames: [D, B, C]
+  5. A (Page Fault) → Replace B → Frames: [D, A, C]
+  6. E (Page Fault) → Replace C → Frames: [D, A, E]
+  7. B (Page Fault) → Replace D → Frames: [B, A, E]
+  8. C (Page Fault) → Replace A → Frames: [B, C, E]
+  9. D (Page Fault) → Replace E → Frames: [B, C, D]
+  10. E (Page Fault) → Replace B → Frames: [E, C, D]
 * **Total Page Faults:** 9
 * **Conclusion:** The number of page faults is 9.
 
@@ -1431,21 +1439,21 @@
 
 * **Logical Address:** The logical address consists of a segment number and an offset. For 32 segments, the segment number requires:
 
-  $$
-  \log\_2{32} = 5 \text{ bits}
-  $$
+  
+  log2{32} = 5  bits
+  
 
   Each segment is 1 KB, so the offset requires:
 
-  $$
-  \log\_2{1024} = 10 \text{ bits}
-  $$
+  
+  log2{1024} = 10  bits
+  
 
   Total bits in the logical address:
 
-  $$
-  5 + 10 = 15 \text{ bits}
-  $$
+  
+  5 + 10 = 15  bits
+  
 * **Conclusion:** The logical address requires 15 bits.
 
 </details>
@@ -1467,14 +1475,14 @@
 
 * **FCFS Scheduling:** In FCFS, the disk arm moves in the order of requests. Starting from cylinder 20, the sequence is: 10, 22, 20, 2, 40, 6, 38.
 * **Seek Time Calculation:**
-  * 20 → 10: $$|20 - 10| = 10$$ cylinders → $$10 \times 6 = 60$$ ms
-  * 10 → 22: $$|10 - 22| = 12$$ cylinders → $$12 \times 6 = 72$$ ms
-  * 22 → 20: $$|22 - 20| = 2$$ cylinders → $$2 \times 6 = 12$$ ms
-  * 20 → 2: $$|20 - 2| = 18$$ cylinders → $$18 \times 6 = 108$$ ms
-  * 2 → 40: $$|2 - 40| = 38$$ cylinders → $$38 \times 6 = 228$$ ms
-  * 40 → 6: $$|40 - 6| = 34$$ cylinders → $$34 \times 6 = 204$$ ms
-  * 6 → 38: $$|6 - 38| = 32$$ cylinders → $$32 \times 6 = 192$$ ms
-  * **Total Seek Time:** $$60 + 72 + 12 + 108 + 228 + 204 + 192 = 876$$ ms
+  * 20 → 10: |20 - 10| = 10 cylinders → 10 × 6 = 60 ms
+  * 10 → 22: |10 - 22| = 12 cylinders → 12 × 6 = 72 ms
+  * 22 → 20: |22 - 20| = 2 cylinders → 2 × 6 = 12 ms
+  * 20 → 2: |20 - 2| = 18 cylinders → 18 × 6 = 108 ms
+  * 2 → 40: |2 - 40| = 38 cylinders → 38 × 6 = 228 ms
+  * 40 → 6: |40 - 6| = 34 cylinders → 34 × 6 = 204 ms
+  * 6 → 38: |6 - 38| = 32 cylinders → 32 × 6 = 192 ms
+  * **Total Seek Time:** 60 + 72 + 12 + 108 + 228 + 204 + 192 = 876 ms
 * **Conclusion:** The total seek time is 876 ms, which is not listed in the options.
 
 </details>
@@ -1491,6 +1499,8 @@
 3. 3.1 s
 4. 3.6 s
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** One rotation at 2400 rpm = 60/2400 = 0.025 s = 25 ms ⇒ average rotational latency = 12.5 ms — none of the options (2.5 s to 3.6 s) is within a factor of 1000 of this, and the explanation forces the key ("assuming a typo in the question"). Even adding the truncated "traversing the entire track" seek term does not land on any option in seconds. Concept tested: **average latency = ½ × (60/rpm); access time = seek + latency**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -1501,16 +1511,18 @@
 
 * **Average Latency Time:** The average latency time is half the time for one full rotation of the disk. The rotation speed is 2400 rpm, so the time for one rotation is:
 
-  $$
-  \text{Time per rotation} = \frac{60}{2400} = 0.025 \text{ seconds}
-  $$
+  
+  Time per rotation = 60/2400 = 0.025  seconds
+  
 
   The average latency time is:
 
-  $$
-  \frac{0.025}{2} = 0.0125 \text{ seconds} = 12.5 \text{ ms}
-  $$
+  
+  0.025/2 = 0.0125  seconds = 12.5  ms
+  
 * **Conclusion:** The average latency time is 12.5 ms, but the closest option is 2.5 s (assuming a typo in the question).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -1649,6 +1661,8 @@
 * **Total Page Faults:** 5
 * **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
 
+(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+
 </details>
 
 ### 72. A computer system has 4 K word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. The number of bits in SET and WORD fields of the main memory address format is:
@@ -1668,21 +1682,21 @@
 
 * **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
 
-  $$
-  \text{Number of Sets} = \frac{\text{Total Cache Size}}{\text{Blocks per Set} \times \text{Words per Block}} = \frac{4096}{4 \times 64} = 16
-  $$
+  
+  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
+  
 
   The number of bits for the SET field is:
 
-  $$
-  \log\_2{16} = 4 \text{ bits}
-  $$
+  
+  log2{16} = 4  bits
+  
 
   The number of bits for the WORD field is:
 
-  $$
-  \log\_2{64} = 6 \text{ bits}
-  $$
+  
+  log2{64} = 6  bits
+  
 * **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
 
 </details>
@@ -1724,27 +1738,27 @@
 
 * **Effective Access Time:** The effective access time (EAT) is given by:
 
-  $$
-  \text{EAT} = (1 - p) \times \text{Memory Access Time} + p \times \text{Page Fault Service Time}
-  $$
+  
+  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
+  
 
   Here, the page fault service time is:
 
-  $$
-  0.4 \times 5,\text{ms} + 0.6 \times 15,\text{ms} = 2,\text{ms} + 9,\text{ms} = 11,\text{ms}
-  $$
+  
+  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
+  
 
   The EAT equation becomes:
 
-  $$
-  2,\mu\text{s} = (1 - p) \times 1,\mu\text{s} + p \times 11000,\mu\text{s}
-  $$
+  
+  2,μs = (1 - p) × 1,μs + p × 11000,μs
+  
 
-  Solving for $$p$$:
+  Solving for p:
 
-  $$
-  2 = 1 - p + 11000p \implies 1 = 10999p \implies p \approx 0.00009 \approx 0.01%
-  $$
+  
+  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
+  
 * **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
 
 </details>
@@ -1884,6 +1898,8 @@
 * **Total Page Faults:** 5
 * **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
 
+(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+
 </details>
 
 ### 81. A computer system has 4 K word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. The number of bits in SET and WORD fields of the main memory address format is:
@@ -1903,21 +1919,21 @@
 
 * **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
 
-  $$
-  \text{Number of Sets} = \frac{\text{Total Cache Size}}{\text{Blocks per Set} \times \text{Words per Block}} = \frac{4096}{4 \times 64} = 16
-  $$
+  
+  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
+  
 
   The number of bits for the SET field is:
 
-  $$
-  \log\_2{16} = 4 \text{ bits}
-  $$
+  
+  log2{16} = 4  bits
+  
 
   The number of bits for the WORD field is:
 
-  $$
-  \log\_2{64} = 6 \text{ bits}
-  $$
+  
+  log2{64} = 6  bits
+  
 * **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
 
 </details>
@@ -1959,27 +1975,27 @@
 
 * **Effective Access Time:** The effective access time (EAT) is given by:
 
-  $$
-  \text{EAT} = (1 - p) \times \text{Memory Access Time} + p \times \text{Page Fault Service Time}
-  $$
+  
+  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
+  
 
   Here, the page fault service time is:
 
-  $$
-  0.4 \times 5,\text{ms} + 0.6 \times 15,\text{ms} = 2,\text{ms} + 9,\text{ms} = 11,\text{ms}
-  $$
+  
+  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
+  
 
   The EAT equation becomes:
 
-  $$
-  2,\mu\text{s} = (1 - p) \times 1,\mu\text{s} + p \times 11000,\mu\text{s}
-  $$
+  
+  2,μs = (1 - p) × 1,μs + p × 11000,μs
+  
 
-  Solving for $$p$$:
+  Solving for p:
 
-  $$
-  2 = 1 - p + 11000p \implies 1 = 10999p \implies p \approx 0.00009 \approx 0.01%
-  $$
+  
+  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
+  
 * **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
 
 </details>
@@ -7556,6 +7572,8 @@
 3. 64
 4. 128
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** 12-bit virtual address = 2¹² = 4096 bytes; page size 0.5 KB = 512 bytes ⇒ 4096/512 = **8 pages** — the explanation itself computes 8, but 8 is not among the options (16/32/64/128), and the keyed 128 = 4096/32 corresponds to a 32-byte page, not 0.5 KB. Concept tested: **number of pages = virtual address space ÷ page size**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -7566,15 +7584,17 @@
 
 * **Virtual Address Space:** The virtual address space is determined by the number of bits in the virtual address. For 12 bits, the total addressable space is:
 
-  $$
-  2^{12} = 4096 \text{ bytes}
-  $$
+  
+  2¹² = 4096  bytes
+  
 * **Page Size:** The page size is 0.5 KB (512 bytes). The number of pages is:
 
-  $$
-  \frac{4096}{512} = 8
-  $$
+  
+  4096/512 = 8
+  
 * **Conclusion:** The number of pages is 8 (assuming a typo in the question).
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 
@@ -9951,7 +9971,7 @@
 
 </details>
 
-### 482. Routine is not loaded until it is called. All routines are kept on disk in a reloadable load format. The main program is loaded into memory & is executed. This type of loading is called \_\_\_\_\_\_.
+### 482. Routine is not loaded until it is called. All routines are kept on disk in a reloadable load format. The main program is loaded into memory & is executed. This type of loading is called ______.
 
 1. Static loading
 2. Dynamic linking
@@ -9991,7 +10011,7 @@
 
 </details>
 
-### 484. The host repeatedly checks if the controller is busy until it is not. It is in a loop that status register’s busy bit becomes clear. This is called \_\_\_\_\_\_ and a mechanism for the hardware controller to notify the CPU that it is ready is called \_\_\_\_\_\_.
+### 484. The host repeatedly checks if the controller is busy until it is not. It is in a loop that status register’s busy bit becomes clear. This is called ______and a mechanism for the hardware controller to notify the CPU that it is ready is called ______.
 
 1. Interrupt and Polling
 2. Polling and Interrupt
@@ -10012,7 +10032,7 @@
 
 </details>
 
-### 485. Unix Operating System is an \_\_\_\_\_\_.
+### 485. Unix Operating System is an ______.
 
 1. Time Sharing Operating System
 2. Multi-tasking Operating System
@@ -10052,7 +10072,7 @@
 
 </details>
 
-### 487. Information about a process is maintained in a \_\_\_\_\_\_.
+### 487. Information about a process is maintained in a ______.
 
 1. Stack
 2. Process Control Block
@@ -10072,7 +10092,7 @@
 
 </details>
 
-### 488. Distributed OS works on the \_\_\_\_\_\_ principle.
+### 488. Distributed OS works on the ______principle.
 
 1. File Foundation
 2. Multi system image
@@ -10092,7 +10112,7 @@
 
 </details>
 
-### 489. The problem of fragmentation arises in \_\_\_\_\_\_.
+### 489. The problem of fragmentation arises in ______.
 
 1. Static storage allocation
 2. Stack allocation storage
@@ -10132,7 +10152,7 @@
 
 </details>
 
-### 491. The program is known as \_\_\_\_\_\_ which interacts with the inner part of called kernel.
+### 491. The program is known as ______which interacts with the inner part of called kernel.
 
 1. Compiler
 2. Protocol
@@ -10152,7 +10172,7 @@
 
 </details>
 
-### 492. The time taken by the disk arm to locate the specific address of a sector for getting information is called \_\_\_\_\_\_.
+### 492. The time taken by the disk arm to locate the specific address of a sector for getting information is called ______.
 
 1. Rotational Latency
 2. Search Time
@@ -10212,7 +10232,7 @@
 
 </details>
 
-### 495. Cryptography technique is used in \_\_\_\_\_\_.
+### 495. Cryptography technique is used in ______.
 
 1. Polling
 2. Protection
@@ -10252,7 +10272,7 @@
 
 </details>
 
-### 497. In \_\_\_\_\_\_ OS, the response time is very critical.
+### 497. In ______OS, the response time is very critical.
 
 1. Multitasking
 2. Online
@@ -10272,7 +10292,7 @@
 
 </details>
 
-### 498. An optimal scheduling algorithm in terms of minimizing the average waiting time of a given set of processes is \_\_\_\_\_\_.
+### 498. An optimal scheduling algorithm in terms of minimizing the average waiting time of a given set of processes is ______.
 
 1. FCFS scheduling algorithm
 2. Round robin scheduling algorithm
@@ -10292,7 +10312,7 @@
 
 </details>
 
-### 499. Real-time systems are \_\_\_\_\_\_.
+### 499. Real-time systems are ______.
 
 1. Primarily used on mainframe computers
 2. Used for monitoring events as they occur
@@ -10332,7 +10352,7 @@
 
 </details>
 
-### 501. Inter-process communication can be done through \_\_\_\_\_\_.
+### 501. Inter-process communication can be done through ______.
 
 1. Mail
 2. System calls
@@ -10352,7 +10372,7 @@
 
 </details>
 
-### 502. In Priority Scheduling, a priority number (integer) is associated with each process. The CPU is allocated to the process with the highest priority (smallest integer = highest priority). The problem of starvation (low priority processes may never execute) is resolved by \_\_\_\_\_\_.
+### 502. In Priority Scheduling, a priority number (integer) is associated with each process. The CPU is allocated to the process with the highest priority (smallest integer = highest priority). The problem of starvation (low priority processes may never execute) is resolved by ______.
 
 1. Terminating the process
 2. Mutual Exclusion
@@ -10372,7 +10392,7 @@
 
 </details>
 
-### 503. CPU performance is measured through \_\_\_\_\_\_.
+### 503. CPU performance is measured through ______.
 
 1. Throughput
 2. Flops
@@ -10392,7 +10412,7 @@
 
 </details>
 
-### 504. PCB = \_\_\_\_\_\_.
+### 504. PCB = ______.
 
 1. Program Control Block
 2. Process Communication Block
@@ -10432,7 +10452,7 @@
 
 </details>
 
-### 506. A \_\_\_\_\_\_ is software that manages the time of a microprocessor to ensure that all time-critical events are processed as efficiently as possible. This software allows the system activities to be divided into multiple independent elements called tasks.
+### 506. A ______is software that manages the time of a microprocessor to ensure that all time-critical events are processed as efficiently as possible. This software allows the system activities to be divided into multiple independent elements called tasks.
 
 1. Kernel
 2. Processor
@@ -10452,7 +10472,7 @@
 
 </details>
 
-### 507. The primary job of the operating system of a computer is to \_\_\_\_\_\_.
+### 507. The primary job of the operating system of a computer is to ______.
 
 1. Command Resources
 2. Provide Utilities
@@ -10472,7 +10492,7 @@
 
 </details>
 
-### 508. With the round-robin CPU scheduling in a time-shared system \_\_\_\_\_\_.
+### 508. With the round-robin CPU scheduling in a time-shared system ______.
 
 1. Using very large time slices degenerates into the first-come-first-served algorithm
 2. Using extremely small time slices improves performance
@@ -10532,7 +10552,7 @@
 
 </details>
 
-### 511. Supercomputers typically employ \_\_\_\_\_\_.
+### 511. Supercomputers typically employ ______.
 
 1. Real-time Operating system
 2. Desktop OS
@@ -10552,7 +10572,7 @@
 
 </details>
 
-### 512. Round-robin scheduling is essentially \_\_\_\_\_\_ the preemptive version of \_\_\_\_\_\_.
+### 512. Round-robin scheduling is essentially ______the preemptive version of ______.
 
 1. FIFO
 2. Shortest remaining
@@ -10612,7 +10632,7 @@
 
 </details>
 
-### 515. Let S and Q be two semaphores initialized to 1, where P0 and P1 processes the following statements: wait(S); wait(Q); —; signal(S); signal(Q) and wait(Q); wait(S); —; signal(Q); signal(S); respectively. The above situation depicts a \_\_\_\_\_\_.
+### 515. Let S and Q be two semaphores initialized to 1, where P0 and P1 processes the following statements: wait(S); wait(Q); —; signal(S); signal(Q) and wait(Q); wait(S); —; signal(Q); signal(S); respectively. The above situation depicts a ______.
 
 1. Semaphore
 2. Signal
@@ -10652,7 +10672,7 @@
 
 </details>
 
-### 517. Routine is not loaded until it is called. All routines are kept on disk in a relocatable load format. The main program is loaded into memory & is executed. This type of loading is called \_\_\_\_\_\_.
+### 517. Routine is not loaded until it is called. All routines are kept on disk in a relocatable load format. The main program is loaded into memory & is executed. This type of loading is called ______.
 
 1. Static loading
 2. Dynamic linking
@@ -10712,7 +10732,7 @@
 
 </details>
 
-### 520. The process related to process control, file management, device management, information about system and communication that is requested by any higher-level language can be performed by \_\_\_\_\_\_.
+### 520. The process related to process control, file management, device management, information about system and communication that is requested by any higher-level language can be performed by ______.
 
 1. Editors
 2. System Call
@@ -10749,18 +10769,18 @@
 
 * **FCFS Disk Scheduling:** The disk arm moves in the order of requests: 32 → 98 → 37 → 14 → 124 → 65 → 67.
 * **Total Moves:**
-  * 32 → 98: $$|32 - 98| = 66$$
-  * 98 → 37: $$|98 - 37| = 61$$
-  * 37 → 14: $$|37 - 14| = 23$$
-  * 14 → 124: $$|14 - 124| = 110$$
-  * 124 → 65: $$|124 - 65| = 59$$
-  * 65 → 67: $$|65 - 67| = 2$$
-  * **Total:** $$66 + 61 + 23 + 110 + 59 + 2 = 321$$
+  * 32 → 98: |32 - 98| = 66
+  * 98 → 37: |98 - 37| = 61
+  * 37 → 14: |37 - 14| = 23
+  * 14 → 124: |14 - 124| = 110
+  * 124 → 65: |124 - 65| = 59
+  * 65 → 67: |65 - 67| = 2
+  * **Total:** 66 + 61 + 23 + 110 + 59 + 2 = 321
 * **Conclusion:** The total number of disk moves is 321.
 
 </details>
 
-### 522. Multiprogramming systems \_\_\_\_\_\_.
+### 522. Multiprogramming systems ______.
 
 1. Are easier to develop than single programming systems
 2. Execute each job faster
@@ -10820,7 +10840,7 @@
 
 </details>
 
-### 525. The problem of thrashing is affected significantly by \_\_\_\_\_\_.
+### 525. The problem of thrashing is affected significantly by ______.
 
 1. Program structure
 2. Primary storage size
@@ -10840,7 +10860,7 @@
 
 </details>
 
-### 526. The state of a process after it encounters an I/O instruction is \_\_\_\_\_\_.
+### 526. The state of a process after it encounters an I/O instruction is ______.
 
 1. Ready
 2. Idle
@@ -10860,7 +10880,7 @@
 
 </details>
 
-### 527. The number of processes completed per unit time is known as \_\_\_\_\_\_.
+### 527. The number of processes completed per unit time is known as ______.
 
 1. Output
 2. Efficiency
@@ -10880,7 +10900,7 @@
 
 </details>
 
-### 528. \_\_\_\_\_\_ is the situation in which a process is waiting on another process, which is also waiting on another process ... which is waiting on the first process. None of the processes involved in this circular wait are making progress.
+### 528. ______is the situation in which a process is waiting on another process, which is also waiting on another process ... which is waiting on the first process. None of the processes involved in this circular wait are making progress.
 
 1. Deadlock
 2. Dormant
@@ -10920,7 +10940,7 @@
 
 </details>
 
-### 530. The mechanism that brings a page into memory only when it is needed is called \_\_\_\_\_\_.
+### 530. The mechanism that brings a page into memory only when it is needed is called ______.
 
 1. Segmentation
 2. Demand Paging
@@ -10940,7 +10960,7 @@
 
 </details>
 
-### 531. Switching the CPU to another Process requires saving the state of the old process and loading the new process state. This is called as \_\_\_\_\_\_.
+### 531. Switching the CPU to another Process requires saving the state of the old process and loading the new process state. This is called as ______.
 
 1. Process Blocking
 2. Time Sharing
@@ -11020,7 +11040,7 @@
 
 </details>
 
-### 535. \_\_\_\_\_\_ is a high-level abstraction over Semaphore.
+### 535. ______is a high-level abstraction over Semaphore.
 
 1. Shared memory
 2. Monitor
@@ -11040,7 +11060,7 @@
 
 </details>
 
-### 536. A tree-structured file directory system \_\_\_\_\_\_.
+### 536. A tree-structured file directory system ______.
 
 1. Allows easy storage and retrieval of file names
 2. Is a much-debated unnecessary feature
@@ -11795,17 +11815,17 @@
 
 **Explanation:**
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For $$n$$ processes, each requiring $$k$$ units of a resource, the minimum number of resources required to avoid deadlock is given by:
+* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
 
-  $$
-  \text{Minimum Resources} = n \times (k - 1) + 1
-  $$
+  
+  Minimum Resources = n × (k - 1) + 1
+  
 
   For 3 processes, each requiring 2 units:
 
-  $$
-  \text{Minimum Resources} = 3 \times (2 - 1) + 1 = 4
-  $$
+  
+  Minimum Resources = 3 × (2 - 1) + 1 = 4
+  
 * **Conclusion:** The minimum number of units of R required to avoid deadlock is 4.
 
 </details>
@@ -12027,9 +12047,9 @@
 
 * **Relocation Register:** The relocation register contains the difference between the linked origin and the actual start address. Here:
 
-  $$
-  \text{Relocation Register} = 70000 - 5000 = 65000
-  $$
+  
+  Relocation Register = 70000 - 5000 = 65000
+  
 * **Conclusion:** The correct value is 65000, which is not listed in the options.
 
 </details>
@@ -12414,7 +12434,7 @@
 
 </details>
 
-### 603. \_\_\_\_\_\_ is a technique of temporarily removing inactive programs from the memory of a computer system:
+### 603. ______is a technique of temporarily removing inactive programs from the memory of a computer system:
 
 1. Swapping
 2. Semaphore
@@ -12434,7 +12454,7 @@
 
 </details>
 
-### 604. \_\_\_\_\_\_ is a technique of improving the priority of processes waiting in the queue for CPU allocation:
+### 604. ______is a technique of improving the priority of processes waiting in the queue for CPU allocation:
 
 1. Starvation
 2. Revocation
@@ -12454,7 +12474,7 @@
 
 </details>
 
-### 605. \_\_\_\_\_\_ is the time required by a sector to reach below the read/write head:
+### 605. ______is the time required by a sector to reach below the read/write head:
 
 1. Seek Time
 2. Access Time
@@ -12814,7 +12834,7 @@
 
 </details>
 
-### 623. \_\_\_\_\_\_ is defined as the average fraction of time during which the CPU is busy, executing either user programs or system modules:
+### 623. ______is defined as the average fraction of time during which the CPU is busy, executing either user programs or system modules:
 
 1. Throughput
 2. CPU utilization
@@ -12834,7 +12854,7 @@
 
 </details>
 
-### 624. In \_\_\_\_\_\_ scheduling, if once a process has been allocated CPU, then the CPU cannot be taken away from that process:
+### 624. In ______scheduling, if once a process has been allocated CPU, then the CPU cannot be taken away from that process:
 
 1. Pre-emptive scheduling
 2. Non-preemptive scheduling
@@ -12854,7 +12874,7 @@
 
 </details>
 
-### 625. In \_\_\_\_\_\_, the CPU can be taken away before the completion of the process:
+### 625. In ______, the CPU can be taken away before the completion of the process:
 
 1. Pre-emptive scheduling
 2. Non-preemptive
@@ -13094,7 +13114,7 @@
 
 </details>
 
-### 637. In one of the deadlock prevention methods, impose a total ordering of all resource types, and require that each process requests resources in an increasing order of enumeration. This violates the \_\_\_\_\_\_ condition of deadlock:
+### 637. In one of the deadlock prevention methods, impose a total ordering of all resource types, and require that each process requests resources in an increasing order of enumeration. This violates the ______condition of deadlock:
 
 1. Mutual exclusion
 2. Hold and Wait
@@ -13154,7 +13174,7 @@
 
 </details>
 
-### 640. \_\_\_\_\_\_ begins at the root and follows a path down to the specified file:
+### 640. ______begins at the root and follows a path down to the specified file:
 
 1. Relative path name
 2. Absolute path name

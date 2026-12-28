@@ -170,7 +170,7 @@
 * **Third Normal Form (3NF):** A table is in 3NF if it satisfies the following conditions:
   * It is already in 2NF.
   * It has no transitive dependencies. A transitive dependency occurs when a non-key attribute depends on another non-key attribute, rather than directly on the primary key.
-* **Transitive Dependency:** For example, if a table has columns $$A$$, $$B$$, and $$C$$, where $$A$$ is the primary key, and $$B$$ depends on $$A$$, and $$C$$ depends on $$B$$, then $$C$$ is transitively dependent on $$A$$. To achieve 3NF, we must remove such dependencies.
+* **Transitive Dependency:** For example, if a table has columns A, B, and C, where A is the primary key, and B depends on A, and C depends on B, then C is transitively dependent on A. To achieve 3NF, we must remove such dependencies.
 * **Foreign Keys:** The presence or absence of foreign keys is not relevant to 3NF.
 * **Fully Normalized:** A table in 3NF is not necessarily fully normalized; it is just the third step in the normalization process.
 * **Repeating Groups or Arrays:** This condition is already satisfied in 1NF.
@@ -196,7 +196,7 @@
 * **Boyce-Codd Normal Form (BCNF):** A table is in BCNF if it satisfies the following conditions:
   * It is already in 3NF.
   * Every determinant (a column or set of columns that functionally determines another column) must be a candidate key. A candidate key is a column or set of columns that can uniquely identify a row in the table.
-* **Determinant:** For example, if a table has columns $$A$$, $$B$$, and $$C$$, and $$A$$ determines $$B$$, then $$A$$ must be a candidate key for the table to be in BCNF.
+* **Determinant:** For example, if a table has columns A, B, and C, and A determines B, then A must be a candidate key for the table to be in BCNF.
 * **Foreign Keys:** The presence or absence of foreign keys is not relevant to BCNF.
 * **Fully Normalized:** A table in BCNF is considered fully normalized in most cases, but there are higher normal forms like 4NF and 5NF.
 * **Repeating Groups or Arrays:** This condition is already satisfied in 1NF.
@@ -220,7 +220,7 @@
 **Explanation:**
 
 * **Index:** An index is a database object that improves the speed of data retrieval operations on a table. It works similarly to an index in a book, allowing the database to quickly locate rows based on the values in certain columns.
-* **Data Retrieval:** When a query is executed, the database can use the index to quickly find the rows that match the query conditions, rather than scanning the entire table. This reduces the time complexity of search operations from $$O(n)$$ to $$O(\log n)$$ or better, depending on the type of index.
+* **Data Retrieval:** When a query is executed, the database can use the index to quickly find the rows that match the query conditions, rather than scanning the entire table. This reduces the time complexity of search operations from O(n) to O(log n) or better, depending on the type of index.
 * **Encryption, Sorting, and Compression:** These are not the primary purposes of an index.
 * **Conclusion:** The purpose of an index is to speed up data retrieval operations.
 
@@ -228,24 +228,24 @@
 
 #### 10. What is the time complexity of searching for a record in a table with a B-tree index?
 
-1. $$O(\log n)$$
-2. $$O(n)$$
-3. $$O(n \log n)$$
-4. $$O(1)$$
+1. O(log n)
+2. O(n)
+3. O(n log n)
+4. O(1)
 
 <details>
 
 <summary>Show me the answer</summary>
 
-**Answer:** 1. $$O(\log n)$$
+**Answer:** 1. O(log n)
 
 **Explanation:**
 
 * **B-tree Index:** A B-tree is a self-balancing tree data structure that maintains sorted data and allows for efficient search, insertion, and deletion operations. It is commonly used in databases to implement indexes.
-* **Search Operation:** In a B-tree, the search operation has a time complexity of $$O(\log n)$$, where $$n$$ is the number of records in the table. This is because the height of the tree is logarithmic relative to the number of nodes.
+* **Search Operation:** In a B-tree, the search operation has a time complexity of O(log n), where n is the number of records in the table. This is because the height of the tree is logarithmic relative to the number of nodes.
 * **Efficiency:** The logarithmic time complexity makes B-tree indexes highly efficient for searching large datasets.
-* **Other Options:** $$O(n)$$, $$O(n \log n)$$, and $$O(1)$$ are not correct for B-tree search operations.
-* **Conclusion:** The time complexity of searching for a record in a table with a B-tree index is $$O(\log n)$$.
+* **Other Options:** O(n), O(n log n), and O(1) are not correct for B-tree search operations.
+* **Conclusion:** The time complexity of searching for a record in a table with a B-tree index is O(log n).
 
 </details>
 
@@ -358,7 +358,7 @@
 **Explanation:**
 
 * **Self-Referencing Foreign Key:** A self-referencing foreign key is a foreign key that references the primary key of the same table. This is often used in hierarchical data structures, such as organizational charts or category trees.
-* **Example:** In an employee table, each employee might have a manager who is also an employee. The "manager\_id" column would be a foreign key that references the "employee\_id" column in the same table.
+* **Example:** In an employee table, each employee might have a manager who is also an employee. The "managerid" column would be a foreign key that references the "employeeid" column in the same table.
 * **Referencing Another Table:** This is the typical use of a foreign key, but it is not self-referencing.
 * **Sorting and Encryption:** These are not related to self-referencing foreign keys.
 * **Conclusion:** A self-referencing foreign key references the primary key of the same table.
@@ -403,7 +403,7 @@
 **Explanation:**
 
 * **INNER JOIN:** An INNER JOIN returns only the rows that have matching values in both tables. If there is no match, the row is not included in the result set.
-* **Matching Values:** For example, if you have two tables, "Orders" and "Customers," an INNER JOIN on the "customer\_id" column will return only the rows where there is a matching "customer\_id" in both tables.
+* **Matching Values:** For example, if you have two tables, "Orders" and "Customers," an INNER JOIN on the "customerid" column will return only the rows where there is a matching "customerid" in both tables.
 * **LEFT JOIN, RIGHT JOIN, FULL JOIN:** These are other types of joins that return different sets of rows.
 * **Conclusion:** An INNER JOIN returns only the rows that have matching values in both tables.
 
@@ -425,7 +425,7 @@
 **Explanation:**
 
 * **LEFT JOIN:** A LEFT JOIN returns all rows from the left table and the matched rows from the right table. If there is no match, the result set will contain NULL values for the columns from the right table.
-* **Example:** If you have two tables, "Orders" and "Customers," a LEFT JOIN on the "customer\_id" column will return all rows from the "Orders" table and the matching rows from the "Customers" table. If an order does not have a matching customer, the customer columns will contain NULL.
+* **Example:** If you have two tables, "Orders" and "Customers," a LEFT JOIN on the "customerid" column will return all rows from the "Orders" table and the matching rows from the "Customers" table. If an order does not have a matching customer, the customer columns will contain NULL.
 * **INNER JOIN, RIGHT JOIN, FULL JOIN:** These are other types of joins that return different sets of rows.
 * **Conclusion:** A LEFT JOIN returns all rows from the left table and the matched rows from the right table.
 
@@ -447,7 +447,7 @@
 **Explanation:**
 
 * **RIGHT JOIN:** A RIGHT JOIN returns all rows from the right table and the matched rows from the left table. If there is no match, the result set will contain NULL values for the columns from the left table.
-* **Example:** If you have two tables, "Orders" and "Customers," a RIGHT JOIN on the "customer\_id" column will return all rows from the "Customers" table and the matching rows from the "Orders" table. If a customer does not have any orders, the order columns will contain NULL.
+* **Example:** If you have two tables, "Orders" and "Customers," a RIGHT JOIN on the "customerid" column will return all rows from the "Customers" table and the matching rows from the "Orders" table. If a customer does not have any orders, the order columns will contain NULL.
 * **INNER JOIN, LEFT JOIN, FULL JOIN:** These are other types of joins that return different sets of rows.
 * **Conclusion:** A RIGHT JOIN returns all rows from the right table and the matched rows from the left table.
 
@@ -469,7 +469,7 @@
 **Explanation:**
 
 * **FULL JOIN:** A FULL JOIN returns all rows from both tables, with NULLs in the columns where there are no matches. It combines the results of both LEFT JOIN and RIGHT JOIN.
-* **Example:** If you have two tables, "Orders" and "Customers," a FULL JOIN on the "customer\_id" column will return all rows from both tables. If an order does not have a matching customer, the customer columns will contain NULL, and if a customer does not have any orders, the order columns will contain NULL.
+* **Example:** If you have two tables, "Orders" and "Customers," a FULL JOIN on the "customerid" column will return all rows from both tables. If an order does not have a matching customer, the customer columns will contain NULL, and if a customer does not have any orders, the order columns will contain NULL.
 * **INNER JOIN, LEFT JOIN, RIGHT JOIN:** These are other types of joins that return different sets of rows.
 * **Conclusion:** A FULL JOIN returns all rows from both tables, with NULLs where there are no matches.
 
@@ -491,7 +491,7 @@
 **Explanation:**
 
 * **Cartesian Product:** A Cartesian product is the result of a CROSS JOIN, which combines each row of the first table with each row of the second table. The number of rows in the result set is equal to the product of the number of rows in the two tables.
-* **Example:** If Table A has 3 rows and Table B has 4 rows, the Cartesian product will have $$3 \times 4 = 12$$ rows.
+* **Example:** If Table A has 3 rows and Table B has 4 rows, the Cartesian product will have 3 × 4 = 12 rows.
 * **INNER JOIN, LEFT JOIN, RIGHT JOIN:** These joins do not produce a Cartesian product; they only return rows that meet specific conditions.
 * **Conclusion:** A Cartesian product is the result of a CROSS JOIN, which combines each row of the first table with each row of the second table.
 

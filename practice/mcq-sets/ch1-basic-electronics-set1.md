@@ -634,6 +634,8 @@
 3. 125
 4. 0
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** The stated data is self-contradictory: with R_B = 1 kΩ and V_CC = 10 V the circuit forces I_B = (10−0.7)/1k = 9.3 mA, not 0.2 μA; and β = I_C/I_B cannot be found because I_C is never given. The explanation below is auto-generated and arithmetically wrong (0.2/9.3 = 0.0215, not 106; 9.3 V/1 kΩ = 9.3 mA, not μA). Likely intended: R_B = 1 MΩ → I_B = 9.3 μA, Q-point mid-load-line (I_C ≈ 1 mA, V_CE ≈ 5.3 V) → β ≈ 100–107. **Takeaway formula: β = I_C/I_B.** Exam tactic: flag such broken questions in Pass 1; in Pass 2 eliminate the absurd option (0) and guess within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
@@ -651,6 +653,8 @@
   Given $$I\_C = 0.2 , \mu A$$,\
   $$\beta = \frac{I\_C}{I\_B} = \frac{0.2 , \mu A}{9.3 , \mu A} \approx 106$$
 * Therefore, the correct answer is **106**.
+
+(Note: this explanation is unreliable — see warning above.)
 
 </details>
 

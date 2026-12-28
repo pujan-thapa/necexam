@@ -1,0 +1,25 @@
+> Source: https://nec-license.gitbook.io/books/questions-sets/llms.txt
+> What: Gitbook llms.txt index of all question sets (set list)
+> Date: unknown
+
+# Questions Sets
+
+> This index lists part of the site. The index for the whole site is at https://nec-license.gitbook.io/books/llms.txt. Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
+
+## Pages
+
+- [Model Set - Computer Engineering By NEC](https://nec-license.gitbook.io/books/questions-sets/model-set-computer-engineering-by-nec.md)
+  - [Long Questions (20\*2=40 Marks)](https://nec-license.gitbook.io/books/questions-sets/model-set-computer-engineering-by-nec/long-questions-20-2-40-marks.md)
+  - [Short Questions (60\*1=60 Marks)](https://nec-license.gitbook.io/books/questions-sets/model-set-computer-engineering-by-nec/short-questions-60-1-60-marks.md)
+- [Model Set - Software Engineering By NEC](https://nec-license.gitbook.io/books/questions-sets/model-set-software-engineering-by-nec.md)
+  - [Long Questions (20\*2=40 Marks)](https://nec-license.gitbook.io/books/questions-sets/model-set-software-engineering-by-nec/long-questions-20-2-40-marks.md)
+  - [Short Questions (60\*1=60 Marks)](https://nec-license.gitbook.io/books/questions-sets/model-set-software-engineering-by-nec/short-questions-60-1-60-marks.md)
+- [Set 1 (Chaitra, 2080)](https://nec-license.gitbook.io/books/questions-sets/set-1-chaitra-2080.md)
+  - [Long Questions (20\*2=40 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-1-chaitra-2080/long-questions-20-2-40-marks.md)
+  - [Short Questions (60\*1=60 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-1-chaitra-2080/short-questions-60-1-60-marks.md)
+- [Set 2 (Aasadh, 2081)](https://nec-license.gitbook.io/books/questions-sets/set-2-aasadh-2081.md)
+  - [Long Questions (20\*2=40 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-2-aasadh-2081/long-questions-20-2-40-marks.md)
+  - [Short Questions (60\*1=60 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-2-aasadh-2081/short-questions-60-1-60-marks.md)
+- [Set 3 (Asojh, 2080)](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080.md)
+  - [Long Questions (20\*2=40 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/long-questions-20-2-40-marks.md)
+  - [Short Questions (60\*1=60 Marks)](https://nec-license.gitbook.io/books/questions-sets/set-3-asojh-2080/short-questions-60-1-60-marks.md)

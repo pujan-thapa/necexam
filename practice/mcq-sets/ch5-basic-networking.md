@@ -1,0 +1,10 @@
+> Source: https://nec-license.gitbook.io/books/5.-concept-of-computer-network-and-network-security-system/mcqs/basic-networking.md
+> What: Computer book ch.5 — Basic networking MCQs (index page)
+> Date: unknown
+
+> For the complete documentation index, see [llms.txt](https://nec-license.gitbook.io/books/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://nec-license.gitbook.io/books/5.-concept-of-computer-network-and-network-security-system/mcqs/basic-networking.md). Agents can also search and read this documentation through its [MCP server](https://nec-license.gitbook.io/books/~gitbook/mcp).
+
+# Basic Networking
+
+- [set-1](https://nec-license.gitbook.io/books/5.-concept-of-computer-network-and-network-security-system/mcqs/basic-networking/set-1.md)
+- [set-2](https://nec-license.gitbook.io/books/5.-concept-of-computer-network-and-network-security-system/mcqs/basic-networking/set-2.md)

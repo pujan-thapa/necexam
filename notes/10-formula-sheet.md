@@ -1,6 +1,7 @@
 # 10 — Formula & Fact Sheet (ALL chapters) — last-minute drill
 
-> Revise this on Day 7 and exam morning. Every formula is re-derivable; 🎯 = appeared in the official model paper.
+> **Day 6 evening: drill once top-to-bottom (15 min). Day 7 + exam morning: re-drill.** Every formula is re-derivable and dimension-checked (units left = units right); 🎯 = appeared in the official model paper; ⚡ = trap / exam trick.
+> ⚡ **15-minute drill method:** read A→J; for every 🎯 row say the formula OUT LOUD before moving on. Anything you can't recall cold → star it, re-read only that section.
 
 ---
 
@@ -13,24 +14,24 @@
 | AC real power | **P = V_rms I_rms cosφ** | watt |
 | Reactive power | Q = V_rms I_rms sinφ | VAR |
 | Apparent power | S = V_rms I_rms = √(P²+Q²) | VA |
-| **Power factor** | **pf = cosφ = P/S = R/\|Z\|** | 🎯 max = **1.0** |
+| **Power factor** | **pf = cosφ = P/S = R/\|Z\|** | use: any AC-power numerical; 🎯 max = **1.0** (purely resistive); trap: pf NEVER > 1 |
 | RMS (sine) | **V_rms = V_peak/√2 ≈ 0.707 V_peak** | |
 | Average (sine) | V_avg = 2V_peak/π ≈ 0.637 V_peak | |
 | Form factor | V_rms/V_avg ≈ **1.11** | |
 | Peak factor | V_peak/V_rms = √2 ≈ **1.414** | |
 | Inductive reactance | **X_L = 2πfL = ωL** | ↑ with f |
 | Capacitive reactance | **X_C = 1/(2πfC) = 1/(ωC)** | ↓ with f |
-| Resonant frequency | **f_r = 1/(2π√(LC))** | X_L = X_C |
+| Resonant frequency | **f_r = 1/(2π√(LC))** | use: L/C resonance numericals; at resonance X_L = X_C; series → Z minimum, I maximum |
 | Q factor (series) | Q = f_r/BW = ωL/R | |
 | Bandwidth | BW = f_r/Q | |
 | Thevenin voltage | **V_th = open-circuit load voltage** 🎯 | |
 | Thevenin resistance | R_th = sources zeroed; = V_oc/I_sc | |
 | Norton current | I_N = short-circuit current = V_th/R_th | |
-| **Maximum Power Transfer** | **R_L = R_th**; AC → **Z_L = Z_th\*** 🎯 | |
+| **Maximum Power Transfer** | **R_L = R_th**; AC → **Z_L = Z_th\*** 🎯 | use: load matching; trap: efficiency = 50%, NOT 100% |
 | Max power | **P_max = V_th²/(4R_th)** | |
 | Efficiency at MPT | **50%** 🎯 | |
-| dB (power) | **10 log₁₀(P₂/P₁)** | |
-| dB (voltage, same Z) | **20 log₁₀(V₂/V₁)** | |
+| dB (power) | **10 log₁₀(P₂/P₁)** | trap: 10·log for POWER, 20·log for VOLTAGE (P ∝ V²) |
+| dB (voltage, same Z) | **20 log₁₀(V₂/V₁)** | anchors: +3 dB ≈ ×2 power, +10 dB = ×10 |
 | **dB power gain (diff Z)** 🎯 | **20log(V₂/V₁) + 10log(Z₁/Z₂)** | Q1 |
 | Series R | ΣR | |
 | Parallel R | 1/Σ(1/R) | |
@@ -77,6 +78,9 @@
 | µP bandwidth | 🎯**bits processed / sec** | Q10 |
 | CPI (ideal pipeline) | 🎯**1** | Q74 |
 | Execution time | (total T-states) × clock period | |
+| 8086 bus 🔴 | **20-bit address = 1 MB (2²⁰); 16-bit data bus** | trap: swap with 8085 (16-bit addr = 64 KB) |
+| 8085 interrupt priority 🎯 | **TRAP > RST 7.5 > RST 6.5 > RST 5.5 > INTR** | order question |
+| Mod-2ⁿ counter | needs **n flip-flops** | ⚡ mod-16 counter = 4 FFs |
 
 ## D. Computer Org / OS (Ch 4, 7)
 
@@ -93,6 +97,12 @@
 | Deadlock conditions | mutual exclusion, hold-wait, no-preempt, circular wait | need all 4 |
 | Semaphore | wait(P)/signal(V) atomic | |
 | No mutual exclusion | 🎯**race condition** | Q90 |
+| CPU components 🔴 | **ALU (arithmetic) + CU (interpret/control) + registers** | trap: never swap ALU/CU jobs |
+| CISC vs RISC 🔴 | CISC = many complex instructions; RISC = few simple, pipelined | swap-question favourite |
+| Fetch–execute 🔴 | fetch (via PC) → decode (CU) → execute (ALU) → store | |
+| Program/Process/Thread 🔴 | program = code on disk; process = in execution (own memory); thread = shares code/data inside a process | PCB = process's identity card |
+| Memory hierarchy 🔴 | registers > L1 > L2 > L3 > RAM > SSD > disk | L1 = smallest, fastest, closest to core |
+| DMA definition 🔴 | CPU bypassed — I/O ↔ memory directly | modes: burst, cycle-stealing, transparent |
 
 ## E. Networks (Ch 5)
 
@@ -144,6 +154,17 @@
 | Circular DLL: first node's prev | 🎯**points to last node** (Q88) |
 | Stable sort | keeps equal-key original order: bubble, insertion, merge |
 
+## F2. DBMS quick facts (Ch 7)
+
+| Item | Key fact |
+|------|----------|
+| **Keys** 🔴 | superkey ⊇ candidate key (minimal); **primary = chosen candidate (unique, NOT NULL)**; **foreign key = references another table's PK** |
+| **Normalization ladder** 🔴 | 1NF atomic → 2NF no partial dep → 3NF no transitive dep → BCNF determinant-is-key; kills insert/update/delete anomalies 🎯 |
+| **ACID** 🔴 | Atomicity, Consistency, Isolation, Durability. **Store the LOG before applying (WAL)** 🎯 (Q40) |
+| **WHERE vs HAVING** 🔴 | WHERE filters ROWS (pre-group); HAVING filters GROUPS (post-aggregate) |
+| **Joins** | INNER (both match), LEFT (all left rows), RIGHT, FULL, CROSS (product), SELF |
+| **2PL / deadlock** | 2PL (grow→shrink locks) ⇒ serializability; deadlock = circular wait — break ANY Coffman condition |
+
 ## G. Theory of Computation / Graphics (Ch 6)
 
 | Item | Key fact |
@@ -188,7 +209,15 @@
 | RNN 🎯 | **sequential data** (Q54); CNN → images/vision |
 | NLU 🎯 | interpret **meaning** (Q52); sentiment → emotion/opinion (Q99) |
 | Resolution 🎯 | prove satisfiability/unsatisfiability (Q51) |
-| ¬ in FOPL 🎯 | **negation** (Q98) |
+| ¬ in FOPL 🎯 | **negation** (Q98); **∀ = for all, ∃ = exists** |
+| Turing test 🎯 | human can't reliably distinguish machine from human (TEXT) → intelligence judged by **BEHAVIOUR** |
+| AI history ⚡ | Turing **1950**; **Dartmouth 1956** coined "AI"; expert systems 1970s–80s; DL revival 2010s |
+| Expert system 🎯 | = **Knowledge Base + Inference Engine** (+ explanation facility); MYCIN = medical diagnosis |
+| Learning types 🎯 | **supervised = labelled** (classification/regression); **unsupervised = unlabelled** (clustering; hierarchical → **dendrogram** 🎯 Q34); **reinforcement = reward** |
+| Hill climbing ⚡ | greedy; stuck at **local maxima**/plateaus/ridges; escape = random restart / simulated annealing |
+| Epoch / overfitting ⚡ | epoch = ONE full pass; overfit = **excellent train / poor test** (memorised noise) |
+| Fuzzy 🎯 | degrees of membership 0–1; handles imprecise data (Q53) |
+| XOR trap 🔴 | single-layer perceptron CANNOT do XOR (not linearly separable) → MLP + hidden layer |
 
 ## I. Software Eng / OOAD (Ch 8)
 
@@ -210,6 +239,10 @@
 | SOLID | SRP, OCP, LSP, ISP, DIP |
 | Patterns | singleton, factory, observer, strategy |
 | CRC cards | Class–Responsibility–Collaborator |
+| Maintenance types 🔴 | corrective (fix bugs), adaptive (new environment), perfective (improve/add features), preventive (avoid future problems) |
+| Functional vs non-functional 🔴 | functional = **WHAT** the system does (features); non-functional = **HOW WELL** (performance, security, usability) |
+| Verification vs validation ⚡ | verification = building the product **RIGHT** (no execution); validation = building the **RIGHT** product (execution/testing) |
+| Software = 🔴 | **program + documentation + data** |
 
 ## J. Project / Economics / Drawings (Ch 10)
 
@@ -221,7 +254,7 @@
 | **NPV** | Σ [CFₜ/(1+i)ᵗ]; accept if NPV > 0 |
 | **IRR** | rate where **NPV = 0** |
 | Payback period | time to recover initial cost |
-| Break-even | BEP = Fixed / (Price − Variable) |
+| Break-even | BEP = Fixed / (Price − Variable) | trap: undefined if Price ≤ Variable; at BEP, TR = TC, profit = 0 |
 | **Sinking fund** 🎯 | depreciation **increases with age** (Q56) |
 | Straight-line depreciation | (Cost − Salvage)/Life (constant/yr) |
 | Diminishing balance | rate × book value (decreases with age) |
@@ -238,6 +271,12 @@
 | Capital structure 🎯 | raising funds: equity/preferred/bond/debenture (Q58) |
 | NEC Act 🎯 | institutions **"recognized"** (Q60) |
 | Regulators | **NEC** (engineers, Nepal), **NTA** (telecom, Nepal), ITU, ISO, IEEE, ANSI |
+| Feasibility (5) ⚡ | technical, economic, legal, behavioral/operational, schedule — one question each |
+| Project lifecycle 🔴 | initiation → planning → execution → monitoring/control → closure |
+| Opportunity cost ⚡ | value of the **best alternative forgone** (MCQ favourite) |
+| Fixed vs variable cost ⚡ | fixed = output-independent (rent, salary); variable = scales with output (materials) |
+| WBS / Gantt / milestone | WBS = decompose into task tree; Gantt = task-vs-time bar chart; milestone = zero-duration checkpoint |
+| CPM vs PERT ⚡ | CPM = deterministic times (construction); PERT = 3 estimates (R&D); smoothing keeps duration 🎯, leveling may extend |
 
 ---
 
@@ -247,3 +286,4 @@
 - 🎯 facts above = highest-yield (mirror the official model paper).
 - Numeric: keep **units** consistent (bps, Hz, m, s, V, Ω).
 - Derive don't-memorise formulas (dB gain, MPT, PERT te) from first principles shown here.
+- **15-minute drill (Day 6 evening + exam morning):** A→J top-to-bottom; every 🎯 row recalled OUT LOUD cold; star anything fuzzy and re-read only that section.

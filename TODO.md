@@ -26,6 +26,7 @@
 - [x] broken questions flagged with ⚠️ every batch (48 from the original audit + new catches where keys contradicted traces); printed keys preserved everywhere, practice/AUDIT-REPORT.md is the reliability map
 - [x] verification gates passed on every batch: zero LaTeX anywhere, <details> blocks balanced, answer keys byte-identical to pre-conversion backups
 - [x] RESUME.md handoff committed (6b113da) — full pause/resume state for the coaching session
+- [x] all commits pushed to origin (github.com/pujan-thapa/necexam) — main in sync with origin/main, working tree clean
 
 ## User's job (next 7 days)
 - [ ] Day 1 (today): notes/01 + notes/02 -> ch1 MCQ sets

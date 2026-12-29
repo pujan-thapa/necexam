@@ -8,8 +8,9 @@
 
 This is a self-study preparation pack for the Nepal NEC registration exam,
 Computer Engineering branch (ACtE), exam ~Jan 3–4, 2027, located at
-`/Users/pujan/nepal-exam-prep/`. It is a local-only git repo — **no remote is
-configured, nothing has been or should ever be pushed anywhere**. The pack
+`/Users/pujan/nepal-exam-prep/`. It is a git repo with remote origin =
+https://github.com/pujan-thapa/necexam.git — **all commits are pushed to
+origin; main is in sync with origin/main, verified clean**. The pack
 contains beginner-friendly notes (notes/), MCQ practice sets with worked
 explanations (practice/mcq-sets/), an audit report flagging unreliable
 questions, mock papers, a 7-day study plan, and an exam-day playbook. The user
@@ -83,8 +84,8 @@ If ANY fail: revert those files (`git checkout -- <file>`), re-convert, re-verif
   and continue as the exam-prep coach."*
 - **Keep the working style**: explain pasted MCQs step-by-step in plain text;
   verify any scraped answers with a 30-second arithmetic check; delegate file
-  edits to coder subagents; verify + commit after each batch; there is **no
-  remote to push to**.
+  edits to coder subagents; verify + commit after each batch; **push to origin
+  (github.com/pujan-thapa/necexam) after verification gates pass**.
 
 ## 6. KEY EXAM FACTS (never lose these)
 

@@ -1,7 +1,8 @@
 # RESUME.md — Nepal NEC Exam Prep (ACtE)
 
-> Handoff file. Written Dec 29, 2026 when the AI session paused. Read this top to
-> bottom, then continue exactly where we left off.
+> Handoff file. Written Dec 29, 2026 when the AI session paused; **FINALIZED after
+> the last conversion batch completed** (working tree clean, nothing pending). Read
+> this top to bottom, then continue exactly where we left off.
 
 ## 1. WHAT THIS PROJECT IS
 
@@ -28,19 +29,22 @@ has zero prior study and targets ≥55/100.
   warnings; `practice/AUDIT-REPORT.md` is the reliability map.
 - **AExE (Electronics faculty) material removed**; pack is ACtE-only (commits
   `70a9db4`, `e61768c`).
-- **PENDING at pause time** — these files were being converted to beginner
-  format by background agents when the session paused:
-  - ch7: `ch7-dbms-set1.md`, `ch7-dsa-set1.md`, `ch7-dsa-set2.md`, `ch7-mcqs-on-dbms.md`
-  - ch8–10: `ch8-software-engineering-set1.md`, `ch8-software-engineering-set2.md`,
-    `ch9-ai-set1.md`, `ch9-ai-set2.md`, `ch10-engineering-economics.md`,
-    `ch10-engineering-regulatory-body.md`
-  - **Check `git status` first**: if these show modified/uncommitted, verify them
-    (step 3 below) before committing. If they look incomplete/corrupt, restore with
-    `git checkout -- practice/mcq-sets/<file>` and re-run the conversion.
+- **Background conversion batches DONE & COMMITTED** (both finished after this
+  file was drafted):
+  - ch7 DSA/DBMS batch — 5 files, 853 MCQ explanations rewritten — commit
+    `1f96211`
+  - ch8–10 batch — 6 files, 299 MCQ explanations rewritten — commit `6b4d835`
+  - **Working tree is fully clean** (`git status` empty); nothing pending.
+  - **Whole-pack practice total: 2,023 answers in beginner format** (420 ch1+ch2 +
+    298 ch3/ch4/ch7-OS + 153 ch5 + 853 ch7 DSA/DBMS + 299 ch8–10).
 
-## 3. VERIFY + COMMIT PROCEDURE (for the pending files)
+## 3. VERIFY + COMMIT PROCEDURE (no longer needed for ch7/ch8–10 — already committed)
 
-Run these checks on each pending file. ALL must pass before committing:
+The ch7/ch8–10 files passed all gates on Dec 29, 2026 and are committed
+(`1f96211`, `6b4d835`). Keep these checks as the general procedure for any
+FUTURE edits:
+
+Run these checks on each changed file. ALL must pass before committing:
 
 1. **No LaTeX residuals** — must return 0 matches:
    ```bash

@@ -18,6 +18,15 @@
 - [x] Official papers extract cleanly (650 + 667 lines)
 - [x] PDFs valid; all gitbook downloads logged OK
 
+
+## Beginner-friendly rewrite ✅ (COMPLETE — Dec 29, 2026, whole pack is context-free)
+- [x] notes/ 01-06, 11-15 rewritten: TOP-10 most-tested facts, "What is this, really?" intros, fully worked examples with every substitution, trap lines, 10-Q self-tests
+- [x] notes/10-formula-sheet.md polished: when-to-use + trap rows, gap-fills from TOP-10 boxes, 15-minute exam-day drill method
+- [x] practice answers rewritten into "asks -> formula -> steps -> trap" format — 2,023 total: ch1+ch2 (420, 8448ddb), ch3+ch4+ch7-OS (298, c286231), ch5 (153, 29da872), ch8-10 (299, 6b4d835), ch7 DSA/DBMS (853, 1f96211)
+- [x] broken questions flagged with ⚠️ every batch (48 from the original audit + new catches where keys contradicted traces); printed keys preserved everywhere, practice/AUDIT-REPORT.md is the reliability map
+- [x] verification gates passed on every batch: zero LaTeX anywhere, <details> blocks balanced, answer keys byte-identical to pre-conversion backups
+- [x] RESUME.md handoff committed (6b113da) — full pause/resume state for the coaching session
+
 ## User's job (next 7 days)
 - [ ] Day 1 (today): notes/01 + notes/02 -> ch1 MCQ sets
 - [ ] Day 2-4: chapters 2-5,7 per STUDY-PLAN-7DAY.md

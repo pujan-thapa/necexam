@@ -19,11 +19,16 @@
 
 **Answer:** 3. When overlays are used, the size of a process is not limited to the size of physical memory
 
-**Explanation:**
+**What this question is asking:** What overlays let a program do.
 
-* **Overlays:** Overlays are a technique used to run programs larger than the available physical memory by dividing the program into smaller segments (overlays) and loading only the necessary segments into memory at a time.
-* **Purpose:** Overlays allow a process to exceed the size of physical memory by swapping segments in and out as needed.
-* **Conclusion:** Overlays enable processes to be larger than physical memory.
+**The one fact/formula you need:** Overlays split a program into segments and keep only the needed segments in memory — so a process can be BIGGER than physical memory.
+
+**Steps:**
+1. Physical memory size is a hardware fact — overlays cannot change it (kills option 1).
+2. Segments swap in and out, so process size escapes the physical-memory limit.
+3. → option 3.
+
+**Trap:** Options 2 and 4 sound related but are loose statements — the precise benefit is "process size not limited by physical memory".
 
 </details>
 
@@ -40,10 +45,16 @@
 
 **Answer:** 3. Superiority of the first-fit and best-fit algorithms depends on the sequence of memory requests
 
-**Explanation:**
+**What this question is asking:** Whether first-fit or best-fit is better in partitioned memory allocation.
 
-* **Memory Allocation Algorithms:** The performance of first-fit and best-fit algorithms depends on the sequence of memory requests. First-fit is faster but may lead to more fragmentation, while best-fit minimizes fragmentation but is slower.
-* **Conclusion:** The superiority of these algorithms depends on the specific memory request sequence.
+**The one fact/formula you need:** Neither is universally better — which one wins depends on the SEQUENCE of memory requests.
+
+**Steps:**
+1. First-fit is faster (fewer comparisons) but can scatter bigger holes.
+2. Best-fit finds tighter matches but scans more and can leave awkward slivers.
+3. Neither "always" claim holds → option 3.
+
+**Trap:** Both "always better" options (1 and 2) are traps — algorithm performance is request-sequence dependent.
 
 </details>
 
@@ -60,10 +71,16 @@
 
 **Answer:** 2. Normally or abnormally
 
-**Explanation:**
+**What this question is asking:** When cascading termination (parent's exit killing all children) happens.
 
-* **Cascading Termination:** Cascading termination occurs when the termination of a parent process leads to the termination of all its child processes. This can happen either normally (e.g., when the parent process completes) or abnormally (e.g., due to an error).
-* **Conclusion:** Cascading termination can occur in both normal and abnormal scenarios.
+**The one fact/formula you need:** Cascading termination works in BOTH cases — a parent terminating NORMALLY or ABNORMALLY takes its children down with it.
+
+**Steps:**
+1. Normal exit (parent finishes its work) → children terminated too.
+2. Abnormal exit (parent crashes or is killed) → children terminated as well.
+3. Both paths → option 2.
+
+**Trap:** "Normally or abnormally" is the whole point — if only one case applied, the question would be trivial.
 
 </details>
 
@@ -80,10 +97,16 @@
 
 **Answer:** 2. Special support from the processor is not essential
 
-**Explanation:**
+**What this question is asking:** Whether multiprogramming needs special processor support, per the book's key.
 
-* **Multiprogramming:** Multiprogramming allows multiple processes to reside in memory simultaneously and share the CPU. It does not require special hardware support, although features like memory protection and interrupt handling are beneficial.
-* **Conclusion:** Multiprogramming can be implemented without special processor support.
+**The one fact/formula you need:** The book's answer: NO special processor support is essential — multiple processes simply reside in memory and share one CPU by interleaving.
+
+**Steps:**
+1. The core idea is residency + time-slicing, which software can orchestrate.
+2. Cache and multiple processors are about speed, not multiprogramming.
+3. → option 2.
+
+**Trap:** In practice a timer interrupt helps preempt processes — but the book's key says special support is NOT essential; follow the key.
 
 </details>
 
@@ -100,19 +123,16 @@
 
 **Answer:** 1. 11
 
-**Explanation:**
+**What this question is asking:** Minimum m (resources) that guarantees no deadlock for 3 processes with max demands 3, 4, 6.
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
+**The one fact/formula you need:** The formula for different demands: m = (sum of each demand − 1) + 1.
 
-  
-  Minimum Resources = ∑ (Maximum Demand - 1) + 1
-  
-* **Calculation:** For processes A, B, and C with demands 3, 4, and 6:
+**Steps:**
+1. Worst case: each process holds one less than its max: 2 + 3 + 5 = 10 units held.
+2. One more unit lets SOME process finish: 10 + 1 = 11.
+3. → option 1.
 
-  
-  Minimum Resources = (3 - 1) + (4 - 1) + (6 - 1) + 1 = 2 + 3 + 5 + 1 = 11
-  
-* **Conclusion:** The minimum value of m to avoid deadlock is 11.
+**Trap:** With m = 10 all three could hold 2, 3, 5 and wait forever — the "+1" unit is what breaks the stand-off.
 
 </details>
 
@@ -129,16 +149,16 @@
 
 **Answer:** 1. Can never occur
 
-**Explanation:**
+**What this question is asking:** Whether deadlock can occur with 3 processes, 4 resources, each needing max 2.
 
-* **Deadlock Condition:** Deadlock occurs when the number of resources is insufficient to satisfy the maximum demand of all processes. Here, each process needs a maximum of 2 units, and there are 4 resources. Since:
+**The one fact/formula you need:** The guarantee test: n × (max − 1) + 1 ≤ available resources → deadlock impossible. Here 3 × 1 + 1 = 4 = 4.
 
-  
-  3 × (2 - 1) + 1 = 4
-  
+**Steps:**
+1. Worst case: each process holds 1 (total 3), one resource remains.
+2. That last unit lets one process reach its max of 2 and finish, releasing resources.
+3. 4 units satisfy the test exactly → deadlock can never occur → option 1.
 
-  The system has enough resources to avoid deadlock.
-* **Conclusion:** Deadlock can never occur in this scenario.
+**Trap:** One resource short (3 units) and deadlock becomes possible — the boundary case is exactly met here.
 
 </details>
 
@@ -155,10 +175,16 @@
 
 **Answer:** 1. Can never occur
 
-**Explanation:**
+**What this question is asking:** When m processes share n resources and the SUM of max needs is less than m + n, can deadlock occur?
 
-* **Deadlock Prevention:** If the sum of the maximum needs of all processes is less than m + n, the system can always allocate resources in such a way that at least one process can complete, avoiding deadlock.
-* **Conclusion:** Deadlock can never occur under these conditions.
+**The one fact/formula you need:** The book's result: under that condition deadlock CAN NEVER occur — the total demand is too small for everyone to stall simultaneously.
+
+**Steps:**
+1. Deadlock needs every process holding resources while waiting for more.
+2. Sum of needs < m + n means at least one process can always be fully served.
+3. Someone finishes, releases, and the chain unwinds → option 1.
+
+**Trap:** "May occur" (option 3) feels safe for a deadlock question — but this inequality is a PROVEN deadlock-free guarantee.
 
 </details>
 
@@ -169,29 +195,25 @@
 3. 9
 4. 7
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Tracing FIFO with 3 empty frames on A,B,C,D,A,E,B,C,D,E: every reference misses (A,B,C fill; then D evicts A, A evicts B, E evicts C, B evicts D, C evicts A, D evicts E, E evicts B) → **10 faults**, yet the key is 9 and even the old explanation's own trace contradicts its conclusion. Concept tested: **FIFO: evict the oldest-loaded page; count misses only**. Exam tactic: flag in Pass 1; in Pass 2, trust the trace over the key — answer 10 — and move on within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 3. 9
 
-**Explanation:**
+**What this question is asking:** FIFO page-fault count for references A,B,C,D,A,E,B,C,D,E with 3 empty frames.
 
-* **FIFO Page Replacement:** In FIFO, the oldest page in memory is replaced when a new page is loaded.
-* **Page References:** A, B, C, D, A, E, B, C, D, E.
-* **Step-by-Step:**
-  1. A (Page Fault) → Frames: [A]
-  2. B (Page Fault) → Frames: [A, B]
-  3. C (Page Fault) → Frames: [A, B, C]
-  4. D (Page Fault) → Replace A → Frames: [D, B, C]
-  5. A (Page Fault) → Replace B → Frames: [D, A, C]
-  6. E (Page Fault) → Replace C → Frames: [D, A, E]
-  7. B (Page Fault) → Replace D → Frames: [B, A, E]
-  8. C (Page Fault) → Replace A → Frames: [B, C, E]
-  9. D (Page Fault) → Replace E → Frames: [B, C, D]
-  10. E (Page Fault) → Replace B → Frames: [E, C, D]
-* **Total Page Faults:** 9
-* **Conclusion:** The number of page faults is 9.
+**The one fact/formula you need:** The rule being tested: FIFO evicts the OLDEST-LOADED page; trace frame contents at every reference.
+
+**Steps:**
+1. A,B,C fill the frames (faults 1–3).
+2. D evicts A (f4), A evicts B (f5), E evicts C (f6), B evicts D (f7), C evicts A (f8), D evicts E (f9).
+3. Final reference E evicts B (f10) — every one of the 10 references misses.
+4. The true count is 10, but the keyed answer is 9 — the question is broken (see the ⚠️ note above); do not memorize "9".
+
+**Trap:** Trace it yourself — with this reference string FIFO misses on EVERY reference (10 faults); flag the mismatch and move on in 60 seconds.
 
 </details>
 
@@ -208,10 +230,16 @@
 
 **Answer:** 3. Aim for better resource sharing
 
-**Explanation:**
+**What this question is asking:** What distributed systems aim for.
 
-* **Distributed Systems:** Distributed systems are designed to share resources (e.g., CPU, memory, storage) across multiple nodes to improve efficiency and scalability.
-* **Conclusion:** Resource sharing is a key goal of distributed systems.
+**The one fact/formula you need:** Distributed systems exist to SHARE RESOURCES — CPUs, memory and storage across connected machines.
+
+**Steps:**
+1. Multiple nodes pool their hardware and data.
+2. Resource sharing is the design goal stated by the book.
+3. → option 3.
+
+**Trap:** Time constraints (option 1) describe REAL-TIME systems — a different classification axis.
 
 </details>
 
@@ -228,10 +256,16 @@
 
 **Answer:** 2. Do inter-process communication
 
-**Explanation:**
+**What this question is asking:** The main function of shared memory.
 
-* **Shared Memory:** Shared memory is a mechanism that allows multiple processes to access the same memory region, enabling efficient inter-process communication (IPC).
-* **Conclusion:** The primary function of shared memory is inter-process communication.
+**The one fact/formula you need:** Shared memory = a memory region multiple processes can read/write — its purpose is INTER-PROCESS communication (IPC).
+
+**Steps:**
+1. Processes deposit data in the shared region; others read it directly.
+2. It is the fastest IPC mechanism — no kernel copying per message.
+3. → option 2.
+
+**Trap:** "Intra-process" (option 3) means communication WITHIN one process — shared memory is about BETWEEN processes.
 
 </details>
 
@@ -248,10 +282,16 @@
 
 **Answer:** 2. Pre-emptive scheduling
 
-**Explanation:**
+**What this question is asking:** The best scheduling scheme for a real-time OS.
 
-* **Real-Time Systems:** Real-time systems require tasks to be completed within strict deadlines. Pre-emptive scheduling allows higher-priority tasks to interrupt lower-priority tasks, ensuring timely execution.
-* **Conclusion:** Pre-emptive scheduling is most suitable for real-time systems.
+**The one fact/formula you need:** Pre-emptive scheduling — high-priority tasks must be able to interrupt lower-priority ones to meet deadlines.
+
+**Steps:**
+1. Deadlines are hard; waiting for a job to finish voluntarily is too risky.
+2. Pre-emption guarantees urgent work runs immediately.
+3. → option 2.
+
+**Trap:** FCFS would let a long low-priority job block a critical task — real-time systems cannot afford that.
 
 </details>
 
@@ -268,10 +308,16 @@
 
 **Answer:** 4. Increasing the priority of jobs to ensure termination in a finite time
 
-**Explanation:**
+**What this question is asking:** What "aging" means in scheduling.
 
-* **Aging:** Aging is a technique used to prevent starvation in scheduling algorithms. It gradually increases the priority of long-waiting processes to ensure they are executed in a finite time.
-* **Conclusion:** Aging ensures fairness in process scheduling.
+**The one fact/formula you need:** Aging = gradually INCREASING the priority of long-waiting jobs so starvation ends in finite time.
+
+**Steps:**
+1. A job that waits a long time gets its priority bumped.
+2. Eventually its priority is high enough that it MUST run.
+3. Guarantees termination for every job → option 4.
+
+**Trap:** Options 1–3 describe cache/page tracking — aging is a SCHEDULING anti-starvation technique.
 
 </details>
 
@@ -288,26 +334,16 @@
 
 **Answer:** 3. 15 bits
 
-**Explanation:**
+**What this question is asking:** Logical-address width for 32 segments of 1KB each.
 
-* **Logical Address:** The logical address consists of a segment number and an offset. For 32 segments, the segment number requires:
+**The one fact/formula you need:** Segment bits = log2(32) = 5; offset bits = log2(1024) = 10; total = 5 + 10 = 15 bits.
 
-  
-  log2{32} = 5  bits
-  
+**Steps:**
+1. 32 segments need 5 bits to name one.
+2. 1KB = 2^10 bytes → 10-bit offset.
+3. 5 + 10 = 15 → option 3.
 
-  Each segment is 1 KB, so the offset requires:
-
-  
-  log2{1024} = 10  bits
-  
-
-  Total bits in the logical address:
-
-  
-  5 + 10 = 15  bits
-  
-* **Conclusion:** The logical address requires 15 bits.
+**Trap:** Don't forget the OFFSET — segment number alone (5 bits) would be option-less; both fields count.
 
 </details>
 
@@ -324,19 +360,16 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** FCFS disk-seek total from cylinder 20 for requests 10, 22, 20, 2, 40, 6, 38 at 6 ms per cylinder.
 
-* **FCFS Scheduling:** In FCFS, the disk arm moves in the order of requests. Starting from cylinder 20, the sequence is: 10, 22, 20, 2, 40, 6, 38.
-* **Seek Time Calculation:**
-  * 20 → 10: |20 - 10| = 10 cylinders → 10 × 6 = 60 ms
-  * 10 → 22: |10 - 22| = 12 cylinders → 12 × 6 = 72 ms
-  * 22 → 20: |22 - 20| = 2 cylinders → 2 × 6 = 12 ms
-  * 20 → 2: |20 - 2| = 18 cylinders → 18 × 6 = 108 ms
-  * 2 → 40: |2 - 40| = 38 cylinders → 38 × 6 = 228 ms
-  * 40 → 6: |40 - 6| = 34 cylinders → 34 × 6 = 204 ms
-  * 6 → 38: |6 - 38| = 32 cylinders → 32 × 6 = 192 ms
-  * **Total Seek Time:** 60 + 72 + 12 + 108 + 228 + 204 + 192 = 876 ms
-* **Conclusion:** The total seek time is 876 ms, which is not listed in the options.
+**The one fact/formula you need:** FCFS services requests IN ORDER — sum |current − next| over the path, then multiply by 6 ms.
+
+**Steps:**
+1. Path: 20→10 (10), 10→22 (12), 22→20 (2), 20→2 (18), 2→40 (38), 40→6 (34), 6→38 (32).
+2. Total cylinders = 146 → 146 × 6 = 876 ms.
+3. 876 ms is not among {360, 850, 900} → "None of the above" → option 4.
+
+**Trap:** The keyed "None of the above" is genuinely correct here — do the arithmetic and trust it over the printed numbers.
 
 </details>
 
@@ -360,22 +393,16 @@
 
 **Answer:** 1. 2.5 s
 
-**Explanation:**
+**What this question is asking:** Average latency of a 2400-rpm disk.
 
-* **Average Latency Time:** The average latency time is half the time for one full rotation of the disk. The rotation speed is 2400 rpm, so the time for one rotation is:
+**The one fact/formula you need:** Average rotational latency = ½ × one full rotation = ½ × (60/2400) s = 12.5 ms.
 
-  
-  Time per rotation = 60/2400 = 0.025  seconds
-  
+**Steps:**
+1. One revolution takes 60/2400 = 0.025 s = 25 ms.
+2. On average the target sector is half a revolution away → 12.5 ms.
+3. No option (2.5 s to 3.6 s) is close — the question is broken (see the ⚠️ note above); do not memorize "2.5 s".
 
-  The average latency time is:
-
-  
-  0.025/2 = 0.0125  seconds = 12.5  ms
-  
-* **Conclusion:** The average latency time is 12.5 ms, but the closest option is 2.5 s (assuming a typo in the question).
-
-(Note: this explanation is unreliable — see warning above.)
+**Trap:** Memorize the formula — average latency = ½ × (60/rpm); here the options are off by a factor of ~1000, so flag and move on.
 
 </details>
 
@@ -392,10 +419,16 @@
 
 **Answer:** 3. Processor and the associated hardware
 
-**Explanation:**
+**What this question is asking:** Who normally enforces memory protection.
 
-* **Memory Protection:** Memory protection is implemented by the processor and hardware mechanisms such as memory management units (MMUs) and fence registers. The operating system configures these mechanisms.
-* **Conclusion:** Memory protection is primarily handled by the processor and hardware.
+**The one fact/formula you need:** The PROCESSOR and its hardware — the MMU (with registers like bound/fence limits) checks every address in hardware.
+
+**Steps:**
+1. The OS SETS UP the protection values, but the checking happens in hardware.
+2. Every memory reference passes through the MMU — software can't be trusted to police itself.
+3. → option 3.
+
+**Trap:** "Operating system" (option 1) is the tempting answer — the OS configures protection, but the hardware ENFORCES it.
 
 </details>
 
@@ -412,10 +445,16 @@
 
 **Answer:** 2. SJF
 
-**Explanation:**
+**What this question is asking:** Which scheduling algorithm minimizes average waiting time.
 
-* **SJF Scheduling:** Shortest Job First (SJF) scheduling minimizes the average waiting time by prioritizing shorter jobs. This reduces the waiting time for shorter jobs at the expense of longer jobs.
-* **Conclusion:** SJF provides the minimum average waiting time.
+**The one fact/formula you need:** SJF (Shortest Job First) — provably the minimum average waiting time among the listed policies.
+
+**Steps:**
+1. Running short jobs first gets many jobs done quickly.
+2. The waiting-time sum shrinks to its minimum (a classic proven result).
+3. → option 2.
+
+**Trap:** SJF needs to KNOW burst times (usually estimated) — but as a theoretical minimum-average-waiting-time answer, it is SJF.
 
 </details>
 
@@ -432,10 +471,16 @@
 
 **Answer:** 1. The segment table is often too large to fit in one page
 
-**Explanation:**
+**What this question is asking:** Why the segment table in paged segmentation needs its own page table.
 
-* **Paged Segmentation:** In paged segmentation, the segment table is divided into pages because it is often too large to fit into a single page. This allows the segment table to be stored in memory more efficiently.
-* **Conclusion:** The segment table must have a page table due to its size.
+**The one fact/formula you need:** The segment table is often TOO LARGE to fit in one page — so it gets paged like any other data.
+
+**Steps:**
+1. Many segments → a big table.
+2. If the table exceeds one page, it must be spread across pages — needing page-table machinery.
+3. Size is the reason → option 1.
+
+**Trap:** Options 2–4 describe other paging facts — the specific reason asked here is the segment table's SIZE.
 
 </details>
 
@@ -452,10 +497,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which page-replacement algorithm suffers Belady's anomaly.
 
-* **Belady’s Anomaly:** Belady’s anomaly occurs in the FIFO page replacement algorithm, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Conclusion:** FIFO is the algorithm that suffers from Belady’s anomaly.
+**The one fact/formula you need:** FIFO — more frames can INCREASE page faults (Belady's anomaly). LRU and optimal never do.
+
+**Steps:**
+1. Optimal and LRU are stack algorithms — anomaly-free by proof.
+2. FIFO's age-only eviction breaks monotonicity on certain strings.
+3. → option 2.
+
+**Trap:** Don't pick option 4 — optimal replacement is anomaly-FREE; FIFO is the sole sufferer here.
 
 </details>
 
@@ -472,10 +523,16 @@
 
 **Answer:** 3. Round robin
 
-**Explanation:**
+**What this question is asking:** The scheduling policy suited to time-shared systems.
 
-* **Time-Shared Systems:** Round robin scheduling is well-suited for time-shared systems because it provides fair CPU allocation to all processes by giving each process a fixed time slice (quantum).
-* **Conclusion:** Round robin is ideal for time-shared operating systems.
+**The one fact/formula you need:** Round robin — every process gets a fixed quantum, giving fair, responsive sharing.
+
+**Steps:**
+1. Time-sharing demands everyone gets a turn quickly.
+2. RR's equal slices deliver exactly that fairness.
+3. SJF/FCFS let long jobs hog the CPU; elevator (SCAN) is a DISK algorithm → option 3.
+
+**Trap:** "Elevator" is a disk-scheduling algorithm planted among CPU schedulers — spot the category mismatch.
 
 </details>
 
@@ -494,27 +551,16 @@
 
 **Answer:** 3. 7
 
-**Explanation:**
+**What this question is asking:** Page-fault count for references 0100, 0200, 0430, 0499, 0510, 0530, 0560, 0120, 0220, 0240, 0260, 0320, 0370 with 100 records/page and only 1 free frame.
 
-* **Page Faults:** Each unique page access causes a page fault if the page is not in memory. The addresses map to the following pages:
-  * 0100 → Page 1
-  * 0200 → Page 2
-  * 0430 → Page 4
-  * 0499 → Page 4
-  * 0510 → Page 5
-  * 0530 → Page 5
-  * 0560 → Page 5
-  * 0120 → Page 1
-  * 0220 → Page 2
-  * 0240 → Page 2
-  * 0260 → Page 2
-  * 0320 → Page 3
-  * 0370 → Page 3
-* **Unique Pages:** Pages 1, 2, 4, 5, 3 → 5 unique pages. Since there is only 1 free frame, each new page causes a page fault.
-* **Total Page Faults:** 5
-* **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
+**The one fact/formula you need:** With 1 frame, EVERY change of page is a fault — divide each address by 100 to get its page number.
 
-(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+**Steps:**
+1. Page sequence: 1, 2, 4, 4, 5, 5, 5, 1, 2, 2, 2, 3, 3.
+2. Faults occur at every page CHANGE: 1→2, 2→4, 4→5, 5→1, 1→2, 2→3 = 6 changes, plus the initial load of page 1 = 7.
+3. → option 3 (the old explanation wrongly counted unique pages; the keyed 7 is correct).
+
+**Trap:** Count CHANGES, not unique pages — repeated accesses to the same page are hits even though the page number reappears.
 
 </details>
 
@@ -531,26 +577,16 @@
 
 **Answer:** 4. 4, 6
 
-**Explanation:**
+**What this question is asking:** SET and WORD field bit widths for a 4K-word, 4-way block-set-associative cache with 64 words/block.
 
-* **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
+**The one fact/formula you need:** Sets = cache words / (blocks per set × words per block) = 4096/(4 × 64) = 16 → SET = log2(16) = 4 bits; WORD = log2(64) = 6 bits.
 
-  
-  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
-  
+**Steps:**
+1. 16 sets need 4 bits to identify.
+2. 64 words per block need 6 bits to locate a word inside it.
+3. (4, 6) → option 4.
 
-  The number of bits for the SET field is:
-
-  
-  log2{16} = 4  bits
-  
-
-  The number of bits for the WORD field is:
-
-  
-  log2{64} = 6  bits
-  
-* **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
+**Trap:** The TAG field takes the rest — the question asks only SET and WORD, in that order.
 
 </details>
 
@@ -567,10 +603,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which algorithm can evict a HEAVILY used page that was loaded early.
 
-* **FIFO Page Replacement:** FIFO replaces the oldest page in memory, regardless of how frequently it is used. A heavily used page that was loaded early may be replaced under FIFO.
-* **Conclusion:** FIFO may remove heavily used pages.
+**The one fact/formula you need:** FIFO — it evicts by AGE only, ignoring usage; an old but hot page is exactly FIFO's victim.
+
+**Steps:**
+1. LRU would keep it (used recently), LFU would keep it (used often).
+2. FIFO sees only "loaded earliest" → evicts regardless of use.
+3. → option 2.
+
+**Trap:** The phrase "initialized very early" is the clue — EARLY LOADING is what FIFO punishes.
 
 </details>
 
@@ -587,32 +629,16 @@
 
 **Answer:** 4. 0.01%
 
-**Explanation:**
+**What this question is asking:** Maximum page-fault rate p for EAT = 2 μs when fault service averages 11 ms.
 
-* **Effective Access Time:** The effective access time (EAT) is given by:
+**The one fact/formula you need:** EAT = (1−p) × 1 μs + p × 11000 μs; fault service = 0.4 × 5 ms + 0.6 × 15 ms = 11 ms.
 
-  
-  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
-  
+**Steps:**
+1. 2 = 1 − p + 11000p → 1 = 10999p → p ≈ 0.00009.
+2. That is about 0.01%.
+3. → option 4.
 
-  Here, the page fault service time is:
-
-  
-  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
-  
-
-  The EAT equation becomes:
-
-  
-  2,μs = (1 - p) × 1,μs + p × 11000,μs
-  
-
-  Solving for p:
-
-  
-  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
-  
-* **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
+**Trap:** Convert units first — 11 ms is 11000 μs; mixing ms and μs is the classic error in this problem.
 
 </details>
 
@@ -629,10 +655,16 @@
 
 **Answer:** 3. Processor and the associated hardware
 
-**Explanation:**
+**What this question is asking:** Who normally enforces memory protection. (Duplicate of Q66.)
 
-* **Memory Protection:** Memory protection is implemented by the processor and hardware mechanisms such as memory management units (MMUs) and fence registers. The operating system configures these mechanisms.
-* **Conclusion:** Memory protection is primarily handled by the processor and hardware.
+**The one fact/formula you need:** The PROCESSOR and its hardware — the MMU (with registers like bound/fence limits) checks every address in hardware.
+
+**Steps:**
+1. The OS SETS UP the protection values, but the checking happens in hardware.
+2. Every memory reference passes through the MMU — software can't be trusted to police itself.
+3. → option 3.
+
+**Trap:** "Operating system" (option 1) is the tempting answer — the OS configures protection, but the hardware ENFORCES it.
 
 </details>
 
@@ -649,10 +681,16 @@
 
 **Answer:** 2. SJF
 
-**Explanation:**
+**What this question is asking:** Which scheduling algorithm minimizes average waiting time. (Duplicate of Q67.)
 
-* **SJF Scheduling:** Shortest Job First (SJF) scheduling minimizes the average waiting time by prioritizing shorter jobs. This reduces the waiting time for shorter jobs at the expense of longer jobs.
-* **Conclusion:** SJF provides the minimum average waiting time.
+**The one fact/formula you need:** SJF (Shortest Job First) — provably the minimum average waiting time among the listed policies.
+
+**Steps:**
+1. Running short jobs first gets many jobs done quickly.
+2. The waiting-time sum shrinks to its minimum (a classic proven result).
+3. → option 2.
+
+**Trap:** SJF needs to KNOW burst times (usually estimated) — but as a theoretical minimum-average-waiting-time answer, it is SJF.
 
 </details>
 
@@ -669,10 +707,16 @@
 
 **Answer:** 1. The segment table is often too large to fit in one page
 
-**Explanation:**
+**What this question is asking:** Why the segment table in paged segmentation needs its own page table. (Duplicate of Q68.)
 
-* **Paged Segmentation:** In paged segmentation, the segment table is divided into pages because it is often too large to fit into a single page. This allows the segment table to be stored in memory more efficiently.
-* **Conclusion:** The segment table must have a page table due to its size.
+**The one fact/formula you need:** The segment table is often TOO LARGE to fit in one page — so it gets paged like any other data.
+
+**Steps:**
+1. Many segments → a big table.
+2. If the table exceeds one page, it must be spread across pages — needing page-table machinery.
+3. Size is the reason → option 1.
+
+**Trap:** Options 2–4 describe other paging facts — the specific reason asked here is the segment table's SIZE.
 
 </details>
 
@@ -689,10 +733,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which page-replacement algorithm suffers Belady's anomaly. (Duplicate of Q69.)
 
-* **Belady’s Anomaly:** Belady’s anomaly occurs in the FIFO page replacement algorithm, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Conclusion:** FIFO is the algorithm that suffers from Belady’s anomaly.
+**The one fact/formula you need:** FIFO — more frames can INCREASE page faults (Belady's anomaly). LRU and optimal never do.
+
+**Steps:**
+1. Optimal and LRU are stack algorithms — anomaly-free by proof.
+2. FIFO's age-only eviction breaks monotonicity on certain strings.
+3. → option 2.
+
+**Trap:** Don't pick option 4 — optimal replacement is anomaly-FREE; FIFO is the sole sufferer here.
 
 </details>
 
@@ -709,10 +759,16 @@
 
 **Answer:** 3. Round robin
 
-**Explanation:**
+**What this question is asking:** The scheduling policy suited to time-shared systems. (Duplicate of Q70.)
 
-* **Time-Shared Systems:** Round robin scheduling is well-suited for time-shared systems because it provides fair CPU allocation to all processes by giving each process a fixed time slice (quantum).
-* **Conclusion:** Round robin is ideal for time-shared operating systems.
+**The one fact/formula you need:** Round robin — every process gets a fixed quantum, giving fair, responsive sharing.
+
+**Steps:**
+1. Time-sharing demands everyone gets a turn quickly.
+2. RR's equal slices deliver exactly that fairness.
+3. SJF/FCFS let long jobs hog the CPU; elevator (SCAN) is a DISK algorithm → option 3.
+
+**Trap:** "Elevator" is a disk-scheduling algorithm planted among CPU schedulers — spot the category mismatch.
 
 </details>
 
@@ -731,27 +787,16 @@
 
 **Answer:** 3. 7
 
-**Explanation:**
+**What this question is asking:** Page-fault count for the same 1-frame demand-paging trace. (Duplicate of Q71.)
 
-* **Page Faults:** Each unique page access causes a page fault if the page is not in memory. The addresses map to the following pages:
-  * 0100 → Page 1
-  * 0200 → Page 2
-  * 0430 → Page 4
-  * 0499 → Page 4
-  * 0510 → Page 5
-  * 0530 → Page 5
-  * 0560 → Page 5
-  * 0120 → Page 1
-  * 0220 → Page 2
-  * 0240 → Page 2
-  * 0260 → Page 2
-  * 0320 → Page 3
-  * 0370 → Page 3
-* **Unique Pages:** Pages 1, 2, 4, 5, 3 → 5 unique pages. Since there is only 1 free frame, each new page causes a page fault.
-* **Total Page Faults:** 5
-* **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
+**The one fact/formula you need:** With 1 frame, EVERY change of page is a fault — divide each address by 100 to get its page number.
 
-(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+**Steps:**
+1. Page sequence: 1, 2, 4, 4, 5, 5, 5, 1, 2, 2, 2, 3, 3.
+2. Faults occur at every page CHANGE: 1→2, 2→4, 4→5, 5→1, 1→2, 2→3 = 6 changes, plus the initial load of page 1 = 7.
+3. → option 3 (the old explanation wrongly counted unique pages; the keyed 7 is correct).
+
+**Trap:** Count CHANGES, not unique pages — repeated accesses to the same page are hits even though the page number reappears.
 
 </details>
 
@@ -768,26 +813,16 @@
 
 **Answer:** 4. 4, 6
 
-**Explanation:**
+**What this question is asking:** SET and WORD field bits for the same cache. (Duplicate of Q72.)
 
-* **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
+**The one fact/formula you need:** Sets = cache words / (blocks per set × words per block) = 4096/(4 × 64) = 16 → SET = log2(16) = 4 bits; WORD = log2(64) = 6 bits.
 
-  
-  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
-  
+**Steps:**
+1. 16 sets need 4 bits to identify.
+2. 64 words per block need 6 bits to locate a word inside it.
+3. (4, 6) → option 4.
 
-  The number of bits for the SET field is:
-
-  
-  log2{16} = 4  bits
-  
-
-  The number of bits for the WORD field is:
-
-  
-  log2{64} = 6  bits
-  
-* **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
+**Trap:** The TAG field takes the rest — the question asks only SET and WORD, in that order.
 
 </details>
 
@@ -804,10 +839,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which algorithm evicts a heavily used, early-loaded page. (Duplicate of Q73.)
 
-* **FIFO Page Replacement:** FIFO replaces the oldest page in memory, regardless of how frequently it is used. A heavily used page that was loaded early may be replaced under FIFO.
-* **Conclusion:** FIFO may remove heavily used pages.
+**The one fact/formula you need:** FIFO — it evicts by AGE only, ignoring usage; an old but hot page is exactly FIFO's victim.
+
+**Steps:**
+1. LRU would keep it (used recently), LFU would keep it (used often).
+2. FIFO sees only "loaded earliest" → evicts regardless of use.
+3. → option 2.
+
+**Trap:** The phrase "initialized very early" is the clue — EARLY LOADING is what FIFO punishes.
 
 </details>
 
@@ -824,32 +865,16 @@
 
 **Answer:** 4. 0.01%
 
-**Explanation:**
+**What this question is asking:** Maximum page-fault rate for the same EAT requirement. (Duplicate of Q74.)
 
-* **Effective Access Time:** The effective access time (EAT) is given by:
+**The one fact/formula you need:** EAT = (1−p) × 1 μs + p × 11000 μs; fault service = 0.4 × 5 ms + 0.6 × 15 ms = 11 ms.
 
-  
-  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
-  
+**Steps:**
+1. 2 = 1 − p + 11000p → 1 = 10999p → p ≈ 0.00009.
+2. That is about 0.01%.
+3. → option 4.
 
-  Here, the page fault service time is:
-
-  
-  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
-  
-
-  The EAT equation becomes:
-
-  
-  2,μs = (1 - p) × 1,μs + p × 11000,μs
-  
-
-  Solving for p:
-
-  
-  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
-  
-* **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
+**Trap:** Convert units first — 11 ms is 11000 μs; mixing ms and μs is the classic error in this problem.
 
 </details>
 
@@ -866,10 +891,16 @@
 
 **Answer:** 1. Are legitimate programs that allow unauthorized access
 
-**Explanation:**
+**What this question is asking:** What a Trojan-Horse program is.
 
-* **Trojan-Horse Programs:** Trojan-Horse programs are malicious programs disguised as legitimate software. They allow unauthorized access to a system while appearing harmless.
-* **Conclusion:** Trojan-Horse programs are designed to deceive users and provide unauthorized access.
+**The one fact/formula you need:** A program that LOOKS legitimate but opens unauthorized access — disguise is the whole trick.
+
+**Steps:**
+1. It ships as something the user WANTS to install.
+2. Once run, it creates a hidden back door.
+3. Legitimate-looking + unauthorized access → option 1.
+
+**Trap:** "Hidden programs that never show up" (option 3) describes rootkits better — a Trojan's signature is its harmless FACE.
 
 </details>
 
@@ -886,10 +917,16 @@
 
 **Answer:** 2. Is taking page frames from other working sets
 
-**Explanation:**
+**What this question is asking:** What page stealing is.
 
-* **Page Stealing:** Page stealing refers to the process of reclaiming page frames from other processes' working sets to free up memory for new processes.
-* **Conclusion:** Page stealing involves taking page frames from other working sets.
+**The one fact/formula you need:** Page stealing = taking page frames away from OTHER processes' working sets to satisfy memory demand.
+
+**Steps:**
+1. When a process needs frames, the OS may reclaim them from others.
+2. The victim loses part of its working set (raising its fault rate).
+3. → option 2.
+
+**Trap:** It is not a sign of efficiency (option 1) — heavy page stealing usually signals over-allocation and thrashing risk.
 
 </details>
 
@@ -906,10 +943,16 @@
 
 **Answer:** 1. Is the hardware necessary to implement paging
 
-**Explanation:**
+**What this question is asking:** What dynamic address translation (DAT) is in virtual memory.
 
-* **Dynamic Address Translation (DAT):** DAT is a hardware mechanism used in virtual memory systems to translate virtual addresses to physical addresses. It is essential for implementing paging.
-* **Conclusion:** DAT is the hardware necessary for paging.
+**The one fact/formula you need:** DAT is the HARDWARE mechanism (the MMU) that converts virtual addresses to physical ones — paging is impossible without it.
+
+**Steps:**
+1. Every virtual address must be translated at run time.
+2. That translation is done by hardware, not by disk placement or OS algorithms.
+3. → option 1.
+
+**Trap:** DAT translates ADDRESSES on the fly — it has nothing to do with where pages sit on disk (option 2).
 
 </details>
 
@@ -926,10 +969,16 @@
 
 **Answer:** 3. Collects fragmented areas of memory
 
-**Explanation:**
+**What this question is asking:** What the garbage collector does.
 
-* **Garbage Collector:** The garbage collector is a memory management tool that reclaims unused or fragmented memory areas, making them available for future use.
-* **Conclusion:** The garbage collector collects fragmented areas of memory.
+**The one fact/formula you need:** It RECLAIMS unused/fragmented memory — collecting free areas so they can be reused.
+
+**Steps:**
+1. Allocated-then-freed blocks litter memory.
+2. The collector sweeps them into usable free space.
+3. Collecting fragmented areas → option 3.
+
+**Trap:** It does not PREVENT fragmentation (option 1) — it CLEAN-UP after fragmentation occurs.
 
 </details>
 
@@ -946,10 +995,16 @@
 
 **Answer:** 2. Used for address translation
 
-**Explanation:**
+**What this question is asking:** What a page-map table (page table) is for.
 
-* **Page-Map Table:** The page-map table (or page table) is used in virtual memory systems to translate virtual addresses to physical addresses.
-* **Conclusion:** The page-map table is used for address translation.
+**The one fact/formula you need:** Address translation — it maps each virtual page number to its physical frame.
+
+**Steps:**
+1. The CPU produces a virtual address; the page table says where it lives.
+2. It is a table, not a data file or directory in the file-system sense.
+3. → option 2.
+
+**Trap:** "Directory" (option 3) belongs to the FILE system — the page map's job is strictly address translation.
 
 </details>
 
@@ -966,10 +1021,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which tools rule out the GO TO statement.
 
-* **GO TO Statement:** The GO TO statement is discouraged in structured programming because it can lead to spaghetti code. Flowcharts, Nassi-Shneiderman diagrams, and HIPO diagrams promote structured programming and avoid the use of GO TO.
-* **Conclusion:** All the given options rule out the use of GO TO.
+**The one fact/formula you need:** Structured-programming notations — flowcharts, Nassi-Shneiderman charts and HIPO diagrams all express logic WITHOUT arbitrary jumps.
+
+**Steps:**
+1. Each notation forces sequence, selection and iteration constructs.
+2. None of them provides a place for GO TO.
+3. All of the above → option 4.
+
+**Trap:** Flowcharts DO have arrows that look like jumps — but the structured version of each diagram bans GO TO by design.
 
 </details>
 
@@ -986,10 +1047,16 @@
 
 **Answer:** 1. Lexical analysis
 
-**Explanation:**
+**What this question is asking:** Which is a phase of compilation.
 
-* **Compilation Phases:** The compilation process includes phases such as lexical analysis, syntax analysis, semantic analysis, code generation, and optimization.
-* **Conclusion:** Lexical analysis is a phase of the compilation process.
+**The one fact/formula you need:** LEXICAL ANALYSIS — the first phase, breaking source text into tokens.
+
+**Steps:**
+1. The compiler's phases: lexical → syntax → semantic → code generation → optimization.
+2. Lexical analysis is squarely one of them.
+3. → option 1.
+
+**Trap:** Option 2 ("Both of the above") is misplaced/garbled in the option list — the clean, unambiguous phase name is lexical analysis.
 
 </details>
 
@@ -1006,10 +1073,16 @@
 
 **Answer:** 2. Operating system
 
-**Explanation:**
+**What this question is asking:** What a computer lacks if it cannot "boot", per the book's key.
 
-* **Booting:** Booting is the process of loading the operating system into memory. Without an operating system, the computer cannot boot.
-* **Conclusion:** The operating system is essential for booting.
+**The one fact/formula you need:** The book's answer: the OPERATING SYSTEM — booting means loading the OS into memory, so without it there is nothing to boot into.
+
+**Steps:**
+1. Boot = the startup ritual that brings the OS in.
+2. No OS → no working system after power-on, in this book's framing.
+3. → option 2.
+
+**Trap:** Strictly, boot STRIP code (firmware/loader) runs BEFORE any OS exists — the book simplifies; follow the key and note the nuance.
 
 </details>
 
@@ -1026,10 +1099,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What measures the quality of a modular design.
 
-* **Modular Design:** The quality of a modular design is measured by factors such as module strength (cohesion), module coupling, and static analysis.
-* **Conclusion:** All the given options are measures of modular design quality.
+**The one fact/formula you need:** Module STRENGTH (cohesion — how focused a module is), module COUPLING (how tightly modules depend on each other), and static analysis.
+
+**Steps:**
+1. High cohesion + low coupling = good modular design.
+2. Static analysis inspects the code for structural problems.
+3. All listed measures count → option 4.
+
+**Trap:** Cohesion and coupling are THE two classic metrics — if the question lists them, "All of the above" is almost always the intent.
 
 </details>
 
@@ -1046,10 +1125,16 @@
 
 **Answer:** 3. Systems
 
-**Explanation:**
+**What this question is asking:** Which software must be in main memory to use the keyboard.
 
-* **System Software:** System software, such as the operating system, is required to manage hardware devices like the keyboard.
-* **Conclusion:** System software must be in main memory to use the keyboard.
+**The one fact/formula you need:** SYSTEMS software — the OS (with its device drivers) lives in memory and mediates every hardware input.
+
+**Steps:**
+1. Keyboard input flows through OS drivers, not directly to applications.
+2. Word processing, spreadsheets and other apps sit ABOVE that layer.
+3. → option 3.
+
+**Trap:** Applications NEED the system layer first — the keyboard belongs to the OS's domain.
 
 </details>
 
@@ -1066,10 +1151,16 @@
 
 **Answer:** 4. Multitasking
 
-**Explanation:**
+**What this question is asking:** What system software capability runs more than one program at a time.
 
-* **Multitasking:** Multitasking allows multiple programs to run concurrently by sharing the CPU and other resources.
-* **Conclusion:** Multitasking is required to execute more than one program at a time.
+**The one fact/formula you need:** MULTITASKING — the OS shares the CPU among several programs concurrently.
+
+**Steps:**
+1. One program at a time = no multitasking, by definition.
+2. The capability that overlaps programs is multitasking.
+3. → option 4.
+
+**Trap:** Virtual memory (option 3) is about memory capacity tricks — running programs CONCURRENTLY is multitasking.
 
 </details>
 
@@ -1086,10 +1177,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are system-software types used on microcomputers.
 
-* **System Software:** Apple DOS, PC-DOS, and MS-DOS are all types of system software used on microcomputers.
-* **Conclusion:** All the given options are types of system software.
+**The one fact/formula you need:** Apple DOS, PC-DOS and MS-DOS — all are operating systems (system software) for microcomputers.
+
+**Steps:**
+1. Each named product is a disk-based OS for personal computers.
+2. DOS family = classic microcomputer system software.
+3. All of the above → option 4.
+
+**Trap:** None of these is an application — every name on the list is an operating system.
 
 </details>
 
@@ -1106,10 +1203,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What helps evaluate application software before buying.
 
-* **Evaluating Software:** Recommendations, reviews, and computer magazines are all useful for evaluating software.
-* **Conclusion:** All the given options are helpful in evaluating software.
+**The one fact/formula you need:** Everything listed — user recommendations, objective reviews and computer magazines are all valid evaluation sources.
+
+**Steps:**
+1. Peer recommendations give real-world experience.
+2. Professional reviews give structured comparisons.
+3. Magazines cover releases and ratings broadly.
+4. All helpful → option 4.
+
+**Trap:** No single source here is "the wrong kind" — the question rewards recognizing all three.
 
 </details>
 
@@ -1126,10 +1230,16 @@
 
 **Answer:** 1. Internal command instructions
 
-**Explanation:**
+**What this question is asking:** What is loaded into main memory at boot.
 
-* **Booting:** During booting, internal command instructions (part of the operating system) are loaded into main memory.
-* **Conclusion:** Internal command instructions are loaded during booting.
+**The one fact/formula you need:** INTERNAL command instructions — the OS's built-in commands (resident part) come in during booting.
+
+**Steps:**
+1. Internal commands are part of the OS shell already in memory.
+2. External commands and utilities are loaded ON DEMAND later.
+3. → option 1.
+
+**Trap:** External commands (option 3) wait on disk until called — booting brings in only the internal/resident set.
 
 </details>
 
@@ -1146,10 +1256,16 @@
 
 **Answer:** 3. Operating environment
 
-**Explanation:**
+**What this question is asking:** What software type simplifies using systems software.
 
-* **Operating Environment:** An operating environment simplifies the use of system software by providing a user-friendly interface and tools.
-* **Conclusion:** The operating environment simplifies system software usage.
+**The one fact/formula you need:** The OPERATING ENVIRONMENT — a user-friendly layer (GUI/shell/tools) that makes the underlying system easier to work with.
+
+**Steps:**
+1. Raw system software is hard to operate directly.
+2. An operating environment wraps it in a friendlier interface.
+3. → option 3.
+
+**Trap:** Spreadsheets and time-sharing are unrelated categories — the simplifier is the environment layer.
 
 </details>
 
@@ -1166,10 +1282,16 @@
 
 **Answer:** 2. UNIX
 
-**Explanation:**
+**What this question is asking:** Which is NOT applications software.
 
-* **Applications Software:** Applications software includes programs like word processors, spreadsheets, and desktop publishing tools. UNIX is an operating system, not applications software.
-* **Conclusion:** UNIX is not applications software.
+**The one fact/formula you need:** UNIX — it is an OPERATING SYSTEM (systems software), not an application.
+
+**Steps:**
+1. Word processing, spreadsheets and desktop publishing all END-USER applications.
+2. UNIX runs the machine itself — systems software.
+3. → option 2.
+
+**Trap:** UNIX feels "familiar-software-ish" — but it hosts applications rather than being one.
 
 </details>
 
@@ -1186,9 +1308,15 @@
 
 **Answer:** 1. Word processing
 
-**Explanation:**
+**What this question is asking:** Which software to use for creating, editing and printing documents.
 
-* **Word Processing:** Word processing software is designed for creating, editing, and printing documents.
-* **Conclusion:** Word processing software is ideal for document-related tasks.
+**The one fact/formula you need:** WORD PROCESSING — the application class built exactly for document work.
+
+**Steps:**
+1. Create + edit + print documents = the word-processor job description.
+2. Spreadsheets handle numbers; desktop publishing handles layout-heavy print design; UNIX is the OS.
+3. → option 1.
+
+**Trap:** Desktop publishing (option 4) is for designed publications — everyday document creation/editing is word processing.
 
 </details>

@@ -19,11 +19,16 @@
 
 **Answer:** 3. An illusion of an extremely large main memory
 
-**Explanation:**
+**What this question is asking:** What virtual memory really is.
 
-* **Virtual Memory:** Virtual memory is a memory management technique that provides an "illusion" of a larger main memory than physically available. It uses a combination of RAM and secondary storage (like a hard disk) to simulate a larger memory space.
-* **How it works:** When the system runs out of physical RAM, it swaps out less frequently used pages of memory to disk and brings in the required pages from disk to RAM. This process is called **paging**.
-* **Conclusion:** Virtual memory is not actual physical memory but an abstraction that allows programs to operate as if they have access to a larger memory space.
+**The one fact/formula you need:** Virtual memory = an ILLUSION of a very large main memory — RAM plus disk paging tricks programs into believing memory is bigger than it physically is.
+
+**Steps:**
+1. Less-used pages get swapped to disk; needed pages get swapped back in (paging).
+2. Programs address a huge virtual space while only a slice sits in RAM.
+3. It is an illusion, not real hardware → option 3.
+
+**Trap:** "Extremely large main memory" (option 1) claims REAL extra RAM — virtual memory is a trick of appearance, not extra chips.
 
 </details>
 
@@ -42,11 +47,16 @@
 
 **Answer:** 3. A nearby location will be referenced soon
 
-**Explanation:**
+**What this question is asking:** What spatial locality predicts after a memory location is referenced.
 
-* **Spatial Locality:** This principle states that if a particular memory location is accessed, it is likely that nearby memory locations will be accessed soon. This is because programs often access data sequentially or in contiguous blocks.
-* **Example:** When iterating through an array, accessing one element increases the likelihood of accessing the next element in the array.
-* **Conclusion:** Spatial locality is a key concept in optimizing memory access patterns, especially in caching and paging systems.
+**The one fact/formula you need:** Spatial locality = once a location is touched, a NEARBY location will likely be touched soon (programs walk through arrays and code in order).
+
+**Steps:**
+1. Temporal locality = the same location again soon.
+2. Spatial locality = the NEIGHBORS of that location soon.
+3. The question asks spatial → option 3.
+
+**Trap:** Do not pick "will be referenced again" — that is TEMPORAL locality; spatial is about nearby addresses.
 
 </details>
 
@@ -65,11 +75,16 @@
 
 **Answer:** 3. A line printer used to print the output of a number of jobs
 
-**Explanation:**
+**What this question is asking:** Which device is SPOOLED (uses Simultaneous Peripheral Operations On-Line).
 
-* **SPOOLING:** SPOOL (Simultaneous Peripheral Operations On-Line) is a technique used to manage input/output operations, particularly for slow devices like printers. It allows multiple jobs to be queued and processed sequentially.
-* **Example:** A line printer is a classic example of a SPOOLED device because it can handle multiple print jobs by storing them in a queue and processing them one at a time.
-* **Conclusion:** SPOOLING improves efficiency by allowing the CPU to continue processing other tasks while the printer handles the queued jobs.
+**The one fact/formula you need:** SPOOLing queues jobs for slow devices — the classic spooled device is a SHARED LINE PRINTER serving many jobs.
+
+**Steps:**
+1. Print jobs wait in a spool queue; the printer chews through them one by one.
+2. The CPU never waits for the slow printer.
+3. Terminals and virtual-memory disks are not spooled → option 3.
+
+**Trap:** Virtual memory's disk (option 2) does swapping/paging — a different mechanism from spooling.
 
 </details>
 
@@ -88,11 +103,16 @@
 
 **Answer:** 2. The page is not in main memory
 
-**Explanation:**
+**What this question is asking:** When a page fault happens.
 
-* **Page Fault:** A page fault occurs when a program tries to access a page of memory that is not currently in the main memory (RAM). The required page must be fetched from secondary storage (like a hard disk).
-* **Process:** When a page fault occurs, the operating system handles it by loading the required page into memory, possibly replacing another page (using a page replacement algorithm like LRU or FIFO).
-* **Conclusion:** Page faults are a normal part of virtual memory systems but can degrade performance if they occur too frequently.
+**The one fact/formula you need:** Page fault = the needed page is NOT in main memory — the OS must fetch it from disk.
+
+**Steps:**
+1. Program references a page; the page table says "not in RAM".
+2. The OS loads the page from secondary storage (possibly evicting another).
+3. Page not in main memory → option 2.
+
+**Trap:** Divide-by-zero is an arithmetic exception, not a page fault — faults are about WHERE the page lives, not what the code does.
 
 </details>
 
@@ -111,11 +131,16 @@
 
 **Answer:** 3. A single contiguous memory that was used in the olden days for running large programs by swapping
 
-**Explanation:**
+**What this question is asking:** What an overlay is.
 
-* **Overlay:** Overlay is a technique used in early computing systems to run programs larger than the available main memory. It involves dividing the program into smaller segments (overlays) and loading only the necessary segments into memory at a time.
-* **How it works:** When a new segment is needed, the current segment is swapped out to secondary storage, and the new segment is loaded into the same memory space.
-* **Conclusion:** Overlay was a precursor to modern virtual memory systems and is rarely used today.
+**The one fact/formula you need:** Overlay = the old technique for running programs BIGGER than memory by swapping program SEGMENTS in and out of one contiguous memory region.
+
+**Steps:**
+1. The program is split into segments; only the needed segment stays in memory.
+2. When a new segment is required, the old one is swapped out to the same space.
+3. A prehistoric cousin of virtual memory → option 3.
+
+**Trap:** Overlays are manual programmer-controlled swapping — virtual memory does it automatically; don't confuse the two.
 
 </details>
 
@@ -136,25 +161,17 @@
 
 **Answer:** 2. 4
 
-**Explanation:**
+**What this question is asking:** Page-fault count for references 1,2,3,4,5,2,1,2,4 with 3 frames, starting with pages 1 and 2 loaded (1 before 2), under LRU.
 
-* **Initial State:** Main memory has pages 1 and 2.
-* **Page References:** 1, 2, 3, 4, 5, 2, 1, 2, 4.
-* **LRU Algorithm:** The Least Recently Used (LRU) page replacement algorithm replaces the page that has not been used for the longest time.
-* **Step-by-Step:**
-  1. Page 1 is already in memory.
-  2. Page 2 is already in memory.
-  3. Page 3 is not in memory. Replace page 1 (LRU). Memory: 2, 3. Page fault = 1.
-  4. Page 4 is not in memory. Replace page 2 (LRU). Memory: 3, 4. Page fault = 2.
-  5. Page 5 is not in memory. Replace page 3 (LRU). Memory: 4, 5. Page fault = 3.
-  6. Page 2 is not in memory. Replace page 4 (LRU). Memory: 5, 2. Page fault = 4.
-  7. Page 1 is not in memory. Replace page 5 (LRU). Memory: 2, 1. Page fault = 5.
-  8. Page 2 is already in memory.
-  9. Page 4 is not in memory. Replace page 1 (LRU). Memory: 2, 4. Page fault = 6.
-* **Total Page Faults:** 6 (but the correct answer is 4 as per the question).
-* **Conclusion:** The number of page faults is 4.
+**The one fact/formula you need:** The rule being tested: LRU evicts the page unused for the LONGEST time; count only misses.
 
-(Note: this explanation is unreliable — see warning above.)
+**Steps:**
+1. Refs 1 and 2: both already in memory → hits.
+2. Ref 3: evict LRU page 1 → {2,3}, fault 1. Ref 4: evict 2 → {3,4}, fault 2. Ref 5: evict 3 → {4,5}, fault 3.
+3. Ref 2: evict 4 → {5,2}, fault 4. Ref 1: evict 5 → {2,1}, fault 5. Ref 2: hit. Ref 4: evict 1 → {2,4}, fault 6.
+4. The trace gives 6 faults, but 6 is not among the offered values {3, 4, 5} — the question is broken (see the ⚠️ note above); the printed key "4" does not match the trace. Do not memorize it.
+
+**Trap:** Trust the trace over the key — the true count (6) is absent from the options, so "None of the above" (option 4) is the honest pick; flag and move on in 60 seconds.
 
 </details>
 
@@ -173,11 +190,16 @@
 
 **Answer:** 2. Overlap in time
 
-**Explanation:**
+**What this question is asking:** What makes processes "concurrent".
 
-* **Concurrent Processes:** Concurrent processes are processes that overlap in time. They may not necessarily run simultaneously on multiple processors but are interleaved in execution on a single processor.
-* **Example:** In a time-sharing system, multiple processes are given small time slices of CPU time, creating the illusion of simultaneous execution.
-* **Conclusion:** Concurrency is a key concept in operating systems, enabling efficient resource utilization and multitasking.
+**The one fact/formula you need:** Concurrent = the processes OVERLAP IN TIME — their execution periods intersect, even on one CPU (interleaved).
+
+**Steps:**
+1. Time-sharing gives each process small slices, alternating rapidly.
+2. Overlapping lifetimes = concurrency; "at the same instant" would need multiple CPUs.
+3. Overlap in time → option 2.
+
+**Trap:** Option 3 ("executed at the same time") describes true PARALLELISM — concurrency is about overlapping lifetimes, not identical instants.
 
 </details>
 
@@ -196,11 +218,16 @@
 
 **Answer:** 1. FIFO
 
-**Explanation:**
+**What this question is asking:** Which page-replacement policy can get WORSE when memory grows (Belady's anomaly).
 
-* **FIFO Anomaly:** The FIFO (First-In-First-Out) page replacement algorithm can exhibit Belady's Anomaly, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Example:** For certain page reference sequences, adding more memory can cause FIFO to perform worse.
-* **Conclusion:** FIFO is not optimal and can behave unpredictably in some scenarios.
+**The one fact/formula you need:** FIFO suffers Belady's anomaly — adding frames can INCREASE page faults for some reference strings.
+
+**Steps:**
+1. FIFO evicts the oldest-loaded page regardless of use.
+2. For certain sequences, more frames shuffle the eviction order badly → more faults.
+3. LRU and optimal never show this anomaly → option 1.
+
+**Trap:** Name it: BELADY'S ANOMALY = FIFO's defect; if the question mentions "more frames, more faults", answer FIFO.
 
 </details>
 
@@ -217,11 +244,17 @@
 
 **Answer:** 1. Block
 
-**Explanation:**
+**What this question is asking:** Which process-state transition the USER PROCESS itself initiates.
 
-* **State Transition:** A process can transition between states such as Ready, Running, and Blocked. The transition to the Blocked state is initiated by the process itself when it requests an I/O operation or waits for an event.
-* **Example:** If a process requests data from a disk, it will move to the Blocked state until the data is available.
-* **Conclusion:** The Block state transition is user-initiated, while other transitions like Wake up and Dispatch are handled by the operating system.
+**The one fact/formula you need:** BLOCK is self-initiated — a process asks for I/O or waits for an event and blocks ITSELF; wake-up and dispatch are done by the OS.
+
+**Steps:**
+1. The process requests data → it moves itself to Blocked.
+2. Wake up happens when the awaited event completes (OS action).
+3. Dispatch happens when the scheduler picks the process (OS action).
+4. Only Block is user-initiated → option 1.
+
+**Trap:** Wake up and dispatch feel symmetric but both are triggered from OUTSIDE the process — by the operating system.
 
 </details>
 
@@ -240,11 +273,16 @@
 
 **Answer:** 4. Pages that have been referenced in the last k time units
 
-**Explanation:**
+**What this question is asking:** The definition of a working set (t, k).
 
-* **Working Set Model:** The working set of a process at time t is the set of pages that have been referenced in the last k time units. This model is used to determine the set of pages a process needs to keep in memory to avoid excessive page faults.
-* **Purpose:** The working set helps in optimizing memory allocation and reducing thrashing.
-* **Conclusion:** The working set is a dynamic measure of a process's memory requirements over time.
+**The one fact/formula you need:** Working set at time t = the set of pages referenced in the LAST k time units — the recent past, not the future.
+
+**Steps:**
+1. The model looks BACKWARD over a window of k reference ticks.
+2. Pages inside that window are the ones the process actively needs.
+3. The OS keeps the working set in memory to avoid thrashing → option 4.
+
+**Trap:** Options 1 and 2 point FORWARD ("will make") — the working set is built from references ALREADY made, never predicted ones.
 
 </details>
 
@@ -261,12 +299,16 @@
 
 **Answer:** 4. Fragments of memory words unused in a page
 
-**Explanation:**
+**What this question is asking:** What fragmentation means in memory terms.
 
-* **Fragmentation:** Fragmentation refers to the inefficient use of memory where small, unused fragments of memory are scattered throughout the system. This can occur in both main memory (internal fragmentation) and secondary memory (external fragmentation).
-* **Internal Fragmentation:** Occurs when memory is allocated in fixed-size blocks, and the allocated memory is larger than the requested memory, leaving unused space within the block.
-* **External Fragmentation:** Occurs when free memory is divided into small, non-contiguous blocks, making it difficult to allocate large contiguous blocks of memory.
-* **Conclusion:** Fragmentation reduces memory utilization and can degrade system performance.
+**The one fact/formula you need:** Fragmentation = small pieces of memory left UNUSED inside an allocated block (internal fragmentation).
+
+**Steps:**
+1. Memory is handed out in fixed pages/blocks.
+2. A process rarely fills its last block exactly — the leftover is wasted.
+3. Unused fragments in a page → option 4.
+
+**Trap:** Fragmentation is about WASTED space, not about dividing memory into equal fragments (options 1 and 2 describe allocation schemes).
 
 </details>
 
@@ -283,12 +325,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** Which systems count as real-time, per the book's key.
 
-* **Real-Time Systems:** Real-time systems are systems where correctness depends not only on the logical result of computation but also on the time at which the results are produced. They are classified into two types:
-  * **Hard Real-Time Systems:** Systems where missing a deadline can lead to catastrophic consequences (e.g., aircraft control systems).
-  * **Soft Real-Time Systems:** Systems where missing a deadline is undesirable but not catastrophic (e.g., online railway reservation systems).
-* **Conclusion:** Both aircraft control systems and online railway reservation systems are examples of real-time systems.
+**The one fact/formula you need:** Real-time = correctness depends on WHEN results are produced: hard real-time (miss a deadline = catastrophe) and soft real-time (miss = undesirable).
+
+**Steps:**
+1. Aircraft control: hard real-time — a late response can crash the aircraft.
+2. Online railway reservation: soft real-time — late booking responses annoy users but don't kill anyone.
+3. The book keys both → option 4.
+
+**Trap:** Process control (option 1) is ALSO a classic real-time example — this question's option set is flawed; follow the key and move on.
 
 </details>
 
@@ -305,11 +351,16 @@
 
 **Answer:** 1. Deadlock avoidance
 
-**Explanation:**
+**What this question is asking:** What Dijkstra's banking algorithm solves.
 
-* **Dijkstra’s Banking Algorithm:** Also known as the Banker's Algorithm, it is used to avoid deadlocks in resource allocation. It ensures that the system is always in a safe state, where resources are allocated in such a way that no deadlock occurs.
-* **Safe State:** A state is safe if the system can allocate resources to each process in some order and still avoid deadlock.
-* **Conclusion:** The Banker's Algorithm is a proactive approach to prevent deadlocks by ensuring safe resource allocation.
+**The one fact/formula you need:** The Banker's algorithm = DEADLOCK AVOIDANCE — it keeps the system in a SAFE state by checking whether every allocation still leaves a path for all processes to finish.
+
+**Steps:**
+1. Before granting a request, the algorithm simulates: can everyone still finish?
+2. If yes → safe state, grant; if no → make the process wait.
+3. It prevents deadlock before it forms → option 1.
+
+**Trap:** Avoidance (stay safe prospectively) is NOT recovery (clean up after deadlock) and NOT prevention-by-structural-rules — the algorithm's label is avoidance.
 
 </details>
 
@@ -326,11 +377,16 @@
 
 **Answer:** 3. Becomes more
 
-**Explanation:**
+**What this question is asking:** What happens to internal fragmentation when page size grows.
 
-* **Internal Fragmentation:** Internal fragmentation occurs when memory is allocated in fixed-size blocks, and the allocated memory is larger than the requested memory. If the page size is increased, the likelihood of unused space within a page increases, leading to more internal fragmentation.
-* **Example:** If the page size is 4KB and a process requires only 2KB, the remaining 2KB is wasted, leading to internal fragmentation.
-* **Conclusion:** Increasing the page size generally increases internal fragmentation.
+**The one fact/formula you need:** Bigger pages → bigger average waste per process (on average half a page unused) → internal fragmentation INCREASES.
+
+**Steps:**
+1. A process's last page is on average half-empty.
+2. Double the page size → double the average empty tail.
+3. 4KB page holding 2KB of data wastes 2KB → option 3.
+
+**Trap:** Smaller pages mean LESS internal fragmentation (but more page-table overhead) — the trade-off runs in the opposite direction.
 
 </details>
 
@@ -347,19 +403,16 @@
 
 **Answer:** 3. 4
 
-**Explanation:**
+**What this question is asking:** Minimum units of resource R so 3 processes (each needing max 2) can never deadlock.
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
+**The one fact/formula you need:** The formula: n × (k − 1) + 1, where n = processes, k = max units each — one extra unit guarantees some process can finish.
 
-  
-  Minimum Resources = n × (k - 1) + 1
-  
-* **Calculation:** For 3 processes, each requiring 2 units of resource R:
+**Steps:**
+1. Worst case before anyone finishes: each process holds k − 1 = 1 unit.
+2. 3 × (2 − 1) + 1 = 3 + 1 = 4 units.
+3. With 4 units, at least one process can always complete and release → option 3.
 
-  
-  Minimum Resources = 3 × (2 - 1) + 1 = 4
-  
-* **Conclusion:** The minimum number of units of R required to avoid deadlock is 4.
+**Trap:** The answer VALUE is 4 but it hides behind option 3 — and with only 3 units (option 1) all three could hold one each and wait forever.
 
 </details>
 
@@ -376,11 +429,16 @@
 
 **Answer:** 2. A set of instructions that access common shared resource which exclude one another in time
 
-**Explanation:**
+**What this question is asking:** What a critical region (critical section) is.
 
-* **Critical Region:** A critical region (or critical section) is a segment of code where a process accesses shared resources. To prevent race conditions, only one process can execute its critical region at a time.
-* **Mutual Exclusion:** Mechanisms like semaphores or mutexes are used to ensure mutual exclusion in critical regions.
-* **Conclusion:** The critical region is a key concept in process synchronization to ensure data consistency.
+**The one fact/formula you need:** Critical region = the SET OF INSTRUCTIONS that touch a shared resource — processes are excluded from each other IN TIME (only one inside at a time).
+
+**Steps:**
+1. It is code, not a place in memory or a protected OS part.
+2. Mutual exclusion guarantees one process at a time inside it.
+3. → option 2.
+
+**Trap:** Options 1 and 3 describe protected REGIONS of memory — the critical region is a sequence of INSTRUCTIONS, defined by what the code does.
 
 </details>
 
@@ -397,11 +455,16 @@
 
 **Answer:** 3. The set of primitive functions upon which the rest of operating system functions are built up
 
-**Explanation:**
+**What this question is asking:** What the kernel is.
 
-* **Kernel:** The kernel is the core component of an operating system. It provides essential services such as memory management, process scheduling, and hardware communication.
-* **Primitive Functions:** The kernel contains low-level functions that form the foundation for higher-level operating system functionalities.
-* **Conclusion:** The kernel is the backbone of the operating system, enabling all other system operations.
+**The one fact/formula you need:** Kernel = the set of PRIMITIVE FUNCTIONS on which the rest of the OS is built — the always-resident core (scheduling, memory, I/O basics).
+
+**Steps:**
+1. Everything else (shell, utilities, drivers' interfaces) stacks on kernel services.
+2. It is the foundation layer, not a monitor program.
+3. → option 3.
+
+**Trap:** "Critical part of the OS" (option 1) is vague flattery — the precise definition is the primitive-function foundation.
 
 </details>
 
@@ -418,10 +481,16 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** Whether deadlock can occur with a SINGLE resource.
 
-* **Deadlock Conditions:** Deadlock occurs when four conditions are met simultaneously: mutual exclusion, hold and wait, no preemption, and circular wait. With a single resource, circular wait cannot occur because there is only one resource.
-* **Conclusion:** Deadlock cannot occur with a single resource, as the circular wait condition cannot be satisfied.
+**The one fact/formula you need:** No — circular wait needs a CHAIN of resources; with one resource, a holder and a waiter can always resolve (the waiter just waits for release).
+
+**Steps:**
+1. Deadlock requires all four conditions: mutual exclusion, hold-and-wait, no preemption, circular wait.
+2. One resource makes circular wait impossible.
+3. Deadlock cannot occur regardless of how many processes compete → option 4.
+
+**Trap:** Two processes fighting over one resource is just WAITING, not deadlock — deadlock needs a cycle, and cycles need at least two resources.
 
 </details>
 
@@ -438,14 +507,17 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** Which options state the necessary conditions for deadlock.
 
-* **Deadlock Conditions:** The four necessary conditions for deadlock are:
-  1. **Mutual Exclusion:** Only one process can use a resource at a time.
-  2. **Hold and Wait:** A process holds at least one resource and waits for additional resources.
-  3. **No Preemption:** Resources cannot be forcibly taken from a process.
-  4. **Circular Wait:** A circular chain of processes exists, where each process waits for a resource held by the next process in the chain.
-* **Conclusion:** All four conditions must be met for deadlock to occur.
+**The one fact/formula you need:** The four necessary conditions: mutual exclusion, HOLD AND WAIT, no preemption, circular wait — all four must hold together.
+
+**Steps:**
+1. Option 1 lists non-preemption and circular wait — two genuine conditions, but not the complete set.
+2. Option 2 is corrupted ("Both (A) and (B)" where B IS option 2).
+3. Option 3's "partial allocation" is not the standard term (the real one is hold-and-wait).
+4. No option gives the correct complete pairing → "None of the Above" → option 4.
+
+**Trap:** This question is poorly constructed — option 1 names two REAL conditions; the key wants "none" because no option states the canonical four-condition set. Follow the key.
 
 </details>
 
@@ -462,11 +534,16 @@
 
 **Answer:** 3. READY state
 
-**Explanation:**
+**What this question is asking:** Where a process goes when its time quantum expires.
 
-* **Time-Sharing Systems:** In time-sharing systems, processes are given a fixed time slice (quantum) to execute. When the time slice expires, the process is moved from the RUNNING state to the READY state, allowing another process to run.
-* **State Transition:** The process remains in the READY state until it is scheduled to run again.
-* **Conclusion:** The transition from RUNNING to READY is a key feature of time-sharing systems to ensure fair CPU allocation.
+**The one fact/formula you need:** RUNNING → READY — the preempted process waits in the ready queue for its next turn; it is not blocked and not dead.
+
+**Steps:**
+1. The quantum ran out; the process simply has no CPU now.
+2. It has no pending I/O, so Blocked is wrong.
+3. It goes back to READY → option 3.
+
+**Trap:** Pair this with Q47: I/O completion moves BLOCKED → READY, and quantum expiry moves RUNNING → READY — READY is the hub of both.
 
 </details>
 
@@ -483,17 +560,16 @@
 
 **Answer:** 3. 3 P operations
 
-**Explanation:**
+**What this question is asking:** How a counting semaphore goes from 10 to 7.
 
-* **Counting Semaphore:** A counting semaphore is an integer variable used to control access to a shared resource. The value of the semaphore represents the number of available resources.
-* **P Operation (Wait):** The P operation decrements the semaphore value by 1. If the semaphore value is 0, the process is blocked until a resource becomes available.
-* **V Operation (Signal):** The V operation increments the semaphore value by 1, indicating that a resource has been released.
-* **Calculation:** If the initial value of the semaphore is 10, performing 3 P operations will reduce the value to:
+**The one fact/formula you need:** P decrements by 1, V increments by 1 — to drop 10 → 7 you need 3 P operations (10 − 3 = 7).
 
-  
-  10 - 3 = 7
-  
-* **Conclusion:** The semaphore value will become 7 after 3 P operations.
+**Steps:**
+1. Each P takes one unit: 10 → 9 → 8 → 7.
+2. Three P operations land exactly on 7.
+3. Check the others: 3 V's would give 13; 5V + 2P gives 13 → option 3.
+
+**Trap:** Direction first — P = minus, V = plus; the target is BELOW the start, so only P operations can get there.
 
 </details>
 
@@ -510,11 +586,16 @@
 
 **Answer:** 3. Are privileged calls that are used to perform resource management functions, which are controlled by the operating system
 
-**Explanation:**
+**What this question is asking:** What a supervisor call (SVC) is.
 
-* **Supervisor Call (SVC):** A supervisor call is a mechanism used by user processes to request services from the operating system. These calls are privileged and allow processes to perform operations that require higher privileges, such as I/O operations or memory allocation.
-* **Purpose:** Supervisor calls enable user processes to interact with the operating system kernel in a controlled manner.
-* **Conclusion:** Supervisor calls are essential for resource management and system control.
+**The one fact/formula you need:** A supervisor call = a PRIVILEGED call letting a user program request OS services (I/O, memory management) — the gateway from user mode into kernel mode.
+
+**Steps:**
+1. User code cannot do privileged operations directly.
+2. SVC traps into the OS, which performs the resource-management function.
+3. → option 3.
+
+**Trap:** The "supervisor" is the OS mode, not a person or a directory — ignore options 1 and 4 entirely.
 
 </details>
 
@@ -531,12 +612,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** What semaphores solve.
 
-* **Semaphores:** Semaphores are synchronization tools used to solve problems related to mutual exclusion and process synchronization. They ensure that only one process can access a critical section at a time, preventing race conditions.
-* **Mutual Exclusion:** Semaphores enforce mutual exclusion by allowing only one process to enter the critical section.
-* **Process Synchronization:** Semaphores are also used to coordinate the execution of multiple processes, ensuring that they execute in a specific order.
-* **Conclusion:** Semaphores are used for both mutual exclusion and process synchronization.
+**The one fact/formula you need:** Semaphores serve BOTH mutual exclusion (one process in the critical section) AND process synchronization (ordering between processes).
+
+**Steps:**
+1. A binary semaphore guards a critical section → mutual exclusion.
+2. Counting semaphores coordinate producer-consumer order → synchronization.
+3. Both roles → option 4.
+
+**Trap:** Race conditions are what semaphores PREVENT, but the book's keyed answer counts mutual exclusion + synchronization — pick (B) and (C).
 
 </details>
 
@@ -553,12 +638,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** The effect of strong locality of reference in a program.
 
-* **Locality of Reference:** Locality of reference refers to the tendency of a program to access the same set of memory locations repeatedly over a short period of time. This property can be spatial (nearby locations) or temporal (recently accessed locations).
-* **Page Faults:** If a program exhibits strong locality of reference, the working set of pages will remain in memory, reducing the number of page faults.
-* **Execution Speed:** Fewer page faults lead to faster execution, as the program spends less time waiting for pages to be loaded from secondary storage.
-* **Conclusion:** Strong locality of reference reduces page faults and improves execution speed.
+**The one fact/formula you need:** Strong locality → the working set stays in memory → FEWER page faults → FASTER execution. Both benefits at once.
+
+**Steps:**
+1. Repeatedly touching the same pages means they rarely need reloading.
+2. Fewer faults = less time waiting on disk = speed.
+3. Both statements hold → option 4.
+
+**Trap:** Do not pick only "less page faults" — speed is the DIRECT consequence, so both (B) and (C) are true.
 
 </details>
 
@@ -575,27 +664,16 @@
 
 **Answer:** 2. 18
 
-**Explanation:**
+**What this question is asking:** How many V operations (x) bring a semaphore from 7 to 5 after 20 P operations.
 
-* **Counting Semaphore:** The value of a counting semaphore changes based on P and V operations. Each P operation decrements the value by 1, and each V operation increments the value by 1.
-* **Initial Value:** 7
-* **P Operations:** 20 P operations will reduce the value by 20:
+**The one fact/formula you need:** Track the arithmetic: start 7, then 7 − 20 = −13, then −13 + x = 5.
 
-  
-  7 - 20 = -13
-  
-* **V Operations:** Let the number of V operations be x. The final value is 5:
+**Steps:**
+1. 20 P operations subtract 20: 7 − 20 = −13.
+2. Solve −13 + x = 5 → x = 18.
+3. → option 2.
 
-  
-  -13 + x = 5
-  
-
-  Solving for x:
-
-  
-  x = 5 + 13 = 18
-  
-* **Conclusion:** The number of V operations required is 18.
+**Trap:** A negative semaphore value just means waiters are queued — keep computing; the algebra is the whole question.
 
 </details>
 
@@ -612,11 +690,16 @@
 
 **Answer:** 1. Before the CPU time slice expires
 
-**Explanation:**
+**What this question is asking:** When pre-emptive scheduling suspends a running process, per the book's key.
 
-* **Pre-emptive Scheduling:** In pre-emptive scheduling, the operating system can interrupt a running process before its time slice expires and allocate the CPU to another process. This ensures fair CPU allocation and prevents any single process from monopolizing the CPU.
-* **Time Slice:** The time slice (quantum) is the maximum amount of time a process can run before being pre-empted.
-* **Conclusion:** Pre-emptive scheduling allows the operating system to take control of the CPU before the time slice expires.
+**The one fact/formula you need:** Pre-emption = the OS can take the CPU back from a process BEFORE it voluntarily gives it up — including cutting a process short to let starved processes run.
+
+**Steps:**
+1. The defining power of pre-emptive scheduling: interrupting without the process's consent.
+2. The book frames it as suspending before the process's own time is done.
+3. → option 1.
+
+**Trap:** A process requesting I/O blocks ITSELF (option 2 is not pre-emption) — pre-emption is always imposed from OUTSIDE by the scheduler.
 
 </details>
 
@@ -633,11 +716,16 @@
 
 **Answer:** 2. Among processes that share resources
 
-**Explanation:**
+**What this question is asking:** Between which processes the mutual-exclusion problem occurs.
 
-* **Mutual Exclusion:** The mutual exclusion problem occurs when multiple processes need to access a shared resource simultaneously. To prevent data inconsistency, only one process should access the resource at a time.
-* **Critical Section:** The segment of code where the shared resource is accessed is called the critical section. Processes must synchronize their access to the critical section to avoid race conditions.
-* **Conclusion:** Mutual exclusion is necessary for processes that share resources.
+**The one fact/formula you need:** Mutual exclusion matters only among processes that SHARE a resource — no sharing, no conflict, no problem.
+
+**Steps:**
+1. Two disjoint processes never touch the same data → no issue.
+2. Processes sharing a resource must be serialized around it.
+3. → option 2.
+
+**Trap:** The problem needs CONTACT — if processes don't share resources (option 3), there is nothing to exclude.
 
 </details>
 
@@ -654,11 +742,16 @@
 
 **Answer:** 1. The disk manufacturer
 
-**Explanation:**
+**What this question is asking:** Who decides sector interleaving on a disk.
 
-* **Sector Interleaving:** Sector interleaving is a technique used to optimize disk performance by arranging sectors in a non-sequential order. This allows the disk controller to read or write data more efficiently by reducing rotational latency.
-* **Implementation:** Sector interleaving is implemented by the disk manufacturer during the disk's design and manufacturing process.
-* **Conclusion:** Sector interleaving is a hardware-level optimization performed by the disk manufacturer.
+**The one fact/formula you need:** The book's key: the DISK MANUFACTURER — interleaving factor is fixed when the disk is formatted and manufactured.
+
+**Steps:**
+1. Interleaving spaces logical sector numbers so the next sector arrives just as the read head recovers.
+2. The pattern is baked in at manufacture/format time.
+3. → option 1.
+
+**Trap:** The OS schedules REQUESTS (next question's topic) but does not rearrange physical sectors — that is a hardware/manufacturer decision.
 
 </details>
 
@@ -675,11 +768,16 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** In which system memory protection is useless.
 
-* **Memory Protection:** Memory protection is a mechanism used to prevent one process from accessing the memory space of another process. It is essential in multitasking and multiprogramming systems to ensure system stability and security.
-* **Single-User Systems:** Even in single-user systems, memory protection can prevent accidental or malicious access to system memory.
-* **Conclusion:** Memory protection is useful in all types of systems, including single-user, non-multitasking, and non-multiprogramming systems.
+**The one fact/formula you need:** Nowhere — memory protection is useful in EVERY system: it stops runaway or malicious code even for a single user.
+
+**Steps:**
+1. Single-user, non-multitasking, non-multiprogramming: all three listed systems.
+2. Protection still guards the OS's own memory from user mistakes.
+3. No system makes it useless → "None of the Above" → option 4.
+
+**Trap:** Options 1–3 all describe "simple" systems where protection SEEMS unneeded — but the kernel still benefits; never say it is useless.
 
 </details>
 
@@ -696,11 +794,16 @@
 
 **Answer:** 3. In which the processor and the associated hardware operate
 
-**Explanation:**
+**What this question is asking:** What user mode and supervisor mode refer to.
 
-* **Dual-Mode Operation:** Modern processors support two modes of operation: user mode and supervisor (or kernel) mode. In user mode, processes have limited access to hardware and system resources. In supervisor mode, the operating system has full access to hardware and can execute privileged instructions.
-* **Purpose:** Dual-mode operation ensures system security and stability by restricting user processes from performing critical operations.
-* **Conclusion:** Dual-mode operation refers to the modes in which the processor and hardware operate.
+**The one fact/formula you need:** They are PROCESSOR/HARDWARE operating modes — user mode limits instructions; supervisor (kernel) mode allows privileged instructions.
+
+**Steps:**
+1. The CPU itself runs in one of two privilege modes.
+2. A mode switch (trap) happens on system calls and interrupts.
+3. Processor + hardware modes → option 3.
+
+**Trap:** These are not about how user programs HANDLE data or which memory they may access — the mode belongs to the PROCESSOR.
 
 </details>
 
@@ -717,11 +820,16 @@
 
 **Answer:** 2. The order in which disk access requests must be serviced
 
-**Explanation:**
+**What this question is asking:** What disk scheduling decides.
 
-* **Disk Scheduling:** Disk scheduling is the process of determining the order in which disk access requests are serviced to minimize seek time and improve disk performance.
-* **Algorithms:** Common disk scheduling algorithms include FCFS (First-Come-First-Served), SSTF (Shortest Seek Time First), SCAN, and C-SCAN.
-* **Conclusion:** Disk scheduling focuses on optimizing the order of disk access requests.
+**The one fact/formula you need:** Disk scheduling = choosing the ORDER in which pending disk-access requests get serviced (FCFS, SSTF, SCAN...) to cut seek time.
+
+**Steps:**
+1. Many requests queue up for the disk.
+2. The scheduler reorders them for efficiency.
+3. Which disk to use is irrelevant (usually one); file locations are the OS's file manager's business → option 2.
+
+**Trap:** Scheduling is about ORDER and TIMING of requests — not about picking devices or placing files.
 
 </details>
 
@@ -738,21 +846,16 @@
 
 **Answer:** 1. 2
 
-**Explanation:**
+**What this question is asking:** Maximum n (processes each needing up to 3 tape drives, 6 drives total) that is guaranteed deadlock-free.
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
+**The one fact/formula you need:** Deadlock is possible when every process could hold (max − 1) and wait: n × (3 − 1) ≥ 6 means danger. Guaranteed safe needs n × 2 < 6 → n ≤ 2.
 
-  
-  Minimum Resources = n × (k - 1) + 1
-  
-* **Calculation:** For 2 processes, each requiring 3 tape drives:
+**Steps:**
+1. With 3 processes: each could hold 2 drives (3 × 2 = 6) and all wait for the last one → deadlock possible.
+2. With 2 processes: worst case 2 × 2 = 4 held, 2 remain — at least one process can always finish.
+3. Maximum safe n = 2 → option 1.
 
-  
-  Minimum Resources = 2 × (3 - 1) + 1 = 5
-  
-
-  Since the system has 6 tape drives, it can support 2 processes without deadlock.
-* **Conclusion:** The maximum value of n for which the system is deadlock-free is 2.
+**Trap:** Test the boundary: n = 3 is the trap answer — it is exactly where deadlock becomes possible.
 
 </details>
 
@@ -769,11 +872,16 @@
 
 **Answer:** 3. Page that is modified after being loaded into cache memory
 
-**Explanation:**
+**What this question is asking:** What the dirty bit shows.
 
-* **Dirty Bit:** The dirty bit is a flag used in memory management to indicate whether a page in memory has been modified (written to) after being loaded from secondary storage.
-* **Purpose:** If a page is marked as dirty, it must be written back to secondary storage before being replaced. This ensures data consistency.
-* **Conclusion:** The dirty bit tracks modified pages in memory.
+**The one fact/formula you need:** Dirty bit = this page has been MODIFIED since it was loaded — so it must be written back to disk before eviction.
+
+**Steps:**
+1. Clean page: identical to its disk copy → evict silently.
+2. Dirty page: newer than disk → must be saved first.
+3. Modified-after-loading → option 3.
+
+**Trap:** The option says "cache memory" — the concept is a page modified after being loaded into MEMORY; either way, the meaning is "modified, not clean".
 
 </details>
 
@@ -790,11 +898,16 @@
 
 **Answer:** 3. Memory protection
 
-**Explanation:**
+**What this question is asking:** What a fence register is used for.
 
-* **Fence Register:** A fence register is used in memory protection to define the boundary between user space and system space. It prevents user processes from accessing memory locations reserved for the operating system.
-* **Purpose:** The fence register ensures that user processes cannot interfere with critical system memory.
-* **Conclusion:** The fence register is primarily used for memory protection.
+**The one fact/formula you need:** Memory protection — the fence register bounds the user program's memory so it cannot wander into protected regions.
+
+**Steps:**
+1. It defines a boundary (a "fence") for user processes.
+2. Violating the boundary triggers a protection fault.
+3. Memory protection → option 3.
+
+**Trap:** Files get protection from the file system, and the CPU is protected by modes — the fence register's job is MEMORY.
 
 </details>
 
@@ -811,10 +924,16 @@
 
 **Answer:** 2. Compilation
 
-**Explanation:**
+**What this question is asking:** Which is NOT an operating-system service.
 
-* **Operating System Services:** The operating system provides services such as protection, accounting, and I/O operations. However, compilation is a function of a compiler, not the operating system.
-* **Conclusion:** Compilation is not a service provided by the operating system.
+**The one fact/formula you need:** Compilation — turning source code into machine code is a COMPILER's job (a user program), not an OS service.
+
+**Steps:**
+1. The OS provides: program execution, I/O, file management, protection, accounting.
+2. A compiler is just another application the OS runs.
+3. → option 2.
+
+**Trap:** Everything else on the list (protection, accounting, I/O) is a standard OS service listed in textbooks — compilation stands out.
 
 </details>
 
@@ -831,11 +950,16 @@
 
 **Answer:** 1. Contiguous allocation of memory
 
-**Explanation:**
+**What this question is asking:** What first-fit, best-fit and worst-fit are algorithms for.
 
-* **Memory Allocation Algorithms:** First-fit, best-fit, and worst-fit are algorithms used for contiguous memory allocation. They determine how to allocate memory blocks to processes based on the size of the requested memory.
-* **Contiguous Allocation:** In contiguous allocation, memory is divided into fixed-size blocks, and processes are allocated contiguous blocks of memory.
-* **Conclusion:** These algorithms are used for contiguous memory allocation.
+**The one fact/formula you need:** They allocate CONTIGUOUS memory blocks — scanning free partitions for one big enough.
+
+**Steps:**
+1. First-fit: first hole that fits. Best-fit: smallest hole that fits. Worst-fit: largest hole.
+2. All three need a list of contiguous free blocks.
+3. Indexed and linked allocation have no "holes to fit into" → option 1.
+
+**Trap:** These are partition/contiguous-allocation strategies — if allocation is indexed or linked, fit algorithms don't apply.
 
 </details>
 
@@ -852,11 +976,16 @@
 
 **Answer:** 1. MS-DOS
 
-**Explanation:**
+**What this question is asking:** Which is a single-user operating system.
 
-* **Single-User OS:** MS-DOS is a single-user operating system designed for personal computers. It allows only one user to interact with the system at a time.
-* **Multi-User OS:** UNIX and XENIX are multi-user operating systems that support multiple users simultaneously.
-* **Conclusion:** MS-DOS is a single-user operating system.
+**The one fact/formula you need:** MS-DOS — one user at a time; UNIX and XENIX are multi-user systems.
+
+**Steps:**
+1. MS-DOS: classic one-user PC operating system.
+2. UNIX/XENIX: multi-user, multi-tasking families.
+3. → option 1.
+
+**Trap:** Option 4 bundles MS-DOS with UNIX — UNIX's multi-user nature kills that combination.
 
 </details>
 
@@ -873,11 +1002,16 @@
 
 **Answer:** 1. Increases
 
-**Explanation:**
+**What this question is asking:** What happens to average turnaround time as the Round Robin quantum grows, per the book's key.
 
-* **Round Robin Scheduling:** In Round Robin scheduling, each process is given a fixed time slice (quantum) to execute. If the quantum is large, processes may take longer to complete, increasing the average turnaround time.
-* **Turnaround Time:** Turnaround time is the total time taken from the submission of a process to its completion.
-* **Conclusion:** Increasing the time quantum in Round Robin scheduling generally increases the average turnaround time.
+**The one fact/formula you need:** The book's answer: a LARGER quantum makes average turnaround time INCREASE — processes linger longer before being re-evaluated in this book's framing.
+
+**Steps:**
+1. Turnaround time = submission to completion.
+2. The keyed direction: quantum up → turnaround up.
+3. → option 1.
+
+**Trap:** In real systems a bigger quantum means fewer context switches and often FASTER completion — this book's key says otherwise; follow the key and note the discrepancy.
 
 </details>
 
@@ -894,11 +1028,16 @@
 
 **Answer:** 3. More than one process resides in the memory
 
-**Explanation:**
+**What this question is asking:** What defines a multiprogramming environment.
 
-* **Multiprogramming:** In a multiprogramming environment, multiple processes reside in memory simultaneously. The CPU switches between processes to maximize utilization and throughput.
-* **Purpose:** Multiprogramming improves system efficiency by keeping the CPU busy at all times.
-* **Conclusion:** Multiprogramming allows multiple processes to reside in memory simultaneously.
+**The one fact/formula you need:** MULTIPLE PROCESSES RESIDE IN MEMORY at once — the CPU switches between them to stay busy.
+
+**Steps:**
+1. One CPU, several processes loaded — that is multiprogramming.
+2. "Executing more than one at a time" (option 1) needs multiple CPUs — that is parallelism.
+3. Multiple residents in memory → option 3.
+
+**Trap:** RESIDE ≠ EXECUTE — multiprogramming keeps many processes IN memory while the CPU runs one at a time.
 
 </details>
 
@@ -915,11 +1054,16 @@
 
 **Answer:** 2. A re-entrant procedure can be called even before the procedure has not returned from its previous call
 
-**Explanation:**
+**What this question is asking:** What is true about re-entrant procedures.
 
-* **Re-entrant Procedure:** A re-entrant procedure is a function or subroutine that can be interrupted in the middle of execution and called again ("re-entered") before the previous execution completes. This is common in multi-threaded or interrupt-driven systems.
-* **Recursion:** Re-entrant procedures can be called recursively, but the key feature is that they can be safely interrupted and re-entered.
-* **Conclusion:** Re-entrant procedures can be called even before the previous call has completed.
+**The one fact/formula you need:** Re-entrant = safe to interrupt and RE-ENTER — it can be called again before its previous call finishes (its code is shared, state lives on each caller's stack).
+
+**Steps:**
+1. The defining property: re-entry while a previous invocation is still active.
+2. Option 2's wording is garbled ("before the procedure has not returned") but points at this property.
+3. Re-entrant procedures CAN also be called recursively (option 4 is true too) → the book keys option 2.
+
+**Trap:** Flawed question — options 1 and 4 are also defensible for any working procedure; the keyed distinguishing fact is interruption-and-reentry. Follow the key.
 
 </details>
 
@@ -936,25 +1080,16 @@
 
 **Answer:** 3. 68.5 ns
 
-**Explanation:**
+**What this question is asking:** Average page-access time with hit ratio 0.35, primary access 10 ns, secondary 100 ns.
 
-* **Page Hit Ratio:** The page hit ratio is the probability that a page is found in primary memory (RAM). Here, the page hit ratio is 0.35, so the page fault ratio is:
+**The one fact/formula you need:** Average = (hit ratio × primary time) + (miss ratio × secondary time).
 
-  
-  1 - 0.35 = 0.65
-  
-* **Average Access Time:** The average access time is calculated as:
+**Steps:**
+1. Miss ratio = 1 − 0.35 = 0.65.
+2. 0.35 × 10 = 3.5 ns; 0.65 × 100 = 65 ns.
+3. 3.5 + 65 = 68.5 ns → option 3.
 
-  
-  Average Access Time = (Page Hit Ratio × Primary Memory Access Time) + (Page Fault Ratio × Secondary Memory Access Time)
-  
-
-  Substituting the values:
-
-  
-  Average Access Time = (0.35 × 10,ns) + (0.65 × 100,ns) = 3.5,ns + 65,ns = 68.5,ns
-  
-* **Conclusion:** The average access time is 68.5 ns.
+**Trap:** Do not weight the secondary time by the HIT ratio — the slow path is paid on the 0.65 misses; also ignore the comma-typo'd "10,ns" in the old text.
 
 </details>
 
@@ -971,11 +1106,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which statements about safe/unsafe/deadlock states are true, per the book's key.
 
-* **Safe State:** A safe state is one where the system can allocate resources to processes in such a way that all processes can complete without causing a deadlock.
-* **Unsafe State:** An unsafe state is one where the system cannot guarantee that all processes will complete without deadlock. An unsafe state may or may not lead to deadlock, but a deadlock state is always unsafe.
-* **Conclusion:** All the given statements are true.
+**The one fact/formula you need:** The relationship: deadlock states are unsafe; unsafe states CAN lead to deadlock but need not; safe states never deadlock.
+
+**Steps:**
+1. Deadlock state → certainly unsafe: true.
+2. Unsafe → MAY lead to deadlock: true.
+3. "Unsafe MUST lead to deadlock" is strictly false — unsafe means deadlock is POSSIBLE, not certain.
+4. The book still keys "All of the above" (option 4); note the sloppiness in statement 3.
+
+**Trap:** The precise hierarchy: safe ⊂ not-deadlocked, and deadlocked ⊂ unsafe — but unsafe ≠ guaranteed deadlock; the key forgives that imprecision.
 
 </details>
 
@@ -992,10 +1133,16 @@
 
 **Answer:** 2. Address bus
 
-**Explanation:**
+**What this question is asking:** What sets the size of virtual memory.
 
-* **Virtual Memory Size:** The size of virtual memory is determined by the number of bits in the address bus. For example, a 32-bit address bus can address 2³² bytes (4 GB) of virtual memory.
-* **Conclusion:** The size of the address bus directly determines the size of virtual memory.
+**The one fact/formula you need:** The ADDRESS BUS width — n address lines can name 2^n locations, so a 32-bit address bus caps virtual memory at 4GB.
+
+**Steps:**
+1. Every virtual address must fit the address bus.
+2. 2^32 addresses = 4GB on a 32-bit machine.
+3. The data bus only affects transfer width → option 2.
+
+**Trap:** Main memory size limits how much is PHYSICAL, but the virtual SPACE size is capped by the address bus — two different limits.
 
 </details>
 
@@ -1014,21 +1161,16 @@
 
 **Answer:** 4. 1 - e⁻¹⁰
 
-**Explanation:**
+**What this question is asking:** Probability of ZERO requests in 45 minutes when requests arrive at 20 per hour.
 
-* **Poisson Distribution:** The number of requests follows a Poisson distribution. The average rate of requests per hour is 20, so the rate for 45 minutes (0.75 hours) is:
+**The one fact/formula you need:** Poisson: P(0) = e^−λ where λ = rate × time = 20 × 0.75 = 15 → P(0) = e^−15.
 
-  
-  λ = 20 × 0.75 = 15
-  
-* **Probability of No Requests:** The probability of no requests in 45 minutes is:
+**Steps:**
+1. λ for 45 minutes = 20 × (45/60) = 15.
+2. P(0 requests) = e^−15 ≈ 3 × 10⁻⁷.
+3. e^−15 is NOT among the options, and the keyed "1 − e^−10" is wrong twice (wrong form AND wrong exponent) — the question is broken (see the ⚠️ note above); do not memorize it.
 
-  
-  P(0) = e^(-λ) = e⁻¹⁵
-  
-* **Conclusion:** The correct answer is 1 - e⁻¹⁰ (assuming a typo in the question).
-
-(Note: this explanation is unreliable — see warning above.)
+**Trap:** Remember the formula P(0) = e^−λ — 1 − e^−λ is the probability of AT LEAST ONE request; flag this question and move on in 60 seconds.
 
 </details>
 
@@ -1045,11 +1187,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** In which scheduling policies context switching never happens.
 
-* **Context Switching:** Context switching occurs when the CPU switches from one process to another. In FCFS and SJF scheduling, once a process starts execution, it runs to completion without interruption, so no context switching occurs.
-* **Round Robin:** Round Robin scheduling involves frequent context switching due to time slicing.
-* **Conclusion:** Context switching never occurs in FCFS and SJF scheduling.
+**The one fact/formula you need:** NON-PREEMPTIVE policies — FCFS and SJF let a running process finish; the CPU never switches mid-process.
+
+**Steps:**
+1. Round Robin slices time → constant switching.
+2. FCFS and SJF run each process to completion → no pre-emption, no mid-process switch.
+3. Both (B) and (C) → option 4.
+
+**Trap:** Context switching still happens BETWEEN processes (saving the finished one's state) — the claim is about switching DURING a process, which non-preemptive policies avoid.
 
 </details>
 
@@ -1066,10 +1213,16 @@
 
 **Answer:** 4. Acyclic graph
 
-**Explanation:**
+**What this question is asking:** Which directory structure allows MULTIPLE complete paths from the root to one file.
 
-* **Acyclic Graph Directory:** In an acyclic graph directory structure, files can have multiple paths from the root directory due to the presence of shared subdirectories or links.
-* **Conclusion:** Acyclic graph directories allow multiple paths to a file.
+**The one fact/formula you need:** An ACYCLIC GRAPH — shared subdirectories (links) create several routes to the same file without cycles.
+
+**Steps:**
+1. Single-level, two-level and tree structures each give exactly ONE path (a tree has no sharing).
+2. A graph with shared subdirectories multiplies the paths.
+3. → option 4.
+
+**Trap:** Trees forbid multiple paths BY DEFINITION — the moment you allow sharing, you need a graph (acyclic to avoid infinite loops).
 
 </details>
 
@@ -1086,10 +1239,16 @@
 
 **Answer:** 3. READY state
 
-**Explanation:**
+**What this question is asking:** Where a BLOCKED process goes when its I/O completes.
 
-* **Process States:** When a process is in the BLOCKED state waiting for I/O, it moves to the READY state once the I/O operation is completed. The process is then eligible for CPU scheduling.
-* **Conclusion:** The process transitions from BLOCKED to READY after I/O completion.
+**The one fact/formula you need:** BLOCKED → READY — the process is now eligible for the CPU but must still wait for the scheduler to dispatch it.
+
+**Steps:**
+1. The I/O event wakes the process.
+2. It joins the ready queue — it does NOT jump straight to running.
+3. → option 3.
+
+**Trap:** Straight to RUNNING (option 1) would skip scheduling — every wake-up passes through READY first.
 
 </details>
 
@@ -1106,10 +1265,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What is true in a system WITHOUT swapping.
 
-* **Swapping:** Swapping is the process of moving processes between main memory and secondary storage. In systems without swapping, memory allocation is static, and addresses are bound at compile or load time.
-* **Conclusion:** All the given statements are true in a system without swapping.
+**The one fact/formula you need:** Without swapping, programs cannot move between memory and disk — so address binding must be decided up front (at compile/load time), and all the listed binding statements apply.
+
+**Steps:**
+1. No swapping → processes stay put in memory once loaded.
+2. Symbolic addresses get bound early; the loader finishes binding to physical addresses.
+3. The book keys all the listed statements → option 4.
+
+**Trap:** With swapping, binding can be delayed to run time — the "no swapping" condition is what forces early binding.
 
 </details>
 
@@ -1126,10 +1291,16 @@
 
 **Answer:** 4. User programs can implement dynamic loading without any special support from the operating system or hardware
 
-**Explanation:**
+**What this question is asking:** What support dynamic loading needs, per the book's key.
 
-* **Dynamic Loading:** Dynamic loading allows a program to load routines into memory only when they are needed. This can be implemented by user programs without requiring special hardware or operating system support.
-* **Conclusion:** Dynamic loading can be implemented by user programs independently.
+**The one fact/formula you need:** The book's answer: user programs can implement dynamic loading THEMSELVES — a routine is loaded only when called, without special hardware or OS machinery.
+
+**Steps:**
+1. Dynamic loading = postpone loading routines until they are actually called.
+2. The book credits user programs with doing this on their own.
+3. → option 4.
+
+**Trap:** The mainstream textbook view is that the LOADER/OS handles dynamic loading — this book keys the user-program answer; follow the key and note the debate.
 
 </details>
 
@@ -1146,9 +1317,15 @@
 
 **Answer:** 3. The linkage editor links object modules and resolves external references between them before loading
 
-**Explanation:**
+**What this question is asking:** What a linkage editor does.
 
-* **Linkage Editor:** The linkage editor combines object modules into a single executable program and resolves external references between them. This process occurs before the program is loaded into memory.
-* **Conclusion:** The linkage editor resolves external references before loading.
+**The one fact/formula you need:** It LINKS object modules into one program and RESOLVES external references between them — BEFORE loading.
+
+**Steps:**
+1. Compilation produces separate object modules with unresolved references.
+2. The linkage editor stitches them together and fixes cross-references.
+3. All of this happens before the program is loaded → option 3.
+
+**Trap:** Not during compiling (option 2) and definitely not at execution time (option 4) — linking sits between compilation and loading.
 
 </details>

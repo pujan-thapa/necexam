@@ -19,9 +19,16 @@
 
 **Answer:** 2. More than one program in the memory
 
-**Explanation:**
+**What this question is asking:** What a time-sharing system means.
 
-* A time-sharing system allows multiple programs to reside in memory simultaneously, enabling the CPU to switch between them.
+**The one fact/formula you need:** Time-sharing = several programs sit in memory at once and the CPU switches between them rapidly, giving each a slice of time.
+
+**Steps:**
+1. Multiple programs reside in memory simultaneously.
+2. The CPU juggles between them in millisecond slices.
+3. Each user feels like they own the machine → option 2.
+
+**Trap:** It is about more than one PROGRAM in memory — not multiple processors or multiple memories.
 
 </details>
 
@@ -38,9 +45,16 @@
 
 **Answer:** 2. MIMD
 
-**Explanation:**
+**What this question is asking:** Which computer class (Flynn's taxonomy) a multiprocessor computer belongs to.
 
-* MIMD (Multiple Instruction, Multiple Data) is a type of multiprocessor system where multiple processors execute different instructions on different data.
+**The one fact/formula you need:** MIMD = Multiple Instruction, Multiple Data — several processors each run their OWN instruction stream on their OWN data.
+
+**Steps:**
+1. SISD = one processor, one instruction at a time.
+2. SIMD = one instruction broadcast to many processors working on different data.
+3. A true multiprocessor runs different instructions on different processors → MIMD → option 2.
+
+**Trap:** SIMD also has many processors but only ONE instruction stream — independent processors executing independently is MIMD.
 
 </details>
 
@@ -57,9 +71,16 @@
 
 **Answer:** 4. CPU
 
-**Explanation:**
+**What this question is asking:** The minimum thing a microprocessor contains.
 
-* A microprocessor is essentially a CPU (Central Processing Unit) on a single chip, which performs arithmetic, logic, and control operations.
+**The one fact/formula you need:** A microprocessor IS a CPU — the whole central processing unit integrated on a single chip.
+
+**Steps:**
+1. "Micro" (small-scale) + "processor" = the processing unit itself.
+2. Memory and I/O devices live OUTSIDE the chip — they are separate components.
+3. So at minimum it has a CPU → option 4.
+
+**Trap:** Registers sit inside the CPU, but the question asks what the DEVICE is: a CPU on a chip.
 
 </details>
 
@@ -76,9 +97,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What capabilities a supercomputer has.
 
-* Supercomputers are designed to handle complex tasks, including pipeline instructions, floating-point arithmetic, and vector instructions.
+**The one fact/formula you need:** Supercomputers combine ALL THREE speed technologies: pipelining, floating-point arithmetic, and vector instructions.
+
+**Steps:**
+1. Pipelining overlaps the stages of different instructions.
+2. Floating-point hardware handles scientific decimals at speed.
+3. Vector instructions operate on whole arrays in one go.
+4. All three are supercomputer hallmarks → option 4.
+
+**Trap:** Don't pick just "vector instruction" — the exam answer is the COMBINATION of all three.
 
 </details>
 
@@ -95,9 +124,16 @@
 
 **Answer:** 4. 5
 
-**Explanation:**
+**What this question is asking:** The standard/maximum number of stages in a pipelined architecture.
 
-* Pipelining typically involves multiple stages, and the maximum number of stages can vary, but 5 is a common number in many architectures.
+**The one fact/formula you need:** The classic instruction pipeline has 5 stages: Fetch, Decode, Execute, Memory access, Write-back (the same 5 the Intel 80486 uses — see Q48).
+
+**Steps:**
+1. FI → DI → EX → MEM → WB — five stations on the assembly line.
+2. That is the number textbooks quote for pipelining.
+3. → option 4.
+
+**Trap:** In theory pipelines can have more stages, but the exam's expected answer is 5 — the standard five-stage pipeline.
 
 </details>
 
@@ -114,9 +150,16 @@
 
 **Answer:** 3. 2
 
-**Explanation:**
+**What this question is asking:** The minimum number of stages a pipeline needs.
 
-* Instruction pipelining requires at least 2 stages: Fetch and Execute.
+**The one fact/formula you need:** At least 2 — one stage to fetch the NEXT instruction while another stage works on the CURRENT one; with one stage there is no overlap at all.
+
+**Steps:**
+1. One stage alone = no overlap = not a pipeline.
+2. Two stages let fetching and executing happen at the same time.
+3. Minimum = 2 → option 3.
+
+**Trap:** The answer VALUE is 2 but it hides behind option 3 — match the value, not the option number.
 
 </details>
 
@@ -133,9 +176,16 @@
 
 **Answer:** 1. SISD
 
-**Explanation:**
+**What this question is asking:** Which system has NO parallel processing capability.
 
-* SISD (Single Instruction, Single Data) systems do not have parallel processing capabilities, as they process one instruction at a time on a single data stream.
+**The one fact/formula you need:** SISD = Single Instruction, Single Data — one processor doing one thing at a time; nothing runs in parallel.
+
+**Steps:**
+1. MIMD: many processors, many instruction streams — parallel.
+2. SIMD: many processors under one instruction — parallel across data.
+3. SISD: the classic single-processor machine → option 1.
+
+**Trap:** SISD is the baseline computer — the only one of the four with zero parallelism.
 
 </details>
 
@@ -152,9 +202,16 @@
 
 **Answer:** 2. STA & LDA
 
-**Explanation:**
+**What this question is asking:** Which instructions are allowed to touch memory in a RISC architecture.
 
-* In RISC architecture, memory access is typically limited to load (LDA) and store (STA) instructions.
+**The one fact/formula you need:** RISC is a LOAD/STORE architecture: only LOAD (LDA) and STORE (STA) may access memory — every other operation works on registers.
+
+**Steps:**
+1. LDA loads data from memory into a register.
+2. STA stores a register's value back into memory.
+3. Arithmetic, CALL, PUSH/POP and MOV all stay inside registers → option 2.
+
+**Trap:** This load/store rule is the DEFINING feature of RISC — simple instructions, memory only at the edges.
 
 </details>
 
@@ -171,9 +228,15 @@
 
 **Answer:** 3. External
 
-**Explanation:**
+**What this question is asking:** What interrupts started by an I/O device are called.
 
-* Interrupts initiated by I/O devices are external interrupts, as they originate from outside the CPU.
+**The one fact/formula you need:** They originate OUTSIDE the CPU (keyboard, timer, disk...), so they are EXTERNAL interrupts.
+
+**Steps:**
+1. I/O devices are external hardware, not part of the CPU.
+2. A signal coming from outside = external interrupt → option 3.
+
+**Trap:** Software interrupts come from program INSTRUCTIONS (next question) — match the interrupt to its source.
 
 </details>
 
@@ -190,9 +253,16 @@
 
 **Answer:** 4. Software
 
-**Explanation:**
+**What this question is asking:** What interrupts triggered by a program instruction are called.
 
-* Software interrupts are initiated by specific instructions in the program, such as system calls.
+**The one fact/formula you need:** SOFTWARE interrupts — special instructions (system calls, traps, breakpoints) deliberately raise them from inside the running program.
+
+**Steps:**
+1. The source is the program's own code, not external hardware.
+2. Examples: system calls and trap instructions like INT.
+3. → option 4.
+
+**Trap:** "Internal" tempts you because it happens inside the CPU — but the book's term for instruction-caused interrupts is SOFTWARE.
 
 </details>
 
@@ -209,9 +279,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Where the CPU's status bits (Carry, Zero, Sign) live.
 
-* The CPU's state bits, such as Carry, Zero, and Sign, are stored in the flag register.
+**The one fact/formula you need:** They are all stored in the FLAG register — one bit per condition of the last operation.
+
+**Steps:**
+1. Carry — did the arithmetic overflow past the top bit?
+2. Zero — is the result zero?
+3. Sign — is the result negative?
+4. All three are flag-register bits → option 4.
+
+**Trap:** None — Carry, Zero and Sign live together in the same flag register; don't pick just one.
 
 </details>
 
@@ -228,9 +306,16 @@
 
 **Answer:** 4. Computational
 
-**Explanation:**
+**What this question is asking:** The instruction type whose operand address (effective address) is the subject.
 
-* The effective address is calculated during the execution of computational instructions.
+**The one fact/formula you need:** The effective address = the operand's REAL memory address, and in this book's framing it is worked out COMPUTATIONALLY — calculated while the instruction executes.
+
+**Steps:**
+1. Immediate addressing: the operand IS the value — no address to compute.
+2. Register addressing: the operand sits in a register — no memory address involved.
+3. The effective address matters when the instruction COMPUTES it during execution → option 4.
+
+**Trap:** "Indirect" also involves address work — but the key pairs effective address with COMPUTATIONAL: the address is calculated, not copied.
 
 </details>
 
@@ -247,9 +332,16 @@
 
 **Answer:** 3. To be executed next
 
-**Explanation:**
+**What this question is asking:** What the program counter (PC) stores.
 
-* The program counter (PC) holds the address of the next instruction to be executed.
+**The one fact/formula you need:** The PC holds the address of the NEXT instruction to be executed — it is always one step ahead.
+
+**Steps:**
+1. The CURRENT instruction moves into the instruction register after fetching.
+2. Meanwhile the PC already points at what comes next.
+3. → option 3.
+
+**Trap:** "Currently executed" is the instruction register's job — the PC points forward, never backward.
 
 </details>
 
@@ -266,9 +358,16 @@
 
 **Answer:** 4. Zero-address instruction
 
-**Explanation:**
+**What this question is asking:** The instruction format of a stack-organized computer.
 
-* In a stack-organized computer, operations are performed using the stack, and no explicit addresses are needed for operands.
+**The one fact/formula you need:** The stack supplies all operands implicitly, so instructions need NO operand addresses — ZERO-address instructions.
+
+**Steps:**
+1. PUSH/POP move operands on and off the stack.
+2. An ADD pops the top two values and pushes the result — nothing to name.
+3. No addresses in the instruction → zero-address → option 4.
+
+**Trap:** One-address describes an accumulator machine — the stack machine goes one step further: zero addresses.
 
 </details>
 
@@ -285,9 +384,16 @@
 
 **Answer:** 2. PUSH & POP
 
-**Explanation:**
+**What this question is asking:** The two fundamental operations on a stack.
 
-* The primary operations on a stack are PUSH (to add data) and POP (to remove data).
+**The one fact/formula you need:** PUSH (put on top) and POP (take from top).
+
+**Steps:**
+1. PUSH adds data to the stack's top.
+2. POP removes the most recently pushed data.
+3. CALL/RET USE the stack but are not stack operations themselves → option 2.
+
+**Trap:** IN and OUT are I/O instructions — they have nothing to do with the stack.
 
 </details>
 
@@ -304,9 +410,16 @@
 
 **Answer:** 1. LIFO
 
-**Explanation:**
+**What this question is asking:** The ordering principle of a stack.
 
-* A stack follows the Last-In-First-Out (LIFO) principle, where the last element added is the first one to be removed.
+**The one fact/formula you need:** LIFO — Last In, First Out: the item pushed most recently is the first to come off.
+
+**Steps:**
+1. Picture a stack of plates — you always take the TOP one.
+2. The last plate added is the first plate removed.
+3. → option 1.
+
+**Trap:** FILO and LILO describe the same ordering from the other end — but the standard term (and the book's key) is LIFO.
 
 </details>
 
@@ -323,9 +436,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What parts a microprocessor contains.
 
-* A microprocessor includes the Control Unit, ALU (Arithmetic Logic Unit), and Program Counter as essential components.
+**The one fact/formula you need:** Control unit (directs), ALU (calculates), and registers including the program counter — all on one chip.
+
+**Steps:**
+1. CU — decodes instructions and times every operation.
+2. ALU — does the arithmetic and logic.
+3. PC and registers — hold addresses and temporary data.
+4. All listed parts are inside → option 4.
+
+**Trap:** None — each listed part is a genuine microprocessor component; "All of the above" is right.
 
 </details>
 
@@ -342,9 +463,16 @@
 
 **Answer:** 4. Read and execute
 
-**Explanation:**
+**What this question is asking:** What the microprocessor's sequencer does.
 
-* The sequencer in a microprocessor controls the sequence of operations, including reading and executing instructions.
+**The one fact/formula you need:** The sequencer controls the ORDER of operations — it makes the CPU read an instruction and then execute it, in sequence.
+
+**Steps:**
+1. Read — fetch the next instruction/microinstruction.
+2. Execute — orchestrate its execution in the right order.
+3. Both together → option 4.
+
+**Trap:** The sequencer never does the arithmetic itself (ALU's job) — it manages the read-then-execute rhythm.
 
 </details>
 
@@ -361,9 +489,16 @@
 
 **Answer:** 2. Binary microprogram
 
-**Explanation:**
+**What this question is asking:** What a microprogram written as strings of 0's and 1's is called.
 
-* A microprogram written in binary form is called a binary microprogram.
+**The one fact/formula you need:** BINARY microprogram — the machine-readable 0/1 form of a whole sequence of microinstructions (as opposed to symbolic/mnemonic form).
+
+**Steps:**
+1. Strings of 0s and 1s = binary.
+2. It is a complete PROGRAM (a sequence), not a single instruction.
+3. → option 2.
+
+**Trap:** "Binary microinstruction" would be ONE 0/1 line — the question describes a string = a whole program.
 
 </details>
 
@@ -380,9 +515,16 @@
 
 **Answer:** 3. Conditional transfer
 
-**Explanation:**
+**What this question is asking:** The name of the control unit's decision-making branch logic.
 
-* Conditional transfer refers to the branch logic that allows the control unit to make decisions based on certain conditions.
+**The one fact/formula you need:** CONDITIONAL transfer — the branch happens only IF a condition (flag state) is satisfied; unconditional always jumps.
+
+**Steps:**
+1. Decision-making means checking a condition first.
+2. Conditional transfer branches based on that check (e.g. jump if Zero flag is set).
+3. → option 3.
+
+**Trap:** Unconditional transfer jumps every single time — no decision is involved at all.
 
 </details>
 
@@ -399,9 +541,16 @@
 
 **Answer:** 3. Micro-programmed control unit
 
-**Explanation:**
+**What this question is asking:** The control unit whose control signals are stored in memory.
 
-* In a micro-programmed control unit, control signals are stored in memory as microinstructions.
+**The one fact/formula you need:** MICRO-PROGRAMMED control unit — control information exists as microinstructions in memory (versus hardwired logic gates).
+
+**Steps:**
+1. Hardwired CU: signals built from gates — fast but fixed.
+2. Micro-programmed CU: signals READ from memory — flexible but slower.
+3. "Stored in memory" is the micro-programmed definition → option 3.
+
+**Trap:** "Software control unit" sounds plausible but is not the term — the memory-stored version is micro-programmed.
 
 </details>
 
@@ -418,9 +567,16 @@
 
 **Answer:** 2. Stack pointer
 
-**Explanation:**
+**What this question is asking:** Where the subroutine return address is kept during execution.
 
-* The return address of a subroutine is stored in the stack, which is managed by the stack pointer.
+**The one fact/formula you need:** CALL pushes the return address onto the STACK, and the STACK POINTER (SP) register tracks the top of the stack — the book keys this to the SP.
+
+**Steps:**
+1. The return address (where to go back to) is pushed onto the stack.
+2. The SP register always points at the current top of the stack.
+3. The book's key names the stack pointer → option 2.
+
+**Trap:** Strictly, the BYTES sit in stack memory and SP only POINTS at them — note Q28 keys the same idea as "Stack"; follow each question's own key.
 
 </details>
 
@@ -437,9 +593,15 @@
 
 **Answer:** 3. Program sequence
 
-**Explanation:**
+**What this question is asking:** The other name of the next-address generator.
 
-* The next address generator determines the sequence of instructions to be executed, often referred to as the program sequence.
+**The one fact/formula you need:** PROGRAM sequence — it decides which address/instruction comes next, i.e. it generates the sequence.
+
+**Steps:**
+1. Its job: produce the address of the next instruction to run.
+2. That sequencing role is called program sequence → option 3.
+
+**Trap:** "Micro program sequence" narrows it to microcode only — the general term the key wants is program sequence.
 
 </details>
 
@@ -456,9 +618,15 @@
 
 **Answer:** 3. Microinstruction register
 
-**Explanation:**
+**What this question is asking:** The name of the register holding the present microinstruction.
 
-* The control data register that holds the current microinstruction is called the microinstruction register.
+**The one fact/formula you need:** MICROINSTRUCTION register — it holds the microinstruction being executed right now (the sequence register holds the NEXT one).
+
+**Steps:**
+1. Control data register = the present-microinstruction holder.
+2. Present + microinstruction → microinstruction register → option 3.
+
+**Trap:** Don't confuse it with the instruction register — that one holds machine instructions; this holds MICROinstructions.
 
 </details>
 
@@ -475,9 +643,16 @@
 
 **Answer:** 4. Control memory
 
-**Explanation:**
+**What this question is asking:** The name of the memory that is part of the control unit.
 
-* The memory used to store microinstructions in a control unit is called control memory.
+**The one fact/formula you need:** CONTROL memory — it stores the microinstructions that drive the CU.
+
+**Steps:**
+1. It sits INSIDE the control unit, not in main RAM.
+2. Its contents = the microprogram.
+3. → option 4.
+
+**Trap:** Cache, external and internal memory all refer to the SYSTEM's memory hierarchy — this one belongs specifically to the control unit.
 
 </details>
 
@@ -494,9 +669,16 @@
 
 **Answer:** 4. Two data bytes from the HL register that were previously stored on the stack are transferred back to the HL pointer
 
-**Explanation:**
+**What this question is asking:** What the 8085 instruction POP H does.
 
-* The POP H instruction retrieves the top two bytes from the stack and places them into the HL register pair.
+**The one fact/formula you need:** POP H takes the top TWO bytes OFF the stack and puts them back into the HL register pair — the exact reverse of PUSH H.
+
+**Steps:**
+1. Earlier, PUSH H had stored HL's two bytes on the stack.
+2. POP H reads those two bytes from the top of the stack.
+3. They land back in H and L → option 4.
+
+**Trap:** Direction matters — POP takes OFF the stack (PUSH puts ON); also option 2 says "HP register", which is not a real register pair.
 
 </details>
 
@@ -513,9 +695,16 @@
 
 **Answer:** 3. Two data bytes stored in the top two locations of the stack are transferred to the program counter
 
-**Explanation:**
+**What this question is asking:** What happens when the subroutine's RET instruction executes.
 
-* The RET instruction pops the return address from the stack and transfers it to the program counter (PC).
+**The one fact/formula you need:** RET pops the two return-address bytes from the TOP of the stack into the PROGRAM COUNTER — sending execution back to the caller.
+
+**Steps:**
+1. The top two stack locations hold the saved return address.
+2. RET copies them into the PC.
+3. The PC then fetches from there → the main program resumes → option 3.
+
+**Trap:** The bytes go to the PC (where to go next), NOT to the stack pointer — SP only adjusts downward after the pop.
 
 </details>
 
@@ -532,9 +721,16 @@
 
 **Answer:** 4. Stack
 
-**Explanation:**
+**What this question is asking:** Where the address of the instruction AFTER the CALL is stored when a subroutine is called.
 
-* The return address (address of the next instruction after CALL) is pushed onto the stack when a subroutine is called.
+**The one fact/formula you need:** On the STACK — CALL pushes the return address so that RET can find it later.
+
+**Steps:**
+1. The instruction right after CALL = where the program must resume.
+2. CALL pushes that address onto the stack (the SP points at the top).
+3. → option 4.
+
+**Trap:** The PC is not the storage place here — the PC temporarily holds the SUBROUTINE's first address; the resume address is saved on the stack.
 
 </details>
 
@@ -551,9 +747,16 @@
 
 **Answer:** 1. A 16-bit register in the microprocessor that indicates the beginning of the stack memory
 
-**Explanation:**
+**What this question is asking:** What a stack pointer is.
 
-* The stack pointer (SP) is a 16-bit register that points to the top of the stack memory.
+**The one fact/formula you need:** SP is a 16-BIT REGISTER inside the microprocessor that always indicates the top (beginning) of the stack in memory.
+
+**Steps:**
+1. It is a REGISTER in the CPU — not a memory location.
+2. 16 bits wide, so it can point anywhere in the 64K address space.
+3. Its job: indicate where the stack currently is → option 1.
+
+**Trap:** SP points — it does not decode (control unit) and does not hold flags (flag register).
 
 </details>
 
@@ -570,9 +773,16 @@
 
 **Answer:** 2. A set of memory locations in R/WM reserved for storing information temporarily during the execution of a program
 
-**Explanation:**
+**What this question is asking:** What a stack IS.
 
-* A stack is a region of memory used for temporary storage of data during program execution.
+**The one fact/formula you need:** A set of MEMORY locations in R/W memory reserved for temporarily storing information during program execution.
+
+**Steps:**
+1. A stack is MEMORY — not a register (options 1, 3 and 4 all describe registers).
+2. It temporarily holds return addresses, saved registers, local data.
+3. → option 2.
+
+**Trap:** Three of the four options describe registers — spot that a stack is a region of memory and the answer is obvious.
 
 </details>
 
@@ -589,9 +799,16 @@
 
 **Answer:** 2. Supervisor – control unit
 
-**Explanation:**
+**What this question is asking:** The third component of the CPU per the book's list.
 
-* The supervisor or control unit is responsible for managing and coordinating the operations of the CPU.
+**The one fact/formula you need:** The SUPERVISOR — control unit — the part that manages and coordinates all CPU operations.
+
+**Steps:**
+1. The ALU calculates; the register unit holds data briefly.
+2. The third part directs everything: the control unit ("supervisor").
+3. → option 2.
+
+**Trap:** Input devices live OUTSIDE the CPU — they are a computer component, not a CPU component.
 
 </details>
 
@@ -608,9 +825,16 @@
 
 **Answer:** 2. Control unit
 
-**Explanation:**
+**What this question is asking:** Which CPU section selects, interprets and oversees execution of program instructions.
 
-* The control unit is responsible for fetching, decoding, and executing instructions.
+**The one fact/formula you need:** The CONTROL UNIT — it fetches (selects), decodes (interprets) and orchestrates the execution of every instruction.
+
+**Steps:**
+1. Selecting = fetching instructions from memory.
+2. Interpreting = decoding what they mean.
+3. Seeing to execution = sending the right control signals → option 2.
+
+**Trap:** The ALU DOES the computing — the CU only directs; memory only stores.
 
 </details>
 
@@ -627,9 +851,16 @@
 
 **Answer:** 3. Input device
 
-**Explanation:**
+**What this question is asking:** The device that brings information INTO a computer.
 
-* Input devices, such as keyboards and mice, are used to bring information into a computer.
+**The one fact/formula you need:** An INPUT device — keyboard, mouse, sensors feed data in.
+
+**Steps:**
+1. Data flow direction: into the machine = input.
+2. Keyboard and mouse are the classic examples.
+3. → option 3.
+
+**Trap:** Output devices do the opposite — they carry information OUT (monitor, printer).
 
 </details>
 
@@ -646,9 +877,16 @@
 
 **Answer:** 3. CPU
 
-**Explanation:**
+**What this question is asking:** What a microprocessor is, in one word, on a chip.
 
-* A microprocessor is essentially a CPU (Central Processing Unit) integrated onto a single chip.
+**The one fact/formula you need:** A CPU — the entire central processing unit (ALU + control unit + registers) integrated on a single chip.
+
+**Steps:**
+1. "Micro" = small-scale, "processor" = the processing unit.
+2. One chip integrates what used to be a boardful of CPU circuitry.
+3. → option 3.
+
+**Trap:** ALU and control unit are only PARTS of it — the chip holds the whole CPU.
 
 </details>
 
@@ -665,9 +903,16 @@
 
 **Answer:** 2. Memory unit
 
-**Explanation:**
+**What this question is asking:** Where the computer holds data and instructions.
 
-* The memory unit stores data and instructions that are being processed by the CPU.
+**The one fact/formula you need:** The MEMORY unit — both programs (instructions) and data live in memory while the computer runs.
+
+**Steps:**
+1. Instructions are fetched from memory; data is read and written there too.
+2. Registers are tiny, fast stores INSIDE the CPU — the question asks for the holding place.
+3. → option 2.
+
+**Trap:** The CPU processes; the memory unit is the warehouse that holds everything.
 
 </details>
 
@@ -684,9 +929,16 @@
 
 **Answer:** 2. It backs up the computer's main memory
 
-**Explanation:**
+**What this question is asking:** Why backing storage got its name.
 
-* Backing storage, such as hard drives, provides additional storage capacity to back up data from the main memory.
+**The one fact/formula you need:** It BACKS UP (and extends) main memory — hard drives/SSDs hold everything RAM cannot keep permanently.
+
+**Steps:**
+1. Main memory (RAM) is small and loses its content when power goes off.
+2. Backing storage sits behind it, holding data permanently and extending capacity.
+3. → option 2.
+
+**Trap:** "At the back of the CPU" and "lags behind" are word-play — the name comes from its role of backing up memory.
 
 </details>
 
@@ -703,9 +955,15 @@
 
 **Answer:** 3. Microprocessor
 
-**Explanation:**
+**What this question is asking:** The name for a chip combining the ALU and control unit.
 
-* The ALU and control unit are integrated into a single chip, known as a microprocessor.
+**The one fact/formula you need:** MICROPROCESSOR — the classic one-chip-CPU definition.
+
+**Steps:**
+1. ALU computes; CU coordinates — both on one silicon chip.
+2. That integrated chip is the microprocessor → option 3.
+
+**Trap:** "Monochip" is word-play on the name, not the term; ALU and control unit alone are just parts.
 
 </details>
 
@@ -722,9 +980,17 @@
 
 **Answer:** 4. EBCDIC CODE
 
-**Explanation:**
+**What this question is asking:** Which character code IBM developed.
 
-* EBCDIC (Extended Binary Coded Decimal Interchange Code) was developed by IBM for use in its mainframe computers.
+**The one fact/formula you need:** EBCDIC (Extended Binary Coded Decimal Interchange Code) — IBM's own 8-bit code for its mainframe computers.
+
+**Steps:**
+1. ASCII = the universal PC/internet code — not IBM-specific.
+2. Baudot = the older teleprinter code.
+3. Hollerith = the punch-card era code.
+4. EBCDIC = IBM's → option 4.
+
+**Trap:** Don't grab ASCII just because it is familiar — the question asks for IBM's own code.
 
 </details>
 
@@ -741,9 +1007,16 @@
 
 **Answer:** 2. ALU
 
-**Explanation:**
+**What this question is asking:** Which part calculates and compares.
 
-* The Arithmetic Logic Unit (ALU) performs calculations and comparisons in a computer.
+**The one fact/formula you need:** The ALU — Arithmetic Logic Unit: arithmetic (+, −, ×, ÷) plus logic and comparisons (<, =, >, AND, OR).
+
+**Steps:**
+1. Arithmetic part = calculations.
+2. Logic part = comparisons and bit operations.
+3. → option 2.
+
+**Trap:** The control unit DECIDES which operation to run — the ALU is where the actual math happens.
 
 </details>
 
@@ -760,9 +1033,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What the 8085 LXI instruction loads.
 
-* The LXI instruction in the 8085 microprocessor can load a register pair, stack pointer, or other registers.
+**The one fact/formula you need:** LXI loads a 16-bit immediate value into a REGISTER PAIR (LXI B, LXI D, LXI H) — or into the STACK POINTER (LXI SP).
+
+**Steps:**
+1. LXI B/D/H — load a 16-bit value into a register pair ✓.
+2. LXI SP — load the stack pointer ✓.
+3. Both listed targets apply → option 4.
+
+**Trap:** LXI is specifically for 16-BIT loads — single-byte loading uses MVI instead.
 
 </details>
 
@@ -779,9 +1059,16 @@
 
 **Answer:** 3. RET
 
-**Explanation:**
+**What this question is asking:** Which instruction every CALL eventually meets.
 
-* The CALL instruction is used to call a subroutine, and it is always followed by a RET (Return) instruction to return to the main program.
+**The one fact/formula you need:** RET — a subroutine called by CALL must end with RET so execution returns to the caller.
+
+**Steps:**
+1. CALL jumps to the subroutine and saves the resume address on the stack.
+2. The subroutine finishes with RET, which pops that address and jumps back.
+3. Every CALL is paired with a RET → option 3.
+
+**Trap:** IN, OUT and INTR are I/O-related — they have nothing to do with subroutine pairing.
 
 </details>
 
@@ -798,9 +1085,16 @@
 
 **Answer:** 3. Lower and higher byte of address
 
-**Explanation:**
+**What this question is asking:** Where the 8085 duplicates the I/O address in I/O-mapped I/O.
 
-* In I/O mapped I/O, the 8085 microprocessor duplicates the I/O address on both the lower and higher byte of the address bus.
+**The one fact/formula you need:** The 8-bit I/O device address is duplicated onto BOTH halves of the 16-bit address bus — lower byte (A0–A7) and higher byte (A8–A15).
+
+**Steps:**
+1. I/O ports use only 8-bit addresses.
+2. The 8085's address bus is 16 bits wide, so the byte is mirrored on both halves.
+3. → option 3.
+
+**Trap:** The duplication happens on the ADDRESS bus (both bytes) — not on the data lines.
 
 </details>
 
@@ -817,9 +1111,16 @@
 
 **Answer:** 2. Only lower byte of address is multiplexed
 
-**Explanation:**
+**What this question is asking:** How the 8085's address and data lines are arranged.
 
-* In the 8085 microprocessor, the lower byte of the address (A0-A7) is multiplexed with the data bus (D0-D7).
+**The one fact/formula you need:** AD0–AD7 are MULTIPLEXED — the lower 8 address bits and the data share the same pins (address first, then data); A8–A15 are dedicated address lines.
+
+**Steps:**
+1. The shared pins first carry the lower address byte, then carry data — that is multiplexing.
+2. The upper address byte has its own dedicated pins.
+3. → option 2.
+
+**Trap:** "Separate", "common" and "shared" are vague — the precise fact: only the LOWER byte is multiplexed.
 
 </details>
 
@@ -836,9 +1137,16 @@
 
 **Answer:** 2. Stack pointer and program counter
 
-**Explanation:**
+**What this question is asking:** Which 8085 registers are 16 bits wide.
 
-* The 8085 microprocessor has two 16-bit registers: the stack pointer (SP) and the program counter (PC).
+**The one fact/formula you need:** The STACK POINTER and the PROGRAM COUNTER — both hold 16-bit addresses (the 64K memory space needs 16 bits).
+
+**Steps:**
+1. General-purpose registers (B, C, D, E, H, L) are 8-bit.
+2. The accumulator is 8-bit too.
+3. SP and PC are the 16-bit ones → option 2.
+
+**Trap:** The accumulator tempts you because it is "special" — but it is still only 8 bits wide.
 
 </details>
 
@@ -855,9 +1163,16 @@
 
 **Answer:** 2. 64K
 
-**Explanation:**
+**What this question is asking:** How much memory the 8085 can address.
 
-* The 8085 microprocessor has a 16-bit address bus, allowing it to address up to 64K (2^16) memory locations.
+**The one fact/formula you need:** 16 address lines → 2^16 = 65,536 = 64K locations.
+
+**Steps:**
+1. The 8085 has a 16-bit address bus.
+2. 2^16 = 65,536 unique addresses.
+3. 65,536 bytes = 64K → option 2.
+
+**Trap:** 32K would need 15 lines and 1M would need 20 — the 8085 has exactly 16.
 
 </details>
 
@@ -874,9 +1189,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What pipeline processing implements.
 
-* Pipeline processing involves fetching instructions, fetching operands, and decoding instructions to improve efficiency.
+**The one fact/formula you need:** Pipelining overlaps the instruction-handling stages — fetch instruction, fetch operand, decode — like stations on an assembly line.
+
+**Steps:**
+1. Fetch instructions — the first station.
+2. Fetch operands — the next station.
+3. Decode — the station after that.
+4. All stations work on DIFFERENT instructions at the same time → option 4.
+
+**Trap:** The point is OVERLAP — while one instruction decodes, the next is already being fetched.
 
 </details>
 
@@ -893,9 +1216,16 @@
 
 **Answer:** 3. Instruction pre-fetch
 
-**Explanation:**
+**What this question is asking:** The strategy pipelining implements.
 
-* Pipeline strategy involves pre-fetching instructions to reduce idle time and improve performance.
+**The one fact/formula you need:** INSTRUCTION PRE-FETCH — grabbing the next instruction BEFORE the current one finishes, so no stage sits idle.
+
+**Steps:**
+1. Pre-fetch pulls the next instruction into the pipeline early.
+2. That overlap is the entire speed advantage of pipelining.
+3. → option 3.
+
+**Trap:** Execution and decoding are what the pipeline DOES — the strategy it adds is pre-fetching.
 
 </details>
 
@@ -912,9 +1242,16 @@
 
 **Answer:** 2. 5
 
-**Explanation:**
+**What this question is asking:** How many pipeline stages the Intel 80486 implements.
 
-* The Intel 80486 microprocessor uses a 5-stage pipeline: Fetch, Decode, Execute, Memory Access, and Write Back.
+**The one fact/formula you need:** 5 — Fetch, Decode, Execute, Memory access, Write-back (the classic five-stage pipeline).
+
+**Steps:**
+1. The 486's pipeline: F → D → E → M → WB.
+2. Count the stations: 5.
+3. → option 2.
+
+**Trap:** Don't say 6 — the standard count for the 486's pipeline is 5 stages.
 
 </details>
 
@@ -931,9 +1268,16 @@
 
 **Answer:** 2. Pre-fetching
 
-**Explanation:**
+**What this question is asking:** The technique pipeline processing uses.
 
-* Pipeline processing uses pre-fetching to overlap the execution of multiple instructions, improving throughput.
+**The one fact/formula you need:** PRE-FETCHING — the next instruction is fetched while the current one is still being processed.
+
+**Steps:**
+1. Overlap requires the next work item ready early.
+2. Pre-fetching supplies exactly that.
+3. → option 2.
+
+**Trap:** "Parallel processing" is the general idea, but the specific TECHNIQUE named here is pre-fetching (Q47 asked the same fact).
 
 </details>
 
@@ -950,8 +1294,15 @@
 
 **Answer:** 4. Control memory
 
-**Explanation:**
+**What this question is asking:** Where micro instructions are stored.
 
-* Micro instructions are stored in control memory, which is part of the control unit in a microprocessor.
+**The one fact/formula you need:** CONTROL memory — the control unit's own memory inside a micro-programmed CPU.
+
+**Steps:**
+1. Microinstructions are the CU's internal code.
+2. They live in control memory, not in main or secondary RAM.
+3. → option 4.
+
+**Trap:** Primary, secondary and "computer" memory all refer to SYSTEM memory — microcode has its own dedicated memory inside the control unit.
 
 </details>

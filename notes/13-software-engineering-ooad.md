@@ -1,7 +1,22 @@
-# 13 — Software Engineering & Object-Oriented Analysis/Design  (Syllabus Ch 8)
+# 13 — Software Engineering & Object-Oriented Analysis/Design  (Syllabus Ch 8) 🟡
 
 > Covers: SDLC models, requirements, design (coupling/cohesion), testing, cost estimation, SQA/config mgmt; OOAD (encapsulation/inheritance/polymorphism, UML, SOLID, patterns).
-> 🎯 = NEC-favourite fact (appeared in official model paper).
+> 🔴 = high-yield fact. 🎯 = NEC-favourite fact (appeared in official model paper). ⚡ = exam trick one-liner.
+
+---
+
+## 🔴 TOP 10 MOST-TESTED FACTS IN THIS CHAPTER (memorise first!)
+
+1. **SDLC fit:** **Waterfall = fixed, well-understood requirements** (linear, no going back). **Agile = CHANGING requirements** 🎯 (NEC Q92). **Spiral = risk-driven**, large/expensive projects. **Incremental/Iterative = deliver in slices / refine in cycles.**
+2. **Functional requirement = WHAT the system does** (features: "system shall allow login"). **Non-functional = HOW WELL** (performance, security, reliability, usability — quality constraints). 🔴
+3. **Testing ladder (small→big):** **Unit → Integration → System → Acceptance** (UAT; **beta = acceptance testing** 🎯 NEC Q45; alpha = in-house). Integration: **top-down uses STUBS, bottom-up uses DRIVERS.** 🔴
+4. **White-box = looks at internal code/logic** (statement, branch, path coverage). **Black-box = uses specs only, no code** (equivalence partitioning, boundary value analysis). 🔴
+5. **Regression testing = re-run old tests AFTER a fix** to make sure nothing broke 🎯 (NEC Q93). **Debugging = locate & fix the defect; testing only FINDS defects** (testing before, debugging after).
+6. **Design golden rule: LOW coupling is GOOD, HIGH cohesion is GOOD.** Coupling = how tangled modules are (plug-in USB modules = low, tangled wires = high). Cohesion = how tightly a module's parts do ONE job. 🔴
+7. **Maintenance types (4):** **corrective** (fix bugs), **adaptive** (adapt to new environment), **perfective** (improve performance/add features), **preventive** (prevent future problems). Software = **program + documentation (+ data).**
+8. **UML quick tour:** **Use-case = "what do users do?"** 🎯 (NEC Q94, user's perspective); **Class = "what is the structure?"**; **Sequence = "in what order do messages flow?"**; **Activity = "what is the workflow?"**. Static = class/object; dynamic = sequence/activity/state/use-case.
+9. **Relationship arrows:** **is-a = inheritance** (hollow triangle: Dog IS A Animal); **has-a = aggregation/composition** (hollow/filled diamond); **uses-a = dependency** (dashed arrow). 🔴
+10. **Patterns at recognition level:** **Singleton = exactly ONE instance, global access; Factory = create objects without naming the exact class; Observer = one change → notify many dependents** (publish/subscribe). **COCOMO estimates effort from KLOC; function points count user-visible features; LOC = lines of code.** 🔴
 
 ---
 
@@ -16,7 +31,18 @@
 
 ## 2. SDLC Models (Software Development Life Cycle)  🎯
 
+**What is this, really?** Building software is like constructing a house: you can't paint walls before the foundation exists. The SDLC is the agreed construction schedule — requirements (what does the client want?), design (blueprint), build, test, deliver, maintain. The models below are different *strategies* for running that schedule once vs many times.
+
 > 🎯 **NEC Q92:** "Agile model is most suitable for…" → **"projects with changing requirements"** (option b). Agile embraces change; waterfall needs fixed requirements.
+
+### When does which model fit? — the one table 🔴
+
+| Model | Fits when… | One-image intuition |
+|-------|-----------|---------------------|
+| **Waterfall** | requirements **fixed & well understood** (e.g., payroll system with strict specs) | assembly line — one pass, no going back |
+| **Iterative/Incremental** | you can **deliver useful slices early** and grow them | building a bridge span by span |
+| **Spiral** | **high risk, large, expensive** project | each loop = one prototype + a **risk analysis** checkpoint |
+| **Agile** | requirements **keep changing**, customer involved constantly 🎯 | short sprints, ship-and-adjust every few weeks |
 
 | Model | Idea | When to use |
 |-------|------|-------------|
@@ -37,11 +63,18 @@
 
 ## 3. Requirements Engineering  🎯
 
+**What is this, really?** Before writing any code, you must pin down WHAT the client wants (features) and HOW WELL it must work (quality). Requirements engineering is the disciplined gathering, analysis, and documentation of exactly that — the contract before construction.
+
 > 🎯 **NEC Q43:** "The process to **gather software requirements from a client, analyze and document** them is known as…" → **Requirement Engineering** (option c). (Requirement *gathering* is just one step; **engineering** = gather + analyse + document + validate + manage.)
 
 - **Requirements:**
   - **Functional (FR):** **what** the system does — features, behaviour (e.g., "system shall allow login"). Specific functions/inputs/outputs.
   - **Non-functional (NFR):** **how well** — quality attributes: **performance, speed, security, reliability, availability, usability, scalability, maintainability**. (Constraints, not features.)
+
+> ⚡ **Examples one-liner:** FR: "The system shall let a student register a course." / "The system shall generate a fee report."  NFR: "Pages load in < 2 seconds." / "The system must be secure (encrypted login)." / "99.9% uptime." **If it's a VERB the user performs → functional; if it's a QUALITY of service → non-functional.** 🔴
+
+### SRS document — what's inside 🔴
+The **SRS (Software Requirements Specification)** is the contract document. Contents: **1) introduction/purpose, 2) overall scope & description, 3) functional requirements, 4) non-functional requirements, 5) external interface requirements (users, hardware, other systems), 6) constraints & assumptions.** It must be **unambiguous, complete, verifiable, traceable.**
 - **Requirements Engineering process:** **discovery/gathering → analysis → specification (SRS) → validation → management** (evolution).
 - **SRS (Software Requirements Specification):** the document listing FRs & NFRs; the contract between client & developer. Should be **unambiguous, complete, verifiable, traceable.**
 - **Stakeholders:** users, clients, developers, testers. **Use cases:** scenarios of user–system interaction.
@@ -50,9 +83,13 @@
 
 ## 4. Design Concepts: Coupling & Cohesion  🎯
 
+**What is this, really?** Good software = **plug-in USB modules**: each piece does one job and connects through a simple, documented interface — unplug one, the rest still works (LOW coupling), and each module is a self-contained specialist (HIGH cohesion). Bad software = **tangled wires**: pull one and half the system breaks (HIGH coupling), and every module is a grab-bag of unrelated functions (LOW cohesion).
+
 > 🎯 **NEC (Ch 8) — the golden rule:** **LOW coupling is preferred; HIGH cohesion is preferred.**
 > - **Coupling** = degree of **inter-dependence between modules**. **Low coupling = good** (modules independent → easy to change/test/reuse).
 > - **Cohesion** = how **related/stuffable** a module's internal elements are (single purpose). **High cohesion = good** (module does one thing well).
+
+> ⚡ One-breath version: **coupling is BETWEEN modules (want little), cohesion is INSIDE a module (want much).** NEC tests the swap — read carefully which one is "high" and which is "low".
 
 ### Coupling types (best → worst)
 | Level | Meaning | Quality |
@@ -95,7 +132,14 @@
 
 ## 6. Testing  🎯
 
+**What is this, really?** Testing is walking the software through every scenario a user could dream up — small pieces first (does this one function work?), then assembled pieces (do they talk correctly?), then the whole machine, then finally handing it to the customer to bless. You test **small → big**, and every level catches a different class of bug.
+
 > 🎯 **NEC Q45:** "Which testing is sometimes called **Acceptance testing**?" → **Beta testing** (option d). (Beta = end-user acceptance testing before official release; Alpha = internal/in-house before beta.)
+
+> ⚡ **Testing vs debugging one-liner:** **TESTING finds the defect** (executing with cases, planned, before delivery); **DEBUGGING locates and fixes it** (happens after a bug is reported — stepping through code to find the culprit). Testing comes first; debugging answers "why?", testing answers "does it work?"
+
+### The testing ladder in plain words 🔴
+**Unit** (each function alone, tested with stubs/drivers) → **Integration** (glue check: do modules work together? top-down with stubs vs bottom-up with drivers) → **System** (the whole built product, as users will run it) → **Acceptance/UAT** (customer validates against requirements — **beta** 🎯).
 
 ### Testing by knowledge
 | Type | Based on | Techniques |
@@ -129,8 +173,16 @@
 
 ## 7. Cost Estimation & Metrics  🎯
 
+**What is this, really?** Before committing, you must answer "how much effort, money, and time?" — by measuring the SIZE of what's to be built (LOC or function points), then plugging that size into a formula (COCOMO) or a past-project comparison.
+
 - **Lines of Code (LOC/KLOC):** size measure (manual LOC vs function points).
 - **Function Points (FP):** measure based on **user-visible functionality** (inputs, outputs, inquiries, files, interfaces) — language-independent.
+
+> ⚡ **COCOMO one-liner intuition:** effort = a × (KLOC)^b — because b > 1 (≈ 1.05–1.4), **effort grows FASTER than size**: double the code, more than double the effort (bigger programs have proportionally more interactions to manage). Three modes: **organic** (small, simple), **semi-detached** (medium), **embedded** (tight hardware constraints, highest cost).
+
+### Risk management intuition 🔴
+Loop of four: **identify risks → analyse them (probability × impact) → plan mitigation → monitor** as the project runs. Risk types: **project** (schedule, budget), **technical** (unproven technology), **business** (market, client changes). ⚡ One-liner: **the Spiral model IS risk management made into an SDLC** — every loop starts with risk analysis, which is why spiral fits large/expensive projects.
+
 - **COCOMO (Constructive Cost Model):** effort estimate from **KLOC**:
   - **Basic:** E = a·(KLOC)^b (e.g., organic/semi-detached/embedded modes).
   - **Intermediate / Detailed:** add cost-driver multipliers (product, hardware, personnel, attributes).
@@ -157,6 +209,23 @@
   - **Configuration items:** documents, code, specs under version control.
 
 > 🎯 **CM key terms:** **baseline** (frozen snapshot), **version** (revision), **change control** (approval process), **checkout/commit/merge** (VCS operations).
+
+## 9. Software Maintenance & CASE Tools  🔴
+
+**What is this, really?** Software isn't done at launch — real systems spend most of their life being patched, adapted, and improved. Maintenance is the unglamorous long tail of the SDLC (and the biggest cost over a system's lifetime).
+
+### The 4 maintenance types (one line each) 🔴 — memorise
+| Type | One-liner | Example |
+|------|-----------|---------|
+| **Corrective** | **fix bugs** found after delivery | patch a login crash |
+| **Adaptive** | **adapt to a changed environment** | migrate to a new OS/database |
+| **Perfective** | **improve performance / add user-facing features** | speed up search, add export-to-PDF |
+| **Preventive** | **prevent future problems** (refactor, clean up) | restructure code before it rots |
+
+> ⚡ Mnemonic: **C-A-P-P** = **C**orrect (bugs), **A**daptable (environment), **P**erfect (features/performance), **P**reventive (future-proofing). Reminder: **software = program + documentation** (and data) — updating only the code is not maintenance-complete.
+
+### CASE tools one-liner ⚡
+**CASE = Computer-Aided Software Engineering** — tools that automate parts of the SDLC: **upper CASE** helps analysis/design (diagramming tools, e.g., UML tools), **lower CASE** helps implementation/testing (code generators, debuggers, testers); **integrated CASE** covers the whole lifecycle. One-line idea: *CASE = the power tools of software engineering.*
 
 ---
 
@@ -215,6 +284,18 @@ Four pillars:
 
 > 🎯 **NEC Q94:** "Which UML diagram shows **system functionality from a user's perspective**?" → **Use Case Diagram** (option d). (Use cases capture **what** users/system do — actors & scenarios.)
 
+### UML quick tour — what question does each diagram answer? 🔴
+
+| Diagram | Question it answers | In one image |
+|---------|--------------------|--------------| 
+| **Use Case** 🎯 | "**What do users (actors) do with the system?**" | stick-figure actors + ovals of actions |
+| **Class** | "**What is the structure — which classes, fields, methods, and relationships exist?**" | boxes: name / attributes / methods |
+| **Sequence** | "**In what ORDER do objects exchange messages over time?**" | vertical lifelines + arrows down the page |
+| **Activity** | "**What is the WORKFLOW — step by step, with decisions?**" | flowchart with arrows and diamonds |
+| (State) | "(Bonus) What states can an object be in, and what triggers transitions?" | circles + labelled arrows |
+
+**What is this, really?** UML is the shared notation engineers use to sketch software before coding — like an architect's drawing set. Static diagrams freeze the skeleton (classes); dynamic diagrams animate it (messages, workflows, states).
+
 ### Static (structural) vs Dynamic (behavioural)
 | Category | Diagrams | Shows |
 |----------|----------|-------|
@@ -224,6 +305,10 @@ Four pillars:
 > 🎯 **Static = Class & Object diagrams** (structure). **Dynamic = Sequence, Activity, State, Use Case** (behaviour/interaction).
 
 - **Class diagram:** classes, attributes, methods, relationships (most used in OOD). **Object diagram:** instance snapshot.
+- **Class diagram basics one-liner:** each class = a box with three compartments — **name, attributes (data it holds), methods (behaviour it offers)**; relationships between boxes carry the arrow meanings below (is-a triangle, has-a diamond, uses-a dashed).
+
+### Object lifecycle 🔴 (states an object passes through)
+**Created (instantiated: memory allocated) → Active (alive, referenced, doing work) → Inactive/Dormant (no live references — parked, waiting) → Destroyed (deleted: memory freed)**. ⚡ One-liner: every object is **born, lives (active ↔ dormant as references come and go), and dies**. In C++ terms: constructor → use → destructor.
 - **Sequence diagram:** message flow **over time** (objects, lifelines). **Activity diagram:** workflow/flowchart (actions, decisions). **State diagram:** states & transitions of an object. **Use case diagram:** actors + use cases (scope of system).
 - **UML = Unified Modelling Language** (standard notation for OO design).
 - **Analysis vs Design:** **analysis** = *what* the system does (requirements, use cases, domain model); **design** = *how* (classes, architecture, detailed design).
@@ -246,6 +331,14 @@ Four pillars:
 | Facade | Structural | simplified interface to a subsystem |
 | Proxy | Structural | surrogate/intermediary for another object |
 | Iterator | Behavioural | traverse a collection without exposing internals |
+
+### The big 3 in one paragraph each (recognition level) 🔴
+
+**Singleton** — imagine the system's config reader or logger: everyone in the program should share the SAME one copy, because two loggers writing to one file would clash. Singleton guarantees a class has **exactly one instance** and provides a single global point of access (`getInstance()`); if someone asks for it again after creation, they get the existing object, never a new one. Recognise it by keywords: *"one instance", "global access", "shared state".*
+
+**Factory** — imagine code that needs "a shape", but which shape (Circle, Square) depends on data it doesn't fully control. Hard-coding `new Circle()` everywhere is brittle. A Factory **centralises object creation**: you call `createShape("circle")` and the factory decides which class to instantiate and returns it — the caller never names the exact class. Recognise it by keywords: *"object creation", "without specifying exact class", "creation logic in one place".*
+
+**Observer** — imagine a news channel: many subscribers all want the same news, and when a new issue arrives, every subscriber is notified automatically. Observer defines a **one-to-many dependency**: observers "subscribe" to a subject, and whenever the subject's state changes, it **broadcasts** an update to all of them (publish/subscribe, events, MVC's Model notifying Views). Recognise it by keywords: *"notify many dependents", "publish/subscribe", "when X changes, update Y and Z".*
 
 - **GoF (Gang of Four) patterns** catalog: 23 patterns in 3 categories — **Creational** (object creation: Singleton, Factory, Abstract Factory, Builder, Prototype), **Structural** (composition: Adapter, Decorator, Facade, Proxy, Composite, Bridge), **Behavioural** (interaction: Observer, Strategy, Command, Iterator, State, Template Method…).
 - **Patterns = reusable solutions** to common design problems (not code, but templates).
@@ -279,3 +372,20 @@ Four pillars:
 15. **UML static:** class/object/component/deployment; **dynamic:** sequence, activity, state, **use case** (user-perspective functionality).
 16. **SOLID** = SRP, OCP, LSP, ISP, DIP. **Patterns:** singleton (one instance), factory (create), observer (notify many), strategy (swap algorithms).
 17. **CRC cards = Class–Responsibility–Collaborator** (lightweight design brainstorming).
+
+---
+
+## 🧪 10-Q SELF-TEST (Day 5 morning) — answer from memory, then check above
+
+1. Match the model to the situation: (a) fixed specs payroll system, (b) client keeps changing features, (c) huge risky database migration. → waterfall / agile / spiral?
+2. "The system shall send an OTP" vs "The system shall respond in under 1 second" — which is functional, which is non-functional? Give one more example of each.
+3. Spell the testing ladder small→big. Which level uses stubs, which uses drivers? Which level IS beta testing?
+4. Equivalence class partitioning and boundary value analysis — white-box or black-box? Statement vs branch vs path coverage — which is strongest?
+5. A tester finds a crash; the developer steps through code to find the cause. Which activity is each doing — testing or debugging? What is the one-word test re-run AFTER a fix?
+6. Which of the 4 maintenance types is: patching a bug? supporting a new OS version? speeding up a slow report? cleaning code before it rots?
+7. Which UML diagram answers: "what do users do?", "what's the structure?", "message order over time?", "the workflow?" Which two are STATIC diagrams?
+8. Dog IS A Animal uses which arrow? Room PART OF House (can't exist alone) vs Professor IN Department (can exist alone) — which diamond each?
+9. One paragraph each: what problem do Singleton, Factory, and Observer solve? Keyword to recognise each in an MCQ?
+10. LOC vs function points — which is language-independent? COCOMO estimates effort from what, and why does effort grow faster than size?
+
+> Scoring: 9–10 correct = exam-ready on Ch 8. Below 7 → re-read the TOP-10 box tonight, then the pattern paragraphs.

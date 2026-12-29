@@ -7,13 +7,13 @@
 ## 1. WHAT THIS PROJECT IS
 
 This is a self-study preparation pack for the Nepal NEC registration exam,
-Computer Engineering branch (ACtE), exam ~Jan 3–4, 2027, located at
+Computer Engineering branch (ACtE), exam Mon Jan 11, 2027 (confirmed), located at
 `/Users/pujan/nepal-exam-prep/`. It is a git repo with remote origin =
 https://github.com/pujan-thapa/necexam.git — **all commits are pushed to
 origin; main is in sync with origin/main, verified clean**. The pack
 contains beginner-friendly notes (notes/), MCQ practice sets with worked
 explanations (practice/mcq-sets/), an audit report flagging unreliable
-questions, mock papers, a 7-day study plan, and an exam-day playbook. The user
+questions, mock papers, a 14-day study plan, and an exam-day playbook. The user
 has zero prior study and targets ≥55/100.
 
 ## 2. CURRENT STATE (as of Dec 29, 2026)
@@ -69,9 +69,9 @@ If ANY fail: revert those files (`git checkout -- <file>`), re-convert, re-verif
 
 ## 4. STUDY PLAN POINTER
 
-- Follow **STUDY-PLAN-7DAY.md** day by day: Day 1 = notes/01 + ch1 sets ...
+- Follow **STUDY-PLAN-14DAY.md** day by day: Day 1 = notes/01 + ch1 sets ...
   Day 5 afternoon = Mock #1 (official ACtE paper + model-ACtE-ANSWER-KEY.md),
-  Day 6 = Mock #2 (Chaitra 2080 set), Day 7 = exam day per EXAM-DAY-PLAYBOOK.md.
+  Day 6 = Mock #2 (Chaitra 2080 set), Day 9 = Mock #3 (Aasadh 2081 set), Day 14 = exam day per EXAM-DAY-PLAYBOOK.md.
 - **Mistake notebook**: `notes/MISTAKES.md` (user creates it and fills it).
 - **Trust hierarchy** (when sources disagree): official ACtE paper + answer key
   > notes/ > ⚠️-free mcq-sets > ⚠️-flagged items.

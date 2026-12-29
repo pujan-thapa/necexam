@@ -102,4 +102,4 @@ Rules of thumb:
 4. **Last 10 min:** verify all 100 answered, no blanks, fix only with concrete reasons.
 5. Submit. Walk out. Done.
 
-**You've got this. 55+ is very reachable in 7 days with this pack.**
+**You've got this. 55+ is very reachable in 14 days with this pack.**

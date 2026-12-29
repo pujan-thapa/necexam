@@ -4,7 +4,7 @@ Prep kit for the **Nepal Engineering Council (NEC) Registration Examination** (t
 
 **Branch: Computer Engineering (NEC code ACtE) — CONFIRMED.**
 
-**Exam date:** ~Jan 4, 2027 · **Prep window:** ~7 days · **Target score:** 55+/100 (pass = 50)
+**Exam date:** Mon Jan 11, 2027 (confirmed) · **Prep window:** 14 days · **Target score:** 55+/100 (pass = 50)
 
 ---
 
@@ -29,7 +29,7 @@ Prep kit for the **Nepal Engineering Council (NEC) Registration Examination** (t
 nepal-exam-prep/
 ├── README.md              ← you are here (overview + resources)
 ├── EXAM-DAY-PLAYBOOK.md   ← tactics for the test day
-├── STUDY-PLAN-7DAY.md     ← day-by-day cram plan (zero prior study)
+├── STUDY-PLAN-14DAY.md     ← day-by-day cram plan (zero prior study)
 ├── official-papers/       ← official NEC model question PDF (ACtE)
 ├── notes/                 ← cram notes, chapter by chapter (ch. 1–5, 10-formula-sheet, 11–15)
 └── practice/              ← question banks & past papers
@@ -74,12 +74,12 @@ Study in this order:
 
 ---
 
-## How to use this pack (7 days, zero prior study)
+## How to use this pack (14 days, zero prior study)
 
-1. Read `STUDY-PLAN-7DAY.md` once, top to bottom.
+1. Read `STUDY-PLAN-14DAY.md` once, top to bottom.
 2. Follow it day by day: **read the day's `notes/` file → immediately do matching `practice/` questions** (10 per chapter mirrors the real exam).
-3. Take the two full timed mocks on Day 5 and Day 6.
-4. On Day 7 (exam day), read only `notes/10-formula-sheet.md` and follow `EXAM-DAY-PLAYBOOK.md`.
-5. Track every mock score in the tracker inside `STUDY-PLAN-7DAY.md` — goal **≥55/100 by Day 6**.
+3. Take the three full timed mocks on Day 5, Day 6 and Day 9.
+4. On Day 14 (exam day), read only `notes/10-formula-sheet.md` + `notes/MISTAKES.md` and follow `EXAM-DAY-PLAYBOOK.md`.
+5. Track every mock score in the tracker inside `STUDY-PLAN-14DAY.md` — goal **≥55/100 by Day 6**.
 
 **Golden rule of the whole exam: there is no negative marking. Answer all 100 questions. Always.**

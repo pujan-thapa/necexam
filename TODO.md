@@ -9,7 +9,7 @@
 ## Build ✅
 - [x] README.md — format, directory map, primary/secondary resources
 - [x] EXAM-DAY-PLAYBOOK.md — 60-min pass 1 / 50-min pass 2 / final fill-check, guessing math, traps
-- [x] STUDY-PLAN-7DAY.md — Day 1-7 schedule, mocks Day 5 (official ACtE) & Day 6 (Chaitra 2080)
+- [x] STUDY-PLAN-14DAY.md — Day 1-14 schedule, mocks Day 5 (official ACtE) & Day 6 (Chaitra 2080) & Day 9 (Aasadh 2081)
 - [x] notes/ — 13 cram files, 2,923 lines, all 10 ACtE chapters + formula sheet
 - [x] practice/ — ACtE answer key (100 Qs, contested qs adjudicated), chapter MCQ sets, computer past papers, download log (AExE/electronics files removed — out of ACtE syllabus)
 
@@ -27,12 +27,13 @@
 - [x] verification gates passed on every batch: zero LaTeX anywhere, <details> blocks balanced, answer keys byte-identical to pre-conversion backups
 - [x] RESUME.md handoff committed (6b113da) — full pause/resume state for the coaching session
 - [x] all commits pushed to origin (github.com/pujan-thapa/necexam) — main in sync with origin/main, working tree clean
+- [x] exam date confirmed: Mon Jan 11, 2027 — study plan extended to 14 days (Dec 29 → Jan 11)
 
-## User's job (next 7 days)
+## User's job (next 14 days)
 - [ ] Day 1 (today): notes/01 + notes/02 -> ch1 MCQ sets
-- [ ] Day 2-4: chapters 2-5,7 per STUDY-PLAN-7DAY.md
+- [ ] Day 2-6: chapters 1-10 per STUDY-PLAN-14DAY.md (Day 2-4 = Ch.2-5, Day 5-6 = Ch.7-10 + Mock #1/#2)
 - [ ] Day 5: Mock #1 official ACtE paper, timed 120 min -> check answer key
 - [ ] Day 6: chapters 8-10 + Mock #2 Chaitra 2080 past set
-- [ ] Day 7: formula sheet review only + EXAM-DAY-PLAYBOOK.md
+- [ ] Day 7-13: buffer/re-drill/Mock #3/formula review per STUDY-PLAN-14DAY.md; Day 14 = exam day
 - [ ] Maintain notes/MISTAKES.md (personal mistake notebook)
 - [ ] Confirm exam date/venue on admit card; check calculator policy in official notice

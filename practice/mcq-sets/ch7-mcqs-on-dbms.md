@@ -19,13 +19,16 @@
 
 **Answer:** 1. Data is stored in tables
 
-**Explanation:**
+**What this question is asking:** Which storage structure defines a relational database.
 
-* **Relational Database:** A relational database organizes data into one or more tables (or relations) where each table consists of rows and columns. Each row represents a record, and each column represents a field or attribute.
-* **Tables:** The primary structure in a relational database is the table, which is why option 1 is correct.
-* **Hierarchical and Network Structures:** These are properties of other types of databases, such as hierarchical databases and network databases, respectively.
-* **Linked List:** This is a data structure used in programming, not a property of relational databases.
-* **Conclusion:** The correct property of a relational database is that data is stored in tables.
+**The one fact/formula you need:** Relational database = data stored in TABLES (relations) of rows and columns — not trees, networks, or lists.
+
+**Steps:**
+1. "Relational" means rows are related through tables; each table = rows (records) + columns (fields).
+2. Hierarchical and network models are different, older database designs; a linked list is a programming structure.
+3. Data is stored in tables → option 1.
+
+**Trap:** "Hierarchical structure" (option 2) is a real database model — just not the relational one.
 
 </details>
 
@@ -42,13 +45,16 @@
 
 **Answer:** 1. A key that uniquely identifies each record in a table
 
-**Explanation:**
+**What this question is asking:** What job a primary key does in a table.
 
-* **Primary Key:** A primary key is a column or a set of columns in a table that uniquely identifies each row in that table. It ensures that no two rows have the same value in the primary key column(s).
-* **Uniqueness:** The primary key must contain unique values and cannot contain NULL values.
-* **Joining Tables:** While primary keys can be used to join tables, their primary purpose is to uniquely identify records within a single table.
-* **Sorting and Encryption:** Sorting and encryption are not the primary functions of a primary key.
-* **Conclusion:** The primary key is used to uniquely identify each record in a table.
+**The one fact/formula you need:** Primary key = the column (or set of columns) that UNIQUELY identifies every row — no duplicates, no NULLs allowed.
+
+**Steps:**
+1. Every record must be individually addressable; the PK gives each row a unique identity.
+2. Joining tables relies on FOREIGN keys; sorting and encryption have nothing to do with keys.
+3. Uniquely identifies each record → option 1.
+
+**Trap:** "Used to join two tables" (option 2) — the PK does participate in joins through FKs, but its defining job is unique identification of rows.
 
 </details>
 
@@ -65,13 +71,16 @@
 
 **Answer:** 2. To establish a relationship between two tables
 
-**Explanation:**
+**What this question is asking:** Why a foreign key exists.
 
-* **Foreign Key:** A foreign key is a column or a set of columns in a table that establishes a link between data in two tables. It is used to enforce referential integrity between the tables.
-* **Relationship:** The foreign key in one table refers to the primary key in another table, creating a relationship between the two tables.
-* **Uniqueness:** Unlike a primary key, a foreign key does not need to be unique and can contain NULL values.
-* **Sorting and Encryption:** Sorting and encryption are not the purposes of a foreign key.
-* **Conclusion:** The purpose of a foreign key is to establish a relationship between two tables.
+**The one fact/formula you need:** Foreign key = a column that points to the primary key of another table — it LINKS two tables and enforces referential integrity.
+
+**Steps:**
+1. The FK value in the child table must exist in the parent table's PK (or be NULL).
+2. That rule is what makes the relationship between the tables enforceable.
+3. Establishes a relationship between two tables → option 2.
+
+**Trap:** "Uniquely identify each record" (option 1) is the PRIMARY key's job — a foreign key does NOT need to be unique.
 
 </details>
 
@@ -88,13 +97,16 @@
 
 **Answer:** 1. The process of organizing data to reduce redundancy and improve data integrity
 
-**Explanation:**
+**What this question is asking:** What normalization means in database design.
 
-* **Normalization:** Normalization is the process of organizing the data in the database to reduce redundancy and improve data integrity. It involves dividing large tables into smaller, more manageable tables and defining relationships between them.
-* **Redundancy:** By reducing redundancy, normalization helps in minimizing the chances of data anomalies such as insertion, update, and deletion anomalies.
-* **Data Integrity:** Normalization ensures that the data is consistent and accurate by enforcing constraints and relationships between tables.
-* **Encryption, Sorting, and Compression:** These are not part of the normalization process.
-* **Conclusion:** Normalization is the process of organizing data to reduce redundancy and improve data integrity.
+**The one fact/formula you need:** Normalization = organizing tables to REDUCE REDUNDANCY (duplicate data) and improve integrity, by splitting large tables and defining relationships.
+
+**Steps:**
+1. Repeated data wastes space and causes update anomalies (change one copy, forget the others).
+2. Normalization decomposes tables through the normal forms: 1NF, 2NF, 3NF, BCNF.
+3. Reduces redundancy and improves integrity → option 1.
+
+**Trap:** Encryption, sorting, and compression are security/performance tricks — none of them is normalization.
 
 </details>
 
@@ -111,18 +123,16 @@
 
 **Answer:** 1. A table that contains no repeating groups or arrays
 
-**Explanation:**
+**What this question is asking:** The rule that defines First Normal Form.
 
-* **First Normal Form (1NF):** A table is in 1NF if it satisfies the following conditions:
-  * Each column contains atomic (indivisible) values.
-  * Each column contains values of the same type.
-  * Each column has a unique name.
-  * The order of columns and rows does not matter.
-* **Repeating Groups or Arrays:** 1NF requires that a table should not contain repeating groups or arrays. Each cell should contain a single value, not a list or set of values.
-* **Composite Primary Key:** While a table can have a composite primary key, this is not a requirement for 1NF.
-* **Foreign Keys:** The presence or absence of foreign keys is not relevant to 1NF.
-* **Fully Normalized:** A table in 1NF is not necessarily fully normalized; it is just the first step in the normalization process.
-* **Conclusion:** A table is in 1NF if it contains no repeating groups or arrays.
+**The one fact/formula you need:** 1NF = NO REPEATING GROUPS: every cell holds a single (atomic) value, and no column stores lists/arrays.
+
+**Steps:**
+1. A column holding several values in one cell (e.g., a list of phone numbers) violates 1NF.
+2. Fix: split so each atomic value gets its own row.
+3. No repeating groups or arrays → option 1.
+
+**Trap:** "Composite primary key" (option 2) — 1NF says nothing about key shape; it is about atomicity of cells.
 
 </details>
 
@@ -139,16 +149,16 @@
 
 **Answer:** 1. A table that is in 1NF and all non-key attributes are fully functionally dependent on the primary key
 
-**Explanation:**
+**What this question is asking:** The extra rule Second Normal Form adds on top of 1NF.
 
-* **Second Normal Form (2NF):** A table is in 2NF if it satisfies the following conditions:
-  * It is already in 1NF.
-  * All non-key attributes (columns that are not part of the primary key) are fully functionally dependent on the primary key.
-* **Functional Dependency:** This means that every non-key attribute must depend on the entire primary key, not just a part of it. For example, if the primary key is composite (consisting of multiple columns), no non-key attribute should depend on only one part of the composite key.
-* **Foreign Keys:** The presence or absence of foreign keys is not relevant to 2NF.
-* **Fully Normalized:** A table in 2NF is not necessarily fully normalized; it is just the second step in the normalization process.
-* **Repeating Groups or Arrays:** This condition is already satisfied in 1NF.
-* **Conclusion:** A table is in 2NF if it is in 1NF and all non-key attributes are fully functionally dependent on the primary key.
+**The one fact/formula you need:** 2NF = 1NF + NO PARTIAL DEPENDENCY: every non-key attribute must depend on the FULL primary key (this matters only for composite keys).
+
+**Steps:**
+1. Start in 1NF (all cells atomic).
+2. Check: does any non-key attribute depend on just PART of a composite key? If yes, move it to its own table.
+3. Fully functionally dependent on the whole PK → option 1.
+
+**Trap:** "No repeating groups" (option 4) is the 1NF rule — 2NF goes one step further and attacks partial dependencies.
 
 </details>
 
@@ -165,16 +175,16 @@
 
 **Answer:** 1. A table that is in 2NF and has no transitive dependencies
 
-**Explanation:**
+**What this question is asking:** The extra rule Third Normal Form adds on top of 2NF.
 
-* **Third Normal Form (3NF):** A table is in 3NF if it satisfies the following conditions:
-  * It is already in 2NF.
-  * It has no transitive dependencies. A transitive dependency occurs when a non-key attribute depends on another non-key attribute, rather than directly on the primary key.
-* **Transitive Dependency:** For example, if a table has columns A, B, and C, where A is the primary key, and B depends on A, and C depends on B, then C is transitively dependent on A. To achieve 3NF, we must remove such dependencies.
-* **Foreign Keys:** The presence or absence of foreign keys is not relevant to 3NF.
-* **Fully Normalized:** A table in 3NF is not necessarily fully normalized; it is just the third step in the normalization process.
-* **Repeating Groups or Arrays:** This condition is already satisfied in 1NF.
-* **Conclusion:** A table is in 3NF if it is in 2NF and has no transitive dependencies.
+**The one fact/formula you need:** 3NF = 2NF + NO TRANSITIVE DEPENDENCY: non-key attributes must depend only on the primary key, not on other non-key attributes.
+
+**Steps:**
+1. Start in 2NF (full dependency on the PK).
+2. Hunt chains: PK → A → B means B transitively depends on the PK — split B into its own table.
+3. No transitive dependencies → option 1.
+
+**Trap:** "No repeating groups" (option 4) is again the 1NF rule; 3NF's enemy is the transitive chain, not repetition.
 
 </details>
 
@@ -191,16 +201,16 @@
 
 **Answer:** 1. A table that is in 3NF and every determinant is a candidate key
 
-**Explanation:**
+**What this question is asking:** The rule Boyce-Codd Normal Form enforces.
 
-* **Boyce-Codd Normal Form (BCNF):** A table is in BCNF if it satisfies the following conditions:
-  * It is already in 3NF.
-  * Every determinant (a column or set of columns that functionally determines another column) must be a candidate key. A candidate key is a column or set of columns that can uniquely identify a row in the table.
-* **Determinant:** For example, if a table has columns A, B, and C, and A determines B, then A must be a candidate key for the table to be in BCNF.
-* **Foreign Keys:** The presence or absence of foreign keys is not relevant to BCNF.
-* **Fully Normalized:** A table in BCNF is considered fully normalized in most cases, but there are higher normal forms like 4NF and 5NF.
-* **Repeating Groups or Arrays:** This condition is already satisfied in 1NF.
-* **Conclusion:** A table is in BCNF if it is in 3NF and every determinant is a candidate key.
+**The one fact/formula you need:** BCNF = every DETERMINANT is a candidate key: whenever A → B holds (A determines B), A must be a candidate key.
+
+**Steps:**
+1. A determinant is anything that functionally determines other attributes.
+2. BCNF is stricter than 3NF — it also kills dependencies whose determinant is not a candidate key.
+3. Every determinant is a candidate key → option 1.
+
+**Trap:** "Fully normalized" (option 3) is vague filler — BCNF has one precise test: determinants must be candidate keys.
 
 </details>
 
@@ -217,12 +227,16 @@
 
 **Answer:** 1. To speed up data retrieval operations
 
-**Explanation:**
+**What this question is asking:** Why databases create indexes.
 
-* **Index:** An index is a database object that improves the speed of data retrieval operations on a table. It works similarly to an index in a book, allowing the database to quickly locate rows based on the values in certain columns.
-* **Data Retrieval:** When a query is executed, the database can use the index to quickly find the rows that match the query conditions, rather than scanning the entire table. This reduces the time complexity of search operations from O(n) to O(log n) or better, depending on the type of index.
-* **Encryption, Sorting, and Compression:** These are not the primary purposes of an index.
-* **Conclusion:** The purpose of an index is to speed up data retrieval operations.
+**The one fact/formula you need:** Index = a lookup structure (like the index at the back of a book) that SPEEDS UP data retrieval — at the cost of extra storage and slower writes.
+
+**Steps:**
+1. Without an index, a search must scan every row (full table scan).
+2. An index (typically a B-tree) lets the database jump straight to the matching rows.
+3. Speed up retrieval → option 1.
+
+**Trap:** "Sort data in a specific order" (option 3) — an index keeps entries sorted internally, but its PURPOSE is fast lookup, not sorting for the user.
 
 </details>
 
@@ -239,13 +253,16 @@
 
 **Answer:** 1. O(log n)
 
-**Explanation:**
+**What this question is asking:** How fast a search is on a B-tree index.
 
-* **B-tree Index:** A B-tree is a self-balancing tree data structure that maintains sorted data and allows for efficient search, insertion, and deletion operations. It is commonly used in databases to implement indexes.
-* **Search Operation:** In a B-tree, the search operation has a time complexity of O(log n), where n is the number of records in the table. This is because the height of the tree is logarithmic relative to the number of nodes.
-* **Efficiency:** The logarithmic time complexity makes B-tree indexes highly efficient for searching large datasets.
-* **Other Options:** O(n), O(n log n), and O(1) are not correct for B-tree search operations.
-* **Conclusion:** The time complexity of searching for a record in a table with a B-tree index is O(log n).
+**The one fact/formula you need:** B-tree search = O(log n) — each step down the tree eliminates a large fraction of the remaining rows.
+
+**Steps:**
+1. A B-tree stays balanced, so its height grows only as the log of the record count.
+2. Search follows one root-to-leaf path: about log n comparisons.
+3. O(log n) → option 1.
+
+**Trap:** O(1) (option 4) would mean instant lookup regardless of size — that is a HASH lookup, not a B-tree walk.
 
 </details>
 
@@ -262,13 +279,16 @@
 
 **Answer:** 1. A key that consists of two or more columns to uniquely identify a record
 
-**Explanation:**
+**What this question is asking:** What makes a key "composite".
 
-* **Composite Key:** A composite key is a combination of two or more columns in a table that together uniquely identify a record. No single column in the composite key can uniquely identify the record on its own.
-* **Uniqueness:** The combination of columns in the composite key ensures that each record in the table is unique.
-* **Joining Tables:** While composite keys can be used to join tables, their primary purpose is to uniquely identify records within a single table.
-* **Sorting and Encryption:** Sorting and encryption are not the purposes of a composite key.
-* **Conclusion:** A composite key consists of two or more columns to uniquely identify a record.
+**The one fact/formula you need:** Composite key = a key built from TWO OR MORE columns that TOGETHER uniquely identify a row (no single column does it alone).
+
+**Steps:**
+1. Example: (student_id, course_id) together identifies one enrollment row.
+2. Either column alone repeats across many rows — only the combination is unique.
+3. Two or more columns → option 1.
+
+**Trap:** "Used to join two tables" (option 2) describes a FOREIGN key's role, not a composite key.
 
 </details>
 
@@ -285,13 +305,16 @@
 
 **Answer:** 1. A column or set of columns that can uniquely identify a record in a table
 
-**Explanation:**
+**What this question is asking:** What a candidate key is.
 
-* **Candidate Key:** A candidate key is a column or set of columns that can uniquely identify a record in a table. A table can have multiple candidate keys, but only one of them is chosen as the primary key.
-* **Uniqueness:** Each candidate key must contain unique values and cannot contain NULL values.
-* **Joining Tables:** While candidate keys can be used to join tables, their primary purpose is to uniquely identify records within a single table.
-* **Sorting and Encryption:** Sorting and encryption are not the purposes of a candidate key.
-* **Conclusion:** A candidate key is a column or set of columns that can uniquely identify a record in a table.
+**The one fact/formula you need:** Candidate key = any column (or set) that CAN uniquely identify a row; the DBMS picks ONE of them to be the primary key.
+
+**Steps:**
+1. A table can have several candidate keys (e.g., employee_id and email are both unique).
+2. Exactly one is chosen as the PK; the others remain candidate keys.
+3. A column or set that can uniquely identify a record → option 1.
+
+**Trap:** Don't swap it with PRIMARY key — every primary key is a candidate key, but not every candidate key is the primary key.
 
 </details>
 
@@ -308,14 +331,16 @@
 
 **Answer:** 1. A primary key cannot contain NULL values, while a unique key can contain one NULL value
 
-**Explanation:**
+**What this question is asking:** The real difference between a primary key and a unique key.
 
-* **Primary Key:** A primary key is a column or set of columns that uniquely identifies each record in a table. It cannot contain NULL values, and there can be only one primary key in a table.
-* **Unique Key:** A unique key is a column or set of columns that ensures all values in the column(s) are unique. Unlike a primary key, a unique key can contain one NULL value (in some databases, multiple NULL values are allowed).
-* **Joining Tables:** Both primary keys and unique keys can be used to join tables, but this is not the primary difference between them.
-* **Indexing:** Both primary keys and unique keys are automatically indexed in most databases.
-* **Duplicate Values:** Neither primary keys nor unique keys can contain duplicate values.
-* **Conclusion:** The main difference is that a primary key cannot contain NULL values, while a unique key can contain one NULL value.
+**The one fact/formula you need:** PK = unique + NOT NULL + only ONE per table; UNIQUE key = unique but ALLOWS one NULL, and a table can have many.
+
+**Steps:**
+1. Both constraints forbid duplicate values.
+2. The NULL rule differs: a PK column can never be NULL; a unique column may hold one NULL (because NULL never equals NULL).
+3. PK cannot contain NULL, unique can hold one → option 1.
+
+**Trap:** Option 4 reverses reality — a primary key ABSOLUTELY cannot contain duplicates; that is its whole purpose.
 
 </details>
 
@@ -332,13 +357,16 @@
 
 **Answer:** 1. A constraint that ensures referential integrity between two tables
 
-**Explanation:**
+**What this question is asking:** What a foreign key constraint enforces.
 
-* **Foreign Key Constraint:** A foreign key constraint is used to enforce referential integrity between two tables. It ensures that the value in the foreign key column(s) of one table matches a value in the primary key column(s) of another table.
-* **Referential Integrity:** This means that you cannot insert a value in the foreign key column(s) that does not exist in the referenced primary key column(s). It also prevents the deletion of a record in the referenced table if there are dependent records in the referencing table.
-* **Uniqueness and NULL:** These are properties of primary keys and unique keys, not foreign key constraints.
-* **Encryption:** Foreign key constraints are not related to data encryption.
-* **Conclusion:** A foreign key constraint ensures referential integrity between two tables.
+**The one fact/formula you need:** Referential integrity = a foreign key value must match an existing primary key value in the referenced table (or be NULL).
+
+**Steps:**
+1. The constraint blocks INSERT/UPDATE that would create an orphan reference.
+2. It ties the child table to the parent table's PK.
+3. Ensures referential integrity between two tables → option 1.
+
+**Trap:** "All values unique" (option 2) is the UNIQUE constraint and "not NULL" (option 3) is NOT NULL — a foreign key is about CROSS-TABLE consistency.
 
 </details>
 
@@ -355,13 +383,16 @@
 
 **Answer:** 1. A foreign key that references the primary key of the same table
 
-**Explanation:**
+**What this question is asking:** What a self-referencing foreign key is.
 
-* **Self-Referencing Foreign Key:** A self-referencing foreign key is a foreign key that references the primary key of the same table. This is often used in hierarchical data structures, such as organizational charts or category trees.
-* **Example:** In an employee table, each employee might have a manager who is also an employee. The "managerid" column would be a foreign key that references the "employeeid" column in the same table.
-* **Referencing Another Table:** This is the typical use of a foreign key, but it is not self-referencing.
-* **Sorting and Encryption:** These are not related to self-referencing foreign keys.
-* **Conclusion:** A self-referencing foreign key references the primary key of the same table.
+**The one fact/formula you need:** Self-referencing FK = a foreign key that points to the primary key of the SAME table — used for hierarchies (manager → employee).
+
+**Steps:**
+1. The table plays two roles at once: parent and child.
+2. Classic example: an Employees table whose manager_id column references its own employee_id.
+3. References the PK of the same table → option 1.
+
+**Trap:** Option 2 describes a NORMAL foreign key between two different tables — "self-referencing" means the same table.
 
 </details>
 
@@ -378,12 +409,16 @@
 
 **Answer:** 1. A clause used to combine rows from two or more tables based on a related column
 
-**Explanation:**
+**What this question is asking:** What a JOIN does in SQL.
 
-* **Join:** A join is an SQL clause used to combine rows from two or more tables based on a related column between them. The most common types of joins are INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL JOIN.
-* **Combining Rows:** Joins allow you to retrieve data from multiple tables in a single query by matching rows based on the values in the related columns.
-* **Sorting, Encryption, and Deletion:** These are not the purposes of a join.
-* **Conclusion:** A join is used to combine rows from two or more tables based on a related column.
+**The one fact/formula you need:** Join = combining ROWS from two or more tables into one result, based on a RELATED column (typically FK = PK).
+
+**Steps:**
+1. Related data is stored in separate tables; a join stitches the matching rows back together.
+2. Main types: INNER, LEFT, RIGHT, FULL, and CROSS joins.
+3. Combine rows from two or more tables → option 1.
+
+**Trap:** Sorting (option 2) is ORDER BY's job — a join MERGES rows, it does not arrange them.
 
 </details>
 
@@ -400,12 +435,16 @@
 
 **Answer:** 1. A join that returns only the rows that have matching values in both tables
 
-**Explanation:**
+**What this question is asking:** What an INNER JOIN returns.
 
-* **INNER JOIN:** An INNER JOIN returns only the rows that have matching values in both tables. If there is no match, the row is not included in the result set.
-* **Matching Values:** For example, if you have two tables, "Orders" and "Customers," an INNER JOIN on the "customerid" column will return only the rows where there is a matching "customerid" in both tables.
-* **LEFT JOIN, RIGHT JOIN, FULL JOIN:** These are other types of joins that return different sets of rows.
-* **Conclusion:** An INNER JOIN returns only the rows that have matching values in both tables.
+**The one fact/formula you need:** INNER JOIN = ONLY the rows that have matching values in BOTH tables — unmatched rows are dropped entirely.
+
+**Steps:**
+1. Apply the join condition across the two tables.
+2. Keep only the pairs where the condition is true; everything else vanishes.
+3. Rows with matches in both tables → option 1.
+
+**Trap:** Options 2-4 describe LEFT/RIGHT/FULL joins — those keep unmatched rows with NULLs; INNER keeps nothing extra.
 
 </details>
 
@@ -422,12 +461,16 @@
 
 **Answer:** 1. A join that returns all rows from the left table and the matched rows from the right table
 
-**Explanation:**
+**What this question is asking:** What a LEFT JOIN returns.
 
-* **LEFT JOIN:** A LEFT JOIN returns all rows from the left table and the matched rows from the right table. If there is no match, the result set will contain NULL values for the columns from the right table.
-* **Example:** If you have two tables, "Orders" and "Customers," a LEFT JOIN on the "customerid" column will return all rows from the "Orders" table and the matching rows from the "Customers" table. If an order does not have a matching customer, the customer columns will contain NULL.
-* **INNER JOIN, RIGHT JOIN, FULL JOIN:** These are other types of joins that return different sets of rows.
-* **Conclusion:** A LEFT JOIN returns all rows from the left table and the matched rows from the right table.
+**The one fact/formula you need:** LEFT JOIN = ALL rows of the LEFT table + the matching rows from the right table; unmatched right columns become NULL.
+
+**Steps:**
+1. The left table is guaranteed to appear completely.
+2. Where the right table has no match, its columns are filled with NULL.
+3. All left rows plus matched right rows → option 1.
+
+**Trap:** Option 2 is the INNER JOIN, which DROPS unmatched left rows — a LEFT JOIN never drops left-table rows.
 
 </details>
 
@@ -444,12 +487,16 @@
 
 **Answer:** 1. A join that returns all rows from the right table and the matched rows from the left table
 
-**Explanation:**
+**What this question is asking:** What a RIGHT JOIN returns.
 
-* **RIGHT JOIN:** A RIGHT JOIN returns all rows from the right table and the matched rows from the left table. If there is no match, the result set will contain NULL values for the columns from the left table.
-* **Example:** If you have two tables, "Orders" and "Customers," a RIGHT JOIN on the "customerid" column will return all rows from the "Customers" table and the matching rows from the "Orders" table. If a customer does not have any orders, the order columns will contain NULL.
-* **INNER JOIN, LEFT JOIN, FULL JOIN:** These are other types of joins that return different sets of rows.
-* **Conclusion:** A RIGHT JOIN returns all rows from the right table and the matched rows from the left table.
+**The one fact/formula you need:** RIGHT JOIN = ALL rows of the RIGHT table + the matching rows from the left table; unmatched left columns become NULL.
+
+**Steps:**
+1. Mirror image of the LEFT JOIN — the right table is the guaranteed one.
+2. Left-table columns with no match are filled with NULL.
+3. All right rows plus matched left rows → option 1.
+
+**Trap:** Option 3 is the LEFT JOIN — read the option wording carefully; "RIGHT" means the RIGHT table survives in full.
 
 </details>
 
@@ -466,12 +513,16 @@
 
 **Answer:** 1. A join that returns all rows from both tables, with NULLs where there are no matches
 
-**Explanation:**
+**What this question is asking:** What a FULL JOIN returns.
 
-* **FULL JOIN:** A FULL JOIN returns all rows from both tables, with NULLs in the columns where there are no matches. It combines the results of both LEFT JOIN and RIGHT JOIN.
-* **Example:** If you have two tables, "Orders" and "Customers," a FULL JOIN on the "customerid" column will return all rows from both tables. If an order does not have a matching customer, the customer columns will contain NULL, and if a customer does not have any orders, the order columns will contain NULL.
-* **INNER JOIN, LEFT JOIN, RIGHT JOIN:** These are other types of joins that return different sets of rows.
-* **Conclusion:** A FULL JOIN returns all rows from both tables, with NULLs where there are no matches.
+**The one fact/formula you need:** FULL JOIN = ALL rows from BOTH tables, with NULLs wherever one side has no match (it is LEFT join union RIGHT join).
+
+**Steps:**
+1. Take every matched pair (like INNER) — but also keep every unmatched row from each side.
+2. Missing-side columns are filled with NULL.
+3. All rows from both tables, NULLs where no match → option 1.
+
+**Trap:** INNER (option 2) drops unmatched rows from BOTH sides — FULL is the "keep everything" extreme.
 
 </details>
 
@@ -488,12 +539,16 @@
 
 **Answer:** 1. The result of a CROSS JOIN, which combines each row of the first table with each row of the second table
 
-**Explanation:**
+**What this question is asking:** What a Cartesian product is in SQL.
 
-* **Cartesian Product:** A Cartesian product is the result of a CROSS JOIN, which combines each row of the first table with each row of the second table. The number of rows in the result set is equal to the product of the number of rows in the two tables.
-* **Example:** If Table A has 3 rows and Table B has 4 rows, the Cartesian product will have 3 × 4 = 12 rows.
-* **INNER JOIN, LEFT JOIN, RIGHT JOIN:** These joins do not produce a Cartesian product; they only return rows that meet specific conditions.
-* **Conclusion:** A Cartesian product is the result of a CROSS JOIN, which combines each row of the first table with each row of the second table.
+**The one fact/formula you need:** Cartesian product = CROSS JOIN: EVERY row of table 1 paired with EVERY row of table 2 → (rows in A) × (rows in B) result rows.
+
+**Steps:**
+1. There is no join condition — all combinations are generated blindly.
+2. Example: 3 rows × 4 rows = 12 result rows.
+3. CROSS JOIN combines each row with each row → option 1.
+
+**Trap:** INNER JOIN (option 2) keeps only MATCHING pairs — the Cartesian product keeps ALL pairs, which is why it is usually avoided.
 
 </details>
 
@@ -510,16 +565,16 @@
 
 **Answer:** 1. A query nested inside another query
 
-**Explanation:**
+**What this question is asking:** What a subquery is.
 
-* **Subquery:** A subquery is a query that is nested inside another query. It can be used in SELECT, INSERT, UPDATE, or DELETE statements to perform operations based on the results of the subquery.
-* **Example:** A subquery can be used to find all employees whose salary is greater than the average salary:
+**The one fact/formula you need:** Subquery = a QUERY NESTED INSIDE another query (inside SELECT, WHERE, INSERT, UPDATE, or DELETE).
 
-  ```sql
-  SELECT * FROM employees WHERE salary > (SELECT AVG(salary) FROM employees);
-  ```
-* **Returning All Rows, Sorting, and Encryption:** These are not the purposes of a subquery.
-* **Conclusion:** A subquery is a query nested inside another query.
+**Steps:**
+1. The inner query usually runs first and feeds its result to the outer query.
+2. Example: SELECT ... WHERE salary > (SELECT AVG(salary) FROM employees).
+3. A query nested inside another query → option 1.
+
+**Trap:** A subquery is not a standalone report — it exists only to serve the outer query that contains it.
 
 </details>
 
@@ -536,16 +591,16 @@
 
 **Answer:** 1. A subquery that depends on the outer query for its values
 
-**Explanation:**
+**What this question is asking:** What makes a subquery "correlated".
 
-* **Correlated Subquery:** A correlated subquery is a subquery that depends on the outer query for its values. It is executed once for each row processed by the outer query.
-* **Example:** A correlated subquery can be used to find all employees who earn more than the average salary in their department:
+**The one fact/formula you need:** Correlated subquery = one that REFERENCES columns of the outer query, so it must be executed ONCE PER ROW of the outer query.
 
-  ```sql
-  SELECT * FROM employees e1 WHERE salary > (SELECT AVG(salary) FROM employees e2 WHERE e2.department_id = e1.department_id);
-  ```
-* **Returning All Rows, Sorting, and Encryption:** These are not the purposes of a correlated subquery.
-* **Conclusion:** A correlated subquery depends on the outer query for its values.
+**Steps:**
+1. The inner query's meaning depends on the current outer row's values.
+2. It cannot run once and be reused — it re-executes for every outer row.
+3. Depends on the outer query for its values → option 1.
+
+**Trap:** A normal (uncorrelated) subquery runs once, independently — "correlated" means it is tied to the outer query's current row.
 
 </details>
 
@@ -562,16 +617,16 @@
 
 **Answer:** 1. A virtual table based on the result set of an SQL query
 
-**Explanation:**
+**What this question is asking:** What a view is in SQL.
 
-* **View:** A view is a virtual table that is based on the result set of an SQL query. It does not store data itself but provides a way to present data from one or more tables in a specific format.
-* **Example:** A view can be created to show only the names and salaries of employees:
+**The one fact/formula you need:** View = a VIRTUAL table — a saved query definition; it shows data from base tables but stores no data of its own.
 
-  ```sql
-  CREATE VIEW employee_salaries AS SELECT name, salary FROM employees;
-  ```
-* **Physical Table, Sorting, and Encryption:** These are not the purposes of a view.
-* **Conclusion:** A view is a virtual table based on the result set of an SQL query.
+**Steps:**
+1. CREATE VIEW stores a SELECT statement under a name.
+2. Querying the view runs that query against the underlying tables.
+3. A virtual table based on a query's result set → option 1.
+
+**Trap:** "Physical table that stores data" (option 2) is a BASE table — a view is just a saved query (materialized views are the exception, not the default).
 
 </details>
 
@@ -588,19 +643,16 @@
 
 **Answer:** 1. A precompiled collection of SQL statements that can be executed as a single unit
 
-**Explanation:**
+**What this question is asking:** What a stored procedure is.
 
-* **Stored Procedure:** A stored procedure is a precompiled collection of SQL statements that can be executed as a single unit. It is stored in the database and can be called by applications or other SQL statements.
-* **Example:** A stored procedure can be created to insert a new employee record:
+**The one fact/formula you need:** Stored procedure = SQL statements SAVED IN THE DATABASE that are precompiled and executed as a single callable unit.
 
-  ```sql
-  CREATE PROCEDURE InsertEmployee (IN name VARCHAR(100), IN salary DECIMAL(10,2))
-  BEGIN
-    INSERT INTO employees (name, salary) VALUES (name, salary);
-  END;
-  ```
-* **Table, Sorting, and Encryption:** These are not the purposes of a stored procedure.
-* **Conclusion:** A stored procedure is a precompiled collection of SQL statements that can be executed as a single unit.
+**Steps:**
+1. The code lives on the server, not inside the application.
+2. It is compiled once and reused by later calls — faster and safer than sending raw SQL each time.
+3. Precompiled collection executed as one unit → option 1.
+
+**Trap:** Options 2-4 are all "tables" — a procedure is stored CODE (logic), not a data structure.
 
 </details>
 
@@ -617,22 +669,16 @@
 
 **Answer:** 1. A database object that automatically executes a set of SQL statements when a specific event occurs
 
-**Explanation:**
+**What this question is asking:** What a trigger does.
 
-* **Trigger:** A trigger is a database object that automatically executes a set of SQL statements when a specific event occurs, such as an INSERT, UPDATE, or DELETE operation on a table.
-* **Example:** A trigger can be created to log changes to the "employees" table:
+**The one fact/formula you need:** Trigger = code that fires AUTOMATICALLY when a specific EVENT occurs on a table (INSERT, UPDATE, DELETE) — nobody calls it directly.
 
-  ```sql
-  CREATE TRIGGER log_employee_changes
-  AFTER INSERT OR UPDATE OR DELETE ON employees
-  FOR EACH ROW
-  BEGIN
-    INSERT INTO employee_audit (employee_id, action, action_date)
-    VALUES (NEW.id, 'INSERT', NOW());
-  END;
-  ```
-* **Table, Sorting, and Encryption:** These are not the purposes of a trigger.
-* **Conclusion:** A trigger is a database object that automatically executes a set of SQL statements when a specific event occurs.
+**Steps:**
+1. You define it once: WHEN this event happens, run these statements.
+2. The DBMS fires it on every matching event automatically.
+3. Automatically executes when a specific event occurs → option 1.
+
+**Trap:** A stored procedure must be CALLED by name — a trigger fires ITSELF when its event happens.
 
 </details>
 
@@ -649,20 +695,16 @@
 
 **Answer:** 1. A sequence of operations performed as a single logical unit of work
 
-**Explanation:**
+**What this question is asking:** What a transaction is.
 
-* **Transaction:** A transaction is a sequence of operations performed as a single logical unit of work. It ensures that either all operations are completed successfully, or none are, maintaining the integrity of the database.
-* **ACID Properties:** Transactions follow the ACID properties (Atomicity, Consistency, Isolation, Durability) to ensure data integrity.
-* **Example:** A transaction can be used to transfer money from one account to another:
+**The one fact/formula you need:** Transaction = a group of operations treated as ONE logical unit — either ALL succeed (commit) or NONE take effect (rollback). This is atomicity.
 
-  ```sql
-  BEGIN TRANSACTION;
-  UPDATE accounts SET balance = balance - 100 WHERE account_id = 1;
-  UPDATE accounts SET balance = balance + 100 WHERE account_id = 2;
-  COMMIT;
-  ```
-* **Table, Sorting, and Encryption:** These are not the purposes of a transaction.
-* **Conclusion:** A transaction is a sequence of operations performed as a single logical unit of work.
+**Steps:**
+1. Example: a money transfer = debit one account + credit another — both or neither.
+2. COMMIT makes the unit permanent; ROLLBACK erases it entirely.
+3. A sequence of operations as a single logical unit → option 1.
+
+**Trap:** A transaction is not a table or storage object (options 2-4) — it is a UNIT OF WORK defined by the ACID properties.
 
 </details>
 
@@ -679,21 +721,16 @@
 
 **Answer:** 1. To save the changes made during the current transaction
 
-**Explanation:**
+**What this question is asking:** What the COMMIT statement does.
 
-* **COMMIT Statement:** The COMMIT statement is used to save the changes made during the current transaction. Once a transaction is committed, the changes are permanently saved to the database.
-* **Example:** After performing a series of updates, you can commit the transaction to save the changes:
+**The one fact/formula you need:** COMMIT = permanently SAVE all changes of the current transaction — after it, they can never be rolled back.
 
-  ```sql
-  BEGIN TRANSACTION;
-  UPDATE accounts SET balance = balance - 100 WHERE account_id = 1;
-  UPDATE accounts SET balance = balance + 100 WHERE account_id = 2;
-  COMMIT;
-  ```
-* **ROLLBACK:** The ROLLBACK statement is used to undo the changes made during the current transaction.
-* **START TRANSACTION:** This is used to start a new transaction, not to save changes.
-* **Encryption:** The COMMIT statement is not related to data encryption.
-* **Conclusion:** The purpose of the COMMIT statement is to save the changes made during the current transaction.
+**Steps:**
+1. Changes are held only tentatively until COMMIT.
+2. COMMIT writes them permanently into the database.
+3. Saves the changes made during the transaction → option 1.
+
+**Trap:** "Undo the changes" (option 2) is ROLLBACK — the exact opposite; COMMIT is the "keep it" button.
 
 </details>
 
@@ -710,21 +747,16 @@
 
 **Answer:** 1. To undo the changes made during the current transaction
 
-**Explanation:**
+**What this question is asking:** What the ROLLBACK statement does.
 
-* **ROLLBACK Statement:** The ROLLBACK statement is used to undo the changes made during the current transaction. It reverts the database to the state it was in before the transaction began.
-* **Example:** If an error occurs during a transaction, you can rollback the changes:
+**The one fact/formula you need:** ROLLBACK = UNDO everything done in the current uncommitted transaction, restoring the database to its state before the transaction began.
 
-  ```sql
-  BEGIN TRANSACTION;
-  UPDATE accounts SET balance = balance - 100 WHERE account_id = 1;
-  UPDATE accounts SET balance = balance + 100 WHERE account_id = 2;
-  ROLLBACK;
-  ```
-* **COMMIT:** The COMMIT statement is used to save the changes made during the current transaction.
-* **START TRANSACTION:** This is used to start a new transaction, not to undo changes.
-* **Encryption:** The ROLLBACK statement is not related to data encryption.
-* **Conclusion:** The purpose of the ROLLBACK statement is to undo the changes made during the current transaction.
+**Steps:**
+1. Used after an error, or when the user cancels mid-operation.
+2. All changes since the start (or last savepoint) are erased.
+3. Undoes the changes made during the transaction → option 1.
+
+**Trap:** Option 2 is COMMIT — remember: ROLL the changes BACK = undo; COMMIT = make permanent.
 
 </details>
 
@@ -741,22 +773,16 @@
 
 **Answer:** 1. To set a point within a transaction to which you can later roll back
 
-**Explanation:**
+**What this question is asking:** What a SAVEPOINT is for.
 
-* **SAVEPOINT Statement:** The SAVEPOINT statement is used to set a point within a transaction to which you can later roll back. It allows you to roll back part of a transaction without undoing the entire transaction.
-* **Example:** You can create a savepoint and later roll back to it:
+**The one fact/formula you need:** SAVEPOINT = a MARKER inside a transaction; you can roll back TO it later without losing the work done before it.
 
-  ```sql
-  BEGIN TRANSACTION;
-  UPDATE accounts SET balance = balance - 100 WHERE account_id = 1;
-  SAVEPOINT savepoint1;
-  UPDATE accounts SET balance = balance + 100 WHERE account_id = 2;
-  ROLLBACK TO savepoint1;
-  COMMIT;
-  ```
-* **COMMIT and ROLLBACK:** These are used to save or undo the entire transaction, not part of it.
-* **Encryption:** The SAVEPOINT statement is not related to data encryption.
-* **Conclusion:** The purpose of the SAVEPOINT statement is to set a point within a transaction to which you can later roll back.
+**Steps:**
+1. One transaction can contain several savepoints.
+2. ROLLBACK TO savepoint undoes only the part after the marker.
+3. A point within a transaction to roll back to → option 1.
+
+**Trap:** SAVEPOINT does not SAVE changes permanently (that is COMMIT) — it just names a spot you can undo back to.
 
 </details>
 
@@ -773,17 +799,16 @@
 
 **Answer:** 1. To give specific privileges to a user or role
 
-**Explanation:**
+**What this question is asking:** What the GRANT statement does.
 
-* **GRANT Statement:** The GRANT statement is used to give specific privileges to a user or role. These privileges can include the ability to SELECT, INSERT, UPDATE, DELETE, or perform other operations on database objects.
-* **Example:** You can grant SELECT privileges on a table to a user:
+**The one fact/formula you need:** GRANT = GIVES privileges (SELECT, INSERT, UPDATE, DELETE, ...) to a user or role on database objects.
 
-  ```sql
-  GRANT SELECT ON employees TO user1;
-  ```
-* **REVOKE:** The REVOKE statement is used to revoke privileges from a user or role.
-* **Encryption and Sorting:** These are not related to the GRANT statement.
-* **Conclusion:** The purpose of the GRANT statement is to give specific privileges to a user or role.
+**Steps:**
+1. Privileges control WHO can do WHAT on WHICH objects.
+2. Standard form: GRANT SELECT ON table TO user.
+3. Gives specific privileges to a user or role → option 1.
+
+**Trap:** Option 2 is REVOKE — the opposite direction (taking privileges away); GRANT gives.
 
 </details>
 
@@ -800,17 +825,16 @@
 
 **Answer:** 1. To revoke specific privileges from a user or role
 
-**Explanation:**
+**What this question is asking:** What the REVOKE statement does.
 
-* **REVOKE Statement:** The REVOKE statement is used to revoke specific privileges from a user or role. These privileges can include the ability to SELECT, INSERT, UPDATE, DELETE, or perform other operations on database objects.
-* **Example:** You can revoke SELECT privileges on a table from a user:
+**The one fact/formula you need:** REVOKE = TAKES AWAY privileges that were previously granted to a user or role.
 
-  ```sql
-  REVOKE SELECT ON employees FROM user1;
-  ```
-* **GRANT:** The GRANT statement is used to give privileges to a user or role.
-* **Encryption and Sorting:** These are not related to the REVOKE statement.
-* **Conclusion:** The purpose of the REVOKE statement is to revoke specific privileges from a user or role.
+**Steps:**
+1. Used when access must be removed (staff leaves, policy changes).
+2. REVOKE ... ON table FROM user undoes an earlier GRANT.
+3. Revokes specific privileges from a user or role → option 1.
+
+**Trap:** Option 2 is GRANT — REVOKE removes, GRANT gives; read the direction carefully.
 
 </details>
 
@@ -827,18 +851,16 @@
 
 **Answer:** 1. To combine the result sets of two or more SELECT statements into a single result set
 
-**Explanation:**
+**What this question is asking:** What the UNION operator does.
 
-* **UNION Operator:** The UNION operator is used to combine the result sets of two or more SELECT statements into a single result set. The number of columns and their data types must match in all SELECT statements.
-* **Example:** You can combine the results of two SELECT statements:
+**The one fact/formula you need:** UNION = stacks the result sets of two or more SELECTs into ONE result (same column count and types); duplicate rows are removed.
 
-  ```sql
-  SELECT name FROM employees
-  UNION
-  SELECT name FROM customers;
-  ```
-* **Sorting, Encryption, and Deletion:** These are not the purposes of the UNION operator.
-* **Conclusion:** The purpose of the UNION operator is to combine the result sets of two or more SELECT statements into a single result set.
+**Steps:**
+1. Every SELECT must return the same column structure.
+2. Results are concatenated vertically, then duplicates are eliminated.
+3. Combines result sets into a single result → option 1.
+
+**Trap:** UNION combines ROWS vertically — it does not put COLUMNS side by side (that is a JOIN).
 
 </details>
 
@@ -855,13 +877,16 @@
 
 **Answer:** 1. UNION removes duplicate rows, while UNION ALL includes all rows, including duplicates
 
-**Explanation:**
+**What this question is asking:** The difference between UNION and UNION ALL.
 
-* **UNION:** The UNION operator removes duplicate rows from the combined result set. It ensures that each row in the result set is unique.
-* **UNION ALL:** The UNION ALL operator includes all rows from the combined result set, including duplicates. It does not remove duplicate rows.
-* **Example:** If you have two SELECT statements that return the same row, UNION will include that row only once, while UNION ALL will include it twice.
-* **Sorting and Encryption:** These are not related to the difference between UNION and UNION ALL.
-* **Conclusion:** The difference is that UNION removes duplicate rows, while UNION ALL includes all rows, including duplicates.
+**The one fact/formula you need:** UNION = removes duplicate rows; UNION ALL = keeps EVERY row including duplicates (and runs faster, since no dedup work is done).
+
+**Steps:**
+1. Both stack result sets of compatible SELECTs.
+2. The only difference is de-duplication.
+3. UNION dedupes; UNION ALL keeps all rows → option 1.
+
+**Trap:** Option 2 FLIPS the two — remember: ALL means "keep all rows", so duplicates stay.
 
 </details>
 
@@ -878,16 +903,16 @@
 
 **Answer:** 1. To group rows that have the same values in specified columns into summary rows
 
-**Explanation:**
+**What this question is asking:** What the GROUP BY clause does.
 
-* **GROUP BY Clause:** The GROUP BY clause is used to group rows that have the same values in specified columns into summary rows. It is often used with aggregate functions like COUNT, SUM, AVG, etc.
-* **Example:** You can group employees by department and count the number of employees in each department:
+**The one fact/formula you need:** GROUP BY = collapses rows that share values in the given columns into ONE summary row per group — used with aggregates (COUNT, SUM, AVG).
 
-  ```sql
-  SELECT department_id, COUNT(*) FROM employees GROUP BY department_id;
-  ```
-* **Sorting, Encryption, and Deletion:** These are not the purposes of the GROUP BY clause.
-* **Conclusion:** The purpose of the GROUP BY clause is to group rows that have the same values in specified columns into summary rows.
+**Steps:**
+1. Rows with the same group-key value are gathered together.
+2. Each group produces one output row, usually an aggregate value.
+3. Groups rows with same values into summary rows → option 1.
+
+**Trap:** ORDER BY only ARRANGES rows; GROUP BY MERGES them into summaries — different jobs entirely.
 
 </details>
 
@@ -904,16 +929,17 @@
 
 **Answer:** 1. To filter groups based on a specified condition
 
-**Explanation:**
+**What this question is asking:** What the HAVING clause does.
 
-* **HAVING Clause:** The HAVING clause is used to filter groups based on a specified condition. It is often used with the GROUP BY clause to filter the groups after they have been created.
-* **Example:** You can filter departments that have more than 10 employees:
+**The one fact/formula you need:** HAVING = filters GROUPS after GROUP BY has aggregated them — WHERE filters individual rows BEFORE grouping.
 
-  ```sql
-  SELECT department_id, COUNT(*) FROM employees GROUP BY department_id HAVING COUNT(*) > 10;
-  ```
-* **Sorting, Encryption, and Deletion:** These are not the purposes of the HAVING clause.
-* **Conclusion:** The purpose of the HAVING clause is to filter groups based on a specified condition.
+**Steps:**
+1. WHERE applies first, row by row.
+2. GROUP BY then forms the groups.
+3. HAVING then drops groups failing the condition, e.g., HAVING COUNT(*) > 5.
+4. Filters groups based on a condition → option 1.
+
+**Trap:** An aggregate condition in WHERE (WHERE COUNT(*) ...) is invalid — conditions on GROUPS must go in HAVING.
 
 </details>
 
@@ -930,16 +956,16 @@
 
 **Answer:** 1. To sort the result set of a SELECT statement
 
-**Explanation:**
+**What this question is asking:** What the ORDER BY clause does.
 
-* **ORDER BY Clause:** The ORDER BY clause is used to sort the result set of a SELECT statement in ascending or descending order based on one or more columns.
-* **Example:** You can sort employees by their salary in descending order:
+**The one fact/formula you need:** ORDER BY = sorts the final result set by one or more columns, ascending (default) or descending.
 
-  ```sql
-  SELECT * FROM employees ORDER BY salary DESC;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the ORDER BY clause.
-* **Conclusion:** The purpose of the ORDER BY clause is to sort the result set of a SELECT statement.
+**Steps:**
+1. It runs after the rows are selected (and after GROUP BY, if present).
+2. ORDER BY col ASC/DESC decides the arrangement.
+3. Sorts the result set of a SELECT → option 1.
+
+**Trap:** GROUP BY (option 2) SUMMARIZES rows; ORDER BY only puts them in order — no data is merged or removed.
 
 </details>
 
@@ -956,16 +982,16 @@
 
 **Answer:** 1. To eliminate duplicate rows from the result set of a SELECT statement
 
-**Explanation:**
+**What this question is asking:** What the DISTINCT keyword does.
 
-* **DISTINCT Keyword:** The DISTINCT keyword is used to eliminate duplicate rows from the result set of a SELECT statement. It ensures that each row in the result set is unique.
-* **Example:** You can select distinct department IDs from the employees table:
+**The one fact/formula you need:** DISTINCT = removes duplicate ROWS from a SELECT's result so each returned row is unique.
 
-  ```sql
-  SELECT DISTINCT department_id FROM employees;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the DISTINCT keyword.
-* **Conclusion:** The purpose of the DISTINCT keyword is to eliminate duplicate rows from the result set of a SELECT statement.
+**Steps:**
+1. SELECT DISTINCT col drops repeated values of col.
+2. It applies to the whole selected row combination.
+3. Eliminates duplicate rows from the result → option 1.
+
+**Trap:** DISTINCT does not DELETE rows from the table (option 4) — it only hides duplicates in the OUTPUT.
 
 </details>
 
@@ -982,16 +1008,16 @@
 
 **Answer:** 1. To restrict the number of rows returned by a SELECT statement
 
-**Explanation:**
+**What this question is asking:** What the LIMIT clause does.
 
-* **LIMIT Clause:** The LIMIT clause is used to restrict the number of rows returned by a SELECT statement. It is often used to paginate results or to retrieve a specific number of rows.
-* **Example:** You can retrieve the first 10 employees from the employees table:
+**The one fact/formula you need:** LIMIT = caps the NUMBER of rows a SELECT returns — the standard tool for pagination ("top 10", "next 20").
 
-  ```sql
-  SELECT * FROM employees LIMIT 10;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the LIMIT clause.
-* **Conclusion:** The purpose of the LIMIT clause is to restrict the number of rows returned by a SELECT statement.
+**Steps:**
+1. The query still finds all matches, but only the first N rows are returned.
+2. Common in apps: LIMIT 10 OFFSET 20 for page 3 of size 10.
+3. Restricts the number of rows returned → option 1.
+
+**Trap:** LIMIT does not filter WHICH rows match by content — it just cuts the result short (that is WHERE's job).
 
 </details>
 
@@ -1008,16 +1034,16 @@
 
 **Answer:** 1. To skip a specified number of rows before returning the result set
 
-**Explanation:**
+**What this question is asking:** What the OFFSET clause does.
 
-* **OFFSET Clause:** The OFFSET clause is used to skip a specified number of rows before returning the result set. It is often used with the LIMIT clause to paginate results.
-* **Example:** You can skip the first 5 employees and retrieve the next 10 employees:
+**The one fact/formula you need:** OFFSET = skips a number of rows before returning results — pairs with LIMIT for pagination (page 3 = OFFSET 20 LIMIT 10).
 
-  ```sql
-  SELECT * FROM employees LIMIT 10 OFFSET 5;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the OFFSET clause.
-* **Conclusion:** The purpose of the OFFSET clause is to skip a specified number of rows before returning the result set.
+**Steps:**
+1. The engine walks past the skipped rows silently.
+2. LIMIT then decides how many of the remaining rows to return.
+3. Skips a specified number of rows before returning → option 1.
+
+**Trap:** OFFSET does not delete or hide anything from the table — it only starts the OUTPUT later in the sequence.
 
 </details>
 
@@ -1034,16 +1060,16 @@
 
 **Answer:** 1. To search for a specified pattern in a column
 
-**Explanation:**
+**What this question is asking:** What the LIKE operator does.
 
-* **LIKE Operator:** The LIKE operator is used to search for a specified pattern in a column. It is often used with wildcard characters such as `%` (matches any sequence of characters) and `_` (matches any single character).
-* **Example:** You can search for employees whose names start with "J":
+**The one fact/formula you need:** LIKE = pattern matching on text with wildcards: % matches any run of characters, _ matches exactly one character.
 
-  ```sql
-  SELECT * FROM employees WHERE name LIKE 'J%';
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the LIKE operator.
-* **Conclusion:** The purpose of the LIKE operator is to search for a specified pattern in a column.
+**Steps:**
+1. Put the pattern in a WHERE clause: WHERE name LIKE 'A%'.
+2. 'A%' = names starting with A; '_o%' = any single character then "o" then anything.
+3. Searches for a specified pattern in a column → option 1.
+
+**Trap:** = (equality) matches the WHOLE string exactly — LIKE is for partial/pattern matching, not exact values.
 
 </details>
 
@@ -1060,16 +1086,16 @@
 
 **Answer:** 1. To specify multiple values in a WHERE clause
 
-**Explanation:**
+**What this question is asking:** What the IN operator does.
 
-* **IN Operator:** The IN operator is used to specify multiple values in a WHERE clause. It allows you to check if a column's value matches any value in a specified list.
-* **Example:** You can select employees who work in specific departments:
+**The one fact/formula you need:** IN = checks whether a value matches ANY value in a LIST (or subquery result) — shorthand for a chain of ORs.
 
-  ```sql
-  SELECT * FROM employees WHERE department_id IN (1, 2, 3);
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the IN operator.
-* **Conclusion:** The purpose of the IN operator is to specify multiple values in a WHERE clause.
+**Steps:**
+1. WHERE col IN ('a','b','c') is the same as col = 'a' OR col = 'b' OR col = 'c'.
+2. It also works with subqueries: WHERE id IN (SELECT ...).
+3. Specifies multiple values in a WHERE clause → option 1.
+
+**Trap:** IN is not BETWEEN — IN tests membership in a DISCRETE LIST; BETWEEN tests a continuous RANGE.
 
 </details>
 
@@ -1086,16 +1112,16 @@
 
 **Answer:** 1. To filter the result set within a specified range
 
-**Explanation:**
+**What this question is asking:** What the BETWEEN operator does.
 
-* **BETWEEN Operator:** The BETWEEN operator is used to filter the result set within a specified range. It is often used with numeric, date, or time values.
-* **Example:** You can select employees whose salary is between 50000 and 100000:
+**The one fact/formula you need:** BETWEEN = filters values inside a RANGE, INCLUSIVE of both endpoints: BETWEEN 10 AND 50 includes 10 and 50.
 
-  ```sql
-  SELECT * FROM employees WHERE salary BETWEEN 50000 AND 100000;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the BETWEEN operator.
-* **Conclusion:** The purpose of the BETWEEN operator is to filter the result set within a specified range.
+**Steps:**
+1. WHERE col BETWEEN low AND high equals col >= low AND col <= high.
+2. Works on numbers, dates, and text.
+3. Filters the result within a specified range → option 1.
+
+**Trap:** Remember BETWEEN is INCLUSIVE — BETWEEN 1 AND 10 covers 1..10, not 2..9.
 
 </details>
 
@@ -1112,16 +1138,16 @@
 
 **Answer:** 1. To check if a column contains NULL values
 
-**Explanation:**
+**What this question is asking:** What IS NULL tests.
 
-* **IS NULL Operator:** The IS NULL operator is used to check if a column contains NULL values. It is often used in WHERE clauses to filter rows where a column's value is NULL.
-* **Example:** You can select employees who do not have a manager:
+**The one fact/formula you need:** NULL means "no value / unknown", so = NULL never matches — you MUST write IS NULL to find missing values.
 
-  ```sql
-  SELECT * FROM employees WHERE manager_id IS NULL;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the IS NULL operator.
-* **Conclusion:** The purpose of the IS NULL operator is to check if a column contains NULL values.
+**Steps:**
+1. NULL is not a value, so any = comparison with it returns "unknown" (no rows).
+2. IS NULL (and IS NOT NULL) are the only correct tests.
+3. Checks if a column contains NULL values → option 1.
+
+**Trap:** WHERE col = NULL silently returns NOTHING — the single most common SQL beginner bug.
 
 </details>
 
@@ -1138,16 +1164,16 @@
 
 **Answer:** 1. To check if a column does not contain NULL values
 
-**Explanation:**
+**What this question is asking:** What IS NOT NULL tests.
 
-* **IS NOT NULL Operator:** The IS NOT NULL operator is used to check if a column does not contain NULL values. It is often used in WHERE clauses to filter rows where a column's value is not NULL.
-* **Example:** You can select employees who have a manager:
+**The one fact/formula you need:** IS NOT NULL = keeps only rows where the column HAS a value — it filters out missing/unknown entries.
 
-  ```sql
-  SELECT * FROM employees WHERE manager_id IS NOT NULL;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the IS NOT NULL operator.
-* **Conclusion:** The purpose of the IS NOT NULL operator is to check if a column does not contain NULL values.
+**Steps:**
+1. It is the exact mirror of IS NULL.
+2. Used to exclude rows with missing data, e.g., WHERE email IS NOT NULL.
+3. Checks the column does not contain NULL → option 1.
+
+**Trap:** <> NULL or != NULL does NOT work — NULL comparisons are unknown, so only IS [NOT] NULL is valid.
 
 </details>
 
@@ -1164,16 +1190,16 @@
 
 **Answer:** 1. To check if a subquery returns any rows
 
-**Explanation:**
+**What this question is asking:** What the EXISTS operator tests.
 
-* **EXISTS Operator:** The EXISTS operator is used to check if a subquery returns any rows. It is often used in WHERE clauses to filter rows based on the existence of related data in another table.
-* **Example:** You can select employees who have at least one order:
+**The one fact/formula you need:** EXISTS = true if the subquery returns AT LEAST ONE row — it checks existence, not values, and the engine can stop at the first match.
 
-  ```sql
-  SELECT * FROM employees e WHERE EXISTS (SELECT 1 FROM orders o WHERE o.employee_id = e.employee_id);
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the EXISTS operator.
-* **Conclusion:** The purpose of the EXISTS operator is to check if a subquery returns any rows.
+**Steps:**
+1. WHERE EXISTS (subquery) keeps the outer rows for which the subquery finds something.
+2. It does not care how many rows the subquery returns.
+3. Checks if a subquery returns any rows → option 1.
+
+**Trap:** EXISTS means "at least one row", not "all rows" or a count — use aggregate subqueries when you need amounts.
 
 </details>
 
@@ -1190,16 +1216,16 @@
 
 **Answer:** 1. To check if a subquery does not return any rows
 
-**Explanation:**
+**What this question is asking:** What NOT EXISTS tests.
 
-* **NOT EXISTS Operator:** The NOT EXISTS operator is used to check if a subquery does not return any rows. It is often used in WHERE clauses to filter rows based on the absence of related data in another table.
-* **Example:** You can select employees who do not have any orders:
+**The one fact/formula you need:** NOT EXISTS = true when the subquery returns ZERO rows — the standard way to find records that LACK related data (anti-join).
 
-  ```sql
-  SELECT * FROM employees e WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.employee_id = e.employee_id);
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the NOT EXISTS operator.
-* **Conclusion:** The purpose of the NOT EXISTS operator is to check if a subquery does not return any rows.
+**Steps:**
+1. Keep the outer rows for which the subquery finds NOTHING.
+2. Classic use: employees who have no assigned department.
+3. Checks the subquery does not return any rows → option 1.
+
+**Trap:** NOT EXISTS does not mean "the subquery is false" — it specifically means the subquery came back EMPTY.
 
 </details>
 
@@ -1216,22 +1242,16 @@
 
 **Answer:** 1. To perform conditional logic in SQL queries
 
-**Explanation:**
+**What this question is asking:** What the CASE statement does in SQL.
 
-* **CASE Statement:** The CASE statement is used to perform conditional logic in SQL queries. It allows you to return different values based on specified conditions.
-* **Example:** You can categorize employees based on their salary:
+**The one fact/formula you need:** CASE = IF-THEN-ELSE logic INSIDE a query — it returns different values or labels depending on which condition a row satisfies.
 
-  ```sql
-  SELECT name, salary,
-    CASE
-      WHEN salary > 100000 THEN 'High'
-      WHEN salary BETWEEN 50000 AND 100000 THEN 'Medium'
-      ELSE 'Low'
-    END AS salary_category
-  FROM employees;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the CASE statement.
-* **Conclusion:** The purpose of the CASE statement is to perform conditional logic in SQL queries.
+**Steps:**
+1. Form: CASE WHEN cond1 THEN r1 WHEN cond2 THEN r2 ELSE default END.
+2. It is evaluated row by row inside SELECT, WHERE, ORDER BY, and more.
+3. Performs conditional logic in queries → option 1.
+
+**Trap:** CASE is not a loop or a stored program — it is an EXPRESSION that yields exactly one value per row.
 
 </details>
 
@@ -1248,16 +1268,16 @@
 
 **Answer:** 1. To return the first non-NULL value in a list of arguments
 
-**Explanation:**
+**What this question is asking:** What the COALESCE function does.
 
-* **COALESCE Function:** The COALESCE function is used to return the first non-NULL value in a list of arguments. It is often used to handle NULL values in SQL queries.
-* **Example:** You can return the first non-NULL value from a list of columns:
+**The one fact/formula you need:** COALESCE(a, b, c, ...) = returns the FIRST argument that is NOT NULL — the standard default-substitution tool.
 
-  ```sql
-  SELECT COALESCE(column1, column2, column3, 'Default') FROM table1;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the COALESCE function.
-* **Conclusion:** The purpose of the COALESCE function is to return the first non-NULL value in a list of arguments.
+**Steps:**
+1. Arguments are inspected left to right.
+2. The first non-NULL one wins; if every argument is NULL, the result is NULL.
+3. Returns the first non-NULL value in a list → option 1.
+
+**Trap:** COALESCE does not count or replace ALL NULLs — it picks the FIRST non-NULL argument; supply one as a default if everything could be NULL.
 
 </details>
 
@@ -1274,16 +1294,16 @@
 
 **Answer:** 1. To return NULL if two expressions are equal, otherwise return the first expression
 
-**Explanation:**
+**What this question is asking:** What the NULLIF function does.
 
-* **NULLIF Function:** The NULLIF function is used to return NULL if two expressions are equal, otherwise it returns the first expression. It is often used to handle specific cases where you want to return NULL for certain values.
-* **Example:** You can return NULL if two columns have the same value:
+**The one fact/formula you need:** NULLIF(a, b) = returns NULL if a = b, otherwise returns a — the classic trick to AVOID division by zero: x / NULLIF(y, 0).
 
-  ```sql
-  SELECT NULLIF(column1, column2) FROM table1;
-  ```
-* **GROUP BY, Encryption, and Deletion:** These are not the purposes of the NULLIF function.
-* **Conclusion:** The purpose of the NULLIF function is to return NULL if two expressions are equal, otherwise return the first expression.
+**Steps:**
+1. The two expressions are compared.
+2. If equal → the result is NULL; if different → the result is the first expression.
+3. Returns NULL when equal, else the first expression → option 1.
+
+**Trap:** NULLIF is the opposite of COALESCE: NULLIF MANUFACTURES a NULL on equality; COALESCE HUNTS for a non-NULL value.
 
 </details>
 
@@ -1300,13 +1320,16 @@
 
 **Answer:** 1. A sequence of operations performed as a single logical unit of work
 
-**Explanation:**
+**What this question is asking:** The definition of a database transaction.
 
-* **Transaction:** A transaction is a sequence of operations performed as a single logical unit of work in a database. It ensures that either all operations within the transaction are completed successfully, or none are.
-* **ACID Properties:** Transactions follow the ACID properties (Atomicity, Consistency, Isolation, Durability) to ensure data integrity.
-* **Single SQL Query:** While a single SQL query can be part of a transaction, a transaction typically consists of multiple queries.
-* **Backup and Compression:** These are not related to transactions.
-* **Conclusion:** A transaction is a sequence of operations performed as a single logical unit of work.
+**The one fact/formula you need:** Transaction = a sequence of operations performed as ONE logical unit of work — all of it succeeds or none of it does (atomicity).
+
+**Steps:**
+1. Example: a funds transfer = debit + credit; both must happen or neither.
+2. A single query is just a statement; backups and compression are maintenance operations.
+3. Single logical unit of work → option 1.
+
+**Trap:** A transaction can contain MANY statements — it is defined by atomicity, not by being "one query".
 
 </details>
 
@@ -1323,14 +1346,16 @@
 
 **Answer:** 1. To save the changes made during the transaction permanently
 
-**Explanation:**
+**What this question is asking:** What COMMIT does to a transaction's changes.
 
-* **COMMIT Statement:** The COMMIT statement is used to save the changes made during the transaction permanently. Once a transaction is committed, the changes are written to the database and cannot be rolled back.
-* **Permanent Changes:** After a COMMIT, the changes are durable and will persist even if the system crashes.
-* **Undo Changes:** The ROLLBACK statement is used to undo changes, not COMMIT.
-* **Start New Transaction:** The BEGIN or START TRANSACTION statement is used to start a new transaction.
-* **Compression:** COMMIT has no relation to database compression.
-* **Conclusion:** The purpose of the COMMIT statement is to save the changes made during the transaction permanently.
+**The one fact/formula you need:** COMMIT = make the transaction's changes PERMANENT — after it, they can never be rolled back.
+
+**Steps:**
+1. Until COMMIT, changes are tentative (visible only inside the transaction).
+2. COMMIT writes them permanently into the database.
+3. Saving changes permanently → option 1.
+
+**Trap:** "Undo the changes" (option 2) is ROLLBACK — the exact opposite; COMMIT is the "keep it" button.
 
 </details>
 
@@ -1347,14 +1372,16 @@
 
 **Answer:** 1. To undo the changes made during the transaction
 
-**Explanation:**
+**What this question is asking:** What ROLLBACK does to a transaction's changes.
 
-* **ROLLBACK Statement:** The ROLLBACK statement is used to undo the changes made during the transaction. It reverts the database to its state before the transaction began.
-* **Undo Changes:** If an error occurs during the transaction, ROLLBACK can be used to ensure that no partial changes are saved.
-* **Save Changes:** The COMMIT statement is used to save changes, not ROLLBACK.
-* **Start New Transaction:** The BEGIN or START TRANSACTION statement is used to start a new transaction.
-* **Compression:** ROLLBACK has no relation to database compression.
-* **Conclusion:** The purpose of the ROLLBACK statement is to undo the changes made during the transaction.
+**The one fact/formula you need:** ROLLBACK = UNDO everything in the current uncommitted transaction, restoring the pre-transaction state.
+
+**Steps:**
+1. Used after an error or when the user cancels mid-operation.
+2. All changes since the transaction began (or last savepoint) are erased.
+3. Undoing the transaction's changes → option 1.
+
+**Trap:** "Save permanently" (option 2) is COMMIT — ROLL the changes BACK = undo.
 
 </details>
 
@@ -1371,14 +1398,16 @@
 
 **Answer:** 1. A situation where two or more transactions are waiting indefinitely for one another to release locks on resources
 
-**Explanation:**
+**What this question is asking:** What a deadlock in a database is.
 
-* **Deadlock:** A deadlock occurs when two or more transactions are waiting indefinitely for one another to release locks on resources. Each transaction holds a lock that the other transaction needs, creating a cycle of waiting.
-* **Indefinite Wait:** Deadlocks can cause transactions to hang indefinitely, leading to system performance issues.
-* **Resource Wait:** While waiting for a resource is part of a deadlock, the key aspect is the cyclic dependency between transactions.
-* **Transaction Abort:** Deadlocks are often resolved by aborting one of the transactions, but this is not the definition of a deadlock.
-* **Compression:** Deadlocks are unrelated to database compression.
-* **Conclusion:** A deadlock is a situation where two or more transactions are waiting indefinitely for one another to release locks on resources.
+**The one fact/formula you need:** Deadlock = two or more transactions each hold a lock the OTHER needs — a circular wait where nobody can proceed.
+
+**Steps:**
+1. Transaction A locks row 1 and wants row 2; transaction B locks row 2 and wants row 1.
+2. Each waits forever for the other to release — neither can finish.
+3. Indefinite mutual waiting on locks → option 1.
+
+**Trap:** Option 2 (waiting for a resource that is never released) describes starvation/timeout, not deadlock — deadlock requires the CYCLE of mutual waiting.
 
 </details>
 
@@ -1395,14 +1424,16 @@
 
 **Answer:** 1. To set a point within a transaction to which you can later roll back
 
-**Explanation:**
+**What this question is asking:** What SAVEPOINT does inside a transaction.
 
-* **SAVEPOINT Statement:** The SAVEPOINT statement is used to set a point within a transaction to which you can later roll back. It allows partial rollback of a transaction.
-* **Partial Rollback:** If an error occurs after a SAVEPOINT, you can roll back to that point without undoing the entire transaction.
-* **Save Changes:** The COMMIT statement is used to save changes, not SAVEPOINT.
-* **Start New Transaction:** The BEGIN or START TRANSACTION statement is used to start a new transaction.
-* **Compression:** SAVEPOINT has no relation to database compression.
-* **Conclusion:** The purpose of the SAVEPOINT statement is to set a point within a transaction to which you can later roll back.
+**The one fact/formula you need:** SAVEPOINT = a MARKER within a transaction; ROLLBACK TO it undoes only the work AFTER the marker.
+
+**Steps:**
+1. One transaction can hold several savepoints.
+2. Partial rollback keeps the work done before the marker.
+3. A point within a transaction to roll back to → option 1.
+
+**Trap:** SAVEPOINT does not SAVE anything permanently — that is COMMIT; it just names an undo checkpoint.
 
 </details>
 
@@ -1419,13 +1450,16 @@
 
 **Answer:** 1. A virtual table based on the result set of a SQL query
 
-**Explanation:**
+**What this question is asking:** What a view is.
 
-* **View:** A view is a virtual table that is based on the result set of a SQL query. It does not store data itself but provides a way to present data from one or more tables in a specific format.
-* **Virtual Table:** Views are not physical tables; they are dynamically generated based on the underlying tables.
-* **Physical Table:** A physical table stores data, but a view does not.
-* **Backup and Compression:** Views are not related to backups or compression.
-* **Conclusion:** A view is a virtual table based on the result set of a SQL query.
+**The one fact/formula you need:** View = a VIRTUAL table — a saved query; it shows base-table data but stores nothing itself.
+
+**Steps:**
+1. CREATE VIEW stores a SELECT under a name.
+2. Querying it runs that query against the underlying tables.
+3. Virtual table based on a query's result → option 1.
+
+**Trap:** "Physical table that stores data" (option 2) is a BASE table — a view is just saved logic.
 
 </details>
 
@@ -1442,13 +1476,16 @@
 
 **Answer:** 1. To automatically execute a set of SQL statements in response to certain events
 
-**Explanation:**
+**What this question is asking:** What a trigger does.
 
-* **Trigger:** A trigger is a database object that automatically executes a set of SQL statements in response to certain events, such as INSERT, UPDATE, or DELETE operations on a table.
-* **Automation:** Triggers are used to enforce business rules, maintain data integrity, and automate repetitive tasks.
-* **Compression and Backup:** Triggers are not used for compression or backup.
-* **Create Table:** Triggers do not create tables; they respond to events on existing tables.
-* **Conclusion:** The purpose of a trigger is to automatically execute a set of SQL statements in response to certain events.
+**The one fact/formula you need:** Trigger = code that fires AUTOMATICALLY when an event (INSERT/UPDATE/DELETE) occurs on a table — nobody calls it.
+
+**Steps:**
+1. You define it once: WHEN this event happens, run these statements.
+2. The DBMS fires it on every matching event.
+3. Automatic execution in response to events → option 1.
+
+**Trap:** Compression, backup, and table creation are maintenance DDL tasks — a trigger is event-driven LOGIC.
 
 </details>
 
@@ -1465,13 +1502,16 @@
 
 **Answer:** 1. A precompiled collection of SQL statements that can be executed as a single unit
 
-**Explanation:**
+**What this question is asking:** What a stored procedure is.
 
-* **Stored Procedure:** A stored procedure is a precompiled collection of SQL statements that can be executed as a single unit. It is stored in the database and can be invoked by applications or other procedures.
-* **Precompiled:** Stored procedures are precompiled, which improves performance by reducing the need for repeated parsing and compilation.
-* **Backup and Compression:** Stored procedures are not related to backups or compression.
-* **Virtual Table:** A view is a virtual table, not a stored procedure.
-* **Conclusion:** A stored procedure is a precompiled collection of SQL statements that can be executed as a single unit.
+**The one fact/formula you need:** Stored procedure = SQL statements SAVED IN THE DATABASE, precompiled, executed as one callable unit.
+
+**Steps:**
+1. The code lives server-side; applications CALL it by name.
+2. Precompiled once and reused — faster and safer than sending raw SQL.
+3. Precompiled collection executed as a single unit → option 1.
+
+**Trap:** Option 4 (virtual table) describes a VIEW — a procedure is stored CODE, not a data structure.
 
 </details>
 
@@ -1488,13 +1528,16 @@
 
 **Answer:** 1. To traverse and manipulate the result set of a query row by row
 
-**Explanation:**
+**What this question is asking:** What a cursor is for.
 
-* **Cursor:** A cursor is a database object used to traverse and manipulate the result set of a query row by row. It allows for sequential processing of rows in a result set.
-* **Row-by-Row Processing:** Cursors are useful when you need to perform operations on each row individually, such as updating or deleting rows based on certain conditions.
-* **Compression and Backup:** Cursors are not used for compression or backup.
-* **Create Table:** Cursors do not create tables; they process existing data.
-* **Conclusion:** The purpose of a cursor is to traverse and manipulate the result set of a query row by row.
+**The one fact/formula you need:** Cursor = a pointer that walks a query's result set ONE ROW AT A TIME for row-by-row processing.
+
+**Steps:**
+1. Set-based SQL returns many rows at once; sometimes logic must handle each row individually.
+2. The cursor FETCHes rows sequentially and lets you act on each.
+3. Traverse and manipulate a result set row by row → option 1.
+
+**Trap:** A cursor is not a storage or maintenance tool (backup/compression options) — it is row-level ITERATION over query results.
 
 </details>
 
@@ -1511,14 +1554,16 @@
 
 **Answer:** 1. To group rows that have the same values in specified columns into summary rows
 
-**Explanation:**
+**What this question is asking:** What GROUP BY does.
 
-* **GROUP BY Clause:** The GROUP BY clause is used to group rows that have the same values in specified columns into summary rows. It is often used with aggregate functions like COUNT, SUM, AVG, etc.
-* **Summary Rows:** For example, if you want to count the number of employees in each department, you would use GROUP BY to group the rows by department and then use COUNT to get the number of employees in each group.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not GROUP BY.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, not GROUP BY.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not GROUP BY.
-* **Conclusion:** The purpose of the GROUP BY clause is to group rows that have the same values in specified columns into summary rows.
+**The one fact/formula you need:** GROUP BY = collapse rows sharing values in the given columns into ONE summary row per group — used with COUNT/SUM/AVG.
+
+**Steps:**
+1. Rows with the same group-key value are gathered.
+2. Each group outputs one aggregate summary row.
+3. Same-value rows grouped into summaries → option 1.
+
+**Trap:** Option 3 (filter rows based on a condition) is WHERE's job — GROUP BY MERGES rows; it does not remove them.
 
 </details>
 
@@ -1535,14 +1580,17 @@
 
 **Answer:** 1. To filter groups based on a condition
 
-**Explanation:**
+**What this question is asking:** What HAVING does.
 
-* **HAVING Clause:** The HAVING clause is used to filter groups based on a condition. It is often used with the GROUP BY clause to filter groups after they have been created.
-* **Filter Groups:** For example, if you want to find departments with more than 10 employees, you would use GROUP BY to group the rows by department and then use HAVING to filter the groups.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not HAVING.
-* **Filter Rows:** The WHERE clause is used to filter rows based on a condition, not HAVING.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not HAVING.
-* **Conclusion:** The purpose of the HAVING clause is to filter groups based on a condition.
+**The one fact/formula you need:** HAVING = filter GROUPS after aggregation — WHERE filters individual rows BEFORE grouping.
+
+**Steps:**
+1. WHERE applies first, row by row.
+2. GROUP BY then forms the groups.
+3. HAVING drops groups failing the condition, e.g., HAVING COUNT(*) > 5.
+4. Filters groups based on a condition → option 1.
+
+**Trap:** Option 3 ("filter rows based on a condition") is the WHERE distractor — HAVING acts on GROUPS, and aggregate conditions cannot go in WHERE.
 
 </details>
 
@@ -1559,14 +1607,16 @@
 
 **Answer:** 1. To sort the result set in ascending or descending order
 
-**Explanation:**
+**What this question is asking:** What ORDER BY does.
 
-* **ORDER BY Clause:** The ORDER BY clause is used to sort the result set in ascending or descending order based on one or more columns.
-* **Sorting:** For example, if you want to sort employees by their salary in descending order, you would use ORDER BY salary DESC.
-* **Grouping:** The GROUP BY clause is used to group rows, not ORDER BY.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, not ORDER BY.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not ORDER BY.
-* **Conclusion:** The purpose of the ORDER BY clause is to sort the result set in ascending or descending order.
+**The one fact/formula you need:** ORDER BY = sorts the final result set by one or more columns, ascending (default) or descending.
+
+**Steps:**
+1. It runs after rows are selected (and after GROUP BY, if present).
+2. ORDER BY col ASC/DESC decides the arrangement.
+3. Sorting the result set → option 1.
+
+**Trap:** Option 2 is GROUP BY — which SUMMARIZES rows; ORDER BY only puts them in order.
 
 </details>
 
@@ -1583,14 +1633,16 @@
 
 **Answer:** 1. To eliminate duplicate rows from the result set
 
-**Explanation:**
+**What this question is asking:** What DISTINCT does.
 
-* **DISTINCT Keyword:** The DISTINCT keyword is used to eliminate duplicate rows from the result set. It ensures that only unique rows are returned.
-* **Eliminate Duplicates:** For example, if you want to find all unique department names from an employee table, you would use SELECT DISTINCT department FROM employees.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DISTINCT.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, not DISTINCT.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DISTINCT.
-* **Conclusion:** The purpose of the DISTINCT keyword is to eliminate duplicate rows from the result set.
+**The one fact/formula you need:** DISTINCT = removes duplicate ROWS from a SELECT's output so each returned row is unique.
+
+**Steps:**
+1. SELECT DISTINCT col drops repeated values of col.
+2. It applies to whole-row combinations.
+3. Eliminates duplicate rows from the result → option 1.
+
+**Trap:** DISTINCT does not DELETE anything from the table (option 4 territory) — it only hides duplicates in the OUTPUT.
 
 </details>
 
@@ -1607,14 +1659,16 @@
 
 **Answer:** 1. To combine the result sets of two or more SELECT statements into a single result set
 
-**Explanation:**
+**What this question is asking:** What UNION does.
 
-* **UNION Operator:** The UNION operator is used to combine the result sets of two or more SELECT statements into a single result set. It removes duplicate rows by default.
-* **Combine Result Sets:** For example, if you want to combine the results of two queries that retrieve employee names from different departments, you would use UNION.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not UNION.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, not UNION.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not UNION.
-* **Conclusion:** The purpose of the UNION operator is to combine the result sets of two or more SELECT statements into a single result set.
+**The one fact/formula you need:** UNION = stacks two or more SELECT results into one result set (same column structure), removing duplicate rows.
+
+**Steps:**
+1. Every SELECT must return matching column counts and types.
+2. Results are concatenated vertically, then de-duplicated.
+3. Combining result sets into one → option 1.
+
+**Trap:** UNION combines ROWS vertically — it is not a JOIN, which merges COLUMNS across tables via a related key.
 
 </details>
 
@@ -1631,14 +1685,16 @@
 
 **Answer:** 1. To combine rows from two or more tables based on a related column between them
 
-**Explanation:**
+**What this question is asking:** What a JOIN does.
 
-* **JOIN Clause:** The JOIN clause is used to combine rows from two or more tables based on a related column between them. It allows you to retrieve data from multiple tables in a single query.
-* **Combine Rows:** For example, if you want to retrieve employee names along with their department names, you would use a JOIN between the employee and department tables.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not JOIN.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, not JOIN.
-* **Eliminate Duplicates:** The DISTINCT keyword is used to eliminate duplicate rows, not JOIN.
-* **Conclusion:** The purpose of the JOIN clause is to combine rows from two or more tables based on a related column between them.
+**The one fact/formula you need:** JOIN = combine ROWS from two or more tables based on a RELATED column (typically FK = PK).
+
+**Steps:**
+1. Related data lives in separate tables; a join stitches matching rows back together.
+2. Main types: INNER, LEFT, RIGHT, FULL, CROSS.
+3. Combining rows via a related column → option 1.
+
+**Trap:** Sorting (option 2) is ORDER BY's job — a join MERGES rows, it does not arrange them.
 
 </details>
 
@@ -1655,13 +1711,16 @@
 
 **Answer:** 1. To return only the rows that have matching values in both tables
 
-**Explanation:**
+**What this question is asking:** What INNER JOIN returns.
 
-* **INNER JOIN:** The INNER JOIN returns only the rows that have matching values in both tables. It excludes rows that do not have a match in the other table.
-* **Matching Values:** For example, if you want to retrieve employees who belong to a department, you would use INNER JOIN between the employee and department tables.
-* **Left and Right Tables:** The LEFT JOIN and RIGHT JOIN return all rows from one table and the matched rows from the other table, but INNER JOIN does not.
-* **NULLs:** The FULL OUTER JOIN returns all rows from both tables, with NULLs where there are no matches, but INNER JOIN does not.
-* **Conclusion:** The purpose of the INNER JOIN is to return only the rows that have matching values in both tables.
+**The one fact/formula you need:** INNER JOIN = ONLY rows matching in BOTH tables — unmatched rows are dropped entirely.
+
+**Steps:**
+1. Apply the join condition across the two tables.
+2. Keep only pairs where the condition is true.
+3. Matching rows only → option 1.
+
+**Trap:** Options 2-4 describe LEFT/RIGHT/FULL joins, which keep unmatched rows with NULLs — INNER keeps nothing extra.
 
 </details>
 
@@ -1678,14 +1737,16 @@
 
 **Answer:** 1. To return all rows from the left table and the matched rows from the right table
 
-**Explanation:**
+**What this question is asking:** What LEFT JOIN returns.
 
-* **LEFT JOIN:** The LEFT JOIN returns all rows from the left table and the matched rows from the right table. If there is no match, the result is NULL on the side of the right table.
-* **All Rows from Left Table:** For example, if you want to retrieve all employees, including those who do not belong to a department, you would use LEFT JOIN between the employee and department tables.
-* **Matching Values:** The INNER JOIN returns only the rows that have matching values in both tables, but LEFT JOIN does not.
-* **Right Table:** The RIGHT JOIN returns all rows from the right table and the matched rows from the left table, but LEFT JOIN does not.
-* **NULLs:** The FULL OUTER JOIN returns all rows from both tables, with NULLs where there are no matches, but LEFT JOIN does not.
-* **Conclusion:** The purpose of the LEFT JOIN is to return all rows from the left table and the matched rows from the right table.
+**The one fact/formula you need:** LEFT JOIN = ALL rows of the LEFT table + matched rows from the right; unmatched right columns become NULL.
+
+**Steps:**
+1. The left table appears completely, guaranteed.
+2. Where the right table has no match, its columns are NULL.
+3. All left rows plus matched right rows → option 1.
+
+**Trap:** Option 2 is INNER JOIN, which DROPS unmatched left rows — a LEFT JOIN never drops left-table rows.
 
 </details>
 
@@ -1702,14 +1763,16 @@
 
 **Answer:** 1. To return all rows from the right table and the matched rows from the left table
 
-**Explanation:**
+**What this question is asking:** What RIGHT JOIN returns.
 
-* **RIGHT JOIN:** The RIGHT JOIN returns all rows from the right table and the matched rows from the left table. If there is no match, the result is NULL on the side of the left table.
-* **All Rows from Right Table:** For example, if you want to retrieve all departments, including those that do not have any employees, you would use RIGHT JOIN between the employee and department tables.
-* **Matching Values:** The INNER JOIN returns only the rows that have matching values in both tables, but RIGHT JOIN does not.
-* **Left Table:** The LEFT JOIN returns all rows from the left table and the matched rows from the right table, but RIGHT JOIN does not.
-* **NULLs:** The FULL OUTER JOIN returns all rows from both tables, with NULLs where there are no matches, but RIGHT JOIN does not.
-* **Conclusion:** The purpose of the RIGHT JOIN is to return all rows from the right table and the matched rows from the left table.
+**The one fact/formula you need:** RIGHT JOIN = ALL rows of the RIGHT table + matched rows from the left; unmatched left columns become NULL.
+
+**Steps:**
+1. Mirror image of LEFT JOIN — the right table is the guaranteed one.
+2. Left columns with no match are filled with NULL.
+3. All right rows plus matched left rows → option 1.
+
+**Trap:** Option 3 is the LEFT JOIN — read the option wording carefully; "RIGHT" means the RIGHT table survives in full.
 
 </details>
 
@@ -1726,13 +1789,16 @@
 
 **Answer:** 1. To return all rows from both tables, with NULLs where there are no matches
 
-**Explanation:**
+**What this question is asking:** What FULL OUTER JOIN returns.
 
-* **FULL OUTER JOIN:** The FULL OUTER JOIN returns all rows from both tables, with NULLs where there are no matches. It combines the results of both LEFT JOIN and RIGHT JOIN.
-* **All Rows from Both Tables:** For example, if you want to retrieve all employees and all departments, including those that do not have a match, you would use FULL OUTER JOIN between the employee and department tables.
-* **Matching Values:** The INNER JOIN returns only the rows that have matching values in both tables, but FULL OUTER JOIN does not.
-* **Left and Right Tables:** The LEFT JOIN and RIGHT JOIN return all rows from one table and the matched rows from the other table, but FULL OUTER JOIN does not.
-* **Conclusion:** The purpose of the FULL OUTER JOIN is to return all rows from both tables, with NULLs where there are no matches.
+**The one fact/formula you need:** FULL OUTER JOIN = ALL rows from BOTH tables, NULLs wherever one side has no match (LEFT join union RIGHT join).
+
+**Steps:**
+1. Take every matched pair — but also keep every unmatched row from each side.
+2. Missing-side columns are filled with NULL.
+3. All rows from both tables, NULLs where no match → option 1.
+
+**Trap:** INNER (option 2) drops unmatched rows from BOTH sides — FULL is the "keep everything" extreme.
 
 </details>
 
@@ -1749,13 +1815,16 @@
 
 **Answer:** 1. To return the Cartesian product of the two tables
 
-**Explanation:**
+**What this question is asking:** What CROSS JOIN returns.
 
-* **CROSS JOIN:** The CROSS JOIN returns the Cartesian product of the two tables, meaning it combines each row of the first table with each row of the second table.
-* **Cartesian Product:** For example, if Table A has 3 rows and Table B has 2 rows, a CROSS JOIN between them will return 6 rows (3 x 2).
-* **Matching Values:** The INNER JOIN returns only the rows that have matching values in both tables, but CROSS JOIN does not.
-* **Left and Right Tables:** The LEFT JOIN and RIGHT JOIN return all rows from one table and the matched rows from the other table, but CROSS JOIN does not.
-* **Conclusion:** The purpose of the CROSS JOIN is to return the Cartesian product of the two tables.
+**The one fact/formula you need:** CROSS JOIN = Cartesian product: EVERY row of table 1 paired with EVERY row of table 2 → (rows in A) x (rows in B).
+
+**Steps:**
+1. There is no join condition — all combinations are generated blindly.
+2. Example: 3 rows x 4 rows = 12 result rows.
+3. The Cartesian product of the two tables → option 1.
+
+**Trap:** INNER JOIN (option 2) keeps only MATCHING pairs — CROSS keeps ALL pairs, which is why it is usually avoided on big tables.
 
 </details>
 
@@ -1772,14 +1841,16 @@
 
 **Answer:** 1. To test for the existence of any record in a subquery
 
-**Explanation:**
+**What this question is asking:** What EXISTS tests.
 
-* **EXISTS Operator:** The EXISTS operator is used to test for the existence of any record in a subquery. It returns TRUE if the subquery returns one or more records, and FALSE otherwise.
-* **Existence Check:** For example, if you want to find employees who have at least one order, you would use EXISTS with a subquery that checks for orders.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not EXISTS.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but EXISTS is specifically for checking the existence of records in a subquery.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not EXISTS.
-* **Conclusion:** The purpose of the EXISTS operator is to test for the existence of any record in a subquery.
+**The one fact/formula you need:** EXISTS = true if the subquery returns AT LEAST ONE row — it checks existence, and the engine can stop at the first match.
+
+**Steps:**
+1. WHERE EXISTS (subquery) keeps outer rows for which the subquery finds something.
+2. The number of rows returned does not matter.
+3. Testing for existence of any record in a subquery → option 1.
+
+**Trap:** EXISTS means "at least one row" — not "all rows" and not a count; use aggregates when you need amounts.
 
 </details>
 
@@ -1796,14 +1867,16 @@
 
 **Answer:** 1. To test for the non-existence of any record in a subquery
 
-**Explanation:**
+**What this question is asking:** What NOT EXISTS tests.
 
-* **NOT EXISTS Operator:** The NOT EXISTS operator is used to test for the non-existence of any record in a subquery. It returns TRUE if the subquery returns no records, and FALSE otherwise.
-* **Non-Existence Check:** For example, if you want to find employees who have no orders, you would use NOT EXISTS with a subquery that checks for orders.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not NOT EXISTS.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but NOT EXISTS is specifically for checking the non-existence of records in a subquery.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not NOT EXISTS.
-* **Conclusion:** The purpose of the NOT EXISTS operator is to test for the non-existence of any record in a subquery.
+**The one fact/formula you need:** NOT EXISTS = true when the subquery returns ZERO rows — the standard way to find records LACKING related data (anti-join).
+
+**Steps:**
+1. Keep outer rows for which the subquery finds NOTHING.
+2. Classic use: employees with no assigned department.
+3. Testing non-existence of any record → option 1.
+
+**Trap:** NOT EXISTS does not mean "the subquery is false" — it specifically means the subquery came back EMPTY.
 
 </details>
 
@@ -1820,14 +1893,16 @@
 
 **Answer:** 1. To perform conditional logic in SQL queries
 
-**Explanation:**
+**What this question is asking:** What CASE does in SQL.
 
-* **CASE Statement:** The CASE statement is used to perform conditional logic in SQL queries. It allows you to return different values based on specified conditions.
-* **Conditional Logic:** For example, if you want to categorize employees based on their salary, you would use a CASE statement to return different categories.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not CASE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but CASE is used for conditional logic within the SELECT statement.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not CASE.
-* **Conclusion:** The purpose of the CASE statement is to perform conditional logic in SQL queries.
+**The one fact/formula you need:** CASE = IF-THEN-ELSE logic INSIDE a query — returns different values or labels per row condition.
+
+**Steps:**
+1. Form: CASE WHEN cond1 THEN r1 WHEN cond2 THEN r2 ELSE default END.
+2. Evaluated row by row inside SELECT, WHERE, ORDER BY, and more.
+3. Conditional logic in queries → option 1.
+
+**Trap:** CASE is not a loop or stored program — it is an EXPRESSION yielding exactly one value per row.
 
 </details>
 
@@ -1844,14 +1919,16 @@
 
 **Answer:** 1. To return the first non-NULL value in a list of arguments
 
-**Explanation:**
+**What this question is asking:** What COALESCE does.
 
-* **COALESCE Function:** The COALESCE function is used to return the first non-NULL value in a list of arguments. It is often used to handle NULL values in SQL queries.
-* **First Non-NULL Value:** For example, if you want to return the first non-NULL value from a list of columns, you would use COALESCE(column1, column2, column3).
-* **Sorting:** The ORDER BY clause is used to sort the result set, not COALESCE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but COALESCE is used to handle NULL values.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not COALESCE.
-* **Conclusion:** The purpose of the COALESCE function is to return the first non-NULL value in a list of arguments.
+**The one fact/formula you need:** COALESCE(a, b, c, ...) = returns the FIRST argument that is NOT NULL — the default-substitution tool.
+
+**Steps:**
+1. Arguments are inspected left to right.
+2. The first non-NULL one wins; if all are NULL, the result is NULL.
+3. First non-NULL value in a list → option 1.
+
+**Trap:** COALESCE does not count or replace ALL NULLs — it picks the FIRST non-NULL argument; supply a default if everything could be NULL.
 
 </details>
 
@@ -1868,14 +1945,16 @@
 
 **Answer:** 1. To return NULL if two expressions are equal, otherwise return the first expression
 
-**Explanation:**
+**What this question is asking:** What NULLIF does.
 
-* **NULLIF Function:** The NULLIF function is used to return NULL if two expressions are equal, otherwise it returns the first expression. It is often used to handle specific cases where you want to return NULL for certain values.
-* **Return NULL:** For example, if you want to return NULL when a column value is equal to a specific value, you would use NULLIF(column, value).
-* **Sorting:** The ORDER BY clause is used to sort the result set, not NULLIF.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but NULLIF is used to handle specific cases where you want to return NULL.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not NULLIF.
-* **Conclusion:** The purpose of the NULLIF function is to return NULL if two expressions are equal, otherwise return the first expression.
+**The one fact/formula you need:** NULLIF(a, b) = returns NULL if a = b, otherwise returns a — the classic divide-by-zero guard: x / NULLIF(y, 0).
+
+**Steps:**
+1. The two expressions are compared.
+2. Equal → NULL; different → the first expression.
+3. NULL on equality, else the first expression → option 1.
+
+**Trap:** NULLIF is the opposite of COALESCE: NULLIF MANUFACTURES a NULL on equality; COALESCE HUNTS for a non-NULL value.
 
 </details>
 
@@ -1892,14 +1971,16 @@
 
 **Answer:** 1. To test whether a value is NULL
 
-**Explanation:**
+**What this question is asking:** What IS NULL tests.
 
-* **IS NULL Operator:** The IS NULL operator is used to test whether a value is NULL. It returns TRUE if the value is NULL, and FALSE otherwise.
-* **Test for NULL:** For example, if you want to find employees who do not have a department, you would use IS NULL in the WHERE clause.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not IS NULL.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, and IS NULL is used to filter rows where a column value is NULL.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not IS NULL.
-* **Conclusion:** The purpose of the IS NULL operator is to test whether a value is NULL.
+**The one fact/formula you need:** NULL means "no value / unknown", so = NULL never matches — you MUST write IS NULL to find missing values.
+
+**Steps:**
+1. NULL is not a value, so any = comparison with it returns "unknown" (no rows).
+2. IS NULL is the only correct test.
+3. Testing whether a value is NULL → option 1.
+
+**Trap:** WHERE col = NULL silently returns NOTHING — the single most common SQL beginner bug.
 
 </details>
 
@@ -1916,14 +1997,16 @@
 
 **Answer:** 1. To test whether a value is not NULL
 
-**Explanation:**
+**What this question is asking:** What IS NOT NULL tests.
 
-* **IS NOT NULL Operator:** The IS NOT NULL operator is used to test whether a value is not NULL. It returns TRUE if the value is not NULL, and FALSE otherwise.
-* **Test for Not NULL:** For example, if you want to find employees who have a department, you would use IS NOT NULL in the WHERE clause.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not IS NOT NULL.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, and IS NOT NULL is used to filter rows where a column value is not NULL.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not IS NOT NULL.
-* **Conclusion:** The purpose of the IS NOT NULL operator is to test whether a value is not NULL.
+**The one fact/formula you need:** IS NOT NULL = keeps only rows where the column HAS a value — it filters out missing/unknown entries.
+
+**Steps:**
+1. Exact mirror of IS NULL.
+2. Used to exclude rows with missing data, e.g., WHERE email IS NOT NULL.
+3. Testing whether a value is not NULL → option 1.
+
+**Trap:** <> NULL or != NULL does NOT work — NULL comparisons are unknown, so only IS [NOT] NULL is valid.
 
 </details>
 
@@ -1940,14 +2023,16 @@
 
 **Answer:** 1. To filter rows based on a range of values
 
-**Explanation:**
+**What this question is asking:** What BETWEEN does.
 
-* **BETWEEN Operator:** The BETWEEN operator is used to filter rows based on a range of values. It returns TRUE if a value is within the specified range, and FALSE otherwise.
-* **Range of Values:** For example, if you want to find employees with a salary between 50000 and 100000, you would use BETWEEN in the WHERE clause.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not BETWEEN.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, and BETWEEN is used to filter rows within a range of values.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not BETWEEN.
-* **Conclusion:** The purpose of the BETWEEN operator is to filter rows based on a range of values.
+**The one fact/formula you need:** BETWEEN = filters values inside a RANGE, INCLUSIVE of both endpoints: BETWEEN 10 AND 50 includes 10 and 50.
+
+**Steps:**
+1. WHERE col BETWEEN low AND high equals col >= low AND col <= high.
+2. Works on numbers, dates, and text.
+3. Filtering rows based on a range → option 1.
+
+**Trap:** Remember BETWEEN is INCLUSIVE — BETWEEN 1 AND 10 covers 1..10, not 2..9; and option 3 is the vague "condition" distractor — BETWEEN is specifically a RANGE test.
 
 </details>
 
@@ -1964,14 +2049,16 @@
 
 **Answer:** 1. To filter rows based on a pattern match
 
-**Explanation:**
+**What this question is asking:** What LIKE does.
 
-* **LIKE Operator:** The LIKE operator is used to filter rows based on a pattern match. It allows you to use wildcard characters (e.g., %, _) to match patterns in strings.
-* **Pattern Match:** For example, if you want to find employees whose names start with "J", you would use LIKE 'J%' in the WHERE clause.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not LIKE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, and LIKE is used to filter rows based on a pattern match.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not LIKE.
-* **Conclusion:** The purpose of the LIKE operator is to filter rows based on a pattern match.
+**The one fact/formula you need:** LIKE = pattern matching on text: % matches any run of characters, _ matches exactly one character.
+
+**Steps:**
+1. Put the pattern in a WHERE clause: WHERE name LIKE 'A%'.
+2. 'A%' = names starting with A; '_o%' = any single character, then "o", then anything.
+3. Filtering rows based on a pattern match → option 1.
+
+**Trap:** = (equality) matches the WHOLE string exactly — LIKE is for partial/pattern matching, not exact values.
 
 </details>
 
@@ -1988,14 +2075,16 @@
 
 **Answer:** 1. To filter rows based on a list of values
 
-**Explanation:**
+**What this question is asking:** What IN does.
 
-* **IN Operator:** The IN operator is used to filter rows based on a list of values. It returns TRUE if a value matches any value in the list, and FALSE otherwise.
-* **List of Values:** For example, if you want to find employees who work in specific departments, you would use IN with a list of department IDs.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not IN.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, and IN is used to filter rows based on a list of values.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not IN.
-* **Conclusion:** The purpose of the IN operator is to filter rows based on a list of values.
+**The one fact/formula you need:** IN = checks whether a value matches ANY value in a LIST (or subquery result) — shorthand for a chain of ORs.
+
+**Steps:**
+1. WHERE col IN ('a','b','c') equals col = 'a' OR col = 'b' OR col = 'c'.
+2. It also works with subqueries: WHERE id IN (SELECT ...).
+3. Filtering rows based on a list of values → option 1.
+
+**Trap:** IN is not BETWEEN — IN tests membership in a DISCRETE LIST; BETWEEN tests a continuous RANGE.
 
 </details>
 
@@ -2012,14 +2101,16 @@
 
 **Answer:** 1. To compare a value to any value in a list or subquery
 
-**Explanation:**
+**What this question is asking:** What the ANY operator does.
 
-* **ANY Operator:** The ANY operator is used to compare a value to any value in a list or subquery. It returns TRUE if the comparison is true for any value in the list or subquery, and FALSE otherwise.
-* **Comparison:** For example, if you want to find employees whose salary is greater than any salary in a specific department, you would use ANY with a subquery.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not ANY.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, and ANY is used to compare a value to any value in a list or subquery.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not ANY.
-* **Conclusion:** The purpose of the ANY operator is to compare a value to any value in a list or subquery.
+**The one fact/formula you need:** ANY = comparison is true if it holds for AT LEAST ONE value in the list/subquery (e.g., > ANY (1,5,9) is true for 2).
+
+**Steps:**
+1. Used with a comparison operator: = ANY, > ANY, < ANY.
+2. One successful comparison among the values is enough.
+3. Comparing a value to any value in a list or subquery → option 1.
+
+**Trap:** ANY means "at least one" — ALL (option 2's territory in Q82) demands EVERY value; swapping them flips the whole result.
 
 </details>
 
@@ -2036,14 +2127,16 @@
 
 **Answer:** 1. To compare a value to all values in a list or subquery
 
-**Explanation:**
+**What this question is asking:** What the ALL operator does.
 
-* **ALL Operator:** The ALL operator is used to compare a value to all values in a list or subquery. It returns TRUE if the comparison is true for all values in the list or subquery, and FALSE otherwise.
-* **Comparison:** For example, if you want to find employees whose salary is greater than all salaries in a specific department, you would use ALL with a subquery.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not ALL.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, and ALL is used to compare a value to all values in a list or subquery.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not ALL.
-* **Conclusion:** The purpose of the ALL operator is to compare a value to all values in a list or subquery.
+**The one fact/formula you need:** ALL = comparison is true only if it holds for EVERY value in the list/subquery (e.g., > ALL (1,5,9) requires being greater than 9).
+
+**Steps:**
+1. Used with a comparison operator: = ALL, > ALL, < ALL.
+2. Every single value must satisfy the comparison.
+3. Comparing a value to all values → option 1.
+
+**Trap:** ALL is stricter than ANY — for "> ALL", think "bigger than the BIGGEST"; for "< ALL", "smaller than the SMALLEST".
 
 </details>
 
@@ -2060,14 +2153,16 @@
 
 **Answer:** 1. To limit the number of rows returned by a query
 
-**Explanation:**
+**What this question is asking:** What LIMIT does.
 
-* **LIMIT Clause:** The LIMIT clause is used to limit the number of rows returned by a query. It is often used to paginate results or to retrieve a specific number of rows.
-* **Limit Rows:** For example, if you want to retrieve only the first 10 employees, you would use LIMIT 10 in the query.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not LIMIT.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but LIMIT is used to limit the number of rows returned.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not LIMIT.
-* **Conclusion:** The purpose of the LIMIT clause is to limit the number of rows returned by a query.
+**The one fact/formula you need:** LIMIT = caps the NUMBER of rows a query returns — the standard pagination tool ("top 10").
+
+**Steps:**
+1. The query finds all matches, but only the first N rows come back.
+2. Common in apps: LIMIT 10 OFFSET 20 for page 3 of size 10.
+3. Limiting the number of rows returned → option 1.
+
+**Trap:** LIMIT does not filter WHICH rows match by content — it just cuts the result short (that is WHERE's job).
 
 </details>
 
@@ -2084,14 +2179,16 @@
 
 **Answer:** 1. To skip a specified number of rows before returning the result set
 
-**Explanation:**
+**What this question is asking:** What OFFSET does.
 
-* **OFFSET Clause:** The OFFSET clause is used to skip a specified number of rows before returning the result set. It is often used in conjunction with the LIMIT clause for pagination.
-* **Skip Rows:** For example, if you want to retrieve employees 11 to 20, you would use OFFSET 10 LIMIT 10 in the query.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not OFFSET.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but OFFSET is used to skip rows.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not OFFSET.
-* **Conclusion:** The purpose of the OFFSET clause is to skip a specified number of rows before returning the result set.
+**The one fact/formula you need:** OFFSET = skips a number of rows before returning results — pairs with LIMIT for pagination.
+
+**Steps:**
+1. The engine walks past the skipped rows silently.
+2. LIMIT then decides how many of the remaining rows to return.
+3. Skipping rows before the result set → option 1.
+
+**Trap:** OFFSET deletes nothing — it only starts the OUTPUT later in the sequence.
 
 </details>
 
@@ -2108,14 +2205,16 @@
 
 **Answer:** 1. To limit the number of rows returned by a query
 
-**Explanation:**
+**What this question is asking:** What the FETCH clause does.
 
-* **FETCH Clause:** The FETCH clause is used to limit the number of rows returned by a query. It is similar to the LIMIT clause but is part of the SQL standard.
-* **Limit Rows:** For example, if you want to retrieve only the first 10 employees, you would use FETCH FIRST 10 ROWS ONLY in the query.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not FETCH.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but FETCH is used to limit the number of rows returned.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not FETCH.
-* **Conclusion:** The purpose of the FETCH clause is to limit the number of rows returned by a query.
+**The one fact/formula you need:** FETCH FIRST n ROWS ONLY = the SQL-STANDARD way to limit rows — the portable cousin of LIMIT.
+
+**Steps:**
+1. FETCH caps how many rows the query returns, like LIMIT.
+2. It is standard SQL, so it works across more database systems than MySQL's LIMIT.
+3. Limiting the number of rows returned → option 1.
+
+**Trap:** FETCH is not about fetching rows into a cursor variable here — in this question it is the row-COUNT limiter, the standard-SQL alternative to LIMIT.
 
 </details>
 
@@ -2132,14 +2231,16 @@
 
 **Answer:** 1. To define a temporary result set that can be referenced within a SELECT, INSERT, UPDATE, or DELETE statement
 
-**Explanation:**
+**What this question is asking:** What the WITH clause does.
 
-* **WITH Clause:** The WITH clause, also known as Common Table Expressions (CTEs), is used to define a temporary result set that can be referenced within a SELECT, INSERT, UPDATE, or DELETE statement.
-* **Temporary Result Set:** For example, if you want to create a temporary table for a complex query, you would use WITH to define the CTE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not WITH.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but WITH is used to define a temporary result set.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not WITH.
-* **Conclusion:** The purpose of the WITH clause is to define a temporary result set that can be referenced within a SELECT, INSERT, UPDATE, or DELETE statement.
+**The one fact/formula you need:** WITH = Common Table Expression (CTE): a NAMED temporary result set you can reference inside the main statement.
+
+**Steps:**
+1. WITH dept AS (SELECT ...) SELECT ... FROM dept — the CTE behaves like a temporary table.
+2. It exists only for the duration of that one statement.
+3. Defining a temporary result set referenced within the statement → option 1.
+
+**Trap:** A CTE is not a permanent table or view — it is defined and used in a single statement, ideal for recursive queries.
 
 </details>
 
@@ -2156,14 +2257,16 @@
 
 **Answer:** 1. To combine the result sets of two or more SELECT statements into a single result set, including duplicates
 
-**Explanation:**
+**What this question is asking:** What UNION ALL does differently from UNION.
 
-* **UNION ALL Operator:** The UNION ALL operator is used to combine the result sets of two or more SELECT statements into a single result set, including duplicates. Unlike UNION, it does not remove duplicate rows.
-* **Combine Result Sets:** For example, if you want to combine the results of two queries that retrieve employee names from different departments, including duplicates, you would use UNION ALL.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not UNION ALL.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but UNION ALL is used to combine result sets.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not UNION ALL.
-* **Conclusion:** The purpose of the UNION ALL operator is to combine the result sets of two or more SELECT statements into a single result set, including duplicates.
+**The one fact/formula you need:** UNION ALL = stacks result sets KEEPING ALL rows including duplicates (and runs faster — no de-dup work).
+
+**Steps:**
+1. Same compatible SELECTs as UNION.
+2. No duplicate-removal step is performed.
+3. Combining result sets including duplicates → option 1.
+
+**Trap:** Plain UNION removes duplicates; if the question stresses "including duplicates", the answer is UNION ALL.
 
 </details>
 
@@ -2180,14 +2283,16 @@
 
 **Answer:** 1. To return the common rows between two SELECT statements
 
-**Explanation:**
+**What this question is asking:** What INTERSECT does.
 
-* **INTERSECT Operator:** The INTERSECT operator is used to return the common rows between two SELECT statements. It returns only the rows that appear in both result sets.
-* **Common Rows:** For example, if you want to find employees who are in both the sales and marketing departments, you would use INTERSECT.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not INTERSECT.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but INTERSECT is used to find common rows.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not INTERSECT.
-* **Conclusion:** The purpose of the INTERSECT operator is to return the common rows between two SELECT statements.
+**The one fact/formula you need:** INTERSECT = returns only the rows appearing in BOTH result sets — the common rows (AND logic across sets).
+
+**Steps:**
+1. Both SELECTs must return compatible column structures.
+2. Only rows present in both sides survive.
+3. Common rows between two SELECTs → option 1.
+
+**Trap:** INTERSECT is set intersection — not a JOIN; it compares RESULT SETS row-wise, not tables via keys.
 
 </details>
 
@@ -2204,14 +2309,16 @@
 
 **Answer:** 1. To return the rows that are in the first SELECT statement but not in the second SELECT statement
 
-**Explanation:**
+**What this question is asking:** What EXCEPT does.
 
-* **EXCEPT Operator:** The EXCEPT operator is used to return the rows that are in the first SELECT statement but not in the second SELECT statement. It returns only the rows that are unique to the first result set.
-* **Unique Rows:** For example, if you want to find employees who are in the sales department but not in the marketing department, you would use EXCEPT.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not EXCEPT.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but EXCEPT is used to find unique rows.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not EXCEPT.
-* **Conclusion:** The purpose of the EXCEPT operator is to return the rows that are in the first SELECT statement but not in the second SELECT statement.
+**The one fact/formula you need:** EXCEPT = rows in the FIRST result set but NOT in the second — set difference (first MINUS second).
+
+**Steps:**
+1. Compatible SELECT structures required.
+2. Any row found in the second set is removed from the output.
+3. Rows unique to the first SELECT → option 1.
+
+**Trap:** EXCEPT is directional — first EXCEPT second is NOT the same as second EXCEPT first; order matters.
 
 </details>
 
@@ -2228,14 +2335,16 @@
 
 **Answer:** 1. To create a new table in the database
 
-**Explanation:**
+**What this question is asking:** What CREATE TABLE does.
 
-* **CREATE TABLE Statement:** The CREATE TABLE statement is used to create a new table in the database. It defines the table's structure, including column names, data types, and constraints.
-* **New Table:** For example, if you want to create a new table to store employee information, you would use CREATE TABLE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not CREATE TABLE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but CREATE TABLE is used to define a new table.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not CREATE TABLE.
-* **Conclusion:** The purpose of the CREATE TABLE statement is to create a new table in the database.
+**The one fact/formula you need:** CREATE TABLE = DDL that defines a NEW table: its columns, data types, and constraints.
+
+**Steps:**
+1. It is a definition-time operation — the table starts empty.
+2. Structure is declared up front: column names, types, primary/foreign keys.
+3. Creating a new table in the database → option 1.
+
+**Trap:** CREATE TABLE does not insert data (that is INSERT) — it only builds the skeleton.
 
 </details>
 
@@ -2252,14 +2361,16 @@
 
 **Answer:** 1. To modify the structure of an existing table
 
-**Explanation:**
+**What this question is asking:** What ALTER TABLE does.
 
-* **ALTER TABLE Statement:** The ALTER TABLE statement is used to modify the structure of an existing table. It allows you to add, modify, or drop columns, constraints, and indexes.
-* **Modify Table:** For example, if you want to add a new column to an existing table, you would use ALTER TABLE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not ALTER TABLE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but ALTER TABLE is used to modify the table structure.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not ALTER TABLE.
-* **Conclusion:** The purpose of the ALTER TABLE statement is to modify the structure of an existing table.
+**The one fact/formula you need:** ALTER TABLE = modifies the STRUCTURE of an existing table — add/modify/drop columns, constraints, indexes.
+
+**Steps:**
+1. The table keeps existing; its shape changes.
+2. Typical uses: add a column, change a type, add a constraint.
+3. Modifying an existing table's structure → option 1.
+
+**Trap:** ALTER changes STRUCTURE (schema) — changing DATA inside rows is UPDATE's job.
 
 </details>
 
@@ -2276,14 +2387,16 @@
 
 **Answer:** 1. To delete an existing table from the database
 
-**Explanation:**
+**What this question is asking:** What DROP TABLE does.
 
-* **DROP TABLE Statement:** The DROP TABLE statement is used to delete an existing table from the database. It removes the table and all its data permanently.
-* **Delete Table:** For example, if you want to remove a table that is no longer needed, you would use DROP TABLE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DROP TABLE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but DROP TABLE is used to delete a table.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DROP TABLE.
-* **Conclusion:** The purpose of the DROP TABLE statement is to delete an existing table from the database.
+**The one fact/formula you need:** DROP TABLE = deletes the table ENTIRELY — structure, data, indexes, constraints — permanently.
+
+**Steps:**
+1. The whole object is removed from the database.
+2. Nothing of it remains; space is freed.
+3. Deleting an existing table → option 1.
+
+**Trap:** DROP (object gone) vs TRUNCATE (rows gone, table stays) vs DELETE (chosen rows gone) — three different levels of removal.
 
 </details>
 
@@ -2300,14 +2413,16 @@
 
 **Answer:** 1. To delete all rows from a table without deleting the table structure
 
-**Explanation:**
+**What this question is asking:** What TRUNCATE TABLE does.
 
-* **TRUNCATE TABLE Statement:** The TRUNCATE TABLE statement is used to delete all rows from a table without deleting the table structure. It is faster than DELETE because it does not log individual row deletions.
-* **Delete Rows:** For example, if you want to remove all data from a table but keep the table structure, you would use TRUNCATE TABLE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not TRUNCATE TABLE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but TRUNCATE TABLE is used to delete all rows.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not TRUNCATE TABLE.
-* **Conclusion:** The purpose of the TRUNCATE TABLE statement is to delete all rows from a table without deleting the table structure.
+**The one fact/formula you need:** TRUNCATE = removes ALL rows but KEEPS the table structure — and it is faster than DELETE because it does not log individual row deletions.
+
+**Steps:**
+1. The table definition remains; every row is cleared at once.
+2. No per-row logging → much quicker than row-by-row DELETE.
+3. Deleting all rows without deleting the structure → option 1.
+
+**Trap:** TRUNCATE usually cannot be rolled back row-by-row and takes no WHERE clause — it is all-or-nothing, unlike DELETE.
 
 </details>
 
@@ -2324,14 +2439,16 @@
 
 **Answer:** 1. To add new rows of data to a table
 
-**Explanation:**
+**What this question is asking:** What INSERT INTO does.
 
-* **INSERT INTO Statement:** The INSERT INTO statement is used to add new rows of data to a table. It allows you to specify the values to be inserted into the table.
-* **Add Rows:** For example, if you want to add a new employee to the employee table, you would use INSERT INTO.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not INSERT INTO.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but INSERT INTO is used to add new rows.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not INSERT INTO.
-* **Conclusion:** The purpose of the INSERT INTO statement is to add new rows of data to a table.
+**The one fact/formula you need:** INSERT INTO = adds NEW rows of data to a table.
+
+**Steps:**
+1. You specify column values: INSERT INTO t (cols) VALUES (...).
+2. The table grows by the inserted rows.
+3. Adding new rows of data → option 1.
+
+**Trap:** INSERT adds rows; UPDATE changes existing ones — know which verb matches "new" vs "existing".
 
 </details>
 
@@ -2348,14 +2465,16 @@
 
 **Answer:** 1. To modify existing data in a table
 
-**Explanation:**
+**What this question is asking:** What UPDATE does.
 
-* **UPDATE Statement:** The UPDATE statement is used to modify existing data in a table. It allows you to change the values of one or more columns in one or more rows.
-* **Modify Data:** For example, if you want to update an employee's salary, you would use UPDATE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not UPDATE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but UPDATE is used to modify existing data.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not UPDATE.
-* **Conclusion:** The purpose of the UPDATE statement is to modify existing data in a table.
+**The one fact/formula you need:** UPDATE = modifies EXISTING data — changes column values in rows matching a WHERE condition.
+
+**Steps:**
+1. UPDATE t SET col = value WHERE condition.
+2. Only matching rows are touched; no rows are added or removed.
+3. Modifying existing data → option 1.
+
+**Trap:** Forgetting the WHERE clause updates EVERY row — the classic accidental-update disaster.
 
 </details>
 
@@ -2372,14 +2491,16 @@
 
 **Answer:** 1. To remove rows from a table
 
-**Explanation:**
+**What this question is asking:** What DELETE does.
 
-* **DELETE Statement:** The DELETE statement is used to remove rows from a table. It allows you to delete one or more rows based on a condition.
-* **Remove Rows:** For example, if you want to delete an employee from the employee table, you would use DELETE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DELETE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but DELETE is used to remove rows.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DELETE.
-* **Conclusion:** The purpose of the DELETE statement is to remove rows from a table.
+**The one fact/formula you need:** DELETE = removes ROWS from a table, optionally only those matching a WHERE condition.
+
+**Steps:**
+1. DELETE FROM t WHERE condition removes chosen rows.
+2. The table structure remains; row-level logging allows rollback.
+3. Removing rows from a table → option 1.
+
+**Trap:** DELETE removes rows only — the table stays (DROP removes the table, TRUNCATE removes ALL rows fast).
 
 </details>
 
@@ -2396,14 +2517,16 @@
 
 **Answer:** 1. To create an index on one or more columns of a table to improve query performance
 
-**Explanation:**
+**What this question is asking:** What CREATE INDEX does.
 
-* **CREATE INDEX Statement:** The CREATE INDEX statement is used to create an index on one or more columns of a table to improve query performance. Indexes speed up data retrieval operations.
-* **Improve Performance:** For example, if you want to speed up queries that search for employees by their last name, you would create an index on the last name column.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not CREATE INDEX.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but CREATE INDEX is used to improve query performance.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not CREATE INDEX.
-* **Conclusion:** The purpose of the CREATE INDEX statement is to create an index on one or more columns of a table to improve query performance.
+**The one fact/formula you need:** CREATE INDEX = builds an index on one or more columns to SPEED UP query retrieval.
+
+**Steps:**
+1. The index (typically a B-tree) lets the engine jump to matching rows instead of scanning.
+2. Trade-off: faster reads, slightly slower writes, extra storage.
+3. Creating an index to improve query performance → option 1.
+
+**Trap:** An index does not change the TABLE's data or required sort order for the user — it is a lookup accelerator.
 
 </details>
 
@@ -2420,14 +2543,16 @@
 
 **Answer:** 1. To delete an existing index from a table
 
-**Explanation:**
+**What this question is asking:** What DROP INDEX does.
 
-* **DROP INDEX Statement:** The DROP INDEX statement is used to delete an existing index from a table. It removes the index and frees up storage space.
-* **Delete Index:** For example, if you no longer need an index on a column, you would use DROP INDEX.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DROP INDEX.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but DROP INDEX is used to delete an index.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DROP INDEX.
-* **Conclusion:** The purpose of the DROP INDEX statement is to delete an existing index from a table.
+**The one fact/formula you need:** DROP INDEX = removes an existing index, freeing its storage (the table and its data are untouched).
+
+**Steps:**
+1. Used when an index is unused or hurting write performance.
+2. Only the index structure is deleted.
+3. Deleting an existing index → option 1.
+
+**Trap:** Dropping an index does NOT delete table rows — the data remains fully accessible, just possibly slower to search.
 
 </details>
 
@@ -2444,14 +2569,16 @@
 
 **Answer:** 1. To create a virtual table based on the result set of a SQL query
 
-**Explanation:**
+**What this question is asking:** What CREATE VIEW does.
 
-* **CREATE VIEW Statement:** The CREATE VIEW statement is used to create a virtual table based on the result set of a SQL query. Views do not store data themselves but provide a way to present data from one or more tables in a specific format.
-* **Virtual Table:** For example, if you want to create a view that shows employee names and their department names, you would use CREATE VIEW.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not CREATE VIEW.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but CREATE VIEW is used to create a virtual table.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not CREATE VIEW.
-* **Conclusion:** The purpose of the CREATE VIEW statement is to create a virtual table based on the result set of a SQL query.
+**The one fact/formula you need:** CREATE VIEW = saves a named QUERY as a virtual table — no data is stored, only the definition.
+
+**Steps:**
+1. CREATE VIEW v AS SELECT ... stores the query under the name v.
+2. Querying v runs that query against the base tables.
+3. Creating a virtual table from a query → option 1.
+
+**Trap:** A view stores a QUERY, not rows — "virtual" is the key word; base tables hold the actual data.
 
 </details>
 
@@ -2468,14 +2595,16 @@
 
 **Answer:** 1. To delete an existing view from the database
 
-**Explanation:**
+**What this question is asking:** What DROP VIEW does.
 
-* **DROP VIEW Statement:** The DROP VIEW statement is used to delete an existing view from the database. It removes the view and frees up storage space.
-* **Delete View:** For example, if you no longer need a view, you would use DROP VIEW.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DROP VIEW.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but DROP VIEW is used to delete a view.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DROP VIEW.
-* **Conclusion:** The purpose of the DROP VIEW statement is to delete an existing view from the database.
+**The one fact/formula you need:** DROP VIEW = deletes a view's DEFINITION from the database — the underlying base tables are untouched.
+
+**Steps:**
+1. The saved query is removed; the name no longer resolves.
+2. Base-table data is never affected by dropping a view.
+3. Deleting an existing view → option 1.
+
+**Trap:** Since a view stores no data, dropping it loses nothing but the query definition — never the table contents.
 
 </details>
 
@@ -2492,14 +2621,16 @@
 
 **Answer:** 1. To create a stored procedure that can be executed later
 
-**Explanation:**
+**What this question is asking:** What CREATE PROCEDURE does.
 
-* **CREATE PROCEDURE Statement:** The CREATE PROCEDURE statement is used to create a stored procedure that can be executed later. Stored procedures are precompiled collections of SQL statements that can be invoked by applications or other procedures.
-* **Stored Procedure:** For example, if you want to create a procedure that updates employee salaries, you would use CREATE PROCEDURE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not CREATE PROCEDURE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but CREATE PROCEDURE is used to create a stored procedure.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not CREATE PROCEDURE.
-* **Conclusion:** The purpose of the CREATE PROCEDURE statement is to create a stored procedure that can be executed later.
+**The one fact/formula you need:** CREATE PROCEDURE = saves a named block of SQL statements IN the database, ready to be CALLed later.
+
+**Steps:**
+1. The procedure body is compiled and stored server-side.
+2. Applications invoke it by name, optionally passing parameters.
+3. Creating a stored procedure for later execution → option 1.
+
+**Trap:** A procedure must be CALLED — unlike a trigger, which fires automatically on events.
 
 </details>
 
@@ -2516,14 +2647,16 @@
 
 **Answer:** 1. To delete an existing stored procedure from the database
 
-**Explanation:**
+**What this question is asking:** What DROP PROCEDURE does.
 
-* **DROP PROCEDURE Statement:** The DROP PROCEDURE statement is used to delete an existing stored procedure from the database. It removes the procedure and frees up storage space.
-* **Delete Procedure:** For example, if you no longer need a stored procedure, you would use DROP PROCEDURE.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DROP PROCEDURE.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but DROP PROCEDURE is used to delete a stored procedure.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DROP PROCEDURE.
-* **Conclusion:** The purpose of the DROP PROCEDURE statement is to delete an existing stored procedure from the database.
+**The one fact/formula you need:** DROP PROCEDURE = deletes a stored procedure's definition from the database.
+
+**Steps:**
+1. The named procedure can no longer be called.
+2. Only the procedure object is removed — tables and data are untouched.
+3. Deleting an existing stored procedure → option 1.
+
+**Trap:** Dropping a procedure removes CODE, not data — no tables or rows are affected.
 
 </details>
 
@@ -2540,14 +2673,16 @@
 
 **Answer:** 1. To create a user-defined function that can be used in SQL queries
 
-**Explanation:**
+**What this question is asking:** What CREATE FUNCTION does.
 
-* **CREATE FUNCTION Statement:** The CREATE FUNCTION statement is used to create a user-defined function that can be used in SQL queries. Functions can return a single value or a table.
-* **User-Defined Function:** For example, if you want to create a function that calculates the average salary of employees, you would use CREATE FUNCTION.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not CREATE FUNCTION.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but CREATE FUNCTION is used to create a user-defined function.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not CREATE FUNCTION.
-* **Conclusion:** The purpose of the CREATE FUNCTION statement is to create a user-defined function that can be used in SQL queries.
+**The one fact/formula you need:** CREATE FUNCTION = creates a user-defined function that RETURNS A VALUE and can be used inside SQL expressions.
+
+**Steps:**
+1. Unlike a procedure, a function is designed to be used WITHIN queries: SELECT my_func(col) FROM t.
+2. It must return a single value (or table, in some systems).
+3. Creating a user-defined function usable in queries → option 1.
+
+**Trap:** Function vs procedure: a function RETURNS a value for use in expressions; a procedure is a CALLABLE statement block.
 
 </details>
 
@@ -2564,14 +2699,16 @@
 
 **Answer:** 1. To delete an existing user-defined function from the database
 
-**Explanation:**
+**What this question is asking:** What DROP FUNCTION does.
 
-* **DROP FUNCTION Statement:** The DROP FUNCTION statement is used to delete an existing user-defined function from the database. It removes the function and frees up storage space.
-* **Delete Function:** For example, if you no longer need a user-defined function, you would use DROP FUNCTION.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DROP FUNCTION.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but DROP FUNCTION is used to delete a user-defined function.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DROP FUNCTION.
-* **Conclusion:** The purpose of the DROP FUNCTION statement is to delete an existing user-defined function from the database.
+**The one fact/formula you need:** DROP FUNCTION = deletes a user-defined function's definition from the database.
+
+**Steps:**
+1. The function can no longer be used in queries.
+2. Only the function object is removed — data and tables are untouched.
+3. Deleting an existing user-defined function → option 1.
+
+**Trap:** Like DROP PROCEDURE, this removes CODE only — nothing about stored data changes.
 
 </details>
 
@@ -2588,14 +2725,16 @@
 
 **Answer:** 1. To create a trigger that automatically executes a set of SQL statements in response to certain events
 
-**Explanation:**
+**What this question is asking:** What CREATE TRIGGER does.
 
-* **CREATE TRIGGER Statement:** The CREATE TRIGGER statement is used to create a trigger that automatically executes a set of SQL statements in response to certain events, such as INSERT, UPDATE, or DELETE operations on a table.
-* **Trigger:** For example, if you want to automatically update a log table whenever an employee's salary is updated, you would use CREATE TRIGGER.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not CREATE TRIGGER.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but CREATE TRIGGER is used to create a trigger.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not CREATE TRIGGER.
-* **Conclusion:** The purpose of the CREATE TRIGGER statement is to create a trigger that automatically executes a set of SQL statements in response to certain events.
+**The one fact/formula you need:** CREATE TRIGGER = defines code that fires AUTOMATICALLY when a specified event (INSERT/UPDATE/DELETE) occurs on a table.
+
+**Steps:**
+1. You declare the event and timing (BEFORE/AFTER) plus the statements to run.
+2. From then on, the DBMS executes the trigger on every matching event — no manual call.
+3. Creating event-driven automatic execution → option 1.
+
+**Trap:** A trigger fires ITSELF on events; a procedure/function must be invoked — do not merge the two concepts.
 
 </details>
 
@@ -2612,14 +2751,16 @@
 
 **Answer:** 1. To delete an existing trigger from the database
 
-**Explanation:**
+**What this question is asking:** What DROP TRIGGER does.
 
-* **DROP TRIGGER Statement:** The DROP TRIGGER statement is used to delete an existing trigger from the database. It removes the trigger and frees up storage space.
-* **Delete Trigger:** For example, if you no longer need a trigger, you would use DROP TRIGGER.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not DROP TRIGGER.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but DROP TRIGGER is used to delete a trigger.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not DROP TRIGGER.
-* **Conclusion:** The purpose of the DROP TRIGGER statement is to delete an existing trigger from the database.
+**The one fact/formula you need:** DROP TRIGGER = deletes a trigger's definition — the table and its events continue normally with no automatic actions.
+
+**Steps:**
+1. The trigger object is removed from the database.
+2. The events it watched (INSERT/UPDATE/DELETE) still work; only the extra logic is gone.
+3. Deleting an existing trigger → option 1.
+
+**Trap:** Dropping a trigger does not undo past effects it caused — it only stops FUTURE automatic execution.
 
 </details>
 
@@ -2636,13 +2777,15 @@
 
 **Answer:** 1. To give specific privileges to a user or role
 
-**Explanation:**
+**What this question is asking:** What GRANT does.
 
-* **GRANT Statement:** The GRANT statement is used to give specific privileges to a user or role. It allows you to control access to database objects such as tables, views, and procedures.
-* **Privileges:** For example, if you want to give a user the ability to SELECT data from a table, you would use GRANT SELECT ON table TO user.
-* **Sorting:** The ORDER BY clause is used to sort the result set, not GRANT.
-* **Filtering:** The WHERE clause is used to filter rows based on a condition, but GRANT is used to give privileges.
-* **Joining Tables:** The JOIN clause is used to join two or more tables, not GRANT.
-* **Conclusion:** The purpose of the GRANT statement is to give specific privileges to a user or role.
+**The one fact/formula you need:** GRANT = gives PRIVILEGES (SELECT, INSERT, UPDATE, DELETE, ...) to a user or role on database objects.
+
+**Steps:**
+1. Privileges control WHO can do WHAT on WHICH objects.
+2. Standard form: GRANT SELECT ON table TO user.
+3. Giving specific privileges to a user or role → option 1.
+
+**Trap:** Option 2 territory is REVOKE — GRANT gives access, REVOKE takes it away; note this GRANT repeats Q31 of set 1 with different distractors.
 
 </details>

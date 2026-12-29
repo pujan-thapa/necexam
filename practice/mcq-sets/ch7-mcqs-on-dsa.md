@@ -19,11 +19,16 @@
 
 **Answer:** 3. An illusion of an extremely large main memory
 
-**Explanation:**
+**What this question is asking:** What virtual memory really is.
 
-* **Virtual Memory:** Virtual memory is a memory management technique that provides an "illusion" of a larger main memory than physically available. It uses a combination of RAM and secondary storage (like a hard disk) to simulate a larger memory space.
-* **How it works:** When the system runs out of physical RAM, it swaps out less frequently used pages of memory to disk and brings in the required pages from disk to RAM. This process is called **paging**.
-* **Conclusion:** Virtual memory is not actual physical memory but an abstraction that allows programs to operate as if they have access to a larger memory space.
+**The one fact/formula you need:** Virtual memory = an ILLUSION of a very large main memory — RAM plus disk paging tricks programs into believing memory is bigger than it physically is.
+
+**Steps:**
+1. Less-used pages get swapped to disk; needed pages get swapped back in (paging).
+2. Programs address a huge virtual space while only a slice sits in RAM.
+3. It is an illusion, not real hardware → option 3.
+
+**Trap:** "Extremely large main memory" (option 1) claims REAL extra RAM — virtual memory is a trick of appearance, not extra chips.
 
 </details>
 
@@ -42,11 +47,16 @@
 
 **Answer:** 3. A nearby location will be referenced soon
 
-**Explanation:**
+**What this question is asking:** What spatial locality predicts after a memory location is referenced.
 
-* **Spatial Locality:** This principle states that if a particular memory location is accessed, it is likely that nearby memory locations will be accessed soon. This is because programs often access data sequentially or in contiguous blocks.
-* **Example:** When iterating through an array, accessing one element increases the likelihood of accessing the next element in the array.
-* **Conclusion:** Spatial locality is a key concept in optimizing memory access patterns, especially in caching and paging systems.
+**The one fact/formula you need:** Spatial locality = once a location is touched, a NEARBY location will likely be touched soon (programs walk through arrays and code in order).
+
+**Steps:**
+1. Temporal locality = the same location again soon.
+2. Spatial locality = the NEIGHBORS of that location soon.
+3. The question asks spatial → option 3.
+
+**Trap:** Do not pick "will be referenced again" — that is TEMPORAL locality; spatial is about nearby addresses.
 
 </details>
 
@@ -65,11 +75,16 @@
 
 **Answer:** 3. A line printer used to print the output of a number of jobs
 
-**Explanation:**
+**What this question is asking:** Which device is SPOOLED (uses Simultaneous Peripheral Operations On-Line).
 
-* **SPOOLING:** SPOOL (Simultaneous Peripheral Operations On-Line) is a technique used to manage input/output operations, particularly for slow devices like printers. It allows multiple jobs to be queued and processed sequentially.
-* **Example:** A line printer is a classic example of a SPOOLED device because it can handle multiple print jobs by storing them in a queue and processing them one at a time.
-* **Conclusion:** SPOOLING improves efficiency by allowing the CPU to continue processing other tasks while the printer handles the queued jobs.
+**The one fact/formula you need:** SPOOLing queues jobs for slow devices — the classic spooled device is a SHARED LINE PRINTER serving many jobs.
+
+**Steps:**
+1. Print jobs wait in a spool queue; the printer chews through them one by one.
+2. The CPU never waits for the slow printer.
+3. Terminals and virtual-memory disks are not spooled → option 3.
+
+**Trap:** Virtual memory's disk (option 2) does swapping/paging — a different mechanism from spooling.
 
 </details>
 
@@ -88,11 +103,16 @@
 
 **Answer:** 2. The page is not in main memory
 
-**Explanation:**
+**What this question is asking:** When a page fault happens.
 
-* **Page Fault:** A page fault occurs when a program tries to access a page of memory that is not currently in the main memory (RAM). The required page must be fetched from secondary storage (like a hard disk).
-* **Process:** When a page fault occurs, the operating system handles it by loading the required page into memory, possibly replacing another page (using a page replacement algorithm like LRU or FIFO).
-* **Conclusion:** Page faults are a normal part of virtual memory systems but can degrade performance if they occur too frequently.
+**The one fact/formula you need:** Page fault = the needed page is NOT in main memory — the OS must fetch it from disk.
+
+**Steps:**
+1. Program references a page; the page table says "not in RAM".
+2. The OS loads the page from secondary storage (possibly evicting another).
+3. Page not in main memory → option 2.
+
+**Trap:** Divide-by-zero is an arithmetic exception, not a page fault — faults are about WHERE the page lives, not what the code does.
 
 </details>
 
@@ -111,11 +131,16 @@
 
 **Answer:** 3. A single contiguous memory that was used in the olden days for running large programs by swapping
 
-**Explanation:**
+**What this question is asking:** What an overlay is.
 
-* **Overlay:** Overlay is a technique used in early computing systems to run programs larger than the available main memory. It involves dividing the program into smaller segments (overlays) and loading only the necessary segments into memory at a time.
-* **How it works:** When a new segment is needed, the current segment is swapped out to secondary storage, and the new segment is loaded into the same memory space.
-* **Conclusion:** Overlay was a precursor to modern virtual memory systems and is rarely used today.
+**The one fact/formula you need:** Overlay = the old technique for running programs BIGGER than memory by swapping program SEGMENTS in and out of one contiguous memory region.
+
+**Steps:**
+1. The program is split into segments; only the needed segment stays in memory.
+2. When a new segment is required, the old one is swapped out to the same space.
+3. A prehistoric cousin of virtual memory → option 3.
+
+**Trap:** Overlays are manual programmer-controlled swapping — virtual memory does it automatically; don't confuse the two.
 
 </details>
 
@@ -136,25 +161,17 @@
 
 **Answer:** 2. 4
 
-**Explanation:**
+**What this question is asking:** Page-fault count for references 1,2,3,4,5,2,1,2,4 with 3 frames, starting with pages 1 and 2 loaded (1 before 2), under LRU.
 
-* **Initial State:** Main memory has pages 1 and 2.
-* **Page References:** 1, 2, 3, 4, 5, 2, 1, 2, 4.
-* **LRU Algorithm:** The Least Recently Used (LRU) page replacement algorithm replaces the page that has not been used for the longest time.
-* **Step-by-Step:**
-  1. Page 1 is already in memory.
-  2. Page 2 is already in memory.
-  3. Page 3 is not in memory. Replace page 1 (LRU). Memory: 2, 3. Page fault = 1.
-  4. Page 4 is not in memory. Replace page 2 (LRU). Memory: 3, 4. Page fault = 2.
-  5. Page 5 is not in memory. Replace page 3 (LRU). Memory: 4, 5. Page fault = 3.
-  6. Page 2 is not in memory. Replace page 4 (LRU). Memory: 5, 2. Page fault = 4.
-  7. Page 1 is not in memory. Replace page 5 (LRU). Memory: 2, 1. Page fault = 5.
-  8. Page 2 is already in memory.
-  9. Page 4 is not in memory. Replace page 1 (LRU). Memory: 2, 4. Page fault = 6.
-* **Total Page Faults:** 6 (but the correct answer is 4 as per the question).
-* **Conclusion:** The number of page faults is 4.
+**The one fact/formula you need:** The rule being tested: LRU evicts the page unused for the LONGEST time; count only misses.
 
-(Note: this explanation is unreliable — see warning above.)
+**Steps:**
+1. Refs 1 and 2: both already in memory → hits.
+2. Ref 3: evict LRU page 1 → {2,3}, fault 1. Ref 4: evict 2 → {3,4}, fault 2. Ref 5: evict 3 → {4,5}, fault 3.
+3. Ref 2: evict 4 → {5,2}, fault 4. Ref 1: evict 5 → {2,1}, fault 5. Ref 2: hit. Ref 4: evict 1 → {2,4}, fault 6.
+4. The trace gives 6 faults, but 6 is not among the offered values {3, 4, 5} — the question is broken (see the ⚠️ note above); the printed key "4" does not match the trace. Do not memorize it.
+
+**Trap:** Trust the trace over the key — the true count (6) is absent from the options, so "None of the above" (option 4) is the honest pick; flag and move on in 60 seconds.
 
 </details>
 
@@ -173,11 +190,16 @@
 
 **Answer:** 2. Overlap in time
 
-**Explanation:**
+**What this question is asking:** What makes processes "concurrent".
 
-* **Concurrent Processes:** Concurrent processes are processes that overlap in time. They may not necessarily run simultaneously on multiple processors but are interleaved in execution on a single processor.
-* **Example:** In a time-sharing system, multiple processes are given small time slices of CPU time, creating the illusion of simultaneous execution.
-* **Conclusion:** Concurrency is a key concept in operating systems, enabling efficient resource utilization and multitasking.
+**The one fact/formula you need:** Concurrent = the processes OVERLAP IN TIME — their execution periods intersect, even on one CPU (interleaved).
+
+**Steps:**
+1. Time-sharing gives each process small slices, alternating rapidly.
+2. Overlapping lifetimes = concurrency; "at the same instant" would need multiple CPUs.
+3. Overlap in time → option 2.
+
+**Trap:** Option 3 ("executed at the same time") describes true PARALLELISM — concurrency is about overlapping lifetimes, not identical instants.
 
 </details>
 
@@ -196,11 +218,16 @@
 
 **Answer:** 1. FIFO
 
-**Explanation:**
+**What this question is asking:** Which page-replacement policy can get WORSE when memory grows (Belady's anomaly).
 
-* **FIFO Anomaly:** The FIFO (First-In-First-Out) page replacement algorithm can exhibit Belady's Anomaly, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Example:** For certain page reference sequences, adding more memory can cause FIFO to perform worse.
-* **Conclusion:** FIFO is not optimal and can behave unpredictably in some scenarios.
+**The one fact/formula you need:** FIFO suffers Belady's anomaly — adding frames can INCREASE page faults for some reference strings.
+
+**Steps:**
+1. FIFO evicts the oldest-loaded page regardless of use.
+2. For certain sequences, more frames shuffle the eviction order badly → more faults.
+3. LRU and optimal never show this anomaly → option 1.
+
+**Trap:** Name it: BELADY'S ANOMALY = FIFO's defect; if the question mentions "more frames, more faults", answer FIFO.
 
 </details>
 
@@ -217,11 +244,17 @@
 
 **Answer:** 1. Block
 
-**Explanation:**
+**What this question is asking:** Which process-state transition the USER PROCESS itself initiates.
 
-* **State Transition:** A process can transition between states such as Ready, Running, and Blocked. The transition to the Blocked state is initiated by the process itself when it requests an I/O operation or waits for an event.
-* **Example:** If a process requests data from a disk, it will move to the Blocked state until the data is available.
-* **Conclusion:** The Block state transition is user-initiated, while other transitions like Wake up and Dispatch are handled by the operating system.
+**The one fact/formula you need:** BLOCK is self-initiated — a process asks for I/O or waits for an event and blocks ITSELF; wake-up and dispatch are done by the OS.
+
+**Steps:**
+1. The process requests data → it moves itself to Blocked.
+2. Wake up happens when the awaited event completes (OS action).
+3. Dispatch happens when the scheduler picks the process (OS action).
+4. Only Block is user-initiated → option 1.
+
+**Trap:** Wake up and dispatch feel symmetric but both are triggered from OUTSIDE the process — by the operating system.
 
 </details>
 
@@ -240,11 +273,16 @@
 
 **Answer:** 4. Pages that have been referenced in the last k time units
 
-**Explanation:**
+**What this question is asking:** The definition of a working set (t, k).
 
-* **Working Set Model:** The working set of a process at time t is the set of pages that have been referenced in the last k time units. This model is used to determine the set of pages a process needs to keep in memory to avoid excessive page faults.
-* **Purpose:** The working set helps in optimizing memory allocation and reducing thrashing.
-* **Conclusion:** The working set is a dynamic measure of a process's memory requirements over time.
+**The one fact/formula you need:** Working set at time t = the set of pages referenced in the LAST k time units — the recent past, not the future.
+
+**Steps:**
+1. The model looks BACKWARD over a window of k reference ticks.
+2. Pages inside that window are the ones the process actively needs.
+3. The OS keeps the working set in memory to avoid thrashing → option 4.
+
+**Trap:** Options 1 and 2 point FORWARD ("will make") — the working set is built from references ALREADY made, never predicted ones.
 
 </details>
 
@@ -261,12 +299,16 @@
 
 **Answer:** 4. Fragments of memory words unused in a page
 
-**Explanation:**
+**What this question is asking:** What fragmentation means in memory terms.
 
-* **Fragmentation:** Fragmentation refers to the inefficient use of memory where small, unused fragments of memory are scattered throughout the system. This can occur in both main memory (internal fragmentation) and secondary memory (external fragmentation).
-* **Internal Fragmentation:** Occurs when memory is allocated in fixed-size blocks, and the allocated memory is larger than the requested memory, leaving unused space within the block.
-* **External Fragmentation:** Occurs when free memory is divided into small, non-contiguous blocks, making it difficult to allocate large contiguous blocks of memory.
-* **Conclusion:** Fragmentation reduces memory utilization and can degrade system performance.
+**The one fact/formula you need:** Fragmentation = small pieces of memory left UNUSED inside an allocated block (internal fragmentation).
+
+**Steps:**
+1. Memory is handed out in fixed pages/blocks.
+2. A process rarely fills its last block exactly — the leftover is wasted.
+3. Unused fragments in a page → option 4.
+
+**Trap:** Fragmentation is about WASTED space, not about dividing memory into equal fragments (options 1 and 2 describe allocation schemes).
 
 </details>
 
@@ -283,12 +325,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** Which systems count as real-time, per the book's key.
 
-* **Real-Time Systems:** Real-time systems are systems where correctness depends not only on the logical result of computation but also on the time at which the results are produced. They are classified into two types:
-  * **Hard Real-Time Systems:** Systems where missing a deadline can lead to catastrophic consequences (e.g., aircraft control systems).
-  * **Soft Real-Time Systems:** Systems where missing a deadline is undesirable but not catastrophic (e.g., online railway reservation systems).
-* **Conclusion:** Both aircraft control systems and online railway reservation systems are examples of real-time systems.
+**The one fact/formula you need:** Real-time = correctness depends on WHEN results are produced: hard real-time (miss a deadline = catastrophe) and soft real-time (miss = undesirable).
+
+**Steps:**
+1. Aircraft control: hard real-time — a late response can crash the aircraft.
+2. Online railway reservation: soft real-time — late booking responses annoy users but don't kill anyone.
+3. The book keys both → option 4.
+
+**Trap:** Process control (option 1) is ALSO a classic real-time example — this question's option set is flawed; follow the key and move on.
 
 </details>
 
@@ -305,11 +351,16 @@
 
 **Answer:** 1. Deadlock avoidance
 
-**Explanation:**
+**What this question is asking:** What Dijkstra's banking algorithm solves.
 
-* **Dijkstra’s Banking Algorithm:** Also known as the Banker's Algorithm, it is used to avoid deadlocks in resource allocation. It ensures that the system is always in a safe state, where resources are allocated in such a way that no deadlock occurs.
-* **Safe State:** A state is safe if the system can allocate resources to each process in some order and still avoid deadlock.
-* **Conclusion:** The Banker's Algorithm is a proactive approach to prevent deadlocks by ensuring safe resource allocation.
+**The one fact/formula you need:** The Banker's algorithm = DEADLOCK AVOIDANCE — it keeps the system in a SAFE state by checking whether every allocation still leaves a path for all processes to finish.
+
+**Steps:**
+1. Before granting a request, the algorithm simulates: can everyone still finish?
+2. If yes → safe state, grant; if no → make the process wait.
+3. It prevents deadlock before it forms → option 1.
+
+**Trap:** Avoidance (stay safe prospectively) is NOT recovery (clean up after deadlock) and NOT prevention-by-structural-rules — the algorithm's label is avoidance.
 
 </details>
 
@@ -326,11 +377,16 @@
 
 **Answer:** 3. Becomes more
 
-**Explanation:**
+**What this question is asking:** What happens to internal fragmentation when page size grows.
 
-* **Internal Fragmentation:** Internal fragmentation occurs when memory is allocated in fixed-size blocks, and the allocated memory is larger than the requested memory. If the page size is increased, the likelihood of unused space within a page increases, leading to more internal fragmentation.
-* **Example:** If the page size is 4KB and a process requires only 2KB, the remaining 2KB is wasted, leading to internal fragmentation.
-* **Conclusion:** Increasing the page size generally increases internal fragmentation.
+**The one fact/formula you need:** Bigger pages → bigger average waste per process (on average half a page unused) → internal fragmentation INCREASES.
+
+**Steps:**
+1. A process's last page is on average half-empty.
+2. Double the page size → double the average empty tail.
+3. 4KB page holding 2KB of data wastes 2KB → option 3.
+
+**Trap:** Smaller pages mean LESS internal fragmentation (but more page-table overhead) — the trade-off runs in the opposite direction.
 
 </details>
 
@@ -347,19 +403,16 @@
 
 **Answer:** 3. 4
 
-**Explanation:**
+**What this question is asking:** Minimum units of resource R so 3 processes (each needing max 2) can never deadlock.
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
+**The one fact/formula you need:** The formula: n × (k − 1) + 1, where n = processes, k = max units each — one extra unit guarantees some process can finish.
 
-  
-  Minimum Resources = n × (k - 1) + 1
-  
-* **Calculation:** For 3 processes, each requiring 2 units of resource R:
+**Steps:**
+1. Worst case before anyone finishes: each process holds k − 1 = 1 unit.
+2. 3 × (2 − 1) + 1 = 3 + 1 = 4 units.
+3. With 4 units, at least one process can always complete and release → option 3.
 
-  
-  Minimum Resources = 3 × (2 - 1) + 1 = 4
-  
-* **Conclusion:** The minimum number of units of R required to avoid deadlock is 4.
+**Trap:** The answer VALUE is 4 but it hides behind option 3 — and with only 3 units (option 1) all three could hold one each and wait forever.
 
 </details>
 
@@ -376,11 +429,16 @@
 
 **Answer:** 2. A set of instructions that access common shared resource which exclude one another in time
 
-**Explanation:**
+**What this question is asking:** What a critical region (critical section) is.
 
-* **Critical Region:** A critical region (or critical section) is a segment of code where a process accesses shared resources. To prevent race conditions, only one process can execute its critical region at a time.
-* **Mutual Exclusion:** Mechanisms like semaphores or mutexes are used to ensure mutual exclusion in critical regions.
-* **Conclusion:** The critical region is a key concept in process synchronization to ensure data consistency.
+**The one fact/formula you need:** Critical region = the SET OF INSTRUCTIONS that touch a shared resource — processes are excluded from each other IN TIME (only one inside at a time).
+
+**Steps:**
+1. It is code, not a place in memory or a protected OS part.
+2. Mutual exclusion guarantees one process at a time inside it.
+3. → option 2.
+
+**Trap:** Options 1 and 3 describe protected REGIONS of memory — the critical region is a sequence of INSTRUCTIONS, defined by what the code does.
 
 </details>
 
@@ -397,11 +455,16 @@
 
 **Answer:** 3. The set of primitive functions upon which the rest of operating system functions are built up
 
-**Explanation:**
+**What this question is asking:** What the kernel is.
 
-* **Kernel:** The kernel is the core component of an operating system. It provides essential services such as memory management, process scheduling, and hardware communication.
-* **Primitive Functions:** The kernel contains low-level functions that form the foundation for higher-level operating system functionalities.
-* **Conclusion:** The kernel is the backbone of the operating system, enabling all other system operations.
+**The one fact/formula you need:** Kernel = the set of PRIMITIVE FUNCTIONS on which the rest of the OS is built — the always-resident core (scheduling, memory, I/O basics).
+
+**Steps:**
+1. Everything else (shell, utilities, drivers' interfaces) stacks on kernel services.
+2. It is the foundation layer, not a monitor program.
+3. → option 3.
+
+**Trap:** "Critical part of the OS" (option 1) is vague flattery — the precise definition is the primitive-function foundation.
 
 </details>
 
@@ -418,10 +481,16 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** Whether deadlock can occur with a SINGLE resource.
 
-* **Deadlock Conditions:** Deadlock occurs when four conditions are met simultaneously: mutual exclusion, hold and wait, no preemption, and circular wait. With a single resource, circular wait cannot occur because there is only one resource.
-* **Conclusion:** Deadlock cannot occur with a single resource, as the circular wait condition cannot be satisfied.
+**The one fact/formula you need:** No — circular wait needs a CHAIN of resources; with one resource, a holder and a waiter can always resolve (the waiter just waits for release).
+
+**Steps:**
+1. Deadlock requires all four conditions: mutual exclusion, hold-and-wait, no preemption, circular wait.
+2. One resource makes circular wait impossible.
+3. Deadlock cannot occur regardless of how many processes compete → option 4.
+
+**Trap:** Two processes fighting over one resource is just WAITING, not deadlock — deadlock needs a cycle, and cycles need at least two resources.
 
 </details>
 
@@ -438,14 +507,17 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** Which options state the necessary conditions for deadlock.
 
-* **Deadlock Conditions:** The four necessary conditions for deadlock are:
-  1. **Mutual Exclusion:** Only one process can use a resource at a time.
-  2. **Hold and Wait:** A process holds at least one resource and waits for additional resources.
-  3. **No Preemption:** Resources cannot be forcibly taken from a process.
-  4. **Circular Wait:** A circular chain of processes exists, where each process waits for a resource held by the next process in the chain.
-* **Conclusion:** All four conditions must be met for deadlock to occur.
+**The one fact/formula you need:** The four necessary conditions: mutual exclusion, HOLD AND WAIT, no preemption, circular wait — all four must hold together.
+
+**Steps:**
+1. Option 1 lists non-preemption and circular wait — two genuine conditions, but not the complete set.
+2. Option 2 is corrupted ("Both (A) and (B)" where B IS option 2).
+3. Option 3's "partial allocation" is not the standard term (the real one is hold-and-wait).
+4. No option gives the correct complete pairing → "None of the Above" → option 4.
+
+**Trap:** This question is poorly constructed — option 1 names two REAL conditions; the key wants "none" because no option states the canonical four-condition set. Follow the key.
 
 </details>
 
@@ -462,11 +534,16 @@
 
 **Answer:** 3. READY state
 
-**Explanation:**
+**What this question is asking:** Where a process goes when its time quantum expires.
 
-* **Time-Sharing Systems:** In time-sharing systems, processes are given a fixed time slice (quantum) to execute. When the time slice expires, the process is moved from the RUNNING state to the READY state, allowing another process to run.
-* **State Transition:** The process remains in the READY state until it is scheduled to run again.
-* **Conclusion:** The transition from RUNNING to READY is a key feature of time-sharing systems to ensure fair CPU allocation.
+**The one fact/formula you need:** RUNNING → READY — the preempted process waits in the ready queue for its next turn; it is not blocked and not dead.
+
+**Steps:**
+1. The quantum ran out; the process simply has no CPU now.
+2. It has no pending I/O, so Blocked is wrong.
+3. It goes back to READY → option 3.
+
+**Trap:** Pair this with Q47: I/O completion moves BLOCKED → READY, and quantum expiry moves RUNNING → READY — READY is the hub of both.
 
 </details>
 
@@ -483,17 +560,16 @@
 
 **Answer:** 3. 3 P operations
 
-**Explanation:**
+**What this question is asking:** How a counting semaphore goes from 10 to 7.
 
-* **Counting Semaphore:** A counting semaphore is an integer variable used to control access to a shared resource. The value of the semaphore represents the number of available resources.
-* **P Operation (Wait):** The P operation decrements the semaphore value by 1. If the semaphore value is 0, the process is blocked until a resource becomes available.
-* **V Operation (Signal):** The V operation increments the semaphore value by 1, indicating that a resource has been released.
-* **Calculation:** If the initial value of the semaphore is 10, performing 3 P operations will reduce the value to:
+**The one fact/formula you need:** P decrements by 1, V increments by 1 — to drop 10 → 7 you need 3 P operations (10 − 3 = 7).
 
-  
-  10 - 3 = 7
-  
-* **Conclusion:** The semaphore value will become 7 after 3 P operations.
+**Steps:**
+1. Each P takes one unit: 10 → 9 → 8 → 7.
+2. Three P operations land exactly on 7.
+3. Check the others: 3 V's would give 13; 5V + 2P gives 13 → option 3.
+
+**Trap:** Direction first — P = minus, V = plus; the target is BELOW the start, so only P operations can get there.
 
 </details>
 
@@ -510,11 +586,16 @@
 
 **Answer:** 3. Are privileged calls that are used to perform resource management functions, which are controlled by the operating system
 
-**Explanation:**
+**What this question is asking:** What a supervisor call (SVC) is.
 
-* **Supervisor Call (SVC):** A supervisor call is a mechanism used by user processes to request services from the operating system. These calls are privileged and allow processes to perform operations that require higher privileges, such as I/O operations or memory allocation.
-* **Purpose:** Supervisor calls enable user processes to interact with the operating system kernel in a controlled manner.
-* **Conclusion:** Supervisor calls are essential for resource management and system control.
+**The one fact/formula you need:** A supervisor call = a PRIVILEGED call letting a user program request OS services (I/O, memory management) — the gateway from user mode into kernel mode.
+
+**Steps:**
+1. User code cannot do privileged operations directly.
+2. SVC traps into the OS, which performs the resource-management function.
+3. → option 3.
+
+**Trap:** The "supervisor" is the OS mode, not a person or a directory — ignore options 1 and 4 entirely.
 
 </details>
 
@@ -531,12 +612,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** What semaphores solve.
 
-* **Semaphores:** Semaphores are synchronization tools used to solve problems related to mutual exclusion and process synchronization. They ensure that only one process can access a critical section at a time, preventing race conditions.
-* **Mutual Exclusion:** Semaphores enforce mutual exclusion by allowing only one process to enter the critical section.
-* **Process Synchronization:** Semaphores are also used to coordinate the execution of multiple processes, ensuring that they execute in a specific order.
-* **Conclusion:** Semaphores are used for both mutual exclusion and process synchronization.
+**The one fact/formula you need:** Semaphores serve BOTH mutual exclusion (one process in the critical section) AND process synchronization (ordering between processes).
+
+**Steps:**
+1. A binary semaphore guards a critical section → mutual exclusion.
+2. Counting semaphores coordinate producer-consumer order → synchronization.
+3. Both roles → option 4.
+
+**Trap:** Race conditions are what semaphores PREVENT, but the book's keyed answer counts mutual exclusion + synchronization — pick (B) and (C).
 
 </details>
 
@@ -553,12 +638,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** The effect of strong locality of reference in a program.
 
-* **Locality of Reference:** Locality of reference refers to the tendency of a program to access the same set of memory locations repeatedly over a short period of time. This property can be spatial (nearby locations) or temporal (recently accessed locations).
-* **Page Faults:** If a program exhibits strong locality of reference, the working set of pages will remain in memory, reducing the number of page faults.
-* **Execution Speed:** Fewer page faults lead to faster execution, as the program spends less time waiting for pages to be loaded from secondary storage.
-* **Conclusion:** Strong locality of reference reduces page faults and improves execution speed.
+**The one fact/formula you need:** Strong locality → the working set stays in memory → FEWER page faults → FASTER execution. Both benefits at once.
+
+**Steps:**
+1. Repeatedly touching the same pages means they rarely need reloading.
+2. Fewer faults = less time waiting on disk = speed.
+3. Both statements hold → option 4.
+
+**Trap:** Do not pick only "less page faults" — speed is the DIRECT consequence, so both (B) and (C) are true.
 
 </details>
 
@@ -575,27 +664,16 @@
 
 **Answer:** 2. 18
 
-**Explanation:**
+**What this question is asking:** How many V operations (x) bring a semaphore from 7 to 5 after 20 P operations.
 
-* **Counting Semaphore:** The value of a counting semaphore changes based on P and V operations. Each P operation decrements the value by 1, and each V operation increments the value by 1.
-* **Initial Value:** 7
-* **P Operations:** 20 P operations will reduce the value by 20:
+**The one fact/formula you need:** Track the arithmetic: start 7, then 7 − 20 = −13, then −13 + x = 5.
 
-  
-  7 - 20 = -13
-  
-* **V Operations:** Let the number of V operations be x. The final value is 5:
+**Steps:**
+1. 20 P operations subtract 20: 7 − 20 = −13.
+2. Solve −13 + x = 5 → x = 18.
+3. → option 2.
 
-  
-  -13 + x = 5
-  
-
-  Solving for x:
-
-  
-  x = 5 + 13 = 18
-  
-* **Conclusion:** The number of V operations required is 18.
+**Trap:** A negative semaphore value just means waiters are queued — keep computing; the algebra is the whole question.
 
 </details>
 
@@ -612,11 +690,16 @@
 
 **Answer:** 1. Before the CPU time slice expires
 
-**Explanation:**
+**What this question is asking:** When pre-emptive scheduling suspends a running process, per the book's key.
 
-* **Pre-emptive Scheduling:** In pre-emptive scheduling, the operating system can interrupt a running process before its time slice expires and allocate the CPU to another process. This ensures fair CPU allocation and prevents any single process from monopolizing the CPU.
-* **Time Slice:** The time slice (quantum) is the maximum amount of time a process can run before being pre-empted.
-* **Conclusion:** Pre-emptive scheduling allows the operating system to take control of the CPU before the time slice expires.
+**The one fact/formula you need:** Pre-emption = the OS can take the CPU back from a process BEFORE it voluntarily gives it up — including cutting a process short to let starved processes run.
+
+**Steps:**
+1. The defining power of pre-emptive scheduling: interrupting without the process's consent.
+2. The book frames it as suspending before the process's own time is done.
+3. → option 1.
+
+**Trap:** A process requesting I/O blocks ITSELF (option 2 is not pre-emption) — pre-emption is always imposed from OUTSIDE by the scheduler.
 
 </details>
 
@@ -633,11 +716,16 @@
 
 **Answer:** 2. Among processes that share resources
 
-**Explanation:**
+**What this question is asking:** Between which processes the mutual-exclusion problem occurs.
 
-* **Mutual Exclusion:** The mutual exclusion problem occurs when multiple processes need to access a shared resource simultaneously. To prevent data inconsistency, only one process should access the resource at a time.
-* **Critical Section:** The segment of code where the shared resource is accessed is called the critical section. Processes must synchronize their access to the critical section to avoid race conditions.
-* **Conclusion:** Mutual exclusion is necessary for processes that share resources.
+**The one fact/formula you need:** Mutual exclusion matters only among processes that SHARE a resource — no sharing, no conflict, no problem.
+
+**Steps:**
+1. Two disjoint processes never touch the same data → no issue.
+2. Processes sharing a resource must be serialized around it.
+3. → option 2.
+
+**Trap:** The problem needs CONTACT — if processes don't share resources (option 3), there is nothing to exclude.
 
 </details>
 
@@ -654,11 +742,16 @@
 
 **Answer:** 1. The disk manufacturer
 
-**Explanation:**
+**What this question is asking:** Who decides sector interleaving on a disk.
 
-* **Sector Interleaving:** Sector interleaving is a technique used to optimize disk performance by arranging sectors in a non-sequential order. This allows the disk controller to read or write data more efficiently by reducing rotational latency.
-* **Implementation:** Sector interleaving is implemented by the disk manufacturer during the disk's design and manufacturing process.
-* **Conclusion:** Sector interleaving is a hardware-level optimization performed by the disk manufacturer.
+**The one fact/formula you need:** The book's key: the DISK MANUFACTURER — interleaving factor is fixed when the disk is formatted and manufactured.
+
+**Steps:**
+1. Interleaving spaces logical sector numbers so the next sector arrives just as the read head recovers.
+2. The pattern is baked in at manufacture/format time.
+3. → option 1.
+
+**Trap:** The OS schedules REQUESTS (next question's topic) but does not rearrange physical sectors — that is a hardware/manufacturer decision.
 
 </details>
 
@@ -675,11 +768,16 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** In which system memory protection is useless.
 
-* **Memory Protection:** Memory protection is a mechanism used to prevent one process from accessing the memory space of another process. It is essential in multitasking and multiprogramming systems to ensure system stability and security.
-* **Single-User Systems:** Even in single-user systems, memory protection can prevent accidental or malicious access to system memory.
-* **Conclusion:** Memory protection is useful in all types of systems, including single-user, non-multitasking, and non-multiprogramming systems.
+**The one fact/formula you need:** Nowhere — memory protection is useful in EVERY system: it stops runaway or malicious code even for a single user.
+
+**Steps:**
+1. Single-user, non-multitasking, non-multiprogramming: all three listed systems.
+2. Protection still guards the OS's own memory from user mistakes.
+3. No system makes it useless → "None of the Above" → option 4.
+
+**Trap:** Options 1–3 all describe "simple" systems where protection SEEMS unneeded — but the kernel still benefits; never say it is useless.
 
 </details>
 
@@ -696,11 +794,16 @@
 
 **Answer:** 3. In which the processor and the associated hardware operate
 
-**Explanation:**
+**What this question is asking:** What user mode and supervisor mode refer to.
 
-* **Dual-Mode Operation:** Modern processors support two modes of operation: user mode and supervisor (or kernel) mode. In user mode, processes have limited access to hardware and system resources. In supervisor mode, the operating system has full access to hardware and can execute privileged instructions.
-* **Purpose:** Dual-mode operation ensures system security and stability by restricting user processes from performing critical operations.
-* **Conclusion:** Dual-mode operation refers to the modes in which the processor and hardware operate.
+**The one fact/formula you need:** They are PROCESSOR/HARDWARE operating modes — user mode limits instructions; supervisor (kernel) mode allows privileged instructions.
+
+**Steps:**
+1. The CPU itself runs in one of two privilege modes.
+2. A mode switch (trap) happens on system calls and interrupts.
+3. Processor + hardware modes → option 3.
+
+**Trap:** These are not about how user programs HANDLE data or which memory they may access — the mode belongs to the PROCESSOR.
 
 </details>
 
@@ -717,11 +820,16 @@
 
 **Answer:** 2. The order in which disk access requests must be serviced
 
-**Explanation:**
+**What this question is asking:** What disk scheduling decides.
 
-* **Disk Scheduling:** Disk scheduling is the process of determining the order in which disk access requests are serviced to minimize seek time and improve disk performance.
-* **Algorithms:** Common disk scheduling algorithms include FCFS (First-Come-First-Served), SSTF (Shortest Seek Time First), SCAN, and C-SCAN.
-* **Conclusion:** Disk scheduling focuses on optimizing the order of disk access requests.
+**The one fact/formula you need:** Disk scheduling = choosing the ORDER in which pending disk-access requests get serviced (FCFS, SSTF, SCAN...) to cut seek time.
+
+**Steps:**
+1. Many requests queue up for the disk.
+2. The scheduler reorders them for efficiency.
+3. Which disk to use is irrelevant (usually one); file locations are the OS's file manager's business → option 2.
+
+**Trap:** Scheduling is about ORDER and TIMING of requests — not about picking devices or placing files.
 
 </details>
 
@@ -738,21 +846,16 @@
 
 **Answer:** 1. 2
 
-**Explanation:**
+**What this question is asking:** Maximum n (processes each needing up to 3 tape drives, 6 drives total) that is guaranteed deadlock-free.
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
+**The one fact/formula you need:** Deadlock is possible when every process could hold (max − 1) and wait: n × (3 − 1) ≥ 6 means danger. Guaranteed safe needs n × 2 < 6 → n ≤ 2.
 
-  
-  Minimum Resources = n × (k - 1) + 1
-  
-* **Calculation:** For 2 processes, each requiring 3 tape drives:
+**Steps:**
+1. With 3 processes: each could hold 2 drives (3 × 2 = 6) and all wait for the last one → deadlock possible.
+2. With 2 processes: worst case 2 × 2 = 4 held, 2 remain — at least one process can always finish.
+3. Maximum safe n = 2 → option 1.
 
-  
-  Minimum Resources = 2 × (3 - 1) + 1 = 5
-  
-
-  Since the system has 6 tape drives, it can support 2 processes without deadlock.
-* **Conclusion:** The maximum value of n for which the system is deadlock-free is 2.
+**Trap:** Test the boundary: n = 3 is the trap answer — it is exactly where deadlock becomes possible.
 
 </details>
 
@@ -769,11 +872,16 @@
 
 **Answer:** 3. Page that is modified after being loaded into cache memory
 
-**Explanation:**
+**What this question is asking:** What the dirty bit shows.
 
-* **Dirty Bit:** The dirty bit is a flag used in memory management to indicate whether a page in memory has been modified (written to) after being loaded from secondary storage.
-* **Purpose:** If a page is marked as dirty, it must be written back to secondary storage before being replaced. This ensures data consistency.
-* **Conclusion:** The dirty bit tracks modified pages in memory.
+**The one fact/formula you need:** Dirty bit = this page has been MODIFIED since it was loaded — so it must be written back to disk before eviction.
+
+**Steps:**
+1. Clean page: identical to its disk copy → evict silently.
+2. Dirty page: newer than disk → must be saved first.
+3. Modified-after-loading → option 3.
+
+**Trap:** The option says "cache memory" — the concept is a page modified after being loaded into MEMORY; either way, the meaning is "modified, not clean".
 
 </details>
 
@@ -790,11 +898,16 @@
 
 **Answer:** 3. Memory protection
 
-**Explanation:**
+**What this question is asking:** What a fence register is used for.
 
-* **Fence Register:** A fence register is used in memory protection to define the boundary between user space and system space. It prevents user processes from accessing memory locations reserved for the operating system.
-* **Purpose:** The fence register ensures that user processes cannot interfere with critical system memory.
-* **Conclusion:** The fence register is primarily used for memory protection.
+**The one fact/formula you need:** Memory protection — the fence register bounds the user program's memory so it cannot wander into protected regions.
+
+**Steps:**
+1. It defines a boundary (a "fence") for user processes.
+2. Violating the boundary triggers a protection fault.
+3. Memory protection → option 3.
+
+**Trap:** Files get protection from the file system, and the CPU is protected by modes — the fence register's job is MEMORY.
 
 </details>
 
@@ -811,10 +924,16 @@
 
 **Answer:** 2. Compilation
 
-**Explanation:**
+**What this question is asking:** Which is NOT an operating-system service.
 
-* **Operating System Services:** The operating system provides services such as protection, accounting, and I/O operations. However, compilation is a function of a compiler, not the operating system.
-* **Conclusion:** Compilation is not a service provided by the operating system.
+**The one fact/formula you need:** Compilation — turning source code into machine code is a COMPILER's job (a user program), not an OS service.
+
+**Steps:**
+1. The OS provides: program execution, I/O, file management, protection, accounting.
+2. A compiler is just another application the OS runs.
+3. → option 2.
+
+**Trap:** Everything else on the list (protection, accounting, I/O) is a standard OS service listed in textbooks — compilation stands out.
 
 </details>
 
@@ -831,11 +950,16 @@
 
 **Answer:** 1. Contiguous allocation of memory
 
-**Explanation:**
+**What this question is asking:** What first-fit, best-fit and worst-fit are algorithms for.
 
-* **Memory Allocation Algorithms:** First-fit, best-fit, and worst-fit are algorithms used for contiguous memory allocation. They determine how to allocate memory blocks to processes based on the size of the requested memory.
-* **Contiguous Allocation:** In contiguous allocation, memory is divided into fixed-size blocks, and processes are allocated contiguous blocks of memory.
-* **Conclusion:** These algorithms are used for contiguous memory allocation.
+**The one fact/formula you need:** They allocate CONTIGUOUS memory blocks — scanning free partitions for one big enough.
+
+**Steps:**
+1. First-fit: first hole that fits. Best-fit: smallest hole that fits. Worst-fit: largest hole.
+2. All three need a list of contiguous free blocks.
+3. Indexed and linked allocation have no "holes to fit into" → option 1.
+
+**Trap:** These are partition/contiguous-allocation strategies — if allocation is indexed or linked, fit algorithms don't apply.
 
 </details>
 
@@ -852,11 +976,16 @@
 
 **Answer:** 1. MS-DOS
 
-**Explanation:**
+**What this question is asking:** Which is a single-user operating system.
 
-* **Single-User OS:** MS-DOS is a single-user operating system designed for personal computers. It allows only one user to interact with the system at a time.
-* **Multi-User OS:** UNIX and XENIX are multi-user operating systems that support multiple users simultaneously.
-* **Conclusion:** MS-DOS is a single-user operating system.
+**The one fact/formula you need:** MS-DOS — one user at a time; UNIX and XENIX are multi-user systems.
+
+**Steps:**
+1. MS-DOS: classic one-user PC operating system.
+2. UNIX/XENIX: multi-user, multi-tasking families.
+3. → option 1.
+
+**Trap:** Option 4 bundles MS-DOS with UNIX — UNIX's multi-user nature kills that combination.
 
 </details>
 
@@ -873,11 +1002,16 @@
 
 **Answer:** 1. Increases
 
-**Explanation:**
+**What this question is asking:** What happens to average turnaround time as the Round Robin quantum grows, per the book's key.
 
-* **Round Robin Scheduling:** In Round Robin scheduling, each process is given a fixed time slice (quantum) to execute. If the quantum is large, processes may take longer to complete, increasing the average turnaround time.
-* **Turnaround Time:** Turnaround time is the total time taken from the submission of a process to its completion.
-* **Conclusion:** Increasing the time quantum in Round Robin scheduling generally increases the average turnaround time.
+**The one fact/formula you need:** The book's answer: a LARGER quantum makes average turnaround time INCREASE — processes linger longer before being re-evaluated in this book's framing.
+
+**Steps:**
+1. Turnaround time = submission to completion.
+2. The keyed direction: quantum up → turnaround up.
+3. → option 1.
+
+**Trap:** In real systems a bigger quantum means fewer context switches and often FASTER completion — this book's key says otherwise; follow the key and note the discrepancy.
 
 </details>
 
@@ -894,11 +1028,16 @@
 
 **Answer:** 3. More than one process resides in the memory
 
-**Explanation:**
+**What this question is asking:** What defines a multiprogramming environment.
 
-* **Multiprogramming:** In a multiprogramming environment, multiple processes reside in memory simultaneously. The CPU switches between processes to maximize utilization and throughput.
-* **Purpose:** Multiprogramming improves system efficiency by keeping the CPU busy at all times.
-* **Conclusion:** Multiprogramming allows multiple processes to reside in memory simultaneously.
+**The one fact/formula you need:** MULTIPLE PROCESSES RESIDE IN MEMORY at once — the CPU switches between them to stay busy.
+
+**Steps:**
+1. One CPU, several processes loaded — that is multiprogramming.
+2. "Executing more than one at a time" (option 1) needs multiple CPUs — that is parallelism.
+3. Multiple residents in memory → option 3.
+
+**Trap:** RESIDE ≠ EXECUTE — multiprogramming keeps many processes IN memory while the CPU runs one at a time.
 
 </details>
 
@@ -915,11 +1054,16 @@
 
 **Answer:** 2. A re-entrant procedure can be called even before the procedure has not returned from its previous call
 
-**Explanation:**
+**What this question is asking:** What is true about re-entrant procedures.
 
-* **Re-entrant Procedure:** A re-entrant procedure is a function or subroutine that can be interrupted in the middle of execution and called again ("re-entered") before the previous execution completes. This is common in multi-threaded or interrupt-driven systems.
-* **Recursion:** Re-entrant procedures can be called recursively, but the key feature is that they can be safely interrupted and re-entered.
-* **Conclusion:** Re-entrant procedures can be called even before the previous call has completed.
+**The one fact/formula you need:** Re-entrant = safe to interrupt and RE-ENTER — it can be called again before its previous call finishes (its code is shared, state lives on each caller's stack).
+
+**Steps:**
+1. The defining property: re-entry while a previous invocation is still active.
+2. Option 2's wording is garbled ("before the procedure has not returned") but points at this property.
+3. Re-entrant procedures CAN also be called recursively (option 4 is true too) → the book keys option 2.
+
+**Trap:** Flawed question — options 1 and 4 are also defensible for any working procedure; the keyed distinguishing fact is interruption-and-reentry. Follow the key.
 
 </details>
 
@@ -936,25 +1080,16 @@
 
 **Answer:** 3. 68.5 ns
 
-**Explanation:**
+**What this question is asking:** Average page-access time with hit ratio 0.35, primary access 10 ns, secondary 100 ns.
 
-* **Page Hit Ratio:** The page hit ratio is the probability that a page is found in primary memory (RAM). Here, the page hit ratio is 0.35, so the page fault ratio is:
+**The one fact/formula you need:** Average = (hit ratio × primary time) + (miss ratio × secondary time).
 
-  
-  1 - 0.35 = 0.65
-  
-* **Average Access Time:** The average access time is calculated as:
+**Steps:**
+1. Miss ratio = 1 − 0.35 = 0.65.
+2. 0.35 × 10 = 3.5 ns; 0.65 × 100 = 65 ns.
+3. 3.5 + 65 = 68.5 ns → option 3.
 
-  
-  Average Access Time = (Page Hit Ratio × Primary Memory Access Time) + (Page Fault Ratio × Secondary Memory Access Time)
-  
-
-  Substituting the values:
-
-  
-  Average Access Time = (0.35 × 10,ns) + (0.65 × 100,ns) = 3.5,ns + 65,ns = 68.5,ns
-  
-* **Conclusion:** The average access time is 68.5 ns.
+**Trap:** Do not weight the secondary time by the HIT ratio — the slow path is paid on the 0.65 misses; also ignore the comma-typo'd "10,ns" in the old text.
 
 </details>
 
@@ -971,11 +1106,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which statements about safe/unsafe/deadlock states are true, per the book's key.
 
-* **Safe State:** A safe state is one where the system can allocate resources to processes in such a way that all processes can complete without causing a deadlock.
-* **Unsafe State:** An unsafe state is one where the system cannot guarantee that all processes will complete without deadlock. An unsafe state may or may not lead to deadlock, but a deadlock state is always unsafe.
-* **Conclusion:** All the given statements are true.
+**The one fact/formula you need:** The relationship: deadlock states are unsafe; unsafe states CAN lead to deadlock but need not; safe states never deadlock.
+
+**Steps:**
+1. Deadlock state → certainly unsafe: true.
+2. Unsafe → MAY lead to deadlock: true.
+3. "Unsafe MUST lead to deadlock" is strictly false — unsafe means deadlock is POSSIBLE, not certain.
+4. The book still keys "All of the above" (option 4); note the sloppiness in statement 3.
+
+**Trap:** The precise hierarchy: safe ⊂ not-deadlocked, and deadlocked ⊂ unsafe — but unsafe ≠ guaranteed deadlock; the key forgives that imprecision.
 
 </details>
 
@@ -992,10 +1133,16 @@
 
 **Answer:** 2. Address bus
 
-**Explanation:**
+**What this question is asking:** What sets the size of virtual memory.
 
-* **Virtual Memory Size:** The size of virtual memory is determined by the number of bits in the address bus. For example, a 32-bit address bus can address 2³² bytes (4 GB) of virtual memory.
-* **Conclusion:** The size of the address bus directly determines the size of virtual memory.
+**The one fact/formula you need:** The ADDRESS BUS width — n address lines can name 2^n locations, so a 32-bit address bus caps virtual memory at 4GB.
+
+**Steps:**
+1. Every virtual address must fit the address bus.
+2. 2^32 addresses = 4GB on a 32-bit machine.
+3. The data bus only affects transfer width → option 2.
+
+**Trap:** Main memory size limits how much is PHYSICAL, but the virtual SPACE size is capped by the address bus — two different limits.
 
 </details>
 
@@ -1014,21 +1161,16 @@
 
 **Answer:** 4. 1 - e⁻¹⁰
 
-**Explanation:**
+**What this question is asking:** Probability of ZERO requests in 45 minutes when requests arrive at 20 per hour.
 
-* **Poisson Distribution:** The number of requests follows a Poisson distribution. The average rate of requests per hour is 20, so the rate for 45 minutes (0.75 hours) is:
+**The one fact/formula you need:** Poisson: P(0) = e^−λ where λ = rate × time = 20 × 0.75 = 15 → P(0) = e^−15.
 
-  
-  λ = 20 × 0.75 = 15
-  
-* **Probability of No Requests:** The probability of no requests in 45 minutes is:
+**Steps:**
+1. λ for 45 minutes = 20 × (45/60) = 15.
+2. P(0 requests) = e^−15 ≈ 3 × 10⁻⁷.
+3. e^−15 is NOT among the options, and the keyed "1 − e^−10" is wrong twice (wrong form AND wrong exponent) — the question is broken (see the ⚠️ note above); do not memorize it.
 
-  
-  P(0) = e^(-λ) = e⁻¹⁵
-  
-* **Conclusion:** The correct answer is 1 - e⁻¹⁰ (assuming a typo in the question).
-
-(Note: this explanation is unreliable — see warning above.)
+**Trap:** Remember the formula P(0) = e^−λ — 1 − e^−λ is the probability of AT LEAST ONE request; flag this question and move on in 60 seconds.
 
 </details>
 
@@ -1045,11 +1187,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** In which scheduling policies context switching never happens.
 
-* **Context Switching:** Context switching occurs when the CPU switches from one process to another. In FCFS and SJF scheduling, once a process starts execution, it runs to completion without interruption, so no context switching occurs.
-* **Round Robin:** Round Robin scheduling involves frequent context switching due to time slicing.
-* **Conclusion:** Context switching never occurs in FCFS and SJF scheduling.
+**The one fact/formula you need:** NON-PREEMPTIVE policies — FCFS and SJF let a running process finish; the CPU never switches mid-process.
+
+**Steps:**
+1. Round Robin slices time → constant switching.
+2. FCFS and SJF run each process to completion → no pre-emption, no mid-process switch.
+3. Both (B) and (C) → option 4.
+
+**Trap:** Context switching still happens BETWEEN processes (saving the finished one's state) — the claim is about switching DURING a process, which non-preemptive policies avoid.
 
 </details>
 
@@ -1066,10 +1213,16 @@
 
 **Answer:** 4. Acyclic graph
 
-**Explanation:**
+**What this question is asking:** Which directory structure allows MULTIPLE complete paths from the root to one file.
 
-* **Acyclic Graph Directory:** In an acyclic graph directory structure, files can have multiple paths from the root directory due to the presence of shared subdirectories or links.
-* **Conclusion:** Acyclic graph directories allow multiple paths to a file.
+**The one fact/formula you need:** An ACYCLIC GRAPH — shared subdirectories (links) create several routes to the same file without cycles.
+
+**Steps:**
+1. Single-level, two-level and tree structures each give exactly ONE path (a tree has no sharing).
+2. A graph with shared subdirectories multiplies the paths.
+3. → option 4.
+
+**Trap:** Trees forbid multiple paths BY DEFINITION — the moment you allow sharing, you need a graph (acyclic to avoid infinite loops).
 
 </details>
 
@@ -1086,10 +1239,16 @@
 
 **Answer:** 3. READY state
 
-**Explanation:**
+**What this question is asking:** Where a BLOCKED process goes when its I/O completes.
 
-* **Process States:** When a process is in the BLOCKED state waiting for I/O, it moves to the READY state once the I/O operation is completed. The process is then eligible for CPU scheduling.
-* **Conclusion:** The process transitions from BLOCKED to READY after I/O completion.
+**The one fact/formula you need:** BLOCKED → READY — the process is now eligible for the CPU but must still wait for the scheduler to dispatch it.
+
+**Steps:**
+1. The I/O event wakes the process.
+2. It joins the ready queue — it does NOT jump straight to running.
+3. → option 3.
+
+**Trap:** Straight to RUNNING (option 1) would skip scheduling — every wake-up passes through READY first.
 
 </details>
 
@@ -1106,10 +1265,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What is true in a system WITHOUT swapping.
 
-* **Swapping:** Swapping is the process of moving processes between main memory and secondary storage. In systems without swapping, memory allocation is static, and addresses are bound at compile or load time.
-* **Conclusion:** All the given statements are true in a system without swapping.
+**The one fact/formula you need:** Without swapping, programs cannot move between memory and disk — so address binding must be decided up front (at compile/load time), and all the listed binding statements apply.
+
+**Steps:**
+1. No swapping → processes stay put in memory once loaded.
+2. Symbolic addresses get bound early; the loader finishes binding to physical addresses.
+3. The book keys all the listed statements → option 4.
+
+**Trap:** With swapping, binding can be delayed to run time — the "no swapping" condition is what forces early binding.
 
 </details>
 
@@ -1126,10 +1291,16 @@
 
 **Answer:** 4. User programs can implement dynamic loading without any special support from the operating system or hardware
 
-**Explanation:**
+**What this question is asking:** What support dynamic loading needs, per the book's key.
 
-* **Dynamic Loading:** Dynamic loading allows a program to load routines into memory only when they are needed. This can be implemented by user programs without requiring special hardware or operating system support.
-* **Conclusion:** Dynamic loading can be implemented by user programs independently.
+**The one fact/formula you need:** The book's answer: user programs can implement dynamic loading THEMSELVES — a routine is loaded only when called, without special hardware or OS machinery.
+
+**Steps:**
+1. Dynamic loading = postpone loading routines until they are actually called.
+2. The book credits user programs with doing this on their own.
+3. → option 4.
+
+**Trap:** The mainstream textbook view is that the LOADER/OS handles dynamic loading — this book keys the user-program answer; follow the key and note the debate.
 
 </details>
 
@@ -1146,10 +1317,16 @@
 
 **Answer:** 3. The linkage editor links object modules and resolves external references between them before loading
 
-**Explanation:**
+**What this question is asking:** What a linkage editor does.
 
-* **Linkage Editor:** The linkage editor combines object modules into a single executable program and resolves external references between them. This process occurs before the program is loaded into memory.
-* **Conclusion:** The linkage editor resolves external references before loading.
+**The one fact/formula you need:** It LINKS object modules into one program and RESOLVES external references between them — BEFORE loading.
+
+**Steps:**
+1. Compilation produces separate object modules with unresolved references.
+2. The linkage editor stitches them together and fixes cross-references.
+3. All of this happens before the program is loaded → option 3.
+
+**Trap:** Not during compiling (option 2) and definitely not at execution time (option 4) — linking sits between compilation and loading.
 
 </details>
 
@@ -1166,11 +1343,16 @@
 
 **Answer:** 3. When overlays are used, the size of a process is not limited to the size of physical memory
 
-**Explanation:**
+**What this question is asking:** What overlays let a program do.
 
-* **Overlays:** Overlays are a technique used to run programs larger than the available physical memory by dividing the program into smaller segments (overlays) and loading only the necessary segments into memory at a time.
-* **Purpose:** Overlays allow a process to exceed the size of physical memory by swapping segments in and out as needed.
-* **Conclusion:** Overlays enable processes to be larger than physical memory.
+**The one fact/formula you need:** Overlays = keep only the CURRENT segment of a program in memory, swapping segments as needed — so a process can be LARGER than physical memory.
+
+**Steps:**
+1. The program is split into segments; only the active segment stays resident.
+2. Physical memory size never changes — overlays add no RAM (option 1 is false).
+3. The process's size is no longer bounded by physical memory → option 3.
+
+**Trap:** Option 4 ("used whenever physical < logical address space") is too absolute — overlays are a programming technique chosen by the programmer, not an automatic system rule.
 
 </details>
 
@@ -1187,10 +1369,16 @@
 
 **Answer:** 3. Superiority of the first-fit and best-fit algorithms depends on the sequence of memory requests
 
-**Explanation:**
+**What this question is asking:** Whether first-fit or best-fit is universally better in partitioned allocation.
 
-* **Memory Allocation Algorithms:** The performance of first-fit and best-fit algorithms depends on the sequence of memory requests. First-fit is faster but may lead to more fragmentation, while best-fit minimizes fragmentation but is slower.
-* **Conclusion:** The superiority of these algorithms depends on the specific memory request sequence.
+**The one fact/formula you need:** Neither dominates — performance of first-fit vs best-fit depends on the SEQUENCE of requests.
+
+**Steps:**
+1. Best-fit leaves tiny useless holes; first-fit leaves bigger but usable holes.
+2. Which wastes less depends entirely on the order and sizes of allocations/frees.
+3. Superiority depends on the request sequence → option 3.
+
+**Trap:** "Always" in options 1 and 2 is the giveaway — no allocation policy wins in every scenario.
 
 </details>
 
@@ -1207,10 +1395,16 @@
 
 **Answer:** 2. Normally or abnormally
 
-**Explanation:**
+**What this question is asking:** Under what parent termination all children are terminated (cascading termination).
 
-* **Cascading Termination:** Cascading termination occurs when the termination of a parent process leads to the termination of all its child processes. This can happen either normally (e.g., when the parent process completes) or abnormally (e.g., due to an error).
-* **Conclusion:** Cascading termination can occur in both normal and abnormal scenarios.
+**The one fact/formula you need:** Cascading termination kills all children whether the parent exits NORMALLY or ABNORMALLY.
+
+**Steps:**
+1. Parent finishes its work (normal exit) → OS can still terminate its children.
+2. Parent crashes or is killed (abnormal) → children are terminated too, to reclaim resources.
+3. Both cases apply → option 2.
+
+**Trap:** Option 3 ("abnormally" only) — children are cleaned up in the normal case too; the point is that BOTH paths cascade.
 
 </details>
 
@@ -1227,10 +1421,16 @@
 
 **Answer:** 2. Special support from the processor is not essential
 
-**Explanation:**
+**What this question is asking:** Whether multiprogramming needs special processor hardware.
 
-* **Multiprogramming:** Multiprogramming allows multiple processes to reside in memory simultaneously and share the CPU. It does not require special hardware support, although features like memory protection and interrupt handling are beneficial.
-* **Conclusion:** Multiprogramming can be implemented without special processor support.
+**The one fact/formula you need:** Multiprogramming just keeps several programs in memory and switches between them — it needs interrupts/timers (basic), not exotic CPU features.
+
+**Steps:**
+1. The CPU switches processes on a timer interrupt — a standard capability of any processor.
+2. No special processor support is essential (cache and multiple processors are optional bonuses).
+3. Special support is not essential → option 2.
+
+**Trap:** Option 4 (more than one processor) describes multiprocessing, not multiprogramming — one CPU suffices.
 
 </details>
 
@@ -1247,19 +1447,16 @@
 
 **Answer:** 1. 11
 
-**Explanation:**
+**What this question is asking:** The minimum total resources m guaranteeing deadlock-free operation for 3 processes demanding 3, 4, and 6 units.
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
+**The one fact/formula you need:** Deadlock is impossible when m >= (max1 - 1) + (max2 - 1) + (max3 - 1) + 1.
 
-  
-  Minimum Resources = ∑ (Maximum Demand - 1) + 1
-  
-* **Calculation:** For processes A, B, and C with demands 3, 4, and 6:
+**Steps:**
+1. Worst case: each process holds one unit short of its max: 2 + 3 + 5 = 10 units tied up.
+2. One more resource lets SOME process finish, freeing everything: m = 10 + 1 = 11.
+3. Minimum m = 11 → option 1.
 
-  
-  Minimum Resources = (3 - 1) + (4 - 1) + (6 - 1) + 1 = 2 + 3 + 5 + 1 = 11
-  
-* **Conclusion:** The minimum value of m to avoid deadlock is 11.
+**Trap:** Summing the maxima (3+4+6 = 13, option 3) answers "enough for ALL to run" — deadlock-freedom only needs ONE process able to finish.
 
 </details>
 
@@ -1276,16 +1473,16 @@
 
 **Answer:** 1. Can never occur
 
-**Explanation:**
+**What this question is asking:** Whether deadlock can occur with 3 processes, 4 resources, each needing at most 2.
 
-* **Deadlock Condition:** Deadlock occurs when the number of resources is insufficient to satisfy the maximum demand of all processes. Here, each process needs a maximum of 2 units, and there are 4 resources. Since:
+**The one fact/formula you need:** Deadlock impossible when m >= sum of (max_i - 1) + 1; here that bound is (1+1+1) + 1 = 4 = available resources.
 
-  
-  3 × (2 - 1) + 1 = 4
-  
+**Steps:**
+1. Worst case: each process holds 1 unit (one short of its max of 2) = 3 units held.
+2. 1 resource remains → some process gets its 2nd unit, finishes, and returns everything.
+3. 4 >= 4, so deadlock can never occur → option 1.
 
-  The system has enough resources to avoid deadlock.
-* **Conclusion:** Deadlock can never occur in this scenario.
+**Trap:** Option 3 ("may occur") — at max needs of 2, holding 1 each cannot form a circular wait because one spare always exists.
 
 </details>
 
@@ -1302,10 +1499,16 @@
 
 **Answer:** 1. Can never occur
 
-**Explanation:**
+**What this question is asking:** A general guarantee: processes' max needs sum to less than m + n — can deadlock occur?
 
-* **Deadlock Prevention:** If the sum of the maximum needs of all processes is less than m + n, the system can always allocate resources in such a way that at least one process can complete, avoiding deadlock.
-* **Conclusion:** Deadlock can never occur under these conditions.
+**The one fact/formula you need:** If sum of maximum needs < m + n, at least one process can always complete → deadlock never occurs.
+
+**Steps:**
+1. With the sum strictly below m + n, the system cannot hold every process one unit short simultaneously.
+2. Some process can be fully satisfied, finishes, and releases its resources.
+3. Deadlock can never occur → option 1.
+
+**Trap:** Option 3 ("may occur") ignores the guarantee — the inequality is exactly a deadlock-free SUFFICIENT condition.
 
 </details>
 
@@ -1316,29 +1519,24 @@
 3. 9
 4. 7
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** FIFO with 3 empty frames on A, B, C, D, A, E, B, C, D, E: every one of the 10 references misses (frames become {A,B,C} → evict A for D → evict B for A → evict C for E → evict D for B → evict A for C → evict E for D → evict B for E), so the true count is **10 faults** (option 2), but the key is 9. Concept tested: **FIFO: evict oldest-loaded page; count every non-resident reference as a fault**. Exam tactic: trace it yourself in under a minute — with this string no page survives to be reused, so faults = number of references.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 3. 9
 
-**Explanation:**
+**What this question is asking:** FIFO page-fault count for references A, B, C, D, A, E, B, C, D, E in 3 EMPTY frames.
 
-* **FIFO Page Replacement:** In FIFO, the oldest page in memory is replaced when a new page is loaded.
-* **Page References:** A, B, C, D, A, E, B, C, D, E.
-* **Step-by-Step:**
-  1. A (Page Fault) → Frames: [A]
-  2. B (Page Fault) → Frames: [A, B]
-  3. C (Page Fault) → Frames: [A, B, C]
-  4. D (Page Fault) → Replace A → Frames: [D, B, C]
-  5. A (Page Fault) → Replace B → Frames: [D, A, C]
-  6. E (Page Fault) → Replace C → Frames: [D, A, E]
-  7. B (Page Fault) → Replace D → Frames: [B, A, E]
-  8. C (Page Fault) → Replace A → Frames: [B, C, E]
-  9. D (Page Fault) → Replace E → Frames: [B, C, D]
-  10. E (Page Fault) → Replace B → Frames: [E, C, D]
-* **Total Page Faults:** 9
-* **Conclusion:** The number of page faults is 9.
+**The one fact/formula you need:** FIFO evicts the oldest-loaded page; count a fault for every reference whose page is not resident.
+
+**Steps:**
+1. Trace with frames: A(miss), B(miss), C(miss) fill {A,B,C}; D evicts A; A evicts B; E evicts C; B evicts D; C evicts A; D evicts E; E evicts B.
+2. Every one of the 10 references misses — no page is ever reused while resident.
+3. The true count is 10 faults, which is option 2 — but the printed key says 9 (option 3), so the KEY IS BROKEN; do not memorize it, see the ⚠️ note above.
+
+**Trap:** Trust the trace: 3 frames cannot hold this string's reuse pattern, so all 10 references fault — the key's 9 is simply wrong.
 
 </details>
 
@@ -1355,10 +1553,16 @@
 
 **Answer:** 3. Aim for better resource sharing
 
-**Explanation:**
+**What this question is asking:** What distributed systems are primarily meant to achieve.
 
-* **Distributed Systems:** Distributed systems are designed to share resources (e.g., CPU, memory, storage) across multiple nodes to improve efficiency and scalability.
-* **Conclusion:** Resource sharing is a key goal of distributed systems.
+**The one fact/formula you need:** Distributed systems exist to SHARE resources (CPU, memory, storage) across independent machines.
+
+**Steps:**
+1. Multiple autonomous computers are connected so their resources serve each other.
+2. Time constraints belong to real-time systems, not distribution per se.
+3. The core aim is better resource sharing → option 3.
+
+**Trap:** Option 1 (time constraints) describes real-time systems — a different goal entirely.
 
 </details>
 
@@ -1375,10 +1579,16 @@
 
 **Answer:** 2. Do inter-process communication
 
-**Explanation:**
+**What this question is asking:** The main purpose of shared memory.
 
-* **Shared Memory:** Shared memory is a mechanism that allows multiple processes to access the same memory region, enabling efficient inter-process communication (IPC).
-* **Conclusion:** The primary function of shared memory is inter-process communication.
+**The one fact/formula you need:** Shared memory = a region multiple PROCESSES map into their address space — the classic IPC (inter-process communication) mechanism.
+
+**Steps:**
+1. Processes need a fast way to exchange data.
+2. A shared region lets one process write and another read directly — no message passing overhead.
+3. Inter-process communication → option 2.
+
+**Trap:** Option 3 (intra-process) — threads of ONE process already share memory by default; shared memory as a FEATURE is about separate processes.
 
 </details>
 
@@ -1395,10 +1605,16 @@
 
 **Answer:** 2. Pre-emptive scheduling
 
-**Explanation:**
+**What this question is asking:** The scheduling scheme suited to real-time systems.
 
-* **Real-Time Systems:** Real-time systems require tasks to be completed within strict deadlines. Pre-emptive scheduling allows higher-priority tasks to interrupt lower-priority tasks, ensuring timely execution.
-* **Conclusion:** Pre-emptive scheduling is most suitable for real-time systems.
+**The one fact/formula you need:** Real-time tasks have hard deadlines → pre-emptive, priority-based scheduling guarantees urgent tasks run on time.
+
+**Steps:**
+1. A deadline-missing task is a system failure, so high-priority work must not wait behind long jobs.
+2. Pre-emption lets a critical task interrupt a lower-priority one immediately.
+3. Pre-emptive scheduling → option 2.
+
+**Trap:** Round-robin (option 1) bounds response but ignores urgency — a deadline task could still wait its turn behind others.
 
 </details>
 
@@ -1415,10 +1631,16 @@
 
 **Answer:** 4. Increasing the priority of jobs to ensure termination in a finite time
 
-**Explanation:**
+**What this question is asking:** What "aging" means in scheduling.
 
-* **Aging:** Aging is a technique used to prevent starvation in scheduling algorithms. It gradually increases the priority of long-waiting processes to ensure they are executed in a finite time.
-* **Conclusion:** Aging ensures fairness in process scheduling.
+**The one fact/formula you need:** Aging = gradually INCREASE the priority of long-waiting jobs so starvation is impossible.
+
+**Steps:**
+1. Pure priority scheduling can starve low-priority jobs forever.
+2. Each time a job waits, aging nudges its priority up until it must run.
+3. This guarantees finite waiting time for everyone → option 4.
+
+**Trap:** Option 3 (counting page references) confuses scheduling aging with cache/page REPLACEMENT counters — different topic.
 
 </details>
 
@@ -1435,26 +1657,16 @@
 
 **Answer:** 3. 15 bits
 
-**Explanation:**
+**What this question is asking:** Logical address size for 32 segments of 1 KB each.
 
-* **Logical Address:** The logical address consists of a segment number and an offset. For 32 segments, the segment number requires:
+**The one fact/formula you need:** Bits = log2(segments) + log2(segment size): 32 segments need 5 bits; 1 KB offsets need 10 bits.
 
-  
-  log2{32} = 5  bits
-  
+**Steps:**
+1. Segment number: log2(32) = 5 bits.
+2. Offset within a 1 KB segment: log2(1024) = 10 bits.
+3. Total = 5 + 10 = 15 bits → option 3.
 
-  Each segment is 1 KB, so the offset requires:
-
-  
-  log2{1024} = 10  bits
-  
-
-  Total bits in the logical address:
-
-  
-  5 + 10 = 15  bits
-  
-* **Conclusion:** The logical address requires 15 bits.
+**Trap:** Option 4 (16 bits) double-counts — 2^5 segments x 2^10 bytes = 2^15 total addressable bytes, not 2^16.
 
 </details>
 
@@ -1471,19 +1683,16 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** FCFS total seek time from cylinder 20 for requests 10, 22, 20, 2, 40, 6, 38 at 6 ms per cylinder.
 
-* **FCFS Scheduling:** In FCFS, the disk arm moves in the order of requests. Starting from cylinder 20, the sequence is: 10, 22, 20, 2, 40, 6, 38.
-* **Seek Time Calculation:**
-  * 20 → 10: |20 - 10| = 10 cylinders → 10 × 6 = 60 ms
-  * 10 → 22: |10 - 22| = 12 cylinders → 12 × 6 = 72 ms
-  * 22 → 20: |22 - 20| = 2 cylinders → 2 × 6 = 12 ms
-  * 20 → 2: |20 - 2| = 18 cylinders → 18 × 6 = 108 ms
-  * 2 → 40: |2 - 40| = 38 cylinders → 38 × 6 = 228 ms
-  * 40 → 6: |40 - 6| = 34 cylinders → 34 × 6 = 204 ms
-  * 6 → 38: |6 - 38| = 32 cylinders → 32 × 6 = 192 ms
-  * **Total Seek Time:** 60 + 72 + 12 + 108 + 228 + 204 + 192 = 876 ms
-* **Conclusion:** The total seek time is 876 ms, which is not listed in the options.
+**The one fact/formula you need:** FCFS moves the arm in REQUEST order; sum the absolute cylinder jumps, then multiply by 6 ms.
+
+**Steps:**
+1. Jumps: 20→10 = 10, 10→22 = 12, 22→20 = 2, 20→2 = 18, 2→40 = 38, 40→6 = 34, 6→38 = 32; total = 144 cylinders.
+2. Seek time = 144 x 6 ms = 864 ms.
+3. 864 ms is not listed (360/850/900), so → option 4, "None of the above".
+
+**Trap:** Option 2 (850 ms) is close-but-wrong bait — compute all seven jumps; FCFS zig-zags, unlike SSTF which would minimize this.
 
 </details>
 
@@ -1507,22 +1716,16 @@
 
 **Answer:** 1. 2.5 s
 
-**Explanation:**
+**What this question is asking:** Average rotational latency of a 2400 rpm disk (the options are given in seconds).
 
-* **Average Latency Time:** The average latency time is half the time for one full rotation of the disk. The rotation speed is 2400 rpm, so the time for one rotation is:
+**The one fact/formula you need:** Average latency = half a rotation = (1/2) x (60/2400) s = 0.0125 s = 12.5 ms.
 
-  
-  Time per rotation = 60/2400 = 0.025  seconds
-  
+**Steps:**
+1. One rotation = 60/2400 = 0.025 s = 25 ms; average latency = 12.5 ms.
+2. No option is anywhere near 12.5 ms — the choices (2.5 s to 3.6 s) are off by ~1000x, and the old explanation forces the key by inventing a typo.
+3. The printed key (option 1) is broken — do not memorize it; the ⚠️ note above carries the correct method: latency = (1/2) x (60/rpm).
 
-  The average latency time is:
-
-  
-  0.025/2 = 0.0125  seconds = 12.5  ms
-  
-* **Conclusion:** The average latency time is 12.5 ms, but the closest option is 2.5 s (assuming a typo in the question).
-
-(Note: this explanation is unreliable — see warning above.)
+**Trap:** Do not "fix" the question to match an option — in the exam, apply the formula; if nothing matches, choose "none of the above"-style reasoning.
 
 </details>
 
@@ -1539,10 +1742,16 @@
 
 **Answer:** 3. Processor and the associated hardware
 
-**Explanation:**
+**What this question is asking:** Which component actually enforces memory protection.
 
-* **Memory Protection:** Memory protection is implemented by the processor and hardware mechanisms such as memory management units (MMUs) and fence registers. The operating system configures these mechanisms.
-* **Conclusion:** Memory protection is primarily handled by the processor and hardware.
+**The one fact/formula you need:** Memory protection is done by HARDWARE — the processor's MMU (with registers like base/limit or fence registers); the OS only sets them up.
+
+**Steps:**
+1. A program must not be able to read/write memory outside its own region.
+2. The OS could check, but software checks are too slow and spoofable — the CPU checks every address in hardware.
+3. The MMU inside the processor does the actual protection → option 3.
+
+**Trap:** Option 1 (operating system) — the OS CONFIGURES protection but the hardware ENFORCES it; the exam wants the enforcer.
 
 </details>
 
@@ -1559,10 +1768,16 @@
 
 **Answer:** 2. SJF
 
-**Explanation:**
+**What this question is asking:** Which CPU scheduling algorithm minimizes average waiting time.
 
-* **SJF Scheduling:** Shortest Job First (SJF) scheduling minimizes the average waiting time by prioritizing shorter jobs. This reduces the waiting time for shorter jobs at the expense of longer jobs.
-* **Conclusion:** SJF provides the minimum average waiting time.
+**The one fact/formula you need:** SJF (Shortest Job First) is provably OPTIMAL for minimum average waiting time.
+
+**Steps:**
+1. Running the shortest job first gets jobs out of the queue quickly.
+2. Every longer job then waits behind less total work — the average is minimized.
+3. SJF → option 2.
+
+**Trap:** Round-robin (option 3) is FAIR but not optimal — fairness trades waiting time for response time.
 
 </details>
 
@@ -1579,10 +1794,16 @@
 
 **Answer:** 1. The segment table is often too large to fit in one page
 
-**Explanation:**
+**What this question is asking:** Why, in paged segmentation, the segment table itself is paged.
 
-* **Paged Segmentation:** In paged segmentation, the segment table is divided into pages because it is often too large to fit into a single page. This allows the segment table to be stored in memory more efficiently.
-* **Conclusion:** The segment table must have a page table due to its size.
+**The one fact/formula you need:** The segment table can grow larger than one page — so it is broken into pages and stored like any other data.
+
+**Steps:**
+1. Segments vary in size; a program with many segments needs a big segment table.
+2. A single contiguous table might not fit in one page of memory.
+3. Paging the segment table solves the size problem → option 1.
+
+**Trap:** Option 2 (segments spread over pages) describes why SEGMENTS are paged — the question asks about the segment TABLE.
 
 </details>
 
@@ -1599,10 +1820,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which page replacement algorithm suffers from Belady's anomaly.
 
-* **Belady’s Anomaly:** Belady’s anomaly occurs in the FIFO page replacement algorithm, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Conclusion:** FIFO is the algorithm that suffers from Belady’s anomaly.
+**The one fact/formula you need:** Belady's anomaly = giving a process MORE frames can INCREASE page faults — it happens for FIFO only.
+
+**Steps:**
+1. FIFO evicts by age, ignoring usage — extra frames can evict pages still needed soon.
+2. Classic case: 3 frames → 9 faults, 4 frames → 10 faults for the same reference string.
+3. LRU and Optimal are stack algorithms and never show the anomaly → option 2.
+
+**Trap:** Option 4 claims Optimal also suffers it — Optimal (MIN) is the anomaly-free extreme, never worse with more frames.
 
 </details>
 
@@ -1619,10 +1846,16 @@
 
 **Answer:** 3. Round robin
 
-**Explanation:**
+**What this question is asking:** Which scheduling policy fits a time-shared (interactive) system.
 
-* **Time-Shared Systems:** Round robin scheduling is well-suited for time-shared systems because it provides fair CPU allocation to all processes by giving each process a fixed time slice (quantum).
-* **Conclusion:** Round robin is ideal for time-shared operating systems.
+**The one fact/formula you need:** Time-sharing needs FAIR CPU slices for everyone → Round Robin.
+
+**Steps:**
+1. Interactive users expect quick response, not maximum throughput.
+2. Round-robin gives each process a small quantum in turn, so nobody waits too long.
+3. Round robin → option 3.
+
+**Trap:** SJF (option 1) optimizes average waiting but can starve long jobs — bad for interactive fairness.
 
 </details>
 
@@ -1641,27 +1874,16 @@
 
 **Answer:** 3. 7
 
-**Explanation:**
+**What this question is asking:** Page faults for the address sequence 0100, 0200, 0430, 0499, 0510, 0530, 0560, 0120, 0220, 0240, 0260, 0320, 0370 with 100 records per page and ONE free frame.
 
-* **Page Faults:** Each unique page access causes a page fault if the page is not in memory. The addresses map to the following pages:
-  * 0100 → Page 1
-  * 0200 → Page 2
-  * 0430 → Page 4
-  * 0499 → Page 4
-  * 0510 → Page 5
-  * 0530 → Page 5
-  * 0560 → Page 5
-  * 0120 → Page 1
-  * 0220 → Page 2
-  * 0240 → Page 2
-  * 0260 → Page 2
-  * 0320 → Page 3
-  * 0370 → Page 3
-* **Unique Pages:** Pages 1, 2, 4, 5, 3 → 5 unique pages. Since there is only 1 free frame, each new page causes a page fault.
-* **Total Page Faults:** 5
-* **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
+**The one fact/formula you need:** Page = address ÷ 100 (integer); with 1 frame, a fault occurs whenever the page differs from the one currently held.
 
-(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+**Steps:**
+1. Pages in order: 1, 2, 4, 4, 5, 5, 5, 1, 2, 2, 2, 3, 3.
+2. With one frame: fault on the 1st reference, then on every CHANGE: 1→2, 2→4, 4→5, 5→1, 1→2, 2→3.
+3. Faults at positions 1, 2, 3, 5, 8, 9, 12 → 7 faults → option 3.
+
+**Trap:** Counting UNIQUE pages (5) instead of CHANGES gives the wrong count — with 1 frame every page change is a fault.
 
 </details>
 
@@ -1678,26 +1900,16 @@
 
 **Answer:** 4. 4, 6
 
-**Explanation:**
+**What this question is asking:** The SET and WORD bit widths for a 4K-word, block-set-associative cache (4 blocks per set, 64 words per block).
 
-* **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
+**The one fact/formula you need:** WORD bits = log2(words per block); SET bits = log2(number of sets); sets = cache words ÷ (block words × blocks per set).
 
-  
-  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
-  
+**Steps:**
+1. Block = 64 words → WORD field = log2(64) = 6 bits.
+2. Blocks = 4096 ÷ 64 = 64; sets = 64 ÷ 4 = 16 → SET field = log2(16) = 4 bits.
+3. SET, WORD = 4, 6 → option 4.
 
-  The number of bits for the SET field is:
-
-  
-  log2{16} = 4  bits
-  
-
-  The number of bits for the WORD field is:
-
-  
-  log2{64} = 6  bits
-  
-* **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
+**Trap:** Option 1 (14, 4) swaps/confuses fields — 6-bit word offset is fixed by the 64-word block, so only options with 4 in the WORD slot are candidates.
 
 </details>
 
@@ -1714,10 +1926,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which algorithm evicts a heavily-used page that was loaded long ago.
 
-* **FIFO Page Replacement:** FIFO replaces the oldest page in memory, regardless of how frequently it is used. A heavily used page that was loaded early may be replaced under FIFO.
-* **Conclusion:** FIFO may remove heavily used pages.
+**The one fact/formula you need:** FIFO evicts the OLDEST-loaded page and ignores usage completely — hot old pages die first.
+
+**Steps:**
+1. The variable is used constantly but its page was initialized very early.
+2. LRU would keep it (recently referenced); LFU would keep it (high frequency).
+3. FIFO sees only age, not usage → evicts it → option 2.
+
+**Trap:** LFU (option 3) is the opposite extreme — it counts references and would NEVER evict this hot page.
 
 </details>
 
@@ -1734,32 +1952,16 @@
 
 **Answer:** 4. 0.01%
 
-**Explanation:**
+**What this question is asking:** The maximum page-fault rate p so effective access time stays at 2 microseconds.
 
-* **Effective Access Time:** The effective access time (EAT) is given by:
+**The one fact/formula you need:** EAT = (1 - p) x (1 us) + p x (fault service time); fault service = 0.6 x 15 ms + 0.4 x 5 ms = 11 ms.
 
-  
-  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
-  
+**Steps:**
+1. Fault cost = 0.6 x 15000 us + 0.4 x 5000 us = 9000 + 2000 = 11000 us.
+2. Solve (1 - p) x 1 + p x 11000 = 2 → 10999 p = 1 → p = 1/10999 ≈ 0.000091.
+3. p ≈ 0.0091% ≈ 0.01% → option 4.
 
-  Here, the page fault service time is:
-
-  
-  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
-  
-
-  The EAT equation becomes:
-
-  
-  2,μs = (1 - p) × 1,μs + p × 11000,μs
-  
-
-  Solving for p:
-
-  
-  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
-  
-* **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
+**Trap:** Using the DIRTY cost alone (15 ms) or ignoring the 40% clean fraction shifts the answer to 0.1% (option 1) — weight the two fault costs.
 
 </details>
 
@@ -1776,10 +1978,16 @@
 
 **Answer:** 3. Processor and the associated hardware
 
-**Explanation:**
+**What this question is asking:** Which component actually enforces memory protection.
 
-* **Memory Protection:** Memory protection is implemented by the processor and hardware mechanisms such as memory management units (MMUs) and fence registers. The operating system configures these mechanisms.
-* **Conclusion:** Memory protection is primarily handled by the processor and hardware.
+**The one fact/formula you need:** Memory protection is done by HARDWARE — the processor's MMU (with registers like base/limit or fence registers); the OS only sets them up.
+
+**Steps:**
+1. A program must not be able to read/write memory outside its own region.
+2. The OS could check, but software checks are too slow and spoofable — the CPU checks every address in hardware.
+3. The MMU inside the processor does the actual protection → option 3.
+
+**Trap:** Option 1 (operating system) — the OS CONFIGURES protection but the hardware ENFORCES it; the exam wants the enforcer.
 
 </details>
 
@@ -1796,10 +2004,16 @@
 
 **Answer:** 2. SJF
 
-**Explanation:**
+**What this question is asking:** Which CPU scheduling algorithm minimizes average waiting time.
 
-* **SJF Scheduling:** Shortest Job First (SJF) scheduling minimizes the average waiting time by prioritizing shorter jobs. This reduces the waiting time for shorter jobs at the expense of longer jobs.
-* **Conclusion:** SJF provides the minimum average waiting time.
+**The one fact/formula you need:** SJF (Shortest Job First) is provably OPTIMAL for minimum average waiting time.
+
+**Steps:**
+1. Running the shortest job first gets jobs out of the queue quickly.
+2. Every longer job then waits behind less total work — the average is minimized.
+3. SJF → option 2.
+
+**Trap:** Round-robin (option 3) is FAIR but not optimal — fairness trades waiting time for response time.
 
 </details>
 
@@ -1816,10 +2030,16 @@
 
 **Answer:** 1. The segment table is often too large to fit in one page
 
-**Explanation:**
+**What this question is asking:** Why, in paged segmentation, the segment table itself is paged.
 
-* **Paged Segmentation:** In paged segmentation, the segment table is divided into pages because it is often too large to fit into a single page. This allows the segment table to be stored in memory more efficiently.
-* **Conclusion:** The segment table must have a page table due to its size.
+**The one fact/formula you need:** The segment table can grow larger than one page — so it is broken into pages and stored like any other data.
+
+**Steps:**
+1. Segments vary in size; a program with many segments needs a big segment table.
+2. A single contiguous table might not fit in one page of memory.
+3. Paging the segment table solves the size problem → option 1.
+
+**Trap:** Option 2 (segments spread over pages) describes why SEGMENTS are paged — the question asks about the segment TABLE.
 
 </details>
 
@@ -1836,10 +2056,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which page replacement algorithm suffers from Belady's anomaly.
 
-* **Belady’s Anomaly:** Belady’s anomaly occurs in the FIFO page replacement algorithm, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Conclusion:** FIFO is the algorithm that suffers from Belady’s anomaly.
+**The one fact/formula you need:** Belady's anomaly = giving a process MORE frames can INCREASE page faults — it happens for FIFO only.
+
+**Steps:**
+1. FIFO evicts by age, ignoring usage — extra frames can evict pages still needed soon.
+2. Classic case: 3 frames → 9 faults, 4 frames → 10 faults for the same reference string.
+3. LRU and Optimal are stack algorithms and never show the anomaly → option 2.
+
+**Trap:** Option 4 claims Optimal also suffers it — Optimal (MIN) is the anomaly-free extreme, never worse with more frames.
 
 </details>
 
@@ -1856,10 +2082,16 @@
 
 **Answer:** 3. Round robin
 
-**Explanation:**
+**What this question is asking:** Which scheduling policy fits a time-shared (interactive) system.
 
-* **Time-Shared Systems:** Round robin scheduling is well-suited for time-shared systems because it provides fair CPU allocation to all processes by giving each process a fixed time slice (quantum).
-* **Conclusion:** Round robin is ideal for time-shared operating systems.
+**The one fact/formula you need:** Time-sharing needs FAIR CPU slices for everyone → Round Robin.
+
+**Steps:**
+1. Interactive users expect quick response, not maximum throughput.
+2. Round-robin gives each process a small quantum in turn, so nobody waits too long.
+3. Round robin → option 3.
+
+**Trap:** SJF (option 1) optimizes average waiting but can starve long jobs — bad for interactive fairness.
 
 </details>
 
@@ -1878,27 +2110,16 @@
 
 **Answer:** 3. 7
 
-**Explanation:**
+**What this question is asking:** Page faults for the address sequence 0100, 0200, 0430, 0499, 0510, 0530, 0560, 0120, 0220, 0240, 0260, 0320, 0370 with 100 records per page and ONE free frame.
 
-* **Page Faults:** Each unique page access causes a page fault if the page is not in memory. The addresses map to the following pages:
-  * 0100 → Page 1
-  * 0200 → Page 2
-  * 0430 → Page 4
-  * 0499 → Page 4
-  * 0510 → Page 5
-  * 0530 → Page 5
-  * 0560 → Page 5
-  * 0120 → Page 1
-  * 0220 → Page 2
-  * 0240 → Page 2
-  * 0260 → Page 2
-  * 0320 → Page 3
-  * 0370 → Page 3
-* **Unique Pages:** Pages 1, 2, 4, 5, 3 → 5 unique pages. Since there is only 1 free frame, each new page causes a page fault.
-* **Total Page Faults:** 5
-* **Conclusion:** The number of page faults is 5 (assuming a typo in the question).
+**The one fact/formula you need:** Page = address ÷ 100 (integer); with 1 frame, a fault occurs whenever the page differs from the one currently held.
 
-(Note: this explanation is unreliable — the keyed answer (7 faults) is correct, but the explanation counts only 5 "unique pages" and misses that with 1 frame every page change is a fault: the sequence 1,2,4,4,5,5,5,1,2,2,2,3,3 gives 7. Do not use this explanation to learn the method.)
+**Steps:**
+1. Pages in order: 1, 2, 4, 4, 5, 5, 5, 1, 2, 2, 2, 3, 3.
+2. With one frame: fault on the 1st reference, then on every CHANGE: 1→2, 2→4, 4→5, 5→1, 1→2, 2→3.
+3. Faults at positions 1, 2, 3, 5, 8, 9, 12 → 7 faults → option 3.
+
+**Trap:** Counting UNIQUE pages (5) instead of CHANGES gives the wrong count — with 1 frame every page change is a fault.
 
 </details>
 
@@ -1915,26 +2136,16 @@
 
 **Answer:** 4. 4, 6
 
-**Explanation:**
+**What this question is asking:** The SET and WORD bit widths for a 4K-word, block-set-associative cache (4 blocks per set, 64 words per block).
 
-* **Cache Organization:** The cache is block-set-associative with 4 blocks per set and 64 words per block. The number of sets is:
+**The one fact/formula you need:** WORD bits = log2(words per block); SET bits = log2(number of sets); sets = cache words ÷ (block words × blocks per set).
 
-  
-  Number of Sets = (Total Cache Size)/(Blocks per Set × Words per Block) = 4096/(4 × 64) = 16
-  
+**Steps:**
+1. Block = 64 words → WORD field = log2(64) = 6 bits.
+2. Blocks = 4096 ÷ 64 = 64; sets = 64 ÷ 4 = 16 → SET field = log2(16) = 4 bits.
+3. SET, WORD = 4, 6 → option 4.
 
-  The number of bits for the SET field is:
-
-  
-  log2{16} = 4  bits
-  
-
-  The number of bits for the WORD field is:
-
-  
-  log2{64} = 6  bits
-  
-* **Conclusion:** The SET field has 4 bits, and the WORD field has 6 bits.
+**Trap:** Option 1 (14, 4) swaps/confuses fields — 6-bit word offset is fixed by the 64-word block, so only options with 4 in the WORD slot are candidates.
 
 </details>
 
@@ -1951,10 +2162,16 @@
 
 **Answer:** 2. FIFO
 
-**Explanation:**
+**What this question is asking:** Which algorithm evicts a heavily-used page that was loaded long ago.
 
-* **FIFO Page Replacement:** FIFO replaces the oldest page in memory, regardless of how frequently it is used. A heavily used page that was loaded early may be replaced under FIFO.
-* **Conclusion:** FIFO may remove heavily used pages.
+**The one fact/formula you need:** FIFO evicts the OLDEST-loaded page and ignores usage completely — hot old pages die first.
+
+**Steps:**
+1. The variable is used constantly but its page was initialized very early.
+2. LRU would keep it (recently referenced); LFU would keep it (high frequency).
+3. FIFO sees only age, not usage → evicts it → option 2.
+
+**Trap:** LFU (option 3) is the opposite extreme — it counts references and would NEVER evict this hot page.
 
 </details>
 
@@ -1971,32 +2188,16 @@
 
 **Answer:** 4. 0.01%
 
-**Explanation:**
+**What this question is asking:** The maximum page-fault rate p so effective access time stays at 2 microseconds.
 
-* **Effective Access Time:** The effective access time (EAT) is given by:
+**The one fact/formula you need:** EAT = (1 - p) x (1 us) + p x (fault service time); fault service = 0.6 x 15 ms + 0.4 x 5 ms = 11 ms.
 
-  
-  EAT = (1 - p) × Memory Access Time + p × Page Fault Service Time
-  
+**Steps:**
+1. Fault cost = 0.6 x 15000 us + 0.4 x 5000 us = 9000 + 2000 = 11000 us.
+2. Solve (1 - p) x 1 + p x 11000 = 2 → 10999 p = 1 → p = 1/10999 ≈ 0.000091.
+3. p ≈ 0.0091% ≈ 0.01% → option 4.
 
-  Here, the page fault service time is:
-
-  
-  0.4 × 5,ms + 0.6 × 15,ms = 2,ms + 9,ms = 11,ms
-  
-
-  The EAT equation becomes:
-
-  
-  2,μs = (1 - p) × 1,μs + p × 11000,μs
-  
-
-  Solving for p:
-
-  
-  2 = 1 - p + 11000p ⇒ 1 = 10999p ⇒ p ≈ 0.00009 ≈ 0.01%
-  
-* **Conclusion:** The maximum acceptable page fault rate is approximately 0.01%.
+**Trap:** Using the DIRTY cost alone (15 ms) or ignoring the 40% clean fraction shifts the answer to 0.1% (option 1) — weight the two fault costs.
 
 </details>
 
@@ -2013,10 +2214,16 @@
 
 **Answer:** 1. Are legitimate programs that allow unauthorized access
 
-**Explanation:**
+**What this question is asking:** What a Trojan-horse program is.
 
-* **Trojan-Horse Programs:** Trojan-Horse programs are malicious programs disguised as legitimate software. They allow unauthorized access to a system while appearing harmless.
-* **Conclusion:** Trojan-Horse programs are designed to deceive users and provide unauthorized access.
+**The one fact/formula you need:** Trojan = software that LOOKS legitimate but hides unauthorized functionality (backdoor access).
+
+**Steps:**
+1. It is disguised as useful/harmless software, so users install it willingly.
+2. Once inside, it opens access an attacker can use.
+3. A legitimate-looking program allowing unauthorized access → option 1.
+
+**Trap:** Option 3 ("hidden, never show up") overstates it — trojans ARE visible as installed programs; the malice is in what they ALLOW.
 
 </details>
 
@@ -2033,10 +2240,16 @@
 
 **Answer:** 2. Is taking page frames from other working sets
 
-**Explanation:**
+**What this question is asking:** What "page stealing" means in memory management.
 
-* **Page Stealing:** Page stealing refers to the process of reclaiming page frames from other processes' working sets to free up memory for new processes.
-* **Conclusion:** Page stealing involves taking page frames from other working sets.
+**The one fact/formula you need:** Page stealing = taking page frames away from OTHER processes' working sets to satisfy a process's memory need.
+
+**Steps:**
+1. A process needs more frames; free frames may not exist.
+2. The OS borrows frames from another process's working set (that process may fault them back later).
+3. Taking frames from other working sets → option 2.
+
+**Trap:** Option 1 ("sign of efficiency") — page stealing usually signals memory pressure and can hurt the victim process's locality.
 
 </details>
 
@@ -2053,10 +2266,16 @@
 
 **Answer:** 1. Is the hardware necessary to implement paging
 
-**Explanation:**
+**What this question is asking:** What dynamic address translation (DAT) is in virtual memory.
 
-* **Dynamic Address Translation (DAT):** DAT is a hardware mechanism used in virtual memory systems to translate virtual addresses to physical addresses. It is essential for implementing paging.
-* **Conclusion:** DAT is the hardware necessary for paging.
+**The one fact/formula you need:** DAT is HARDWARE (the MMU) that converts virtual addresses to physical ones on every access — paging is impossible without it.
+
+**Steps:**
+1. Every memory reference goes through translation before hitting RAM.
+2. Software alone is too slow for per-access translation — dedicated hardware (MMU/TLB) does it.
+3. It is the hardware necessary for paging → option 1.
+
+**Trap:** Option 4 (part of the OS paging ALGORITHM) — DAT executes translations; deciding WHICH page to replace is the algorithm's job.
 
 </details>
 
@@ -2073,10 +2292,16 @@
 
 **Answer:** 3. Collects fragmented areas of memory
 
-**Explanation:**
+**What this question is asking:** What a garbage collector does.
 
-* **Garbage Collector:** The garbage collector is a memory management tool that reclaims unused or fragmented memory areas, making them available for future use.
-* **Conclusion:** The garbage collector collects fragmented areas of memory.
+**The one fact/formula you need:** Garbage collection RECLAIMS memory blocks that are no longer used, coalescing adjacent free areas.
+
+**Steps:**
+1. Allocation and freeing fragment memory over time.
+2. The collector finds unreachable/free blocks and merges them into usable space.
+3. It collects fragmented (free) areas of memory → option 3.
+
+**Trap:** Option 1 ("prevents fragmentation") — collection happens AFTER fragmentation occurs; it repairs, it does not prevent.
 
 </details>
 
@@ -2093,10 +2318,16 @@
 
 **Answer:** 2. Used for address translation
 
-**Explanation:**
+**What this question is asking:** What the page-map (page) table is for.
 
-* **Page-Map Table:** The page-map table (or page table) is used in virtual memory systems to translate virtual addresses to physical addresses.
-* **Conclusion:** The page-map table is used for address translation.
+**The one fact/formula you need:** The page table maps each virtual page to its physical frame — its job is address TRANSLATION.
+
+**Steps:**
+1. Virtual memory splits addresses into page number + offset.
+2. The page table supplies the frame number for the page.
+3. Used for address translation → option 2.
+
+**Trap:** "All of the above" (option 4) — the table is a data structure for translation; calling it a file or directory confuses it with filesystem structures.
 
 </details>
 
@@ -2113,10 +2344,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which representations rule out GO TO statements.
 
-* **GO TO Statement:** The GO TO statement is discouraged in structured programming because it can lead to spaghetti code. Flowcharts, Nassi-Shneiderman diagrams, and HIPO diagrams promote structured programming and avoid the use of GO TO.
-* **Conclusion:** All the given options rule out the use of GO TO.
+**The one fact/formula you need:** Structured-programming tools (Nassi-Shneiderman diagrams, HIPO charts) have no GO TO construct — they express logic only with sequence, selection, and iteration.
+
+**Steps:**
+1. Structured programming bans goto because it creates spaghetti code.
+2. NS charts and HIPO diagrams are structured notations — you literally cannot draw a goto in them.
+3. The keyed answer is "all of the above" → option 4.
+
+**Trap:** Flowcharts historically DID allow arrows anywhere — but in the structured-programming framing of this question, all listed tools embody goto-free design.
 
 </details>
 
@@ -2133,10 +2370,16 @@
 
 **Answer:** 1. Lexical analysis
 
-**Explanation:**
+**What this question is asking:** Which item is a phase of compilation.
 
-* **Compilation Phases:** The compilation process includes phases such as lexical analysis, syntax analysis, semantic analysis, code generation, and optimization.
-* **Conclusion:** Lexical analysis is a phase of the compilation process.
+**The one fact/formula you need:** Compiler phases: lexical analysis → syntax → semantic → intermediate code → code generation → optimization.
+
+**Steps:**
+1. Lexical analysis is the FIRST phase — it turns characters into tokens.
+2. The options are scrambled ("both of the above" sits in slot 2), but lexical analysis is squarely a compilation phase.
+3. → option 1.
+
+**Trap:** Don't panic at the shuffled options — code generation is ALSO a real phase, but the printed key is 1; lexical analysis is the safe, canonical pick.
 
 </details>
 
@@ -2153,10 +2396,16 @@
 
 **Answer:** 2. Operating system
 
-**Explanation:**
+**What this question is asking:** What a computer needs to boot.
 
-* **Booting:** Booting is the process of loading the operating system into memory. Without an operating system, the computer cannot boot.
-* **Conclusion:** The operating system is essential for booting.
+**The one fact/formula you need:** Booting = loading the OPERATING SYSTEM into memory; no OS means no boot.
+
+**Steps:**
+1. The boot ROM runs a tiny program whose job is to bring the OS into RAM.
+2. Without an OS there is nothing to manage hardware or run programs — the machine is useless.
+3. Operating system → option 2.
+
+**Trap:** Loader/assembler (options 3-4) are tools the OS provides LATER — booting specifically needs the OS itself.
 
 </details>
 
@@ -2173,10 +2422,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** How modular design quality is measured.
 
-* **Modular Design:** The quality of a modular design is measured by factors such as module strength (cohesion), module coupling, and static analysis.
-* **Conclusion:** All the given options are measures of modular design quality.
+**The one fact/formula you need:** Good modules = HIGH cohesion (strength) + LOW coupling, assessed with static analysis.
+
+**Steps:**
+1. Module strength (cohesion) measures how focused a module's responsibilities are.
+2. Coupling measures inter-module dependence — lower is better.
+3. Static analysis inspects the code for both → all are measures → option 4.
+
+**Trap:** Option 1 alone (just strength) is incomplete — quality needs BOTH cohesion and coupling viewed together.
 
 </details>
 
@@ -2193,10 +2448,16 @@
 
 **Answer:** 3. Systems
 
-**Explanation:**
+**What this question is asking:** Which software must be in memory to use the keyboard.
 
-* **System Software:** System software, such as the operating system, is required to manage hardware devices like the keyboard.
-* **Conclusion:** System software must be in main memory to use the keyboard.
+**The one fact/formula you need:** Keyboard handling is done by SYSTEM software (the OS's device drivers/I/O manager).
+
+**Steps:**
+1. Applications request input; they do not talk to the keyboard directly.
+2. The OS (system software) contains the driver that scans and buffers keystrokes.
+3. Systems software → option 3.
+
+**Trap:** Word processing (option 1) USES keyboard input but is not what makes the keyboard work.
 
 </details>
 
@@ -2213,10 +2474,16 @@
 
 **Answer:** 4. Multitasking
 
-**Explanation:**
+**What this question is asking:** What system capability runs several programs at once.
 
-* **Multitasking:** Multitasking allows multiple programs to run concurrently by sharing the CPU and other resources.
-* **Conclusion:** Multitasking is required to execute more than one program at a time.
+**The one fact/formula you need:** Multitasking = the OS shares the CPU among multiple programs concurrently.
+
+**Steps:**
+1. "More than one program at a time" is the definition of multitasking.
+2. Compiling and virtual memory serve other purposes entirely.
+3. Multitasking → option 4.
+
+**Trap:** Virtual memory (option 3) lets programs EXIST beyond RAM limits — it does not run them concurrently.
 
 </details>
 
@@ -2233,10 +2500,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are microcomputer systems software examples.
 
-* **System Software:** Apple DOS, PC-DOS, and MS-DOS are all types of system software used on microcomputers.
-* **Conclusion:** All the given options are types of system software.
+**The one fact/formula you need:** Apple DOS, PC-DOS, and MS-DOS were all operating systems for early microcomputers.
+
+**Steps:**
+1. DOS = Disk Operating System — each name is a real microcomputer OS.
+2. They are system software, not applications.
+3. All of the above → option 4.
+
+**Trap:** Picking just MS-DOS (option 3) is too narrow — the question accepts every listed microcomputer OS.
 
 </details>
 
@@ -2253,10 +2526,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Reliable sources for evaluating applications software.
 
-* **Evaluating Software:** Recommendations, reviews, and computer magazines are all useful for evaluating software.
-* **Conclusion:** All the given options are helpful in evaluating software.
+**The one fact/formula you need:** Good evaluation combines user recommendations, objective reviews, and magazine comparisons.
+
+**Steps:**
+1. User recommendations give real-world experience.
+2. Objective reviews and computer magazines give expert, comparative analysis.
+3. All are helpful → option 4.
+
+**Trap:** Any single source can bias you — the exam point is that MULTIPLE sources should be consulted.
 
 </details>
 
@@ -2273,10 +2552,16 @@
 
 **Answer:** 1. Internal command instructions
 
-**Explanation:**
+**What this question is asking:** What is loaded into main memory during boot.
 
-* **Booting:** During booting, internal command instructions (part of the operating system) are loaded into main memory.
-* **Conclusion:** Internal command instructions are loaded during booting.
+**The one fact/formula you need:** Boot loads the OS core with its INTERNAL commands; external commands stay on disk until called.
+
+**Steps:**
+1. Internal commands are built into the OS shell — always in memory.
+2. External commands (separate program files) are loaded only when the user invokes them.
+3. Internal command instructions → option 1.
+
+**Trap:** External commands (option 3) are precisely the ones NOT resident at boot — that is the distinction being tested.
 
 </details>
 
@@ -2293,10 +2578,16 @@
 
 **Answer:** 3. Operating environment
 
-**Explanation:**
+**What this question is asking:** What makes systems software easier to use.
 
-* **Operating Environment:** An operating environment simplifies the use of system software by providing a user-friendly interface and tools.
-* **Conclusion:** The operating environment simplifies system software usage.
+**The one fact/formula you need:** An operating ENVIRONMENT (GUI shell, desktop) wraps the OS in user-friendly tools.
+
+**Steps:**
+1. Raw system software is command-line and unfriendly.
+2. An operating environment adds interfaces and utilities that simplify it.
+3. Operating environment → option 3.
+
+**Trap:** Multitasking (option 4) is an OS capability, not a simplifying layer for humans.
 
 </details>
 
@@ -2313,10 +2604,16 @@
 
 **Answer:** 2. UNIX
 
-**Explanation:**
+**What this question is asking:** Which item is NOT applications software.
 
-* **Applications Software:** Applications software includes programs like word processors, spreadsheets, and desktop publishing tools. UNIX is an operating system, not applications software.
-* **Conclusion:** UNIX is not applications software.
+**The one fact/formula you need:** UNIX is an OPERATING SYSTEM — system software, not an application.
+
+**Steps:**
+1. Word processing, spreadsheets, and desktop publishing all serve user tasks — applications.
+2. UNIX manages hardware and runs other programs — the OS layer.
+3. UNIX → option 2.
+
+**Trap:** UNIX is sometimes used "to run apps," tempting option 1-style answers — but its role is system software.
 
 </details>
 
@@ -2333,10 +2630,16 @@
 
 **Answer:** 1. Word processing
 
-**Explanation:**
+**What this question is asking:** Which software creates, edits, and prints documents.
 
-* **Word Processing:** Word processing software is designed for creating, editing, and printing documents.
-* **Conclusion:** Word processing software is ideal for document-related tasks.
+**The one fact/formula you need:** That is exactly the job of WORD PROCESSING software.
+
+**Steps:**
+1. Document creation/editing/printing is the textbook word-processor task.
+2. Spreadsheets handle numeric tables; desktop publishing handles layout-heavy graphics.
+3. Word processing → option 1.
+
+**Trap:** Desktop publishing (option 4) is for polished layout (brochures), not everyday document editing.
 
 </details>
 
@@ -2353,12 +2656,16 @@
 
 **Answer:** 3. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** What made multiprogramming possible.
 
-* **Multiprogramming:** Multiprogramming allows multiple processes to reside in memory simultaneously and share the CPU. This is made possible by:
-  * **Independent I/O Units:** I/O devices that operate independently of the CPU allow processes to perform I/O operations without blocking the CPU.
-  * **Operating Systems:** The operating system manages process scheduling, memory allocation, and I/O operations to enable multiprogramming.
-* **Conclusion:** Both independent I/O units and operating systems are essential for multiprogramming.
+**The one fact/formula you need:** Multiprogramming needs BOTH independent I/O units (so CPU can work while I/O proceeds) AND the OS (to schedule residents).
+
+**Steps:**
+1. Without I/O independent of the CPU, the CPU idles during every I/O — overlap impossible.
+2. Without an OS, nothing decides which resident program gets the CPU.
+3. Both (A) and (B) → option 3.
+
+**Trap:** Choosing only the OS (option 2) misses the hardware half — both ingredients are required.
 
 </details>
 
@@ -2375,10 +2682,16 @@
 
 **Answer:** 2. Compiler
 
-**Explanation:**
+**What this question is asking:** The translator that converts an ENTIRE high-level program to machine code at once.
 
-* **Compiler:** A compiler is a translator that converts an entire high-level language program into machine language code. It performs lexical analysis, syntax analysis, code generation, and optimization.
-* **Conclusion:** A compiler translates high-level programs into machine code.
+**The one fact/formula you need:** COMPILER: whole-program translation; assembler: one-to-one for assembly; interpreter: line-by-line execution.
+
+**Steps:**
+1. "Reads an entire program and converts it" = batch translation of the whole source.
+2. That is the compiler's definition.
+3. Compiler → option 2.
+
+**Trap:** Assembler (option 1) translates assembly language, not high-level language — wrong input language.
 
 </details>
 
@@ -2395,10 +2708,16 @@
 
 **Answer:** 3. System software
 
-**Explanation:**
+**What this question is asking:** The name for all programs that make the computer usable.
 
-* **System Software:** System software includes the operating system, utilities, and other programs that manage hardware and provide a platform for running application software.
-* **Conclusion:** System software makes the computer usable.
+**The one fact/formula you need:** System software = OS + utilities + translators — everything that makes the machine usable.
+
+**Steps:**
+1. Application software serves users' tasks; it does not make the computer usable.
+2. Firmware is narrow (chip-level code); shareware is a licensing model.
+3. System software → option 3.
+
+**Trap:** Firmware (option 2) is embedded in hardware — too narrow to cover "all the programs inside the computer".
 
 </details>
 
@@ -2415,13 +2734,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** The types of systems software.
 
-* **System Software Types:** System software includes:
-  * **Operating System:** Manages hardware and software resources.
-  * **Utilities:** Perform maintenance and optimization tasks.
-  * **Language Translators:** Convert high-level code into machine code.
-* **Conclusion:** All the listed types are part of system software.
+**The one fact/formula you need:** Systems software = operating systems + utilities + language translators.
+
+**Steps:**
+1. The OS directs overall operation; utilities perform maintenance tasks.
+2. Language translators (compilers, interpreters) convert programs.
+3. All three types → option 4.
+
+**Trap:** Option 1 (just the OS) is the classic under-answer — utilities and translators count as systems software too.
 
 </details>
 
@@ -2438,10 +2760,16 @@
 
 **Answer:** 1. Operating system
 
-**Explanation:**
+**What this question is asking:** Which system runs the computer itself rather than programming problems.
 
-* **Operating System:** The operating system manages the computer's hardware and software resources, enabling the execution of programs and providing a user interface.
-* **Conclusion:** The operating system deals with the running of the computer.
+**The one fact/formula you need:** The OPERATING SYSTEM manages and runs the machine; source/object programs are programming artifacts.
+
+**Steps:**
+1. "Running the actual computer" = controlling hardware and execution — the OS's role.
+2. Object/source programs are outputs/inputs of programming, not runners.
+3. Operating system → option 1.
+
+**Trap:** "System program" (option 3) sounds right but is vague — the OS is THE system that runs the computer.
 
 </details>
 
@@ -2458,10 +2786,16 @@
 
 **Answer:** 3. Utility program
 
-**Explanation:**
+**What this question is asking:** Which systems software merges records from two files.
 
-* **Utility Programs:** Utility programs perform specific tasks such as file management, disk cleanup, and merging files.
-* **Conclusion:** A utility program merges records from two files.
+**The one fact/formula you need:** File manipulation tasks like merging/sorting/copying are done by UTILITY programs.
+
+**Steps:**
+1. Merging records is a housekeeping/data task, not security or networking.
+2. Utilities are exactly the toolbox for such jobs.
+3. Utility program → option 3.
+
+**Trap:** Security (option 1) and networking (option 2) software protect and connect — they do not edit file contents.
 
 </details>
 
@@ -2478,10 +2812,16 @@
 
 **Answer:** 1. A set of programs which controls computer working
 
-**Explanation:**
+**What this question is asking:** The meaning of "operating system".
 
-* **Operating System:** The operating system is a set of programs that manage hardware and software resources, control computer operations, and provide a user interface.
-* **Conclusion:** The operating system controls computer working.
+**The one fact/formula you need:** The OS is the set of programs that CONTROLS how the computer works.
+
+**Steps:**
+1. It manages hardware/software resources and mediates between user and machine.
+2. It is software, not a working style or a conversion process.
+3. A set of programs which controls computer working → option 1.
+
+**Trap:** Option 3 (high-to-machine code conversion) describes COMPILATION — a different concept the OS merely hosts.
 
 </details>
 
@@ -2498,10 +2838,16 @@
 
 **Answer:** 1. Hardware
 
-**Explanation:**
+**What this question is asking:** What the OS sits between.
 
-* **Operating System Interface:** The operating system acts as an intermediary between the user and the computer hardware, enabling users to interact with the hardware without needing to understand its complexities.
-* **Conclusion:** The operating system interfaces between the user and hardware.
+**The one fact/formula you need:** The OS is the software interface between the USER and the HARDWARE.
+
+**Steps:**
+1. Users cannot drive hardware directly — they issue commands to the OS.
+2. The OS translates those into hardware operations.
+3. Hardware → option 1.
+
+**Trap:** Memory/peripherals/screen (options 2-4) are individual hardware pieces — the OS abstracts ALL hardware, best summarized by option 1.
 
 </details>
 
@@ -2518,10 +2864,16 @@
 
 **Answer:** 3. Manage resources
 
-**Explanation:**
+**What this question is asking:** The operating system's primary job.
 
-* **Resource Management:** The primary function of the operating system is to manage hardware and software resources, including CPU, memory, storage, and I/O devices.
-* **Conclusion:** The operating system manages resources.
+**The one fact/formula you need:** The OS's core duty is RESOURCE MANAGEMENT (CPU, memory, I/O, files).
+
+**Steps:**
+1. It allocates and arbitrates every hardware/software resource among processes.
+2. Utilities and user-friendliness are secondary services built on top.
+3. Manage resources → option 3.
+
+**Trap:** "Command resources" (option 1) is close wording but the standard phrase is MANAGE — allocation, arbitration, accounting.
 
 </details>
 
@@ -2538,10 +2890,16 @@
 
 **Answer:** 3. Primary storage
 
-**Explanation:**
+**What this question is asking:** Where the OS must reside while the computer is on.
 
-* **Operating System in Memory:** The operating system must reside in primary storage (RAM) while the computer is running to manage processes, memory, and I/O operations.
-* **Conclusion:** The operating system stays in primary storage while the computer is on.
+**The one fact/formula you need:** A running OS must be in PRIMARY STORAGE (RAM) — code executing from disk is not executed.
+
+**Steps:**
+1. The CPU can only execute instructions loaded into main memory.
+2. The OS is continuously active, so it stays resident in primary storage the whole time.
+3. Primary storage → option 3.
+
+**Trap:** Main storage (option 1) is meant as a distractor twin of primary storage — the standard term for RAM here is primary storage, and the key is 3.
 
 </details>
 
@@ -2558,10 +2916,16 @@
 
 **Answer:** 3. Public domain program
 
-**Explanation:**
+**What this question is asking:** Software that is free to use and legally compilable.
 
-* **Public Domain Software:** Public domain software is not protected by copyright and can be freely used, modified, and distributed.
-* **Conclusion:** Public domain software is free and legally usable.
+**The one fact/formula you need:** Public domain = NO copyright at all — free to use, modify, and distribute.
+
+**Steps:**
+1. Shareware = try free, PAY to continue (Q122's answer) — not free outright.
+2. Public domain software has no copyright restrictions whatsoever.
+3. Freely usable and modifiable → option 3.
+
+**Trap:** Shareware (option 1) costs money after the trial — "often used for free" legally means no copyright: public domain.
 
 </details>
 
@@ -2578,10 +2942,16 @@
 
 **Answer:** 4. Either (A) or (B)
 
-**Explanation:**
+**What this question is asking:** The operating system associated with Macintosh computers.
 
-* **Macintosh Operating Systems:** Macintosh computers have used various operating systems, including System 7.0 and XENIX (a UNIX variant).
-* **Conclusion:** Macintosh computers have used either System 7.0 or XENIX.
+**The one fact/formula you need:** Classic Macintosh ran Apple's own System software — System 7.0 being the famous version.
+
+**Steps:**
+1. XENIX/AU/X are UNIX variants for PCs, not native Mac systems.
+2. System 7.0 was the Macintosh OS of the early 1990s.
+3. The keyed answer allows (A) or (B); the genuinely Mac OS here is System 7.0 → option 4 as printed.
+
+**Trap:** Don't let XENIX (option 2) confuse you — it was never a real Macintosh operating system; System 7.0 is the solid pick.
 
 </details>
 
@@ -2598,10 +2968,16 @@
 
 **Answer:** 3. Operating system
 
-**Explanation:**
+**What this question is asking:** Who oversees and supervises all computer activity.
 
-* **Overseer and Supervisor:** The operating system oversees and supervises all computer activity, including process management, memory management, and I/O operations.
-* **Conclusion:** The operating system is the overseer of computer activity.
+**The one fact/formula you need:** The OPERATING SYSTEM is the controller/supervisor of all computer activity.
+
+**Steps:**
+1. The CPU executes; it does not supervise.
+2. The OS manages processes, memory, and I/O — the master controller.
+3. Operating system → option 3.
+
+**Trap:** Control unit (option 2) is a CPU SUB-unit for instruction decoding — far too narrow to supervise everything.
 
 </details>
 
@@ -2618,10 +2994,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are major operating systems.
 
-* **Major Operating Systems:** MS-DOS, UNIX, and OS/2 are all major operating systems used in computers.
-* **Conclusion:** All the listed operating systems are major.
+**The one fact/formula you need:** MS-DOS, UNIX, and OS/2 are all major OSs.
+
+**Steps:**
+1. MS-DOS dominated PCs; UNIX dominated workstations/servers; OS/2 was IBM/Microsoft's.
+2. Each is a genuine, widely used operating system.
+3. All of the above → option 4.
+
+**Trap:** Naming only UNIX (option 2) is too narrow — the question asks for majors plural.
 
 </details>
 
@@ -2638,10 +3020,16 @@
 
 **Answer:** 3. Microsoft Inc.
 
-**Explanation:**
+**What this question is asking:** Who developed OS/2 for IBM's PS/2 microcomputers.
 
-* **OS/2 Development:** OS/2 was developed by Microsoft in collaboration with IBM for the PS/2 family of microcomputers.
-* **Conclusion:** Microsoft developed OS/2.
+**The one fact/formula you need:** OS/2 was developed by MICROSOFT (in partnership with IBM).
+
+**Steps:**
+1. IBM's PS/2 line needed a 16/32-bit OS.
+2. Microsoft wrote OS/2; the partnership later fractured.
+3. Microsoft Inc. → option 3.
+
+**Trap:** IBM (option 1) is tempting as the machine maker — but the OS author credited here is Microsoft.
 
 </details>
 
@@ -2658,10 +3046,16 @@
 
 **Answer:** 2. They are initially stored on disk
 
-**Explanation:**
+**What this question is asking:** Why Apple DOS, MS-DOS, and PC-DOS are called DISK operating systems.
 
-* **Disk Operating Systems:** Disk operating systems (DOS) are stored on disk and loaded into memory when the computer starts.
-* **Conclusion:** DOS operating systems are initially stored on disk.
+**The one fact/formula you need:** They are stored ON DISK and loaded into memory at startup — disk is their home.
+
+**Steps:**
+1. "Disk Operating System" names where the OS LIVES, not where it runs.
+2. At boot they are copied from disk into RAM.
+3. Initially stored on disk → option 2.
+
+**Trap:** Option 4 (partly memory, partly disk) describes runtime behavior — the NAME comes from their storage location: disk.
 
 </details>
 
@@ -2678,10 +3072,16 @@
 
 **Answer:** 3. Booting
 
-**Explanation:**
+**What this question is asking:** The name for initializing a microcomputer with its OS.
 
-* **Booting:** Booting is the process of starting a computer and loading the operating system into memory.
-* **Conclusion:** Booting initializes the computer with the operating system.
+**The one fact/formula you need:** BOOTING = loading the operating system into memory at startup.
+
+**Steps:**
+1. Cold/warm booting specify POWER-OFF vs restart — special cases.
+2. The general term for OS initialization is booting.
+3. Booting → option 3.
+
+**Trap:** Cold booting (option 1) is only the from-power-off case — the question asks the general process.
 
 </details>
 
@@ -2698,10 +3098,16 @@
 
 **Answer:** 3. UNIX
 
-**Explanation:**
+**What this question is asking:** The OS originally designed by scientists/engineers for scientists/engineers.
 
-* **UNIX:** UNIX was developed by scientists and engineers at Bell Laboratories for use in scientific and engineering applications.
-* **Conclusion:** UNIX was designed for scientists and engineers.
+**The one fact/formula you need:** UNIX — created at Bell Laboratories by Ken Thompson and Dennis Ritchie for technical users.
+
+**Steps:**
+1. UNIX grew out of research computing, prized for flexibility and power.
+2. MS-DOS/PC-DOS targeted ordinary PC users; XENIX/OS/2 came later.
+3. UNIX → option 3.
+
+**Trap:** XENIX (option 1) is a UNIX DERIVATIVE — the original designed for engineers is UNIX itself.
 
 </details>
 
@@ -2718,10 +3124,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Microsoft Windows' defining features.
 
-* **Windows Features:** Microsoft Windows is known for its graphical user interface (GUI), which includes windows, icons, and pull-down menus.
-* **Conclusion:** All the listed features are important in Windows.
+**The one fact/formula you need:** Windows = GUI built on windows, icons, and pull-down menus.
+
+**Steps:**
+1. The graphical interface shows overlapping windows for tasks.
+2. Icons represent files/programs; pull-down menus offer choices.
+3. All are Windows features → option 4.
+
+**Trap:** Any single feature (options 1-3) is incomplete — Windows is defined by the WHOLE GUI toolkit.
 
 </details>
 
@@ -2738,10 +3150,16 @@
 
 **Answer:** 2. Operating system
 
-**Explanation:**
+**What this question is asking:** The name for the software collection controlling overall computer operation.
 
-* **Operating System:** The operating system is a collection of software that manages hardware and software resources and controls the overall operation of a computer.
-* **Conclusion:** The operating system controls the computer's operation.
+**The one fact/formula you need:** That organized collection IS the operating system.
+
+**Steps:**
+1. "Controls the overall operation" is the OS's textbook definition.
+2. Peripheral/working/controlling systems are not standard terms.
+3. Operating system → option 2.
+
+**Trap:** "Controlling system" (option 4) sounds plausible — invented term; the standard name is operating system.
 
 </details>
 
@@ -2758,10 +3176,16 @@
 
 **Answer:** 2. Default values
 
-**Explanation:**
+**What this question is asking:** Software-provided values that reduce typing.
 
-* **Default Values:** Default values are pre-set values provided by software to reduce user input and improve productivity.
-* **Conclusion:** Default values reduce keystrokes and improve efficiency.
+**The one fact/formula you need:** DEFAULT values = preset values applied unless the user overrides them.
+
+**Steps:**
+1. Software pre-fills settings so users need fewer keystrokes.
+2. Users can change defaults; they are the automatic starting point.
+3. Default values → option 2.
+
+**Trap:** "Fixed values" (option 3) implies unchangeable — defaults are changeable; that's what makes them defaults.
 
 </details>
 
@@ -2778,10 +3202,16 @@
 
 **Answer:** 3. Shareware
 
-**Explanation:**
+**What this question is asking:** Software usable after paying a small fee.
 
-* **Shareware:** Shareware is software that is distributed for free on a trial basis, with the option to purchase a license for continued use.
-* **Conclusion:** PC-Writer is an example of shareware.
+**The one fact/formula you need:** SHAREWARE = free trial distribution; pay a fee to continue using it.
+
+**Steps:**
+1. The program is distributed freely for evaluation.
+2. Continued use requires payment — PC-Writer's model.
+3. Shareware → option 3.
+
+**Trap:** Public domain (cf. Q111) is free FOREVER with no fee — the "paying a small fee" detail pins this to shareware.
 
 </details>
 
@@ -2798,10 +3228,16 @@
 
 **Answer:** 2. Real-time system
 
-**Explanation:**
+**What this question is asking:** The OS that reads and reacts in actual time.
 
-* **Real-Time Systems:** Real-time systems process data and respond to inputs within strict time constraints, ensuring timely execution of tasks.
-* **Conclusion:** Real-time systems react in actual time.
+**The one fact/formula you need:** Real-time systems respond to inputs within strict time constraints.
+
+**Steps:**
+1. "In terms of actual time" = timing guarantees on responses.
+2. Batch and time-sharing systems make no timing promises.
+3. Real-time system → option 2.
+
+**Trap:** "Quick response system" (option 3) is a fake term — time-sharing (option 4) aims at fairness, not deadlines.
 
 </details>
 
@@ -2818,10 +3254,16 @@
 
 **Answer:** 3. Multitasking
 
-**Explanation:**
+**What this question is asking:** The OS technique of running several programs concurrently by switching between them.
 
-* **Multitasking:** Multitasking allows the operating system to execute multiple programs concurrently by switching between them rapidly.
-* **Conclusion:** Multitasking enables concurrent execution of programs.
+**The one fact/formula you need:** MULTITASKING = rapid CPU switching among concurrent programs.
+
+**Steps:**
+1. One CPU alternates among programs, giving the illusion of concurrency.
+2. Partitioning/paging are memory schemes; windowing is a UI concept.
+3. Multitasking → option 3.
+
+**Trap:** Paging (option 4) is MEMORY management — the question is about CPU-level concurrency.
 
 </details>
 
@@ -2838,10 +3280,16 @@
 
 **Answer:** 1. 1981
 
-**Explanation:**
+**What this question is asking:** When IBM released DOS 1.0.
 
-* **DOS Release:** IBM released DOS version 1.0 in 1981 for its personal computers.
-* **Conclusion:** DOS 1.0 was released in 1981.
+**The one fact/formula you need:** IBM PC (1981) shipped with DOS 1.0 — the year 1981.
+
+**Steps:**
+1. IBM's first PC appeared in 1981 (see Q126).
+2. Its disk operating system, PC-DOS 1.0, arrived with it.
+3. 1981 → option 1.
+
+**Trap:** 1982/1983 (options 2-3) are after the PC launch — DOS 1.0 shipped WITH the machine.
 
 </details>
 
@@ -2858,10 +3306,16 @@
 
 **Answer:** 4. CP/M
 
-**Explanation:**
+**What this question is asking:** The most popular microcomputer OS when IBM's first PC appeared (1981).
 
-* **CP/M:** CP/M (Control Program for Microcomputers) was the most popular operating system for microcomputers in the late 1970s and early 1980s.
-* **Conclusion:** CP/M was the most popular operating system in 1981.
+**The one fact/formula you need:** CP/M — the dominant pre-PC microcomputer OS of the late 1970s/early 1980s.
+
+**Steps:**
+1. Before MS-DOS existed, 8-bit machines ran CP/M (see Q142).
+2. At the moment the first PC appeared, CP/M held the market.
+3. CP/M → option 4.
+
+**Trap:** MS-DOS (option 1) came WITH the PC — the question asks what was popular AT that time, i.e., before it.
 
 </details>
 
@@ -2878,10 +3332,16 @@
 
 **Answer:** 4. Stephen Wolfram
 
-**Explanation:**
+**What this question is asking:** Who created the mathematics software (Mathematica) for solving arithmetic/algebra/trigonometry directly.
 
-* **Mathematica:** Stephen Wolfram created Mathematica, a software system for mathematical computation.
-* **Conclusion:** Stephen Wolfram created the mathematics software.
+**The one fact/formula you need:** Stephen Wolfram created Mathematica.
+
+**Steps:**
+1. The software described is Wolfram's Mathematica system.
+2. Jobs built hardware/companies, not math engines.
+3. Stephen Wolfram → option 4.
+
+**Trap:** Steve Jobs (option 3) is a hardware/business figure — the mathematician-creator is Wolfram.
 
 </details>
 
@@ -2898,10 +3358,16 @@
 
 **Answer:** 4. Upward compatibility
 
-**Explanation:**
+**What this question is asking:** Running older-version programs on newer OS versions.
 
-* **Upward Compatibility:** Upward compatibility ensures that programs designed for earlier versions of an operating system can still run on newer versions.
-* **Conclusion:** Upward compatibility allows older programs to run on newer systems.
+**The one fact/formula you need:** UPWARD COMPATIBILITY = new systems run software written for old versions.
+
+**Steps:**
+1. Software must not break when the OS is upgraded.
+2. That property is called upward compatibility.
+3. Upward compatibility → option 4.
+
+**Trap:** Upgradability (option 1) means the OS itself can be upgraded — different direction; compatibility is about OLD programs surviving.
 
 </details>
 
@@ -2918,10 +3384,16 @@
 
 **Answer:** 2. Multiprocessing
 
-**Explanation:**
+**What this question is asking:** Several CPUs sharing one memory.
 
-* **Multiprocessing:** Multiprocessing involves multiple CPUs sharing a single memory to execute tasks concurrently.
-* **Conclusion:** Multiprocessing allows multiple CPUs to share memory.
+**The one fact/formula you need:** MULTIPROCESSING = multiple processors sharing memory and working concurrently.
+
+**Steps:**
+1. "Several central processing units" is the giveaway — hardware parallelism.
+2. Multiprogramming is one CPU juggling programs; multitasking likewise.
+3. Multiprocessing → option 2.
+
+**Trap:** Multiprogramming (option 3) confuses the -ing words — MULTIPLE CPUs = multiprocessing; multiple PROGRAMS ≠ multiple CPUs.
 
 </details>
 
@@ -2938,10 +3410,16 @@
 
 **Answer:** 3. Icon
 
-**Explanation:**
+**What this question is asking:** The name for images used in graphical menus.
 
-* **Icons:** Icons are small graphical images used in menus to represent programs, files, or actions.
-* **Conclusion:** Icons are used in graphical menus.
+**The one fact/formula you need:** ICONS = small pictures representing programs, files, or actions.
+
+**Steps:**
+1. GUI menus display pictorial shortcuts.
+2. These pictorial elements are icons.
+3. Icon → option 3.
+
+**Trap:** Symbol (option 2) is close English but the technical GUI term is icon.
 
 </details>
 
@@ -2958,10 +3436,16 @@
 
 **Answer:** 3. Dynamic link library
 
-**Explanation:**
+**What this question is asking:** What DLL stands for in Windows.
 
-* **DLL:** A DLL (Dynamic Link Library) is a file containing code and data that can be used by multiple programs simultaneously. It allows programs to share functionality without duplicating code.
-* **Conclusion:** DLL stands for Dynamic Link Library.
+**The one fact/formula you need:** DLL = Dynamic Link Library — shared code/data used by multiple programs.
+
+**Steps:**
+1. DLLs let programs share functionality without duplicating code.
+2. "Dynamic" because linking happens at load/run time.
+3. Dynamic link library → option 3.
+
+**Trap:** The other expansions (options 1, 2, 4) are invented — remember D = Dynamic, L = Link.
 
 </details>
 
@@ -2978,10 +3462,16 @@
 
 **Answer:** 1. Operating system
 
-**Explanation:**
+**What this question is asking:** What category Windows belongs to.
 
-* **Windows:** Windows is an operating system developed by Microsoft that provides a graphical user interface (GUI) and manages hardware and software resources.
-* **Conclusion:** Windows is an operating system.
+**The one fact/formula you need:** Windows is an OPERATING SYSTEM — it manages hardware and resources.
+
+**Steps:**
+1. It allocates CPU, memory, and storage to programs.
+2. That management role is the definition of an OS (GUI alone would be just an interface).
+3. Operating system → option 1.
+
+**Trap:** "User interface" (option 3) undersells it — the GUI is only Windows' shell over a full OS.
 
 </details>
 
@@ -2998,10 +3488,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** General traits of microcomputer operating systems.
 
-* **Microcomputer Operating Systems:** Microcomputer operating systems are often copy-protected, not loaded into ROM, and easily available in the market.
-* **Conclusion:** All the listed statements are true.
+**The one fact/formula you need:** They are copy-protected, not firmware-in-ROM, and commercially available.
+
+**Steps:**
+1. Vendors copy-protect their software; microcomputer OSs live on disk, not ROM.
+2. They are sold openly in the market.
+3. All listed traits hold → option 4.
+
+**Trap:** Option 2 alone invites overthinking — all three statements are true, so "all of the above".
 
 </details>
 
@@ -3018,10 +3514,16 @@
 
 **Answer:** 2. Operating system
 
-**Explanation:**
+**What this question is asking:** Which component performs the computer's housekeeping functions.
 
-* **Housekeeping Functions:** The operating system performs housekeeping functions such as memory management, process scheduling, and file management.
-* **Conclusion:** The operating system handles housekeeping tasks.
+**The one fact/formula you need:** Housekeeping tasks (memory, process, file management) are the OPERATING SYSTEM's job.
+
+**Steps:**
+1. Housekeeping = routine resource management, not translation or interpretation.
+2. Compilers/interpreters/assemblers translate programs; they do not manage the machine.
+3. Operating system → option 2.
+
+**Trap:** Compiler (option 3) transforms code — housekeeping is about RUNNING the machine, which is the OS.
 
 </details>
 
@@ -3038,10 +3540,16 @@
 
 **Answer:** 4. Proprietary operating system
 
-**Explanation:**
+**What this question is asking:** An OS designed to run on only one family of computers.
 
-* **Proprietary Operating System:** A proprietary operating system is designed to run on a specific family of computers and is not compatible with other systems.
-* **Conclusion:** Proprietary operating systems are specific to one family of computers.
+**The one fact/formula you need:** PROPRIETARY OS = owned by one vendor, locked to its machines.
+
+**Steps:**
+1. One-family restriction = vendor-specific design.
+2. PC-DOS/CP/M are product NAMES, not the category.
+3. Proprietary operating system → option 4.
+
+**Trap:** PC-DOS (option 1) is a concrete example — the question asks the CATEGORY name.
 
 </details>
 
@@ -3058,10 +3566,16 @@
 
 **Answer:** 4. Consists of programs that help in the operation of the computer
 
-**Explanation:**
+**What this question is asking:** A true statement about operating systems.
 
-* **Operating System:** The operating system consists of programs that manage hardware and software resources and facilitate the operation of the computer.
-* **Conclusion:** The operating system helps in the operation of the computer.
+**The one fact/formula you need:** An OS = programs that help the computer operate.
+
+**Steps:**
+1. Large computers absolutely need OSs (option 1 is false).
+2. They are not always bundled (option 2) nor written in BASIC (option 3).
+3. Consists of programs that help operation → option 4.
+
+**Trap:** Option 1 is the classic misconception — mainframes run heavily on OSs like z/OS.
 
 </details>
 
@@ -3078,10 +3592,16 @@
 
 **Answer:** 3. Application software and operating system work together
 
-**Explanation:**
+**What this question is asking:** How OS software and application software relate.
 
-* **Relationship:** The operating system provides a platform for application software to run and manages resources for it.
-* **Conclusion:** The operating system and application software work together.
+**The one fact/formula you need:** They WORK TOGETHER — the OS provides the platform applications run on.
+
+**Steps:**
+1. Applications request services; the OS grants and manages them.
+2. Neither monitors the other, and they do not run independently.
+3. Working together → option 3.
+
+**Trap:** Option 4 (apps monitor the OS) inverts the hierarchy — apps sit ON TOP of the OS, subordinate to it.
 
 </details>
 
@@ -3098,10 +3618,16 @@
 
 **Answer:** 3. A specific vendor
 
-**Explanation:**
+**What this question is asking:** Whose machines a proprietary OS runs on.
 
-* **Proprietary Operating System:** A proprietary operating system is designed to run on machines made by a specific vendor and is not compatible with other systems.
-* **Conclusion:** Proprietary operating systems are vendor-specific.
+**The one fact/formula you need:** Proprietary = specific vendor's machines only.
+
+**Steps:**
+1. Vendor locks the OS to its own hardware family.
+2. Not "IBM only" (too specific) and not cross-vendor.
+3. A specific vendor → option 3.
+
+**Trap:** Option 2 ("IBM only") over-specifies — proprietary means ANY single vendor, IBM or otherwise.
 
 </details>
 
@@ -3118,10 +3644,16 @@
 
 **Answer:** 2. MS-DOS
 
-**Explanation:**
+**What this question is asking:** The most popular 16-bit operating system.
 
-* **MS-DOS:** MS-DOS (Microsoft Disk Operating System) was the most popular 16-bit operating system for personal computers in the 1980s and early 1990s.
-* **Conclusion:** MS-DOS is the most popular 16-bit operating system.
+**The one fact/formula you need:** MS-DOS — the 16-bit OS that dominated PCs in the 80s/early 90s.
+
+**Steps:**
+1. CP/M was 8-bit; UNIX is 32-bit multi-user.
+2. MS-DOS ran the IBM PC era's 16-bit machines.
+3. MS-DOS → option 2.
+
+**Trap:** CP/M (option 1) is the 8-BIT predecessor — the bit-width clue points to MS-DOS.
 
 </details>
 
@@ -3138,10 +3670,16 @@
 
 **Answer:** 1. A software
 
-**Explanation:**
+**What this question is asking:** What DOS is.
 
-* **DOS:** DOS (Disk Operating System) is a software that manages files, memory, and I/O operations on a computer.
-* **Conclusion:** DOS is a software.
+**The one fact/formula you need:** DOS = Disk Operating System — SOFTWARE.
+
+**Steps:**
+1. It is a program managing files and I/O, not hardware.
+2. "Data organization system" misreads the D.
+3. A software → option 1.
+
+**Trap:** Option 2 plays on "system" — in DOS the system IS the operating system software.
 
 </details>
 
@@ -3158,10 +3696,16 @@
 
 **Answer:** 2. Firmware
 
-**Explanation:**
+**What this question is asking:** Software written into storage that cannot be accidentally erased.
 
-* **Firmware:** Firmware is software that is embedded into hardware and cannot be easily modified or erased.
-* **Conclusion:** Firmware is stored in a non-volatile medium.
+**The one fact/formula you need:** FIRMWARE = software embedded in hardware (ROM), not user-erasable.
+
+**Steps:**
+1. ROM-backed software survives power cycles untouched.
+2. "ROM" (option 4) names the CHIP; the software on it is firmware.
+3. Firmware → option 2.
+
+**Trap:** ROM (option 4) is the medium — the question asks what the PROGRAM written there is called.
 
 </details>
 
@@ -3178,10 +3722,16 @@
 
 **Answer:** 4. CP/M
 
-**Explanation:**
+**What this question is asking:** The first popular microcomputer OS (~1974).
 
-* **CP/M:** CP/M (Control Program for Microcomputers) was the first popular microcomputer operating system, developed in 1974.
-* **Conclusion:** CP/M was the first popular microcomputer OS.
+**The one fact/formula you need:** CP/M — Control Program for Microcomputers, developed mid-1970s.
+
+**Steps:**
+1. Before 1981 there was no PC-DOS/MS-DOS (they arrived with the IBM PC).
+2. CP/M ran the popular 8-bit micros of the era.
+3. CP/M → option 4.
+
+**Trap:** Apple-DOS (option 2) came in 1978 — later than CP/M's rise.
 
 </details>
 
@@ -3198,10 +3748,16 @@
 
 **Answer:** 2. UNIX
 
-**Explanation:**
+**What this question is asking:** The multitasking microcomputer OS popular with professionals.
 
-* **UNIX:** UNIX is a multitasking operating system popular among computer professionals due to its flexibility and power.
-* **Conclusion:** UNIX supports multitasking and is popular with professionals.
+**The one fact/formula you need:** UNIX — multi-user, multitasking, and professional-grade.
+
+**Steps:**
+1. MS-DOS and CP/M are single-tasking.
+2. UNIX supports multitasking and was favored by experts.
+3. UNIX → option 2.
+
+**Trap:** MS-DOS (option 1) was the popular CONSUMER OS — "professionals" and "multitasking" point to UNIX.
 
 </details>
 
@@ -3218,10 +3774,16 @@
 
 **Answer:** 2. MS-DOS and PC-DOS
 
-**Explanation:**
+**What this question is asking:** The two most popular OSs for 8- and 16-bit PCs.
 
-* **MS-DOS and PC-DOS:** MS-DOS and PC-DOS were the most popular operating systems for 8- and 16-bit personal computers.
-* **Conclusion:** MS-DOS and PC-DOS dominated the personal computer market.
+**The one fact/formula you need:** MS-DOS and PC-DOS — the twin DOS products of that era.
+
+**Steps:**
+1. CP/M served 8-bit machines but the PC era standardized on DOS.
+2. MS-DOS (Microsoft) and PC-DOS (IBM) were the same core product under two brands.
+3. MS-DOS and PC-DOS → option 2.
+
+**Trap:** Option 3 mixes generations (CP/M-80 is 8-bit era, MS-DOS 16-bit) — the paired DOS answer fits both eras' PCs.
 
 </details>
 
@@ -3238,10 +3800,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** UNIX's capabilities.
 
-* **UNIX:** UNIX is a multi-user, multitasking operating system that can run on PCs, workstations, and larger systems.
-* **Conclusion:** UNIX has all the listed features.
+**The one fact/formula you need:** UNIX is multi-user, multitasking, and spans PCs to mainframes.
+
+**Steps:**
+1. Many users share one UNIX system simultaneously.
+2. It runs several tasks at once.
+3. It scales from PCs to large systems → all of the above → option 4.
+
+**Trap:** Picking only "multi-user" (option 1) misses the other two true claims — check each before choosing.
 
 </details>
 
@@ -3258,10 +3826,16 @@
 
 **Answer:** 3. Always supplied by the computer supplier
 
-**Explanation:**
+**What this question is asking:** Who supplies the OS for a large computer.
 
-* **Large Computer OS:** Operating systems for large computers are typically supplied by the computer manufacturer.
-* **Conclusion:** The computer supplier provides the OS for large computers.
+**The one fact/formula you need:** Large-computer (mainframe) OSs come from the COMPUTER SUPPLIER.
+
+**Steps:**
+1. Mainframe OSs (like IBM's) are built and shipped by the manufacturer.
+2. Users/buyers don't write them; software vendors don't supply them.
+3. Always supplied by the computer supplier → option 3.
+
+**Trap:** Option 4 (software vendors) fits the MICROcomputer market — mainframes are vendor-supplied end to end.
 
 </details>
 
@@ -3278,10 +3852,16 @@
 
 **Answer:** 3. PASCAL
 
-**Explanation:**
+**What this question is asking:** Which item is NOT an operating system.
 
-* **PASCAL:** PASCAL is a programming language, not an operating system.
-* **Conclusion:** PASCAL is not an operating system.
+**The one fact/formula you need:** PASCAL is a PROGRAMMING LANGUAGE — the others are OSs.
+
+**Steps:**
+1. UNIX, MS-DOS, and CP/M are all operating systems.
+2. PASCAL is a language for writing programs.
+3. PASCAL → option 3.
+
+**Trap:** None — just don't confuse language names with system names; PASCAL never boots a computer.
 
 </details>
 
@@ -3298,10 +3878,16 @@
 
 **Answer:** 4. IBM-PC/ATs
 
-**Explanation:**
+**What this question is asking:** The machine XENIX is used with.
 
-* **XENIX:** XENIX is a version of UNIX designed for IBM-PC/ATs and compatible systems.
-* **Conclusion:** XENIX is used with IBM-PC/ATs.
+**The one fact/formula you need:** XENIX is a UNIX variant made for IBM PC/AT-class machines.
+
+**Steps:**
+1. XENIX (Microsoft/SCO) targeted the AT's better 16-bit hardware.
+2. Plain PCs/XTs were too weak for full UNIX; supercomputers used other UNIXes.
+3. IBM-PC/ATs → option 4.
+
+**Trap:** IBM-PC/XT (option 3) is the weaker sibling — XENIX needed the AT class.
 
 </details>
 
@@ -3318,10 +3904,16 @@
 
 **Answer:** 1. Meet specific needs of a user
 
-**Explanation:**
+**What this question is asking:** What an application package is for.
 
-* **Application Package:** Application packages are designed to meet specific user needs, such as word processing, spreadsheets, or database management.
-* **Conclusion:** Application packages address user-specific needs.
+**The one fact/formula you need:** Application packages MEET SPECIFIC USER NEEDS (word processing, spreadsheets, etc.).
+
+**Steps:**
+1. They solve user tasks, not machine operation.
+2. Compilers and hardware control are system-software territory.
+3. Meet specific needs of a user → option 1.
+
+**Trap:** Option 4 describes SYSTEM software — applications serve USERS, not the machine.
 
 </details>
 
@@ -3338,10 +3930,16 @@
 
 **Answer:** 2. Operating system
 
-**Explanation:**
+**What this question is asking:** Which component performs the computer's housekeeping functions.
 
-* **Housekeeping Functions:** The operating system performs housekeeping tasks such as memory management, process scheduling, and file management.
-* **Conclusion:** The operating system handles housekeeping functions.
+**The one fact/formula you need:** Housekeeping tasks (memory, process, file management) are the OPERATING SYSTEM's job.
+
+**Steps:**
+1. Housekeeping = routine resource management, not translation or interpretation.
+2. Compilers/interpreters/assemblers translate programs; they do not manage the machine.
+3. Operating system → option 2.
+
+**Trap:** Compiler (option 3) transforms code — housekeeping is about RUNNING the machine, which is the OS.
 
 </details>
 
@@ -3358,10 +3956,16 @@
 
 **Answer:** 1. Source program
 
-**Explanation:**
+**What this question is asking:** What a high-level-language program is called.
 
-* **Source Program:** A source program is written in a high-level language and must be translated into machine language before execution.
-* **Conclusion:** A high-level language program is called a source program.
+**The one fact/formula you need:** SOURCE program = the human-written high-level code, before translation.
+
+**Steps:**
+1. High-level code must be compiled/interpreted before execution.
+2. The pre-translation artifact is the source program; the result is the object program.
+3. Source program → option 1.
+
+**Trap:** Object program (option 3) is the OUTPUT of translation — reverse the pipeline and you pick the wrong one.
 
 </details>
 
@@ -3378,10 +3982,16 @@
 
 **Answer:** 1. Grammatical errors only
 
-**Explanation:**
+**What this question is asking:** What errors a compiler can diagnose.
 
-* **Compiler Errors:** A compiler detects grammatical (syntax) errors in the source code but cannot detect logical errors, which are related to the program's logic.
-* **Conclusion:** Compilers diagnose grammatical errors only.
+**The one fact/formula you need:** Compilers catch SYNTAX (grammatical) errors only — logic errors need testing/debugging.
+
+**Steps:**
+1. The compiler checks form: missing semicolons, bad grammar of the language.
+2. A program can be syntactically perfect yet compute nonsense.
+3. Grammatical errors only → option 1.
+
+**Trap:** Option 3 overreaches — compilers cannot know your INTENT, so logical errors pass silently.
 
 </details>
 
@@ -3398,10 +4008,16 @@
 
 **Answer:** 2. Professional programmers
 
-**Explanation:**
+**What this question is asking:** Who writes compilers.
 
-* **Compiler Development:** Compilers are complex software tools typically written by professional programmers with expertise in language design and implementation.
-* **Conclusion:** Professional programmers write compilers.
+**The one fact/formula you need:** Compilers are built by PROFESSIONAL PROGRAMMERS (language-implementation experts).
+
+**Steps:**
+1. Compiler design is specialized systems work.
+2. Users write applications; analysts design business systems.
+3. Professional programmers → option 2.
+
+**Trap:** Computer manufacturers (option 1) supply OSs — compilers as products come from language/tool experts.
 
 </details>
 
@@ -3418,10 +4034,16 @@
 
 **Answer:** 4. Neither compiler nor interpreter
 
-**Explanation:**
+**What this question is asking:** Who detects a divide-instead-of-multiply mistake.
 
-* **Logical Errors:** Errors like using the wrong operator (e.g., divide instead of multiply) are logical errors and cannot be detected by compilers or interpreters.
-* **Conclusion:** Logical errors are not detected by compilers or interpreters.
+**The one fact/formula you need:** WRONG OPERATOR = LOGICAL error — no compiler or interpreter can catch it.
+
+**Steps:**
+1. The instruction is syntactically valid; both divide and multiply compile fine.
+2. Only comparing expected vs actual RESULTS reveals the mistake.
+3. Neither compiler nor interpreter → option 4.
+
+**Trap:** Option 2 suggests either catches it — neither does; logic errors are found by testing, not translation.
 
 </details>
 
@@ -3438,10 +4060,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** Which statements about syntax and semantics are NOT true.
 
-* **Syntax and Semantics:** Syntax is checked by the compiler, while semantics (meaning) is the responsibility of the programmer. Semantics cannot be mechanically checked by a computer.
-* **Conclusion:** Both (B) and (C) are incorrect.
+**The one fact/formula you need:** Syntax is checked by the COMPILER; semantics (meaning) is the PROGRAMMER's responsibility.
+
+**Steps:**
+1. "Semantics is checked mechanically by a computer" (option 3) is false — machines check syntax only.
+2. Meaning correctness is a human job (option 2 as stated is the programmer's responsibility — TRUE per the hint's framing).
+3. The keyed pair is (B) and (C) → option 4.
+
+**Trap:** Option 1 ("syntax checked by the programmer") is also shaky in real life — but the question's keyed answer treats the mechanical-check claim as the false one.
 
 </details>
 
@@ -3458,10 +4086,16 @@
 
 **Answer:** 2. Program
 
-**Explanation:**
+**What this question is asking:** A series of statements explaining how data is processed.
 
-* **Program:** A program is a series of statements that define how data is processed to achieve a specific result.
-* **Conclusion:** A program processes data.
+**The one fact/formula you need:** That series IS a PROGRAM.
+
+**Steps:**
+1. A single statement is an instruction; a compiler/interpreter translates programs.
+2. Statements arranged to process data = program.
+3. Program → option 2.
+
+**Trap:** Instruction (option 1) is the ATOMIC unit — the question describes a SERIES, i.e., a program.
 
 </details>
 
@@ -3478,10 +4112,16 @@
 
 **Answer:** 1. Assembly
 
-**Explanation:**
+**What this question is asking:** Which language is generally translated to pseudo code.
 
-* **Pseudo Code:** Pseudo code is an informal high-level description of a program's logic. Assembly language is often translated into pseudo code for clarity.
-* **Conclusion:** Assembly language is translated to pseudo code.
+**The one fact/formula you need:** Assembly language is commonly rendered as pseudo code to make its logic readable.
+
+**Steps:**
+1. Pseudo code = informal high-level description of program logic.
+2. Assembly's cryptic mnemonics are the usual source being abstracted.
+3. Assembly → option 1.
+
+**Trap:** Pascal/PL-I are already high-level — no need for pseudo-code abstraction of THEM; the garbled stem points to assembly.
 
 </details>
 
@@ -3498,10 +4138,16 @@
 
 **Answer:** 3. A team of experts known as ‘third parties’
 
-**Explanation:**
+**What this question is asking:** Who generally writes microcomputer application programs.
 
-* **Application Development:** Application programs for microcomputers are typically developed by third-party software companies or teams of experts.
-* **Conclusion:** Third-party experts write microcomputer applications.
+**The one fact/formula you need:** THIRD-PARTY software vendors — independent expert teams.
+
+**Steps:**
+1. Users rarely build full applications; hardware suppliers build hardware.
+2. Vendors like Microsoft/Borland (third parties) produce application software.
+3. A team of experts known as 'third parties' → option 3.
+
+**Trap:** "The users themselves" (option 1) happens for spreadsheets/macros — but commercial apps come from third parties.
 
 </details>
 
@@ -3518,10 +4164,16 @@
 
 **Answer:** 4. All of the above are true
 
-**Explanation:**
+**What this question is asking:** True statements about machine language.
 
-* **Machine Language:** Machine language is the lowest-level programming language, understood directly by the computer. It varies between computer models and is represented in binary.
-* **Conclusion:** All the statements about machine language are true.
+**The one fact/formula you need:** Machine language is directly understood by computers, varies by model, and is binary.
+
+**Steps:**
+1. CPUs execute machine code natively — no translation needed.
+2. Different architectures have different instruction sets.
+3. It is represented in binary → all of the above → option 4.
+
+**Trap:** Option 1 alone is true but incomplete — all three claims are correct, so choose "all".
 
 </details>
 
@@ -3538,10 +4190,16 @@
 
 **Answer:** 3. The translation of a high-level language into machine language
 
-**Explanation:**
+**What this question is asking:** What an object program is.
 
-* **Object Program:** An object program is the machine language version of a high-level language program, produced by a compiler or assembler.
-* **Conclusion:** An object program is the translated version of a high-level program.
+**The one fact/formula you need:** Object program = the MACHINE-CODE translation of a high-level program.
+
+**Steps:**
+1. The compiler's output is the object program.
+2. It is not yet "written in machine language" for execution until linked (the keyed emphasis is the translation itself).
+3. The translation of a high-level language into machine language → option 3.
+
+**Trap:** Option 2 ("to be translated") describes the SOURCE — the object program is AFTER translation.
 
 </details>
 
@@ -3558,10 +4216,16 @@
 
 **Answer:** 1. It uses symbolic codes
 
-**Explanation:**
+**What this question is asking:** A true statement about assembly language.
 
-* **Assembly Language:** Assembly language uses symbolic codes (mnemonics) to represent machine instructions, making it easier to write and understand than machine language.
-* **Conclusion:** Assembly language uses symbolic codes.
+**The one fact/formula you need:** Assembly uses SYMBOLIC codes (mnemonics) for instructions.
+
+**Steps:**
+1. Mnemonics like MOV, ADD replace raw opcodes.
+2. It DOES vary between computer types (option 2 false) and is not binary text (option 3 false).
+3. Uses symbolic codes → option 1.
+
+**Trap:** Option 3 confuses assembly with machine language — assembly is text; machine language is binary.
 
 </details>
 
@@ -3578,10 +4242,16 @@
 
 **Answer:** 3. Spooling
 
-**Explanation:**
+**What this question is asking:** Buffering data for a peripheral until a convenient bulk transfer.
 
-* **Spooling:** Spooling (Simultaneous Peripheral Operations On-Line) is the process of transferring data to a disk or intermediate store for later transfer to a peripheral device.
-* **Conclusion:** Spooling allows efficient data transfer to peripherals.
+**The one fact/formula you need:** SPOOLING = Simultaneous Peripheral Operations On-Line — queue data on disk for later transfer.
+
+**Steps:**
+1. Slow peripherals (printers) shouldn't hold the CPU waiting.
+2. Data goes to an intermediate disk area, then transfers in bulk.
+3. Spooling → option 3.
+
+**Trap:** Caching (option 2) speeds READS of data — spooling is about buffering OUTPUT/INPUT streams for peripherals.
 
 </details>
 
@@ -3598,10 +4268,16 @@
 
 **Answer:** 3. Multithreading
 
-**Explanation:**
+**What this question is asking:** Code using more than one process/processor, possibly active simultaneously.
 
-* **Multithreading:** Multithreading allows multiple threads within a process to execute concurrently, utilizing multiple processors or cores.
-* **Conclusion:** Multithreading enables concurrent execution of threads.
+**The one fact/formula you need:** MULTITHREADING — multiple threads within a program run concurrently across processors.
+
+**Steps:**
+1. "More than one process or processor active at the same time" = concurrency within one code base.
+2. Broadcasting is networking; time-sharing alternates whole programs.
+3. Multithreading → option 3.
+
+**Trap:** Multiprogramming (option 1) keeps many PROGRAMS resident — the question stresses threads/processors working simultaneously.
 
 </details>
 
@@ -3618,10 +4294,16 @@
 
 **Answer:** 1. Race conditions
 
-**Explanation:**
+**What this question is asking:** The situation where the result depends on WHO runs when, over shared data.
 
-* **Race Conditions:** Race conditions occur when the outcome of a process depends on the timing of other processes accessing shared data.
-* **Conclusion:** Race conditions arise from concurrent access to shared data.
+**The one fact/formula you need:** RACE CONDITION — outcome depends on interleaving timing of concurrent accesses.
+
+**Steps:**
+1. Two processes read/write shared data with no coordination.
+2. Whichever wins the race changes the final result.
+3. Race conditions → option 1.
+
+**Trap:** Critical section (option 3) is the CODE REGION involved — the PROBLEM that arises is the race condition.
 
 </details>
 
@@ -3638,10 +4320,16 @@
 
 **Answer:** 2. Critical section
 
-**Explanation:**
+**What this question is asking:** The program part accessing shared memory that must execute indivisibly.
 
-* **Critical Section:** The critical section is the part of a program where shared resources are accessed, and it must be executed indivisibly to prevent race conditions.
-* **Conclusion:** The critical section ensures safe access to shared resources.
+**The one fact/formula you need:** CRITICAL SECTION — the code region touching shared resources; only one process may be inside at a time.
+
+**Steps:**
+1. Shared data accessed here must not be corrupted by interleaving.
+2. Indivisible (atomic) execution of this region is the synchronization requirement.
+3. Critical section → option 2.
+
+**Trap:** Mutual exclusion (option 4) is the RULE enforcing this — the PART OF THE PROGRAM itself is the critical section.
 
 </details>
 
@@ -3658,10 +4346,16 @@
 
 **Answer:** 3. Mutual exclusion
 
-**Explanation:**
+**What this question is asking:** The relationship where no process may be in its critical section while another is.
 
-* **Mutual Exclusion:** Mutual exclusion ensures that only one process can execute its critical section at a time, preventing interference between processes.
-* **Conclusion:** Mutual exclusion protects critical sections.
+**The one fact/formula you need:** MUTUAL EXCLUSION = only one process executes its critical section at a time.
+
+**Steps:**
+1. The description is the standard definition of mutual exclusion.
+2. A semaphore is the TOOL used to enforce it; multiprogramming/multitasking are unrelated concurrency styles.
+3. Mutual exclusion → option 3.
+
+**Trap:** Option 1 (semaphore) — that is a synchronization PRIMITIVE, not the relationship described.
 
 </details>
 
@@ -3678,10 +4372,16 @@
 
 **Answer:** 3. DOS
 
-**Explanation:**
+**What this question is asking:** Which OS uses a write-through cache.
 
-* **Write-Through Cache:** In a write-through cache, data is written to both the cache and main memory simultaneously. DOS uses this approach for simplicity.
-* **Conclusion:** DOS uses write-through caches.
+**The one fact/formula you need:** Write-through cache = every write goes to BOTH cache and main memory; among the choices, DOS is the one keyed as using it.
+
+**Steps:**
+1. Write-through keeps memory always consistent — simple, no write-back needed.
+2. The keyed answer for this exam bank is DOS.
+3. → option 3.
+
+**Trap:** UNIX/ULTRIX/XENIX use write-back (deferred) caching in this question's framing — the DOS answer is the bank's fixed fact.
 
 </details>
 
@@ -3698,10 +4398,16 @@
 
 **Answer:** 2. SCAN
 
-**Explanation:**
+**What this question is asking:** Disk arm sweeps back and forth servicing requests along the way.
 
-* **SCAN Algorithm:** The SCAN algorithm moves the disk arm back and forth across the disk, servicing requests in its path.
-* **Conclusion:** SCAN causes the disk arm to move back and forth.
+**The one fact/formula you need:** SCAN (elevator) moves the arm in one direction, servicing requests, reverses at the disk edge.
+
+**Steps:**
+1. FCFS serves in arrival order with zig-zag jumps; SSTF picks the nearest request.
+2. The described back-and-forth sweep IS the SCAN/elevator algorithm.
+3. SCAN → option 2.
+
+**Trap:** SSTF (option 3) minimizes each seek individually but never sweeps systematically.
 
 </details>
 
@@ -3718,10 +4424,16 @@
 
 **Answer:** 2. Loader
 
-**Explanation:**
+**What this question is asking:** Program that sets up an executable program in main memory ready to run.
 
-* **Loader:** The loader is responsible for loading an executable program into memory and preparing it for execution.
-* **Conclusion:** The loader sets up programs for execution.
+**The one fact/formula you need:** LOADER: takes the object program and prepares it in memory for execution.
+
+**Steps:**
+1. The assembler produced object code earlier; this step is placement, not translation.
+2. The linker joins modules; the loader does the final memory setup.
+3. Loader → option 2.
+
+**Trap:** Linker (option 3) combines separately compiled modules — the question asks who puts the finished program INTO memory.
 
 </details>
 
@@ -3738,10 +4450,16 @@
 
 **Answer:** 2. Cross compiler
 
-**Explanation:**
+**What this question is asking:** A compiler that runs on one machine but generates code for a different machine.
 
-* **Cross Compiler:** A cross compiler generates code for a machine different from the one on which it runs.
-* **Conclusion:** Cross compilers produce code for a different machine.
+**The one fact/formula you need:** CROSS COMPILER: host machine ≠ target machine.
+
+**Steps:**
+1. Development happens on the host; the produced code runs elsewhere (embedded targets, etc.).
+2. Optimizing/one-pass/multi-pass describe how code is produced, not where it runs.
+3. Cross compiler → option 2.
+
+**Trap:** The name traps: it is not about speed or passes — it is about host vs target being DIFFERENT machines.
 
 </details>
 
@@ -3758,10 +4476,16 @@
 
 **Answer:** 3. Macro
 
-**Explanation:**
+**What this question is asking:** A language instruction replaced by a sequence of instructions before assembly/compiling.
 
-* **Macro:** A macro is a single instruction that is replaced by a sequence of instructions during preprocessing.
-* **Conclusion:** Macros are expanded into multiple instructions.
+**The one fact/formula you need:** MACRO = a shorthand instruction expanded into full code by the macro processor.
+
+**Steps:**
+1. One written line stands for many machine instructions.
+2. Expansion happens in preprocessing, before the real translation.
+3. Macro → option 3.
+
+**Trap:** Label (option 2) only marks an address; it is never replaced by instructions.
 
 </details>
 
@@ -3778,10 +4502,16 @@
 
 **Answer:** 1. Assembler
 
-**Explanation:**
+**What this question is asking:** Translator that converts assembly language to object code.
 
-* **Assembler:** An assembler converts assembly language programs into machine code (object programs).
-* **Conclusion:** Assemblers translate assembly language to machine code.
+**The one fact/formula you need:** ASSEMBLER: assembly language in, object (machine) code out.
+
+**Steps:**
+1. High-level input would mean a compiler; the stem says assembly language.
+2. The macro processor expands macros; the linker joins objects.
+3. Assembler → option 1.
+
+**Trap:** Compiler (option 3) takes HIGH-LEVEL language — the input here is assembly.
 
 </details>
 
@@ -3798,10 +4528,16 @@
 
 **Answer:** 3. Load-and-go assembler
 
-**Explanation:**
+**What this question is asking:** Assembler that skips object code and loads absolute machine code for immediate execution.
 
-* **Load-and-Go Assembler:** A load-and-go assembler generates absolute machine code and loads it directly into memory for immediate execution.
-* **Conclusion:** Load-and-go assemblers skip object code generation.
+**The one fact/formula you need:** LOAD-AND-GO ASSEMBLER: assemble and run in one step, no saved object file.
+
+**Steps:**
+1. Normal flow: assemble → object module → load → run.
+2. This assembler collapses the pipeline: direct absolute code, executed right away.
+3. Load-and-go assembler → option 3.
+
+**Trap:** Two-pass assembler (option 1) still writes object code — the giveaway is "immediately upon completion".
 
 </details>
 
@@ -3818,10 +4554,16 @@
 
 **Answer:** 1. Reentrant
 
-**Explanation:**
+**What this question is asking:** How compilers (system programs) are designed for safe repeated use.
 
-* **Reentrant Programs:** Reentrant programs can be interrupted and re-entered without affecting their operation, making them suitable for system programs like compilers.
-* **Conclusion:** Compilers are designed to be reentrant.
+**The one fact/formula you need:** System programs like compilers are designed to be REENTRANT (shareable, cannot be corrupted by concurrent use).
+
+**Steps:**
+1. Many users may invoke one copy of the compiler concurrently.
+2. Reentrant code is read-only during execution, so re-entry is safe.
+3. Reentrant → option 1.
+
+**Trap:** "Recursive" (option 4) is a program property (calling itself) — not about safe sharing.
 
 </details>
 
@@ -3838,10 +4580,16 @@
 
 **Answer:** 2. Is the device where information is stored
 
-**Explanation:**
+**What this question is asking:** What memory is.
 
-* **Memory:** Memory is the hardware component where data and instructions are stored for processing.
-* **Conclusion:** Memory stores information.
+**The one fact/formula you need:** MEMORY = the device where information (data and instructions) is STORED.
+
+**Steps:**
+1. Storing is memory's one job; executing is the processor's job.
+2. "A sequence of instructions" describes a program, not the hardware.
+3. The device where information is stored → option 2.
+
+**Trap:** Option 1 describes the PROCESSOR — same option set is reused for Q176 (program) and Q177 (processor).
 
 </details>
 
@@ -3858,10 +4606,16 @@
 
 **Answer:** 3. Is a sequence of instructions
 
-**Explanation:**
+**What this question is asking:** What a program is.
 
-* **Program:** A program is a sequence of instructions that perform specific tasks when executed by a computer.
-* **Conclusion:** A program consists of instructions.
+**The one fact/formula you need:** PROGRAM = a sequence of instructions.
+
+**Steps:**
+1. The stem asks about instructions-as-text, not hardware.
+2. Memory stores; the processor executes; a program IS the ordered instruction list.
+3. A sequence of instructions → option 3.
+
+**Trap:** Don't jump to the "device" options — a program is not hardware, it is a list of steps.
 
 </details>
 
@@ -3878,10 +4632,16 @@
 
 **Answer:** 1. Is a device that performs a sequence of operations specified by instructions in memory
 
-**Explanation:**
+**What this question is asking:** What a processor is.
 
-* **Processor:** The processor (CPU) executes instructions stored in memory to perform operations.
-* **Conclusion:** The processor executes instructions.
+**The one fact/formula you need:** PROCESSOR = hardware that PERFORMS the operations specified by instructions in memory.
+
+**Steps:**
+1. The CPU fetches and executes instructions stored in memory.
+2. It is not storage (that's memory) and not the instructions themselves.
+3. Performs operations specified by instructions → option 1.
+
+**Trap:** The "interactive processing / time-slicing" option describes time-SHARING, an OS feature — not the processor definition.
 
 </details>
 
@@ -3898,10 +4658,16 @@
 
 **Answer:** 2. A program that automates the translation of assembly language into machine language
 
-**Explanation:**
+**What this question is asking:** What an assembler is.
 
-* **Assembler:** An assembler translates assembly language programs into machine code.
-* **Conclusion:** Assemblers convert assembly language to machine code.
+**The one fact/formula you need:** Assembler automates translating ASSEMBLY language into machine language.
+
+**Steps:**
+1. Assembly in, machine code out — one-to-one translation.
+2. High-level input = compiler; loading programs = loader.
+3. Automates translation of assembly language → option 2.
+
+**Trap:** Option 4 describes an INTERPRETER (executes as if machine language) — the assembler produces code instead.
 
 </details>
 
@@ -3918,10 +4684,16 @@
 
 **Answer:** 4. A program that appears to execute a source program as if it were machine language
 
-**Explanation:**
+**What this question is asking:** What an interpreter is.
 
-* **Interpreter:** An interpreter executes high-level language programs directly without converting them into machine code.
-* **Conclusion:** Interpreters execute source programs directly.
+**The one fact/formula you need:** Interpreter executes a source program statement-by-statement AS IF it were machine language — no object program saved.
+
+**Steps:**
+1. It reads, translates, and runs each statement on the spot.
+2. It does not produce an object program (that's a compiler).
+3. Appears to execute the source as machine language → option 4.
+
+**Trap:** Option 3 is the COMPILER definition — the interpreter's signature is NO persistent object code.
 
 </details>
 
@@ -3938,10 +4710,16 @@
 
 **Answer:** 3. A program that accepts a program written in a high-level language and produces an object program
 
-**Explanation:**
+**What this question is asking:** What a compiler is.
 
-* **Compiler:** A compiler translates high-level language programs into machine code (object programs).
-* **Conclusion:** Compilers produce object programs from high-level code.
+**The one fact/formula you need:** Compiler: HIGH-LEVEL program in, OBJECT program out.
+
+**Steps:**
+1. Translation is whole-program and one-to-many, producing an object module.
+2. Assembly translation would be an assembler; execution-as-is would be an interpreter.
+3. Accepts high-level program, produces object program → option 3.
+
+**Trap:** Option 2 is the assembler — check the INPUT language before choosing.
 
 </details>
 
@@ -3958,10 +4736,16 @@
 
 **Answer:** 1. A program that places programs into memory and prepares them for execution
 
-**Explanation:**
+**What this question is asking:** What a loader is.
 
-* **Loader:** The loader loads executable programs into memory and prepares them for execution.
-* **Conclusion:** Loaders prepare programs for execution.
+**The one fact/formula you need:** Loader places programs into memory and prepares them for execution.
+
+**Steps:**
+1. Translation happened earlier (compiler/assembler); loading is the final placement step.
+2. It resolves addresses and moves code/data into main memory.
+3. Places programs into memory, prepares for execution → option 1.
+
+**Trap:** Option 3 (high-level → object) is the compiler — the loader works AFTER translation.
 
 </details>
 
@@ -3978,10 +4762,16 @@
 
 **Answer:** 2. Consists of those addresses that may be generated by a processor during execution of a computation
 
-**Explanation:**
+**What this question is asking:** What virtual memory consists of.
 
-* **Virtual Memory:** Virtual memory is a memory management technique that provides an "illusion" of a larger memory space than physically available. It allows processes to use addresses that may not correspond to physical memory locations.
-* **Conclusion:** Virtual memory consists of addresses generated by the processor during execution.
+**The one fact/formula you need:** Virtual memory = the SET OF ADDRESSES a processor can generate during execution (the logical address space).
+
+**Steps:**
+1. Programs are written against virtual addresses, not physical ones.
+2. The full collection of those generated addresses IS virtual memory.
+3. Addresses that may be generated by the processor → option 2.
+
+**Trap:** Paging (option 1) is the MECHANISM that maps those addresses to frames — the question defines the space itself.
 
 </details>
 
@@ -3998,10 +4788,16 @@
 
 **Answer:** 1. Is a method of memory allocation by which the program is subdivided into equal portions or pages and core is subdivided into equal portions or blocks
 
-**Explanation:**
+**What this question is asking:** What paging is.
 
-* **Paging:** Paging is a memory management technique where the program is divided into fixed-size pages, and physical memory is divided into frames of the same size. Pages are loaded into frames as needed.
-* **Conclusion:** Paging divides programs and memory into equal-sized portions.
+**The one fact/formula you need:** PAGING: program split into fixed-size PAGES, memory split into equal BLOCKS (frames) of the same size.
+
+**Steps:**
+1. Equal subdivision removes the need for contiguous allocation.
+2. The definition matches the pages/blocks wording exactly.
+3. Program subdivided into pages, core into blocks → option 1.
+
+**Trap:** Option 4 (multiple programs resident) is MULTIPROGRAMMING — paging is an allocation method.
 
 </details>
 
@@ -4018,10 +4814,16 @@
 
 **Answer:** 4. Allows multiple programs to reside in separate areas of core at the time
 
-**Explanation:**
+**What this question is asking:** What multiprogramming is.
 
-* **Multiprogramming:** Multiprogramming allows multiple programs to reside in memory simultaneously, enabling the CPU to switch between them to maximize utilization.
-* **Conclusion:** Multiprogramming enables multiple programs to coexist in memory.
+**The one fact/formula you need:** MULTIPROGRAMMING: several programs reside in separate areas of core at the same time.
+
+**Steps:**
+1. Residents take turns on the CPU, so memory stays busy.
+2. No subdivision scheme is described here — just coexistence.
+3. Multiple programs reside in separate areas of core → option 4.
+
+**Trap:** Option 1 is paging and option 3 is scheduling — multiprogramming is about residency.
 
 </details>
 
@@ -4038,10 +4840,16 @@
 
 **Answer:** 4. Contains a copy of the designated memory location specified by the MAR after a “read” or the new contents of the memory prior to a “write”
 
-**Explanation:**
+**What this question is asking:** What the Memory Buffer Register (MBR) holds.
 
-* **Memory Buffer Register (MBR):** The MBR holds the data being transferred to or from memory. After a read operation, it contains the data from the memory location specified by the Memory Address Register (MAR). Before a write operation, it holds the data to be written to memory.
-* **Conclusion:** The MBR stores data during memory read/write operations.
+**The one fact/formula you need:** MBR holds the DATA being transferred: after a read, the fetched copy; before a write, the new contents.
+
+**Steps:**
+1. MAR picks the address; MBR carries the data itself.
+2. After "read" it holds the copy from that location; before "write" the new value.
+3. Copy of the location specified by MAR → option 4.
+
+**Trap:** Option 3 is the MAR — "address" vs "data" is the whole distinction.
 
 </details>
 
@@ -4058,10 +4866,16 @@
 
 **Answer:** 3. Contains the address of the memory location that is to be read from or stored into
 
-**Explanation:**
+**What this question is asking:** What the Memory Address Register (MAR) holds.
 
-* **Memory Address Register (MAR):** The MAR holds the address of the memory location to be accessed during a read or write operation.
-* **Conclusion:** The MAR stores memory addresses for read/write operations.
+**The one fact/formula you need:** MAR holds the ADDRESS of the memory location to be read from or written.
+
+**Steps:**
+1. The CPU names a location before any data moves.
+2. That address sits in the MAR; the data rides in the MBR.
+3. Address of the location to read/store → option 3.
+
+**Trap:** Option 4 is the MBR (data copy) — A stands for ADDRESS, not data.
 
 </details>
 
@@ -4078,10 +4892,16 @@
 
 **Answer:** 2. Is a group of electrical circuits (hardware) that performs the intent of instructions fetched from memory
 
-**Explanation:**
+**What this question is asking:** What the Instruction Register (IR) is.
 
-* **Instruction Register (IR):** The IR holds the current instruction being executed by the CPU. It decodes and executes the instruction.
-* **Conclusion:** The IR stores and executes instructions.
+**The one fact/formula you need:** IR holds the CURRENT instruction and the hardware circuits that carry out its intent.
+
+**Steps:**
+1. The instruction being executed must sit somewhere in the CPU — the IR.
+2. It is decoded and performed by the control circuitry.
+3. Circuitry performing the fetched instruction → option 2.
+
+**Trap:** Options 1/3/4 describe PC/MAR/MBR roles — IR is about the instruction IN HAND.
 
 </details>
 
@@ -4098,10 +4918,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Advantages of assembly language over machine language.
 
-* **Assembly Language:** Assembly language uses mnemonics and symbolic addresses, making it easier to read and write compared to machine language. It also simplifies data handling.
-* **Conclusion:** Assembly language offers several advantages over machine language.
+**The one fact/formula you need:** Assembly gives mnemonics, symbolic addresses, and easier data handling.
+
+**Steps:**
+1. Mnemonics (MOV, ADD) replace raw opcodes — readable.
+2. Labels replace absolute addresses; directives ease data introduction.
+3. All advantages hold → option 4.
+
+**Trap:** Any single advantage (options 1-3) is true but incomplete — "all of the above".
 
 </details>
 
@@ -4118,10 +4944,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What Pass 1 of an assembler does.
 
-* **Pass 1 of Assembler:** In the first pass, the assembler assigns addresses to statements, saves label values, and processes assembler directives.
-* **Conclusion:** Pass 1 performs multiple tasks to prepare for Pass 2.
+**The one fact/formula you need:** Pass 1 assigns addresses, saves label values, and processes directives — for Pass 2's benefit.
+
+**Steps:**
+1. Before generating code the assembler must know where everything lives.
+2. It records label locations for later resolution.
+3. All three listed tasks → option 4.
+
+**Trap:** Don't pick only address assignment — label saving and directive processing also happen in Pass 1.
 
 </details>
 
@@ -4138,10 +4970,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What Pass 2 of an assembler does.
 
-* **Pass 2 of Assembler:** In the second pass, the assembler generates machine code, processes remaining directives, and produces the object program and assembly listing.
-* **Conclusion:** Pass 2 completes the assembly process.
+**The one fact/formula you need:** Pass 2 generates the object code, finishes remaining directives, and writes the object program + listing.
+
+**Steps:**
+1. With addresses known from Pass 1, real translation happens now.
+2. Output files are produced at the end.
+3. All three tasks → option 4.
+
+**Trap:** Pass 2 does NOT assign addresses — that was Pass 1's job.
 
 </details>
 
@@ -4158,10 +4996,16 @@
 
 **Answer:** 1. Allows the programmer to write base registers and displacements explicitly in the source program
 
-**Explanation:**
+**What this question is asking:** What the System/370 assembler language allows the programmer to do.
 
-* **System/370 Assembler:** The System/370 assembler allows programmers to specify base registers and displacements explicitly in the source code.
-* **Conclusion:** This feature provides flexibility in addressing.
+**The one fact/formula you need:** System/370 assembly lets programmers write base registers and displacements EXPLICITLY.
+
+**Steps:**
+1. Base+displacement addressing is written directly in the source.
+2. The other options describe the assembler's internal tables or unrelated concepts.
+3. Explicit base registers and displacements → option 1.
+
+**Trap:** Option 2 describes the base register TABLE (an internal tracker), not what the language lets you write.
 
 </details>
 
@@ -4178,10 +5022,16 @@
 
 **Answer:** 2. Is used to remember which of the general-purpose registers are currently available as base registers, and what base addresses they contain
 
-**Explanation:**
+**What this question is asking:** What a base register table tracks.
 
-* **Base Register Table:** The base register table tracks which general-purpose registers are used as base registers and their corresponding base addresses.
-* **Conclusion:** It helps manage base registers in assembly programming.
+**The one fact/formula you need:** It remembers which general-purpose registers serve as base registers and their base addresses.
+
+**Steps:**
+1. The assembler manages a pool of registers dynamically.
+2. The table records who is holding what, so addresses resolve correctly.
+3. Tracks available base registers and their contents → option 2.
+
+**Trap:** Option 1 is about the PROGRAMMER's source writing — the table is the ASSEMBLER's bookkeeping.
 
 </details>
 
@@ -4198,10 +5048,16 @@
 
 **Answer:** 1. Defines the fundamental method of determining effective operand addresses
 
-**Explanation:**
+**What this question is asking:** What "addressing structure" defines.
 
-* **Addressing Structure:** The addressing structure defines how effective operand addresses are calculated in a computer system.
-* **Conclusion:** It is fundamental to memory access and instruction execution.
+**The one fact/formula you need:** Addressing STRUCTURE = the fundamental method of determining effective operand addresses.
+
+**Steps:**
+1. The base framework for how addresses are computed.
+2. "Modes" are variations on this structure (that's Q194).
+3. Fundamental method of effective addresses → option 1.
+
+**Trap:** Option 2 is the ADDRESSING MODE definition — structure is the base, modes are variants.
 
 </details>
 
@@ -4218,10 +5074,16 @@
 
 **Answer:** 2. Are variations in the use of fundamental addressing structures, or some associated actions which are related to addressing
 
-**Explanation:**
+**What this question is asking:** What "addressing modes" are.
 
-* **Addressing Modes:** Addressing modes are variations in how operands are specified in instructions, such as immediate, direct, indirect, and indexed addressing.
-* **Conclusion:** Addressing modes provide flexibility in operand access.
+**The one fact/formula you need:** Addressing modes are VARIATIONS in using the fundamental addressing structure (immediate, direct, indirect, indexed...).
+
+**Steps:**
+1. One base structure, many flavors of operand specification.
+2. The wording "variations in the use of fundamental addressing structures" is the definition.
+3. → option 2.
+
+**Trap:** Option 1 is the STRUCTURE itself — modes modify it.
 
 </details>
 
@@ -4238,10 +5100,16 @@
 
 **Answer:** 3. Perform indicated operations on two fast registers of the machine and leave the result in one of the registers
 
-**Explanation:**
+**What this question is asking:** What Register-to-Register (RR) instructions do.
 
-* **RR Instructions:** Register-to-Register instructions operate on two registers and store the result in one of them.
-* **Conclusion:** RR instructions are efficient for register-based operations.
+**The one fact/formula you need:** RR: both operands and the result live in fast REGISTERS.
+
+**Steps:**
+1. No memory access needed — pure register work.
+2. Operation on two registers, result kept in one.
+3. Operations on two fast registers → option 3.
+
+**Trap:** RS (option 2) involves one register + one storage operand — "to register" vs "to storage" is the tell.
 
 </details>
 
@@ -4258,10 +5126,16 @@
 
 **Answer:** 2. Perform an operation on a register operand and an operand located in the main store, generally leaving the result in the register
 
-**Explanation:**
+**What this question is asking:** What Register-to-Storage (RS) instructions do.
 
-* **RS Instructions:** Register-to-Storage instructions operate on a register and a memory location, storing the result in the register.
-* **Conclusion:** RS instructions facilitate register-memory operations.
+**The one fact/formula you need:** RS: one operand in a register, the other in main storage, result generally in the register.
+
+**Steps:**
+1. Mixed operand locations: register + memory.
+2. The register operand is usually the result holder.
+3. Register operand and storage operand → option 2.
+
+**Trap:** SS (option 1) has BOTH operands in storage — no register involved.
 
 </details>
 
@@ -4278,10 +5152,16 @@
 
 **Answer:** 1. Have both their operands in the main store
 
-**Explanation:**
+**What this question is asking:** What Storage-to-Storage (SS) instructions do.
 
-* **SS Instructions:** Storage-to-Storage instructions operate on two memory locations.
-* **Conclusion:** SS instructions are used for memory-to-memory operations.
+**The one fact/formula you need:** SS: BOTH operands are in main storage.
+
+**Steps:**
+1. Memory-to-memory operation; no register operand named.
+2. "Storage-to-storage" literally says both sides are storage.
+3. Both operands in main store → option 1.
+
+**Trap:** Option 2 (RS) names a register operand — SS has none.
 
 </details>
 
@@ -4298,10 +5178,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which programs count as language processors.
 
-* **Language Processors:** Assemblers, interpreters, and compilers are all language processors that convert high-level or assembly code into machine code.
-* **Conclusion:** All three are types of language processors.
+**The one fact/formula you need:** Language processors = assemblers, interpreters, AND compilers (anything translating source code).
+
+**Steps:**
+1. Each one converts programs toward machine-executable form.
+2. All three belong to the category.
+3. All of the above → option 4.
+
+**Trap:** Choosing just "compiler" (missed) — the category covers all translators.
 
 </details>
 
@@ -4318,10 +5204,17 @@
 
 **Answer:** 4. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** The specific tasks of the storage manager.
 
-* **Storage Manager:** The storage manager allocates and deallocates memory and protects memory areas from unauthorized access.
-* **Conclusion:** The storage manager handles allocation and protection.
+**The one fact/formula you need:** Storage manager = ALLOCATE/DEALLOCATE memory + PROTECT allocated areas.
+
+**Steps:**
+1. It hands out memory to programs and takes it back.
+2. It also fences off each program's region from others.
+3. Tracking program status is the PROCESS manager's job (Q200).
+4. Both (A) and (B) → option 4.
+
+**Trap:** "Status of each program" (option 3) belongs to process management — don't mix the two managers.
 
 </details>
 
@@ -4338,10 +5231,16 @@
 
 **Answer:** 4. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** What the process manager must track.
 
-* **Process Manager:** The process manager tracks the status and priority of each program to ensure efficient CPU scheduling.
-* **Conclusion:** It manages program status and priority.
+**The one fact/formula you need:** The process manager tracks each program's STATUS and PRIORITY for scheduling.
+
+**Steps:**
+1. It knows which processes are ready/running/blocked.
+2. Priorities decide who gets the CPU next.
+3. Both status and priority → option 4.
+
+**Trap:** File/information support (option 3) is the file manager's domain — process manager tracks state and priority.
 
 </details>
 
@@ -4358,10 +5257,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Advantages of building the macro processor into Pass 1.
 
-* **Macro Processor in Pass 1:** Integrating the macro processor into Pass 1 simplifies the assembly process, avoids redundant functions, and provides greater flexibility.
-* **Conclusion:** Combining the macro processor with Pass 1 offers multiple advantages.
+**The one fact/formula you need:** Integration avoids double implementation, kills intermediate files, and gives the programmer full assembler+macro flexibility.
+
+**Steps:**
+1. One pass does macros and address assignment together — no duplicated work.
+2. No separate macro output file is needed as assembler input.
+3. Programmers can combine all assembler features with macros.
+4. All of the above → option 4.
+
+**Trap:** Each individual benefit is listed; the exam answer is the combination.
 
 </details>
 
@@ -4378,10 +5284,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What the macro processor must do.
 
-* **Macro Processor Tasks:** The macro processor identifies macros, saves their definitions, and expands macro calls with appropriate arguments.
-* **Conclusion:** The macro processor performs all these tasks.
+**The one fact/formula you need:** It recognizes definitions/calls, saves definitions, and expands calls with arguments substituted.
+
+**Steps:**
+1. Without recognition it cannot find macros; without saving, later calls fail.
+2. Expansion with argument substitution is the core action.
+3. All of the above → option 4.
+
+**Trap:** Expansion alone (option 3) misses the bookkeeping — all three steps are mandatory.
 
 </details>
 
@@ -4398,10 +5310,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Possible implementations of an assembly-language macro processor.
 
-* **Macro Processor Implementation:** A macro processor can be implemented as a standalone two-pass or one-pass processor or integrated into Pass 1 of an assembler.
-* **Conclusion:** All three implementation methods are valid.
+**The one fact/formula you need:** It can be an independent one-pass or two-pass processor, OR built into Pass 1 of a two-pass assembler.
+
+**Steps:**
+1. Standalone designs process macros before/alongside assembly.
+2. Integrated designs piggyback on the assembler's Pass 1 (see Q201).
+3. All implementations valid → option 4.
+
+**Trap:** Assuming it must be standalone — integration into Pass 1 is a standard design.
 
 </details>
 
@@ -4418,10 +5336,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What functions the loader performs.
 
-* **Loader Functions:** The loader allocates memory, resolves references, adjusts addresses, and loads instructions and data into memory.
-* **Conclusion:** The loader performs all these tasks.
+**The one fact/formula you need:** Loader: allocate memory, resolve references, adjust addresses to allocated space, physically place instructions/data.
+
+**Steps:**
+1. Allocation comes first, then reference resolution between object decks.
+2. Address constants are adjusted to final locations.
+3. Machine code and data are physically placed in memory.
+4. All of the above → option 4.
+
+**Trap:** Resolution (option 1) and placement (option 3) are BOTH loader jobs — never just one.
 
 </details>
 
@@ -4438,10 +5363,16 @@
 
 **Answer:** 2. Bootstrap loader
 
-**Explanation:**
+**What this question is asking:** The absolute loader run when a computer is switched on or restarted.
 
-* **Bootstrap Loader:** The bootstrap loader is a small program that loads the operating system into memory when the computer is started or restarted.
-* **Conclusion:** The bootstrap loader initializes the system.
+**The one fact/formula you need:** BOOTSTRAP LOADER: tiny resident program that loads the OS at startup.
+
+**Steps:**
+1. At power-on, nothing is in memory except the bootstrap.
+2. Its whole job: fetch and start the operating system.
+3. Bootstrap loader → option 2.
+
+**Trap:** "Boot loader" (option 3) is a distractor twin — the classic term in this bank is BOOTSTRAP loader.
 
 </details>
 
@@ -4458,10 +5389,16 @@
 
 **Answer:** 4. 5.0
 
-**Explanation:**
+**What this question is asking:** Which part of "MS-DOS 5.0" uniquely identifies the software release.
 
-* **Version Number:** The version number (5.0) uniquely identifies the specific release of MS-DOS.
-* **Conclusion:** The version number acts as a unique identifier.
+**The one fact/formula you need:** The VERSION NUMBER (5.0) identifies the specific release.
+
+**Steps:**
+1. MS and DOS name the product family.
+2. The number distinguishes versions of it.
+3. 5.0 → option 4.
+
+**Trap:** None needed — just don't overthink; version number is the identifier.
 
 </details>
 
@@ -4478,10 +5415,16 @@
 
 **Answer:** 4. Upward compatibility
 
-**Explanation:**
+**What this question is asking:** Running older-version programs on newer OS versions.
 
-* **Upward Compatibility:** Upward compatibility ensures that programs written for earlier versions of an operating system can run on newer versions.
-* **Conclusion:** This feature is called upward compatibility.
+**The one fact/formula you need:** UPWARD COMPATIBILITY = new systems run software written for old versions.
+
+**Steps:**
+1. Software must not break when the OS is upgraded.
+2. That property is called upward compatibility.
+3. Upward compatibility → option 4.
+
+**Trap:** Upgradability (option 1) means the OS itself can be upgraded — different direction; compatibility is about OLD programs surviving.
 
 </details>
 
@@ -4498,10 +5441,16 @@
 
 **Answer:** 3. Booting
 
-**Explanation:**
+**What this question is asking:** The name for initializing a microcomputer with its OS.
 
-* **Booting:** Booting is the process of starting a computer and loading the operating system into memory.
-* **Conclusion:** The process is called booting.
+**The one fact/formula you need:** BOOTING = loading the operating system into memory at startup.
+
+**Steps:**
+1. Cold/warm booting specify POWER-OFF vs restart — special cases.
+2. The general term for OS initialization is booting.
+3. Booting → option 3.
+
+**Trap:** Cold booting (option 1) is only the from-power-off case — the question asks the general process.
 
 </details>
 
@@ -4518,10 +5467,16 @@
 
 **Answer:** 4. Processor
 
-**Explanation:**
+**What this question is asking:** Hardware device capable of executing a sequence of instructions.
 
-* **Processor:** A processor is a hardware device that executes instructions in a sequence.
-* **Conclusion:** The processor is responsible for executing instructions.
+**The one fact/formula you need:** PROCESSOR: the general name for instruction-executing hardware.
+
+**Steps:**
+1. CPU/ALU/CU are specific components; the general term covers any executing device.
+2. "Capable of executing a sequence of instructions" is the processor definition.
+3. Processor → option 4.
+
+**Trap:** CPU (option 1) is narrower than intended here — the bank keys the GENERAL term, processor.
 
 </details>
 
@@ -4538,10 +5493,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What the paging software does.
 
-* **Paging Software:** Paging software manages memory access, physical address space, and provides sharing and protection mechanisms.
-* **Conclusion:** Paging software performs all these functions.
+**The one fact/formula you need:** Paging software implements the access environment, manages physical address space, and handles sharing/protection.
+
+**Steps:**
+1. It sets up how every program sees memory.
+2. It maps and manages physical frames.
+3. It enforces sharing and protection between programs.
+4. All of the above → option 4.
+
+**Trap:** Protection (option 3) alone is incomplete — the full role includes environment and address management.
 
 </details>
 
@@ -4558,10 +5520,16 @@
 
 **Answer:** 4. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** What the file-level descriptor contains information for.
 
-* **File Level Descriptor:** The file level descriptor contains information needed to connect files to programs and protect them from unauthorized access.
-* **Conclusion:** It serves both connection and protection purposes.
+**The one fact/formula you need:** It holds info needed to CONNECT a file to a program and to GUARD it from destruction.
+
+**Steps:**
+1. Connection: binding the file to the program that uses it.
+2. Protection: preventing accidental or deliberate damage by other programs.
+3. Both purposes → option 4.
+
+**Trap:** Easy creation/storage (option 3) describes the file SYSTEM's convenience — the descriptor's job is connection + protection.
 
 </details>
 
@@ -4578,10 +5546,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Tasks of the lexical analysis phase.
 
-* **Lexical Analysis:** The lexical analysis phase parses the source program, builds tables for literals and identifiers, and creates a uniform symbol table.
-* **Conclusion:** Lexical analysis performs all these tasks.
+**The one fact/formula you need:** Lexical analysis parses the source into language elements and builds the literal, identifier, and uniform symbol tables.
+
+**Steps:**
+1. Characters become tokens — the parsing here is into language elements.
+2. Tables for literals and identifiers are constructed.
+3. The uniform symbol table ties them together.
+4. All of the above → option 4.
+
+**Trap:** Table-building (options 2-3) happens HERE, not in the syntax phase (cf. Q231).
 
 </details>
 
@@ -4598,10 +5573,16 @@
 
 **Answer:** 2. Terminal Table
 
-**Explanation:**
+**What this question is asking:** Which is a permanent database in the general compiler model.
 
-* **Terminal Table:** The terminal table is a permanent database in a compiler that stores terminal symbols (e.g., keywords, operators).
-* **Conclusion:** The terminal table is a permanent part of the compiler.
+**The one fact/formula you need:** The TERMINAL TABLE is permanent — it describes the LANGUAGE's symbols, not any one program.
+
+**Steps:**
+1. Literal and identifier tables change per program run.
+2. The terminal table (keywords/operators) is fixed by the language.
+3. Terminal table → option 2.
+
+**Trap:** Source code (option 4) is input, not a compiler database; permanence is the clue.
 
 </details>
 
@@ -4618,10 +5599,16 @@
 
 **Answer:** 1. Terminal Table
 
-**Explanation:**
+**What this question is asking:** The permanent database with an entry for each terminal symbol.
 
-* **Terminal Table:** The terminal table contains entries for all terminal symbols in the language.
-* **Conclusion:** It is a permanent database for terminal symbols.
+**The one fact/formula you need:** Same fact as Q213: the TERMINAL TABLE holds one entry per terminal symbol of the language.
+
+**Steps:**
+1. Terminals = keywords and special symbols defined by the language.
+2. One permanent entry each.
+3. Terminal table → option 1.
+
+**Trap:** Identifier/literal tables (options 2-3) are program-specific and NOT permanent.
 
 </details>
 
@@ -4638,10 +5625,16 @@
 
 **Answer:** 3. DISKCOPY
 
-**Explanation:**
+**What this question is asking:** DOS command that duplicates an entire diskette.
 
-* **DISKCOPY:** The DISKCOPY command is used to duplicate the contents of one diskette to another.
-* **Conclusion:** DISKCOPY is used for disk duplication.
+**The one fact/formula you need:** DISKCOPY duplicates a whole disk, track by track.
+
+**Steps:**
+1. COPY transfers individual files — not whole-disk imaging.
+2. CHKDSK checks integrity; TYPE displays file contents.
+3. DISKCOPY → option 3.
+
+**Trap:** COPY (option 1) is file-level — the question says ENTIRE diskette.
 
 </details>
 
@@ -4658,10 +5651,16 @@
 
 **Answer:** 4. BAK
 
-**Explanation:**
+**What this question is asking:** File extension that marks a backup copy.
 
-* **BAK Extension:** The .BAK extension is commonly used to indicate backup files.
-* **Conclusion:** Files with the .BAK extension are typically backups.
+**The one fact/formula you need:** .BAK = backup.
+
+**Steps:**
+1. .TXT is text, .COM is executable, .BAS is BASIC source.
+2. Editors automatically save old versions with .BAK.
+3. BAK → option 4.
+
+**Trap:** None — standard convention question.
 
 </details>
 
@@ -4678,10 +5677,16 @@
 
 **Answer:** 3. COPY
 
-**Explanation:**
+**What this question is asking:** MS-DOS command to transfer a SPECIFIC FILE between disks.
 
-* **COPY Command:** The COPY command is used to transfer files between disks.
-* **Conclusion:** COPY is used for file transfer.
+**The one fact/formula you need:** COPY moves/duplicates individual files; DISKCOPY does whole disks.
+
+**Steps:**
+1. The stem says "a specific file" — file-level operation.
+2. RENAME only renames; FORMAT erases.
+3. COPY → option 3.
+
+**Trap:** DISKCOPY (option 1) is the whole-disk twin — the word FILE rules it out.
 
 </details>
 
@@ -4698,10 +5703,16 @@
 
 **Answer:** 1. FORMAT command
 
-**Explanation:**
+**What this question is asking:** Command that divides a blank floppy into sectors with unique addresses.
 
-* **FORMAT Command:** The FORMAT command prepares a blank disk by dividing it into sectors and assigning addresses.
-* **Conclusion:** FORMAT is used to initialize disks.
+**The one fact/formula you need:** FORMAT prepares a disk: sectors, tracks, and address structure.
+
+**Steps:**
+1. A blank disk has no file system until formatted.
+2. VER shows version; CHKDSK inspects existing disks; "FAT" is not a command.
+3. FORMAT → option 1.
+
+**Trap:** Don't confuse with CHKDSK (option 4) — that checks, it doesn't prepare.
 
 </details>
 
@@ -4718,10 +5729,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Functions of storage assignment (compiler phase).
 
-* **Storage Assignment:** Storage assignment allocates memory for variables, temporary locations, and literals, ensuring proper initialization.
-* **Conclusion:** It performs all these functions.
+**The one fact/formula you need:** It assigns storage to variables, temporaries for intermediate results, and literals (with initialization).
+
+**Steps:**
+1. Every named variable needs space.
+2. Compiler-created temporaries need space too.
+3. Literals are allocated and initialized.
+4. All of the above → option 4.
+
+**Trap:** Temporaries (option 2) are easy to forget — storage assignment covers ALL generated data, not just declared ones.
 
 </details>
 
@@ -4738,10 +5756,16 @@
 
 **Answer:** 1. Cannot be made to execute in any area of storage other than the one designated for it at the time of its coding or translation
 
-**Explanation:**
+**What this question is asking:** What a non-relocatable program is.
 
-* **Non-Relocatable Program:** A non-relocatable program is tied to a specific memory location and cannot be moved without modification.
-* **Conclusion:** It is fixed to a designated memory area.
+**The one fact/formula you need:** NON-RELOCATABLE: cannot execute anywhere except its designated memory area.
+
+**Steps:**
+1. Its addresses are fixed at coding/translation time.
+2. Moving it would break every absolute reference.
+3. "Cannot be made to execute in any area other than designated" → option 1.
+
+**Trap:** Options 2-3 describe RELOCATABLE/SELF-RELOCATING programs (see Q221/Q222) — this is their negative.
 
 </details>
 
@@ -4758,10 +5782,16 @@
 
 **Answer:** 2. Consists of a program and relevant information for its relocation
 
-**Explanation:**
+**What this question is asking:** What a relocatable program is.
 
-* **Relocatable Program:** A relocatable program includes information that allows it to be loaded into different memory locations.
-* **Conclusion:** It contains relocation information.
+**The one fact/formula you need:** RELOCATABLE: the program plus the information needed to relocate it — loadable at different memory locations.
+
+**Steps:**
+1. Absolute code is pinned to one location; this program is not.
+2. It carries relocation info (see self-relocating programs in Q222 for the "does it itself" variant).
+3. Program + relevant relocation information → option 2.
+
+**Trap:** Option 3 describes SELF-RELOCATING programs — relocatable ones carry the info but don't necessarily do the relocating.
 
 </details>
 
@@ -4778,10 +5808,16 @@
 
 **Answer:** 3. Can itself perform the relocation of its address-sensitive portions
 
-**Explanation:**
+**What this question is asking:** What a self-relocating program is.
 
-* **Self-Relocating Program:** A self-relocating program can adjust its address-sensitive portions to execute in different memory locations.
-* **Conclusion:** It can relocate itself.
+**The one fact/formula you need:** SELF-RELOCATING: the program itself performs relocation of its address-sensitive portions.
+
+**Steps:**
+1. Unlike a merely relocatable program, this one adjusts its own addresses at load time.
+2. The code contains the relocation logic.
+3. Can itself perform relocation → option 3.
+
+**Trap:** Option 2 is the plain RELOCATABLE definition (Q221) — the "itself" is the difference.
 
 </details>
 
@@ -4798,10 +5834,16 @@
 
 **Answer:** 1. A set of programs which controls computer working
 
-**Explanation:**
+**What this question is asking:** The meaning of "operating system".
 
-* **Operating System:** The operating system is a set of programs that manage hardware and software resources and provide common services for computer programs.
-* **Conclusion:** It controls computer operations.
+**The one fact/formula you need:** The OS is the set of programs that CONTROLS how the computer works.
+
+**Steps:**
+1. It manages hardware/software resources and mediates between user and machine.
+2. It is software, not a working style or a conversion process.
+3. A set of programs which controls computer working → option 1.
+
+**Trap:** Option 3 (high-to-machine code conversion) describes COMPILATION — a different concept the OS merely hosts.
 
 </details>
 
@@ -4818,10 +5860,16 @@
 
 **Answer:** 3. Operating environment
 
-**Explanation:**
+**What this question is asking:** What makes systems software easier to use.
 
-* **Operating Environment:** An operating environment simplifies the use of system software by providing a user-friendly interface and tools.
-* **Conclusion:** It enhances usability.
+**The one fact/formula you need:** An operating ENVIRONMENT (GUI shell, desktop) wraps the OS in user-friendly tools.
+
+**Steps:**
+1. Raw system software is command-line and unfriendly.
+2. An operating environment adds interfaces and utilities that simplify it.
+3. Operating environment → option 3.
+
+**Trap:** Multitasking (option 4) is an OS capability, not a simplifying layer for humans.
 
 </details>
 
@@ -4838,10 +5886,16 @@
 
 **Answer:** 2. UNIX
 
-**Explanation:**
+**What this question is asking:** Which item is NOT applications software.
 
-* **UNIX:** UNIX is an operating system, not an application software.
-* **Conclusion:** UNIX is system software.
+**The one fact/formula you need:** UNIX is an OPERATING SYSTEM — system software, not an application.
+
+**Steps:**
+1. Word processing, spreadsheets, and desktop publishing all serve user tasks — applications.
+2. UNIX manages hardware and runs other programs — the OS layer.
+3. UNIX → option 2.
+
+**Trap:** UNIX is sometimes used "to run apps," tempting option 1-style answers — but its role is system software.
 
 </details>
 
@@ -4858,10 +5912,16 @@
 
 **Answer:** 1. Word processing
 
-**Explanation:**
+**What this question is asking:** Which software creates, edits, and prints documents.
 
-* **Word Processing:** Word processing software is designed for creating, editing, and printing documents.
-* **Conclusion:** It is the best choice for document handling.
+**The one fact/formula you need:** That is exactly the job of WORD PROCESSING software.
+
+**Steps:**
+1. Document creation/editing/printing is the textbook word-processor task.
+2. Spreadsheets handle numeric tables; desktop publishing handles layout-heavy graphics.
+3. Word processing → option 1.
+
+**Trap:** Desktop publishing (option 4) is for polished layout (brochures), not everyday document editing.
 
 </details>
 
@@ -4878,10 +5938,16 @@
 
 **Answer:** 4. Both (A) and (C)
 
-**Explanation:**
+**What this question is asking:** What determines your choice of systems software for a computer.
 
-* **Systems Software Selection:** The choice of systems software depends on compatibility with both applications software and hardware.
-* **Conclusion:** Both factors are important.
+**The one fact/formula you need:** Choose by COMPATIBILITY: with your hardware AND with the applications you want to run.
+
+**Steps:**
+1. Price (option 2) matters commercially but is not the technical criterion asked.
+2. Applications must run on the OS; the OS must run on the hardware.
+3. Both (A) and (C) → option 4.
+
+**Trap:** Both compatibility checks are needed — picking only one misses the full requirement.
 
 </details>
 
@@ -4898,10 +5964,16 @@
 
 **Answer:** 4. A permanent table which lists all key words and special symbols of the language in symbolic form
 
-**Explanation:**
+**What this question is asking:** What the terminal table is in a compiler.
 
-* **Terminal Table:** The terminal table stores keywords and special symbols in symbolic form.
-* **Conclusion:** It is a permanent part of the compiler.
+**The one fact/formula you need:** Terminal table = a PERMANENT table listing all keywords and special symbols of the language in symbolic form.
+
+**Steps:**
+1. Terminals are the language's fixed vocabulary — keywords, operators, punctuation.
+2. The table is permanent because it describes the LANGUAGE, not one program.
+3. Lists all keywords and special symbols → option 4.
+
+**Trap:** Identifier/literal tables (options 2-3) are program-specific; only the terminal table is permanent (cf. Q213/Q214).
 
 </details>
 
@@ -4918,10 +5990,16 @@
 
 **Answer:** 1. Assembly language version of the program which is created by the code generation phase and is input to the assembly phase
 
-**Explanation:**
+**What this question is asking:** What the assembly code database holds in a compiler.
 
-* **Assembly Code Database:** The assembly code database stores the assembly language version of the program generated during code generation.
-* **Conclusion:** It is used as input to the assembly phase.
+**The one fact/formula you need:** It holds the ASSEMBLY-LANGUAGE version of the program — output of code generation, input to assembly.
+
+**Steps:**
+1. Code generation emits assembly-level code into this database.
+2. The assembler phase then consumes it.
+3. Assembly version created by code generation → option 1.
+
+**Trap:** The other options describe the terminal/symbol tables — this is the program's OWN intermediate code store.
 
 </details>
 
@@ -4938,10 +6016,16 @@
 
 **Answer:** 3. Literal Table
 
-**Explanation:**
+**What this question is asking:** Table describing all literals used in the source program, created by lexical analysis.
 
-* **Literal Table:** The literal table stores all literals (constants) used in the source program.
-* **Conclusion:** It is created during lexical analysis.
+**The one fact/formula you need:** LITERAL TABLE: one entry per literal (constant) in the source.
+
+**Steps:**
+1. Literals are the constant values written in the code.
+2. Lexical analysis catalogues them here.
+3. Literal table → option 3.
+
+**Trap:** Identifier table (option 2) is for variable NAMES — literals are VALUES.
 
 </details>
 
@@ -4958,10 +6042,17 @@
 
 **Answer:** 1. To recognize the major constructs of the language and to call the appropriate action routines that will generate the intermediate form or matrix for these constructs
 
-**Explanation:**
+**What this question is asking:** The functions of the syntax (parsing) phase.
 
-* **Syntax Phase:** The syntax phase identifies language constructs and generates intermediate representations.
-* **Conclusion:** It focuses on language structure.
+**The one fact/formula you need:** Syntax analysis recognizes major language CONSTRUCTS and calls action routines to generate intermediate forms.
+
+**Steps:**
+1. Token-to-structure recognition is parsing's job.
+2. Action routines build the intermediate representation per construct.
+3. Table building belongs to lexical analysis (Q212); tokenizing is also lexical.
+4. Recognize constructs, call action routines → option 1.
+
+**Trap:** Options 2-4 describe LEXICAL analysis work — the syntax phase works on CONSTRUCTS, not raw tokens.
 
 </details>
 
@@ -4978,10 +6069,17 @@
 
 **Answer:** 1. Reallocation
 
-**Explanation:**
+**What this question is asking:** In absolute loading, which loader function the ASSEMBLER performs.
 
-* **Absolute Loading:** In absolute loading, the assembler performs reallocation to adjust addresses.
-* **Conclusion:** Reallocation is handled by the assembler.
+**The one fact/formula you need:** In absolute loading, the assembler does the REALLOCATION (address adjustment); the loader only loads.
+
+**Steps:**
+1. Absolute code needs its addresses fixed before memory placement.
+2. The assembler bakes in the final addresses — that is reallocation.
+3. The loader's job is reduced to loading (see Q233).
+4. Reallocation → option 1.
+
+**Trap:** Loader functions split differently across questions — assembler = reallocation, loader = loading.
 
 </details>
 
@@ -4998,10 +6096,16 @@
 
 **Answer:** 4. Loading
 
-**Explanation:**
+**What this question is asking:** In absolute loading, which loader function the LOADER performs.
 
-* **Loader Function:** The loader loads the program into memory.
-* **Conclusion:** Loading is the primary function of the loader.
+**The one fact/formula you need:** With absolute loading, the assembler already fixed addresses — so the loader's remaining job is just LOADING.
+
+**Steps:**
+1. No reallocation or linking work is left (see Q232).
+2. The loader places the absolute program into memory.
+3. Loading → option 4.
+
+**Trap:** Mirror of Q232 — remember the split: assembler reallocates, loader loads.
 
 </details>
 
@@ -5018,10 +6122,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Advantages of high-level languages.
 
-* **High-Level Language Advantages:** High-level languages offer easier learning, better debugging, and machine independence.
-* **Conclusion:** They provide multiple benefits.
+**The one fact/formula you need:** High-level languages bring easier learning, better debugging/documentation, and machine independence.
+
+**Steps:**
+1. Fewer people and shorter learning curves come from readability.
+2. Debugging and documentation improve with abstraction.
+3. Machine independence is the classic HLL selling point.
+4. All of the above → option 4.
+
+**Trap:** Each option states a real advantage — "all" is the complete answer.
 
 </details>
 
@@ -5038,10 +6149,16 @@
 
 **Answer:** 1. Syntax analysis
 
-**Explanation:**
+**What this question is asking:** Parsing the source into proper syntactic classes is called what.
 
-* **Syntax Analysis:** Syntax analysis parses the source program into syntactic constructs.
-* **Conclusion:** It is part of the compilation process.
+**The one fact/formula you need:** SYNTAX ANALYSIS = parsing into syntactic constructs.
+
+**Steps:**
+1. Lexical analysis produces tokens; syntax analysis groups them into structures.
+2. The stem describes the parsing step itself.
+3. Syntax analysis → option 1.
+
+**Trap:** Lexical analysis (option 3) is the PREVIOUS phase — classes/structures come at the syntax level.
 
 </details>
 
@@ -5058,10 +6175,16 @@
 
 **Answer:** 2. Recognition of basic elements and creation of uniform symbols
 
-**Explanation:**
+**What this question is asking:** In PL/I compilation, what "lexical analysis" corresponds to.
 
-* **Lexical Analysis:** Lexical analysis identifies basic elements (tokens) and creates uniform symbols.
-* **Conclusion:** It is the first phase of compilation.
+**The one fact/formula you need:** Lexical analysis = recognition of basic elements (tokens) and creation of uniform symbols.
+
+**Steps:**
+1. Basic elements are the tokens of the source.
+2. They are normalized into uniform symbols for later phases.
+3. Recognition of basic elements + uniform symbols → option 2.
+
+**Trap:** Reductions (option 1) belong to syntax analysis — lexical stays at the element level.
 
 </details>
 
@@ -5078,10 +6201,16 @@
 
 **Answer:** 3. Creation of more optional matrix
 
-**Explanation:**
+**What this question is asking:** In PL/I compilation, what "machine independent optimization" corresponds to.
 
-* **Machine Independent Optimization:** This phase optimizes the intermediate code without considering the target machine.
-* **Conclusion:** It focuses on code optimization.
+**The one fact/formula you need:** Machine-independent optimization = improving the intermediate form ("more optimal matrix") before targeting any machine.
+
+**Steps:**
+1. Optimization here works on the intermediate representation.
+2. It is independent of the final hardware.
+3. Creation of the more optimal matrix → option 3.
+
+**Trap:** Optimal ASSEMBLY code (option 4) is machine-DEPENDENT work — this phase stops at the matrix.
 
 </details>
 
@@ -5098,10 +6227,16 @@
 
 **Answer:** 1. Assembly and output
 
-**Explanation:**
+**What this question is asking:** Which phase resolves symbolic addresses (labels) and generates machine language.
 
-* **Assembly and Output:** This phase resolves symbolic addresses and generates machine code.
-* **Conclusion:** It is part of the final compilation stages.
+**The one fact/formula you need:** ASSEMBLY AND OUTPUT: label resolution plus machine-code emission.
+
+**Steps:**
+1. Labels from the source must become real addresses.
+2. The generated machine language is output from this phase.
+3. Assembly and output → option 1.
+
+**Trap:** Code generation (option 3) produces the intermediate instructions — label fixing is the assembly/output step.
 
 </details>
 
@@ -5118,10 +6253,16 @@
 
 **Answer:** 4. Machine independent optimization
 
-**Explanation:**
+**What this question is asking:** "Creation of more optimal matrix" corresponds to which phase.
 
-* **Machine Independent Optimization:** This phase creates optimized intermediate code.
-* **Conclusion:** It improves code efficiency.
+**The one fact/formula you need:** The optimized intermediate matrix is created by MACHINE-INDEPENDENT OPTIMIZATION (same fact as Q237).
+
+**Steps:**
+1. "Matrix" = the intermediate code structure.
+2. Making it more optimal is the optimization phase's job.
+3. Machine independent optimization → option 4.
+
+**Trap:** Code generation (option 3) builds the FIRST matrix — this phase improves it.
 
 </details>
 
@@ -5138,10 +6279,17 @@
 
 **Answer:** 3. Performance monitor
 
-**Explanation:**
+**What this question is asking:** Which item is NOT part of the operating system.
 
-* **Performance Monitor:** A performance monitor is a utility tool, not a core part of the operating system.
-* **Conclusion:** It is external to the OS.
+**The one fact/formula you need:** A performance monitor is a UTILITY — supervisor, JCP, and I/O control are core OS components.
+
+**Steps:**
+1. The supervisor and job-control program are OS internals.
+2. The I/O control program mediates devices — also OS.
+3. Performance monitoring is an add-on utility tool.
+4. Performance monitor → option 3.
+
+**Trap:** Performance monitors SOUND core but are utilities installed alongside the OS.
 
 </details>
 
@@ -5158,10 +6306,17 @@
 
 **Answer:** 3. Decreased operating system overhead
 
-**Explanation:**
+**What this question is asking:** Which is NOT an advantage of multiprogramming.
 
-* **Multiprogramming Overhead:** Multiprogramming increases system overhead due to process management and context switching.
-* **Conclusion:** It does not decrease overhead.
+**The one fact/formula you need:** Multiprogramming INCREASES operating-system overhead (more context switching, more management).
+
+**Steps:**
+1. Throughput rises and response improves — real advantages.
+2. Priority assignment is supported — also real.
+3. Overhead goes UP, not down — the claimed "decrease" is false.
+4. Decreased OS overhead → option 3.
+
+**Trap:** The false statement is about overhead DIRECTION — multiprogramming costs more management work.
 
 </details>
 
@@ -5178,10 +6333,16 @@
 
 **Answer:** 4. Auto decrement
 
-**Explanation:**
+**What this question is asking:** Addressing mode that decrements the register FIRST, then uses it as the effective address.
 
-* **Auto Decrement:** In auto decrement addressing, the register value is decremented before being used as the effective address.
-* **Conclusion:** It is a type of addressing mode.
+**The one fact/formula you need:** AUTO-DECREMENT: decrement, then use.
+
+**Steps:**
+1. Update-before-use is the signature of auto-decrement.
+2. Auto-increment (option 2) increments; index (option 1) adds an offset without updating.
+3. Auto decrement → option 4.
+
+**Trap:** "First decremented, then used" — order of update vs use distinguishes auto-decrement from the others.
 
 </details>
 
@@ -5198,10 +6359,16 @@
 
 **Answer:** 4. Index mode
 
-**Explanation:**
+**What this question is asking:** Addressing mode where a constant is added to a register's contents to form the effective address.
 
-* **Index Addressing:** Index addressing adds a constant to a register value to compute the effective address.
-* **Conclusion:** It is used for array access.
+**The one fact/formula you need:** INDEX addressing: effective address = register content + constant (displacement).
+
+**Steps:**
+1. The register holds a base/index; the constant offsets it.
+2. Immediate mode puts the operand itself in the instruction; absolute gives the address directly.
+3. Index mode → option 4.
+
+**Trap:** "Adding a constant" describes indexing — not to be confused with immediate data.
 
 </details>
 
@@ -5218,10 +6385,16 @@
 
 **Answer:** 2. Reentrant module
 
-**Explanation:**
+**What this question is asking:** Modules whose multiple concurrent executions all yield the same result even when overlapping.
 
-* **Reentrant Module:** A reentrant module can be safely interrupted and re-entered, producing consistent results.
-* **Conclusion:** It supports concurrent execution.
+**The one fact/formula you need:** REENTRANT module: code that cannot be corrupted by re-entry — it never modifies itself.
+
+**Steps:**
+1. Overlapping executions share one copy of the code.
+2. Reentrant code is read-only during execution, so instances never interfere.
+3. Reentrant module → option 2.
+
+**Trap:** "Recursive" (option 4) means calling itself — recursion is safe ONLY if the module is also reentrant.
 
 </details>
 
@@ -5238,10 +6411,16 @@
 
 **Answer:** 3. System software
 
-**Explanation:**
+**What this question is asking:** The name for all programs that make the computer usable.
 
-* **System Software:** System software includes the operating system and utilities that make the computer usable.
-* **Conclusion:** It is essential for computer operation.
+**The one fact/formula you need:** System software = OS + utilities + translators — everything that makes the machine usable.
+
+**Steps:**
+1. Application software serves users' tasks; it does not make the computer usable.
+2. Firmware is narrow (chip-level code); shareware is a licensing model.
+3. System software → option 3.
+
+**Trap:** Firmware (option 2) is embedded in hardware — too narrow to cover "all the programs inside the computer".
 
 </details>
 
@@ -5258,10 +6437,16 @@
 
 **Answer:** 2. Compiler
 
-**Explanation:**
+**What this question is asking:** The translator that converts an ENTIRE high-level program to machine code at once.
 
-* **Compiler:** A compiler translates high-level language code into machine language.
-* **Conclusion:** It is a type of translator.
+**The one fact/formula you need:** COMPILER: whole-program translation; assembler: one-to-one for assembly; interpreter: line-by-line execution.
+
+**Steps:**
+1. "Reads an entire program and converts it" = batch translation of the whole source.
+2. That is the compiler's definition.
+3. Compiler → option 2.
+
+**Trap:** Assembler (option 1) translates assembly language, not high-level language — wrong input language.
 
 </details>
 
@@ -5278,10 +6463,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Reliable sources for evaluating applications software.
 
-* **Evaluating Software:** Recommendations, reviews, and magazines provide valuable insights for selecting software.
-* **Conclusion:** All are useful for evaluation.
+**The one fact/formula you need:** Good evaluation combines user recommendations, objective reviews, and magazine comparisons.
+
+**Steps:**
+1. User recommendations give real-world experience.
+2. Objective reviews and computer magazines give expert, comparative analysis.
+3. All are helpful → option 4.
+
+**Trap:** Any single source can bias you — the exam point is that MULTIPLE sources should be consulted.
 
 </details>
 
@@ -5298,10 +6489,16 @@
 
 **Answer:** 4. Multitasking
 
-**Explanation:**
+**What this question is asking:** What system capability runs several programs at once.
 
-* **Multitasking:** Multitasking allows multiple programs to run concurrently.
-* **Conclusion:** It is essential for concurrent execution.
+**The one fact/formula you need:** Multitasking = the OS shares the CPU among multiple programs concurrently.
+
+**Steps:**
+1. "More than one program at a time" is the definition of multitasking.
+2. Compiling and virtual memory serve other purposes entirely.
+3. Multitasking → option 4.
+
+**Trap:** Virtual memory (option 3) lets programs EXIST beyond RAM limits — it does not run them concurrently.
 
 </details>
 
@@ -5318,10 +6515,16 @@
 
 **Answer:** 3. System
 
-**Explanation:**
+**What this question is asking:** Which software must be in memory to use the keyboard.
 
-* **System Software:** System software, including the operating system, is required to manage hardware like the keyboard.
-* **Conclusion:** It is essential for hardware interaction.
+**The one fact/formula you need:** Keyboard handling is done by SYSTEM software (the OS's device drivers/I/O manager).
+
+**Steps:**
+1. Applications request input; they do not talk to the keyboard directly.
+2. The OS (system software) contains the driver that scans and buffers keystrokes.
+3. Systems software → option 3.
+
+**Trap:** Word processing (option 1) USES keyboard input but is not what makes the keyboard work.
 
 </details>
 
@@ -5338,10 +6541,16 @@
 
 **Answer:** 4. An interpreter
 
-**Explanation:**
+**What this question is asking:** What converts high-level instructions into machine language on the fly.
 
-* **Interpreter:** An interpreter converts high-level language instructions into machine language on-the-fly.
-* **Conclusion:** It is used for language translation.
+**The one fact/formula you need:** INTERPRETER: translates and executes one statement at a time, no saved object code.
+
+**Steps:**
+1. System software is the broad category; the specific translator asked for is the interpreter.
+2. It converts instructions to machine language as it runs them.
+3. An interpreter → option 4.
+
+**Trap:** Option 1 (system software) is true but generic — the exam wants the specific tool: interpreter.
 
 </details>
 
@@ -5358,10 +6567,16 @@
 
 **Answer:** 3. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** What made multiprogramming possible.
 
-* **Multiprogramming:** Multiprogramming relies on independent I/O units and operating system support to manage multiple processes.
-* **Conclusion:** Both factors enable multiprogramming.
+**The one fact/formula you need:** Multiprogramming needs BOTH independent I/O units (so CPU can work while I/O proceeds) AND the OS (to schedule residents).
+
+**Steps:**
+1. Without I/O independent of the CPU, the CPU idles during every I/O — overlap impossible.
+2. Without an OS, nothing decides which resident program gets the CPU.
+3. Both (A) and (B) → option 3.
+
+**Trap:** Choosing only the OS (option 2) misses the hardware half — both ingredients are required.
 
 </details>
 
@@ -5378,10 +6593,16 @@
 
 **Answer:** 1. Operating system
 
-**Explanation:**
+**What this question is asking:** Which system runs the computer itself rather than programming problems.
 
-* **Operating System:** The operating system manages computer hardware and software resources.
-* **Conclusion:** It handles system operations.
+**The one fact/formula you need:** The OPERATING SYSTEM manages and runs the machine; source/object programs are programming artifacts.
+
+**Steps:**
+1. "Running the actual computer" = controlling hardware and execution — the OS's role.
+2. Object/source programs are outputs/inputs of programming, not runners.
+3. Operating system → option 1.
+
+**Trap:** "System program" (option 3) sounds right but is vague — the OS is THE system that runs the computer.
 
 </details>
 
@@ -5398,10 +6619,16 @@
 
 **Answer:** 3. To balance resource utilization
 
-**Explanation:**
+**What this question is asking:** Scheduling objective: admit jobs so most devices stay busy.
 
-* **Resource Utilization:** Balancing resource utilization ensures that all devices are used efficiently.
-* **Conclusion:** It is a key scheduling objective.
+**The one fact/formula you need:** Keeping devices busy = balancing RESOURCE UTILIZATION.
+
+**Steps:**
+1. The goal stated is device busyness, not fairness or deadlines.
+2. That is the utilization objective of scheduling.
+3. Balance resource utilization → option 3.
+
+**Trap:** Fairness (option 1) and predictability (option 4) answer different scheduling goals — read the stated objective.
 
 </details>
 
@@ -5418,10 +6645,16 @@
 
 **Answer:** 4. Working set
 
-**Explanation:**
+**What this question is asking:** Which policy replaces pages outside a process's favored subset.
 
-* **Working Set Policy:** The working set policy replaces pages outside the process's current working set.
-* **Conclusion:** It focuses on active pages.
+**The one fact/formula you need:** WORKING SET model: keep the process's current working set resident; replace pages outside it.
+
+**Steps:**
+1. The "favored subset" of pages is the working set.
+2. FIFO/LRU/LFU use different criteria (age, recency, frequency) — none mention subsets.
+3. Working set → option 4.
+
+**Trap:** The subset wording is the giveaway — LRU is about recency, not set membership.
 
 </details>
 
@@ -5438,10 +6671,16 @@
 
 **Answer:** 1. Best fit
 
-**Explanation:**
+**What this question is asking:** Placement strategy using the SMALLEST available hole.
 
-* **Best Fit:** The best fit strategy places a program in the smallest available hole that can accommodate it.
-* **Conclusion:** It minimizes wasted memory.
+**The one fact/formula you need:** BEST FIT picks the smallest hole that fits the program.
+
+**Steps:**
+1. First fit takes the first hole big enough; worst fit takes the largest.
+2. The stem explicitly says "smallest available hole".
+3. Best fit → option 1.
+
+**Trap:** Best-fit's "best" = least leftover, NOT the fastest search (that's first fit).
 
 </details>
 
@@ -5458,10 +6697,17 @@
 
 **Answer:** 4. Every cell of the associative memory is searched sequentially
 
-**Explanation:**
+**What this question is asking:** Which statement about associative memory and protection/sharing is FALSE.
 
-* **Associative Memory:** Associative memory is searched in parallel, not sequentially.
-* **Conclusion:** The statement is false.
+**The one fact/formula you need:** Associative (content-addressable) memory searches ALL cells IN PARALLEL at once — not sequentially.
+
+**Steps:**
+1. Sequential search (option 4) is exactly what associative memory avoids — that's the false claim.
+2. Options 1-2 (segmentation makes protection/sharing natural) are standard true statements.
+3. Option 3 is true — the TLB speeds translation via parallel lookup.
+4. The false one → option 4.
+
+**Trap:** "Associative" literally means lookup by CONTENT in parallel — sequential scanning defeats the purpose.
 
 </details>
 
@@ -5478,10 +6724,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are major operating systems.
 
-* **Major Operating Systems:** MS DOS, UNIX, and OS/2 are all major operating systems.
-* **Conclusion:** All are widely used.
+**The one fact/formula you need:** MS-DOS, UNIX, and OS/2 are all major OSs.
+
+**Steps:**
+1. MS-DOS dominated PCs; UNIX dominated workstations/servers; OS/2 was IBM/Microsoft's.
+2. Each is a genuine, widely used operating system.
+3. All of the above → option 4.
+
+**Trap:** Naming only UNIX (option 2) is too narrow — the question asks for majors plural.
 
 </details>
 
@@ -5498,10 +6750,16 @@
 
 **Answer:** 3. UNIX
 
-**Explanation:**
+**What this question is asking:** The OS originally designed by scientists/engineers for scientists/engineers.
 
-* **UNIX:** UNIX was designed for scientific and engineering use.
-* **Conclusion:** It is a widely used OS.
+**The one fact/formula you need:** UNIX — created at Bell Laboratories by Ken Thompson and Dennis Ritchie for technical users.
+
+**Steps:**
+1. UNIX grew out of research computing, prized for flexibility and power.
+2. MS-DOS/PC-DOS targeted ordinary PC users; XENIX/OS/2 came later.
+3. UNIX → option 3.
+
+**Trap:** XENIX (option 1) is a UNIX DERIVATIVE — the original designed for engineers is UNIX itself.
 
 </details>
 
@@ -5518,10 +6776,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Microsoft Windows' defining features.
 
-* **Windows Features:** Windows, icons, and pull-down menus are key features of Microsoft Windows.
-* **Conclusion:** All are important.
+**The one fact/formula you need:** Windows = GUI built on windows, icons, and pull-down menus.
+
+**Steps:**
+1. The graphical interface shows overlapping windows for tasks.
+2. Icons represent files/programs; pull-down menus offer choices.
+3. All are Windows features → option 4.
+
+**Trap:** Any single feature (options 1-3) is incomplete — Windows is defined by the WHOLE GUI toolkit.
 
 </details>
 
@@ -5538,10 +6802,16 @@
 
 **Answer:** 2. Operating system
 
-**Explanation:**
+**What this question is asking:** The name for the software collection controlling overall computer operation.
 
-* **Operating System:** The operating system manages computer operations.
-* **Conclusion:** It is the core software.
+**The one fact/formula you need:** That organized collection IS the operating system.
+
+**Steps:**
+1. "Controls the overall operation" is the OS's textbook definition.
+2. Peripheral/working/controlling systems are not standard terms.
+3. Operating system → option 2.
+
+**Trap:** "Controlling system" (option 4) sounds plausible — invented term; the standard name is operating system.
 
 </details>
 
@@ -5558,10 +6828,16 @@
 
 **Answer:** 2. Default values
 
-**Explanation:**
+**What this question is asking:** Software-provided values that reduce typing.
 
-* **Default Values:** Default values are pre-set values that reduce user input.
-* **Conclusion:** They improve productivity.
+**The one fact/formula you need:** DEFAULT values = preset values applied unless the user overrides them.
+
+**Steps:**
+1. Software pre-fills settings so users need fewer keystrokes.
+2. Users can change defaults; they are the automatic starting point.
+3. Default values → option 2.
+
+**Trap:** "Fixed values" (option 3) implies unchangeable — defaults are changeable; that's what makes them defaults.
 
 </details>
 
@@ -5578,10 +6854,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What can solve the producer-consumer problem.
 
-* **Producer-Consumer Problem:** This problem can be solved using semaphores, monitors, or event counters.
-* **Conclusion:** All are valid solutions.
+**The one fact/formula you need:** Semaphores, monitors, and event counters are ALL classic synchronization tools for producer-consumer.
+
+**Steps:**
+1. Semaphores: count empty/full slots with wait/signal.
+2. Monitors: packaged mutual exclusion with condition variables.
+3. Event counters: counting-based coordination also works.
+4. All of the above → option 4.
+
+**Trap:** Choosing only semaphores (option 1) — all three are valid, textbook solutions.
 
 </details>
 
@@ -5598,10 +6881,16 @@
 
 **Answer:** 1. Race conditions
 
-**Explanation:**
+**What this question is asking:** The situation where the result depends on WHO runs when, over shared data.
 
-* **Race Conditions:** Race conditions occur when the outcome depends on the timing of process execution.
-* **Conclusion:** They are a synchronization issue.
+**The one fact/formula you need:** RACE CONDITION — outcome depends on interleaving timing of concurrent accesses.
+
+**Steps:**
+1. Two processes read/write shared data with no coordination.
+2. Whichever wins the race changes the final result.
+3. Race conditions → option 1.
+
+**Trap:** Critical section (option 3) is the CODE REGION involved — the PROBLEM that arises is the race condition.
 
 </details>
 
@@ -5618,10 +6907,17 @@
 
 **Answer:** 3. A program in execution
 
-**Explanation:**
+**What this question is asking:** What a process is.
 
-* **Process:** A process is an instance of a program being executed.
-* **Conclusion:** It is an active entity.
+**The one fact/formula you need:** PROCESS = a program IN EXECUTION (with its own state, memory, resources).
+
+**Steps:**
+1. A program on disk is passive — not yet a process.
+2. Main-memory contents alone don't define a process either.
+3. The executing instance is the process.
+4. A program in execution → option 3.
+
+**Trap:** The stored program (options 1, 4) is not the process — execution makes it one.
 
 </details>
 
@@ -5638,10 +6934,17 @@
 
 **Answer:** 2. Auto increment
 
-**Explanation:**
+**What this question is asking:** Addressing mode where the register is used as the address and THEN incremented for the next list item.
 
-* **Auto Increment:** In auto increment addressing, the register value is incremented after accessing the operand.
-* **Conclusion:** It is used for sequential access.
+**The one fact/formula you need:** AUTO-INCREMENT: use register as effective address, then increment it.
+
+**Steps:**
+1. Use-first-then-update matches array/list walking.
+2. Auto-decrement (option 4) would decrement before/after in the other direction.
+3. Index addressing (option 1) adds an offset without updating the register.
+4. Auto increment → option 2.
+
+**Trap:** "After accessing" is the key phrase — increment happens post-use, pointing at the NEXT item.
 
 </details>
 
@@ -5658,10 +6961,16 @@
 
 **Answer:** 3. Mutual exclusion
 
-**Explanation:**
+**What this question is asking:** The relationship where no process may be in its critical section while another is.
 
-* **Mutual Exclusion:** Mutual exclusion ensures that only one process can execute a critical section at a time.
-* **Conclusion:** It prevents conflicts.
+**The one fact/formula you need:** MUTUAL EXCLUSION = only one process executes its critical section at a time.
+
+**Steps:**
+1. The description is the standard definition of mutual exclusion.
+2. A semaphore is the TOOL used to enforce it; multiprogramming/multitasking are unrelated concurrency styles.
+3. Mutual exclusion → option 3.
+
+**Trap:** Option 1 (semaphore) — that is a synchronization PRIMITIVE, not the relationship described.
 
 </details>
 
@@ -5678,10 +6987,16 @@
 
 **Answer:** 3. Spooling
 
-**Explanation:**
+**What this question is asking:** Buffering data for a peripheral until a convenient bulk transfer.
 
-* **Spooling:** Spooling buffers data for peripheral devices, allowing efficient transfer.
-* **Conclusion:** It improves I/O performance.
+**The one fact/formula you need:** SPOOLING = Simultaneous Peripheral Operations On-Line — queue data on disk for later transfer.
+
+**Steps:**
+1. Slow peripherals (printers) shouldn't hold the CPU waiting.
+2. Data goes to an intermediate disk area, then transfers in bulk.
+3. Spooling → option 3.
+
+**Trap:** Caching (option 2) speeds READS of data — spooling is about buffering OUTPUT/INPUT streams for peripherals.
 
 </details>
 
@@ -5698,10 +7013,17 @@
 
 **Answer:** 2. Internal fragmentation is increased with small pages
 
-**Explanation:**
+**What this question is asking:** Which page-size statement is FALSE.
 
-* **Internal Fragmentation:** Internal fragmentation is reduced with smaller pages, not increased.
-* **Conclusion:** The statement is false.
+**The one fact/formula you need:** SMALL pages REDUCE internal fragmentation (less waste in the last partially-used page).
+
+**Steps:**
+1. Small pages → many pages → big page tables (option 1 is true).
+2. Small pages → LESS internal fragmentation, not more — option 2 claims the opposite.
+3. Large pages drag in unreferenced data (option 3 true) and improve I/O efficiency (option 4 true).
+4. The false statement → option 2.
+
+**Trap:** Internal fragmentation shrinks with smaller pages — the last page wastes at most one page minus one.
 
 </details>
 
@@ -5718,10 +7040,16 @@
 
 **Answer:** 3. Shareware
 
-**Explanation:**
+**What this question is asking:** Software usable after paying a small fee.
 
-* **Shareware:** Shareware is software distributed for free with an option to pay for continued use.
-* **Conclusion:** PC-Write is an example of shareware.
+**The one fact/formula you need:** SHAREWARE = free trial distribution; pay a fee to continue using it.
+
+**Steps:**
+1. The program is distributed freely for evaluation.
+2. Continued use requires payment — PC-Writer's model.
+3. Shareware → option 3.
+
+**Trap:** Public domain (cf. Q111) is free FOREVER with no fee — the "paying a small fee" detail pins this to shareware.
 
 </details>
 
@@ -5738,10 +7066,16 @@
 
 **Answer:** 2. Real-time system
 
-**Explanation:**
+**What this question is asking:** The OS that reads and reacts in actual time.
 
-* **Real-Time System:** A real-time system responds to inputs within a strict time frame.
-* **Conclusion:** It is designed for timely responses.
+**The one fact/formula you need:** Real-time systems respond to inputs within strict time constraints.
+
+**Steps:**
+1. "In terms of actual time" = timing guarantees on responses.
+2. Batch and time-sharing systems make no timing promises.
+3. Real-time system → option 2.
+
+**Trap:** "Quick response system" (option 3) is a fake term — time-sharing (option 4) aims at fairness, not deadlines.
 
 </details>
 
@@ -5758,10 +7092,16 @@
 
 **Answer:** 3. Multitasking
 
-**Explanation:**
+**What this question is asking:** The OS technique of running several programs concurrently by switching between them.
 
-* **Multitasking:** Multitasking allows multiple programs to run concurrently by switching between them.
-* **Conclusion:** It improves CPU utilization.
+**The one fact/formula you need:** MULTITASKING = rapid CPU switching among concurrent programs.
+
+**Steps:**
+1. One CPU alternates among programs, giving the illusion of concurrency.
+2. Partitioning/paging are memory schemes; windowing is a UI concept.
+3. Multitasking → option 3.
+
+**Trap:** Paging (option 4) is MEMORY management — the question is about CPU-level concurrency.
 
 </details>
 
@@ -5778,10 +7118,16 @@
 
 **Answer:** 3. Public domain program
 
-**Explanation:**
+**What this question is asking:** Software that is free to use and legally compilable.
 
-* **Public Domain Software:** Public domain software is free to use and modify.
-* **Conclusion:** It is freely available.
+**The one fact/formula you need:** Public domain = NO copyright at all — free to use, modify, and distribute.
+
+**Steps:**
+1. Shareware = try free, PAY to continue (Q122's answer) — not free outright.
+2. Public domain software has no copyright restrictions whatsoever.
+3. Freely usable and modifiable → option 3.
+
+**Trap:** Shareware (option 1) costs money after the trial — "often used for free" legally means no copyright: public domain.
 
 </details>
 
@@ -5798,10 +7144,16 @@
 
 **Answer:** 3. Primary storage
 
-**Explanation:**
+**What this question is asking:** Where the OS must reside while the computer is on.
 
-* **Primary Storage:** The operating system resides in primary storage (RAM) while the computer is running.
-* **Conclusion:** It is essential for system operation.
+**The one fact/formula you need:** A running OS must be in PRIMARY STORAGE (RAM) — code executing from disk is not executed.
+
+**Steps:**
+1. The CPU can only execute instructions loaded into main memory.
+2. The OS is continuously active, so it stays resident in primary storage the whole time.
+3. Primary storage → option 3.
+
+**Trap:** Main storage (option 1) is meant as a distractor twin of primary storage — the standard term for RAM here is primary storage, and the key is 3.
 
 </details>
 
@@ -5818,10 +7170,16 @@
 
 **Answer:** 2. Timesharing
 
-**Explanation:**
+**What this question is asking:** What a front-end processor is usually used in.
 
-* **Front-End Processor:** A front-end processor handles I/O operations in timesharing systems.
-* **Conclusion:** It improves system efficiency.
+**The one fact/formula you need:** A front-end processor offloads communication/I/O work — classically used in TIMESharing systems.
+
+**Steps:**
+1. Many terminals mean heavy communication load.
+2. The front-end processor handles that traffic so the main CPU serves users.
+3. Timesharing → option 2.
+
+**Trap:** The front-end serves MANY USERS' lines — a multiprocessing/virtual-memory feature it is not.
 
 </details>
 
@@ -5838,10 +7196,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What significantly affects the problem of thrashing.
 
-* **Thrashing:** Thrashing occurs when a system spends more time swapping pages in and out of memory than executing processes. It is influenced by program structure (e.g., locality of reference), primary storage size (e.g., RAM), and program size (e.g., memory requirements).
-* **Conclusion:** All the given factors significantly affect thrashing.
+**The one fact/formula you need:** Thrashing depends on program structure (locality), primary-storage size, AND program size — all of them.
+
+**Steps:**
+1. Locality of reference determines how many frames a process truly needs.
+2. Too-small primary storage forces constant swapping.
+3. Large programs need more resident pages.
+4. All of the above → option 4.
+
+**Trap:** Every factor listed genuinely contributes — thrashing is a system-wide balance problem.
 
 </details>
 
@@ -5858,10 +7223,16 @@
 
 **Answer:** 4. Batch and interactive
 
-**Explanation:**
+**What this question is asking:** The two basic types of operating systems.
 
-* **Operating System Types:** Batch systems process jobs in batches without user interaction, while interactive systems allow users to interact with the system in real-time.
-* **Conclusion:** Batch and interactive are two basic types of operating systems.
+**The one fact/formula you need:** The basic split is BATCH vs INTERACTIVE.
+
+**Steps:**
+1. Batch: jobs queue up, no user interaction.
+2. Interactive: the user drives the system directly.
+3. The bank's keyed basic pair is batch and interactive → option 4.
+
+**Trap:** "Batch and timesharing" (option 3) looks tempting — timesharing IS a form of interaction, but the bank's canonical pair is batch/interactive.
 
 </details>
 
@@ -5878,10 +7249,16 @@
 
 **Answer:** 2. Batch processing
 
-**Explanation:**
+**What this question is asking:** Remote computing service combines timesharing with what.
 
-* **Remote Computing:** Remote computing services often combine timesharing (allowing multiple users to share system resources) with batch processing (executing jobs without user interaction).
-* **Conclusion:** Batch processing is commonly used in remote computing services.
+**The one fact/formula you need:** Remote computing services pair timesharing with BATCH processing.
+
+**Steps:**
+1. Users interact through timesharing sessions.
+2. Heavy unattended jobs run as batches on the same system.
+3. Batch processing → option 2.
+
+**Trap:** Interactive processing (option 3) is redundant — timesharing IS the interactive half.
 
 </details>
 
@@ -5898,10 +7275,16 @@
 
 **Answer:** 2. Reentrant procedures
 
-**Explanation:**
+**What this question is asking:** The name for non-modifiable procedures.
 
-* **Reentrant Procedures:** Reentrant procedures are non-modifiable and can be safely interrupted and re-entered without causing inconsistencies. They are commonly used in multi-threaded or interrupt-driven systems.
-* **Conclusion:** Reentrant procedures are non-modifiable.
+**The one fact/formula you need:** REENTRANT procedures: code that must not be modified while running, so concurrent re-entry is safe.
+
+**Steps:**
+1. Non-modifiable = safe to share between callers.
+2. That is the definition of reentrant (same fact as Q244/Q174).
+3. Reentrant procedures → option 2.
+
+**Trap:** "Concurrent procedures" (option 3) sounds right but is not the technical term.
 
 </details>
 
@@ -5918,10 +7301,16 @@
 
 **Answer:** 3. Macro
 
-**Explanation:**
+**What this question is asking:** A language instruction replaced by a sequence of instructions before assembly/compiling.
 
-* **Macro:** A macro is a single instruction that is replaced by a sequence of instructions during preprocessing. It simplifies code by reducing redundancy.
-* **Conclusion:** Macros are replaced by sequences of instructions before compilation.
+**The one fact/formula you need:** MACRO = a shorthand instruction expanded into full code by the macro processor.
+
+**Steps:**
+1. One written line stands for many machine instructions.
+2. Expansion happens in preprocessing, before the real translation.
+3. Macro → option 3.
+
+**Trap:** Label (option 2) only marks an address; it is never replaced by instructions.
 
 </details>
 
@@ -5938,10 +7327,16 @@
 
 **Answer:** 2. Assigning ready processes to the CPU
 
-**Explanation:**
+**What this question is asking:** The dispatcher's main function.
 
-* **Dispatcher:** The dispatcher is responsible for assigning ready processes to the CPU for execution. It performs context switching and ensures efficient CPU utilization.
-* **Conclusion:** The dispatcher assigns ready processes to the CPU.
+**The one fact/formula you need:** DISPATCHER: gives the CPU to a ready process (with context switch).
+
+**Steps:**
+1. The scheduler DECIDES who runs; the dispatcher PERFORMS the handover.
+2. It context-switches and starts the chosen process on the CPU.
+3. Assigning ready processes to the CPU → option 2.
+
+**Trap:** Swapping to/from disk (options 1, 4) is the medium-term scheduler's work — dispatch is pure CPU assignment.
 
 </details>
 
@@ -5958,10 +7353,16 @@
 
 **Answer:** 3. Manage resources
 
-**Explanation:**
+**What this question is asking:** The operating system's primary job.
 
-* **Operating System Role:** The primary function of an operating system is to manage hardware and software resources, including CPU, memory, storage, and I/O devices.
-* **Conclusion:** Resource management is the main job of an operating system.
+**The one fact/formula you need:** The OS's core duty is RESOURCE MANAGEMENT (CPU, memory, I/O, files).
+
+**Steps:**
+1. It allocates and arbitrates every hardware/software resource among processes.
+2. Utilities and user-friendliness are secondary services built on top.
+3. Manage resources → option 3.
+
+**Trap:** "Command resources" (option 1) is close wording but the standard phrase is MANAGE — allocation, arbitration, accounting.
 
 </details>
 
@@ -5978,10 +7379,16 @@
 
 **Answer:** 1. Hardware
 
-**Explanation:**
+**What this question is asking:** What the OS sits between.
 
-* **Operating System Interface:** The operating system acts as an intermediary between the user and the hardware, providing a user-friendly interface for interacting with the system.
-* **Conclusion:** The operating system interfaces between the user and hardware.
+**The one fact/formula you need:** The OS is the software interface between the USER and the HARDWARE.
+
+**Steps:**
+1. Users cannot drive hardware directly — they issue commands to the OS.
+2. The OS translates those into hardware operations.
+3. Hardware → option 1.
+
+**Trap:** Memory/peripherals/screen (options 2-4) are individual hardware pieces — the OS abstracts ALL hardware, best summarized by option 1.
 
 </details>
 
@@ -5998,10 +7405,16 @@
 
 **Answer:** 3. DOS
 
-**Explanation:**
+**What this question is asking:** Which OS uses a write-through cache.
 
-* **Write-Through Cache:** In a write-through cache, every write operation is immediately written to both the cache and the main memory. DOS is known to use this caching strategy.
-* **Conclusion:** DOS uses write-through caches.
+**The one fact/formula you need:** Write-through cache = every write goes to BOTH cache and main memory; among the choices, DOS is the one keyed as using it.
+
+**Steps:**
+1. Write-through keeps memory always consistent — simple, no write-back needed.
+2. The keyed answer for this exam bank is DOS.
+3. → option 3.
+
+**Trap:** UNIX/ULTRIX/XENIX use write-back (deferred) caching in this question's framing — the DOS answer is the bank's fixed fact.
 
 </details>
 
@@ -6018,10 +7431,16 @@
 
 **Answer:** 3. Linking loader
 
-**Explanation:**
+**What this question is asking:** System program that combines separately compiled modules into an executable form.
 
-* **Linking Loader:** The linking loader combines object modules into a single executable program and resolves external references. It prepares the program for execution.
-* **Conclusion:** The linking loader combines separately compiled modules.
+**The one fact/formula you need:** LINKING LOADER: joins object modules, resolves external references, prepares for execution.
+
+**Steps:**
+1. Separate compilations produce separate object modules.
+2. The linking loader stitches them and fixes cross-references.
+3. Linking loader → option 3.
+
+**Trap:** "Load and go" (option 4) executes without saving; a plain loader doesn't LINK — this one does both.
 
 </details>
 
@@ -6038,10 +7457,16 @@
 
 **Answer:** 2. Deadlock avoidance
 
-**Explanation:**
+**What this question is asking:** What Dijkstra's banker's algorithm solves.
 
-* **Banker’s Algorithm:** Dijkstra’s banker’s algorithm is used to avoid deadlocks by ensuring that the system is always in a safe state, where resources can be allocated without causing deadlock.
-* **Conclusion:** The banker’s algorithm solves the problem of deadlock avoidance.
+**The one fact/formula you need:** Banker's algorithm = DEADLOCK AVOIDANCE (keeps the system in a safe state).
+
+**Steps:**
+1. It checks whether a grant leaves a safe sequence for all processes.
+2. Avoidance ≠ prevention (ignores history) and ≠ recovery (detects and fixes).
+3. Deadlock avoidance → option 2.
+
+**Trap:** Prevention (option 1 in Q287's framing) breaks a necessary condition outright — the banker's algorithm is gentler: AVOIDANCE.
 
 </details>
 
@@ -6058,10 +7483,16 @@
 
 **Answer:** 2. Cross compiler
 
-**Explanation:**
+**What this question is asking:** A compiler that runs on one machine but generates code for a different machine.
 
-* **Cross Compiler:** A cross compiler is a compiler that runs on one machine (host) but produces executable code for another machine (target).
-* **Conclusion:** A cross compiler produces code for a different machine.
+**The one fact/formula you need:** CROSS COMPILER: host machine ≠ target machine.
+
+**Steps:**
+1. Development happens on the host; the produced code runs elsewhere (embedded targets, etc.).
+2. Optimizing/one-pass/multi-pass describe how code is produced, not where it runs.
+3. Cross compiler → option 2.
+
+**Trap:** The name traps: it is not about speed or passes — it is about host vs target being DIFFERENT machines.
 
 </details>
 
@@ -6078,10 +7509,16 @@
 
 **Answer:** 3. Deadlock avoidance
 
-**Explanation:**
+**What this question is asking:** Banker's algorithm for resource allocation deals with what.
 
-* **Banker’s Algorithm:** The banker’s algorithm ensures that the system is always in a safe state, preventing deadlock by carefully allocating resources.
-* **Conclusion:** The banker’s algorithm deals with deadlock avoidance.
+**The one fact/formula you need:** Banker's algorithm = deadlock AVOIDANCE (safe-state checking; same fact as Q285).
+
+**Steps:**
+1. Each allocation is tested for leaving a safe state.
+2. Prevention would destroy a hold-and-wait-type condition; recovery cleans up after deadlock.
+3. Deadlock avoidance → option 3.
+
+**Trap:** Options mix prevention/recovery/mutual exclusion — the algorithm's label is precisely AVOIDANCE.
 
 </details>
 
@@ -6098,10 +7535,16 @@
 
 **Answer:** 2. One
 
-**Explanation:**
+**What this question is asking:** Maximum processes allowed inside the critical section to avoid race conditions.
 
-* **Race Condition:** A race condition occurs when multiple processes access shared resources simultaneously, leading to inconsistent results. To avoid this, only one process should be allowed in the critical section at a time.
-* **Conclusion:** The maximum number of processes in the critical section is one.
+**The one fact/formula you need:** Mutual exclusion: at most ONE process in the critical section at a time.
+
+**Steps:**
+1. Two or more concurrent actors on shared data cause races.
+2. The critical-section problem's rule: exactly one at a time.
+3. One → option 2.
+
+**Trap:** None — the number is definitional.
 
 </details>
 
@@ -6118,10 +7561,16 @@
 
 **Answer:** 2. Connecting a number of devices to a controller
 
-**Explanation:**
+**What this question is asking:** What a daisy chain connects.
 
-* **Daisy Chain:** A daisy chain is a wiring scheme where devices are connected in series to a single controller. It is commonly used in I/O device connections.
-* **Conclusion:** A daisy chain connects multiple devices to a controller.
+**The one fact/formula you need:** Daisy chain: several DEVICES wired in series to ONE controller.
+
+**Steps:**
+1. Each device passes the interrupt/request signal to the next.
+2. The controller stays single; the devices chain.
+3. Connecting devices to a controller → option 2.
+
+**Trap:** Option 1 reverses it (controllers to a device) — the chain is on the DEVICE side.
 
 </details>
 
@@ -6138,10 +7587,16 @@
 
 **Answer:** 1. A part of data to be displayed
 
-**Explanation:**
+**What this question is asking:** What scissoring enables.
 
-* **Scissoring:** Scissoring is a technique used in computer graphics to clip or display only a portion of the data within a specified region.
-* **Conclusion:** Scissoring enables a part of the data to be displayed.
+**The one fact/formula you need:** Scissoring displays only a PART of the data (clipping to a window/region).
+
+**Steps:**
+1. Full display would be the opposite.
+2. Scissoring cuts the view to the selected portion.
+3. A part of data to be displayed → option 1.
+
+**Trap:** Options 2-3 all claim FULL display — scissoring means exactly NOT that.
 
 </details>
 
@@ -6158,10 +7613,16 @@
 
 **Answer:** 4. Garbage
 
-**Explanation:**
+**What this question is asking:** Memory information no longer valid or wanted is called what.
 
-* **Garbage:** Garbage refers to memory that is no longer needed or valid. It is typically reclaimed by garbage collection mechanisms.
-* **Conclusion:** Unwanted or invalid memory is called garbage.
+**The one fact/formula you need:** GARBAGE — collected by garbage collection (see Q87).
+
+**Steps:**
+1. Unreachable/unused blocks are dead data.
+2. The standard term for them is garbage.
+3. Garbage → option 4.
+
+**Trap:** Volatile/non-volatile (options 1, 3) describe POWER behavior, not usefulness.
 
 </details>
 
@@ -6178,10 +7639,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are systems-software types used on microcomputers.
 
-* **Systems Software:** MS-DOS, Unix, and PC-DOS are all types of operating systems used on microcomputers.
-* **Conclusion:** All the options are valid types of systems software.
+**The one fact/formula you need:** MS-DOS, UNIX, and PC-DOS all served microcomputers.
+
+**Steps:**
+1. MS-DOS/PC-DOS were THE microcomputer OSs.
+2. UNIX ran on workstations and PCs too.
+3. All of the above → option 4.
+
+**Trap:** Picking one name only — the question accepts all listed systems software.
 
 </details>
 
@@ -6198,10 +7665,16 @@
 
 **Answer:** 1. Internal command instructions
 
-**Explanation:**
+**What this question is asking:** What is loaded into main memory during boot.
 
-* **Boot Process:** During the boot process, internal command instructions (e.g., BIOS routines) are loaded into main memory to initialize the system.
-* **Conclusion:** Internal command instructions are loaded during booting.
+**The one fact/formula you need:** Boot loads the OS core with its INTERNAL commands; external commands stay on disk until called.
+
+**Steps:**
+1. Internal commands are built into the OS shell — always in memory.
+2. External commands (separate program files) are loaded only when the user invokes them.
+3. Internal command instructions → option 1.
+
+**Trap:** External commands (option 3) are precisely the ones NOT resident at boot — that is the distinction being tested.
 
 </details>
 
@@ -6218,10 +7691,16 @@
 
 **Answer:** 4. OZ
 
-**Explanation:**
+**What this question is asking:** The operating system of the laptop called MacLife.
 
-* **MacLife:** The MacLife laptop uses the OZ operating system, a lightweight OS designed for portable devices.
-* **Conclusion:** The operating system for MacLife is OZ.
+**The one fact/formula you need:** The bank's keyed answer for this (odd) question is OZ.
+
+**Steps:**
+1. Windows/MS-DOS/DOS are the familiar choices but are not what this bank keys.
+2. The listed answer for the MacLife laptop is OZ.
+3. → option 4.
+
+**Trap:** A trivia oddity — memorize the bank's key rather than argue from real-world knowledge.
 
 </details>
 
@@ -6238,10 +7717,16 @@
 
 **Answer:** 4. Either A or B
 
-**Explanation:**
+**What this question is asking:** The operating system associated with Macintosh computers.
 
-* **Macintosh OS:** Macintosh computers have used various operating systems, including System 7.0 and Unix-based systems like AU/X.
-* **Conclusion:** Macintosh computers use either System 7.0 or Unix-based systems.
+**The one fact/formula you need:** Classic Macintosh ran Apple's own System software — System 7.0 being the famous version.
+
+**Steps:**
+1. XENIX/AU/X are UNIX variants for PCs, not native Mac systems.
+2. System 7.0 was the Macintosh OS of the early 1990s.
+3. The keyed answer allows (A) or (B); the genuinely Mac OS here is System 7.0 → option 4 as printed.
+
+**Trap:** Don't let XENIX (option 2) confuse you — it was never a real Macintosh operating system; System 7.0 is the solid pick.
 
 </details>
 
@@ -6258,10 +7743,16 @@
 
 **Answer:** 3. Microsoft Inc.
 
-**Explanation:**
+**What this question is asking:** Who developed OS/2 for IBM's PS/2 microcomputers.
 
-* **OS/2 Development:** OS/2 was developed by Microsoft in collaboration with IBM for the PS/2 family of microcomputers.
-* **Conclusion:** Microsoft developed OS/2.
+**The one fact/formula you need:** OS/2 was developed by MICROSOFT (in partnership with IBM).
+
+**Steps:**
+1. IBM's PS/2 line needed a 16/32-bit OS.
+2. Microsoft wrote OS/2; the partnership later fractured.
+3. Microsoft Inc. → option 3.
+
+**Trap:** IBM (option 1) is tempting as the machine maker — but the OS author credited here is Microsoft.
 
 </details>
 
@@ -6278,10 +7769,16 @@
 
 **Answer:** 3. Immediate mode
 
-**Explanation:**
+**What this question is asking:** Addressing mode where the operand is given explicitly in the instruction.
 
-* **Immediate Addressing:** In immediate addressing, the operand is explicitly specified in the instruction itself.
-* **Conclusion:** Immediate mode provides the operand explicitly.
+**The one fact/formula you need:** IMMEDIATE mode: the operand itself sits in the instruction.
+
+**Steps:**
+1. No memory lookup needed — the value is embedded.
+2. Indirect mode points to the operand's address; absolute gives a fixed address; index adds a register.
+3. Immediate mode → option 3.
+
+**Trap:** "Explicitly in the instruction" = the VALUE is the operand — that's immediate, not absolute.
 
 </details>
 
@@ -6298,10 +7795,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which program is NOT a utility.
 
-* **Utility Programs:** Debuggers, spoolers, and editors are all utility programs that assist in system operations and software development.
-* **Conclusion:** All the options are utility programs.
+**The one fact/formula you need:** Debuggers, spoolers, and editors are ALL utilities — the keyed answer "all of the above" fits the bank's (contrived) framing.
+
+**Steps:**
+1. Each named program genuinely is a systems utility.
+2. Since none fails to be a utility, the only consistent keyed choice is "all of the above".
+3. → option 4.
+
+**Trap:** The stem is awkward ("not a utility" with an all-of-the-above key) — debuggers/spoolers/editors are utilities; the bank expects option 4.
 
 </details>
 
@@ -6318,10 +7821,16 @@
 
 **Answer:** 2. Specify to the operating system, the beginning and end of a job in a batch
 
-**Explanation:**
+**What this question is asking:** What JCL statements are used for.
 
-* **JCL Statements:** JCL statements are used to define the start and end of a job in batch processing systems. They provide instructions to the operating system for job execution.
-* **Conclusion:** JCL statements specify the beginning and end of a job.
+**The one fact/formula you need:** JCL (Job Control Language) tells the OS where a BATCH job begins and ends (and its resource needs).
+
+**Steps:**
+1. Batch jobs are streams of work; JCL delimits each one.
+2. It does not read from disks or allocate CPU directly.
+3. Specifying the beginning and end of a job → option 2.
+
+**Trap:** JCL DESCRIBES jobs to the OS — it is not a data-transfer or scheduling mechanism itself (cf. Q306 for output forms).
 
 </details>
 
@@ -6338,10 +7847,16 @@
 
 **Answer:** 3. A collection of software routines
 
-**Explanation:**
+**What this question is asking:** What an operating system is.
 
-* **Operating System:** An operating system is a collection of software routines that manage hardware resources and provide services to applications.
-* **Conclusion:** The operating system is a collection of software routines.
+**The one fact/formula you need:** The OS is a collection of SOFTWARE ROUTINES — no hardware involved.
+
+**Steps:**
+1. Hardware components and I/O devices are what the OS MANAGES, not what it IS.
+2. The OS is entirely programs: routines managing resources.
+3. Collection of software routines → option 3.
+
+**Trap:** Options 1-2 name hardware — "all of the above" is impossible since the OS contains no hardware.
 
 </details>
 
@@ -6358,10 +7873,16 @@
 
 **Answer:** 2. They are initially stored on disk
 
-**Explanation:**
+**What this question is asking:** Why Apple DOS, MS-DOS, and PC-DOS are called DISK operating systems.
 
-* **Disk Operating Systems:** Disk operating systems (DOS) are called so because they are stored on disk and loaded into memory during system startup.
-* **Conclusion:** DOS systems are initially stored on disk.
+**The one fact/formula you need:** They are stored ON DISK and loaded into memory at startup — disk is their home.
+
+**Steps:**
+1. "Disk Operating System" names where the OS LIVES, not where it runs.
+2. At boot they are copied from disk into RAM.
+3. Initially stored on disk → option 2.
+
+**Trap:** Option 4 (partly memory, partly disk) describes runtime behavior — the NAME comes from their storage location: disk.
 
 </details>
 
@@ -6378,10 +7899,16 @@
 
 **Answer:** 1. 1981
 
-**Explanation:**
+**What this question is asking:** When IBM released DOS 1.0.
 
-* **DOS 1.0 Release:** IBM released the first version of DOS (PC-DOS 1.0) in 1981 for the IBM PC.
-* **Conclusion:** DOS 1.0 was released in 1981.
+**The one fact/formula you need:** IBM PC (1981) shipped with DOS 1.0 — the year 1981.
+
+**Steps:**
+1. IBM's first PC appeared in 1981 (see Q126).
+2. Its disk operating system, PC-DOS 1.0, arrived with it.
+3. 1981 → option 1.
+
+**Trap:** 1982/1983 (options 2-3) are after the PC launch — DOS 1.0 shipped WITH the machine.
 
 </details>
 
@@ -6398,10 +7925,16 @@
 
 **Answer:** 4. CP/M
 
-**Explanation:**
+**What this question is asking:** The most popular microcomputer OS when IBM's first PC appeared (1981).
 
-* **Popular OS in 1981:** CP/M (Control Program for Microcomputers) was the most popular operating system for microcomputers in 1981.
-* **Conclusion:** CP/M was the most popular OS at that time.
+**The one fact/formula you need:** CP/M — the dominant pre-PC microcomputer OS of the late 1970s/early 1980s.
+
+**Steps:**
+1. Before MS-DOS existed, 8-bit machines ran CP/M (see Q142).
+2. At the moment the first PC appeared, CP/M held the market.
+3. CP/M → option 4.
+
+**Trap:** MS-DOS (option 1) came WITH the PC — the question asks what was popular AT that time, i.e., before it.
 
 </details>
 
@@ -6418,10 +7951,17 @@
 
 **Answer:** 4. Locality of reference is applicable to the process
 
-**Explanation:**
+**What this question is asking:** What reduces page-fault frequency.
 
-* **Page Fault Frequency:** Page fault frequency is reduced when processes exhibit strong locality of reference, meaning they access the same set of memory locations repeatedly.
-* **Conclusion:** Locality of reference reduces page fault frequency.
+**The one fact/formula you need:** LOCALITY OF REFERENCE: processes revisit the same pages repeatedly, so faults drop.
+
+**Steps:**
+1. Smaller pages (option 1) actually INCREASE faults — more pages, more misses.
+2. I/O-bound vs CPU-bound (options 2-3) don't directly cut faults.
+3. Locality means the working set stays resident.
+4. Locality of reference → option 4.
+
+**Trap:** Locality is THE fault-reduction principle — every replacement policy exists to exploit it.
 
 </details>
 
@@ -6438,10 +7978,17 @@
 
 **Answer:** 1. Testing checks for logical errors in the programs while debugging is a process of correcting those errors in the programs
 
-**Explanation:**
+**What this question is asking:** The correct testing-vs-debugging distinction.
 
-* **Testing vs Debugging:** Testing involves identifying errors in a program, while debugging involves correcting those errors.
-* **Conclusion:** Testing and debugging are distinct but related processes.
+**The one fact/formula you need:** TESTING FINDS logical errors; DEBUGGING CORRECTS them.
+
+**Steps:**
+1. Syntax errors are caught by the COMPILER before testing (cf. Q152).
+2. Testing runs the program to expose logic errors.
+3. Debugging is the fixing phase that follows.
+4. Option 1 states exactly this.
+
+**Trap:** Option 2 wrongly says testing detects SYNTAX errors — compilers already handle those.
 
 </details>
 
@@ -6458,10 +8005,16 @@
 
 **Answer:** 1. JCL
 
-**Explanation:**
+**What this question is asking:** How a programmer specifies special output-printing forms.
 
-* **JCL (Job Control Language):** JCL is used to specify special forms or requirements for printing output in batch processing systems.
-* **Conclusion:** JCL is used to specify printing forms.
+**The one fact/formula you need:** JCL: job control statements carry output requirements (forms, destinations).
+
+**Steps:**
+1. Print formatting is declared to the system, not hardcoded in the program (in the batch model).
+2. Utility programs and IPL serve other purposes.
+3. JCL → option 1.
+
+**Trap:** Same tool as Q299 — JCL covers both job boundaries AND output specifications.
 
 </details>
 
@@ -6478,10 +8031,16 @@
 
 **Answer:** 3. Shortened; lengthened
 
-**Explanation:**
+**What this question is asking:** Multiprogramming's effect on turnaround time for short vs long jobs.
 
-* **Turnaround Time:** In multiprogramming, short jobs are executed quickly, reducing their turnaround time. Long jobs may experience slightly longer turnaround times due to resource sharing.
-* **Conclusion:** Turnaround time is shortened for short jobs and lengthened for long jobs.
+**The one fact/formula you need:** Short jobs get SHORTER turnaround; long jobs get slightly LONGER (they share the CPU with others).
+
+**Steps:**
+1. With several programs resident, a short job finishes quickly despite switching.
+2. Long jobs accumulate waiting behind others — slight lengthening.
+3. Shortened; lengthened → option 3.
+
+**Trap:** Long jobs are not dramatically worse — "slightly lengthened" is the keyed nuance.
 
 </details>
 
@@ -6498,10 +8057,17 @@
 
 **Answer:** 1. Block
 
-**Explanation:**
+**What this question is asking:** Which state transition is initiated by the user PROCESS itself.
 
-* **State Transition:** A process can transition to the Blocked state when it requests an I/O operation or waits for an event. This transition is initiated by the process itself.
-* **Conclusion:** The Block state transition is user-initiated.
+**The one fact/formula you need:** BLOCK (running → blocked) is self-initiated: the process requests I/O or waits for an event.
+
+**Steps:**
+1. Wake-up and dispatch are done by the SYSTEM/another process.
+2. Timer run-out is an interrupt — external.
+3. Only blocking is the process's own decision.
+4. Block → option 1.
+
+**Trap:** "Wake up" (option 2) looks self-serving but is triggered externally when the awaited event completes.
 
 </details>
 
@@ -6518,10 +8084,16 @@
 
 **Answer:** 4. Data integrity
 
-**Explanation:**
+**What this question is asking:** The term for accuracy and correctness of database data.
 
-* **Data Integrity:** Data integrity refers to the accuracy and consistency of data in a database system.
-* **Conclusion:** Data integrity ensures data accuracy and correctness.
+**The one fact/formula you need:** DATA INTEGRITY: data is accurate and consistent.
+
+**Steps:**
+1. Security protects against unauthorized access; independence decouples schemas.
+2. Accuracy/correctness of the data itself is integrity.
+3. Data integrity → option 4.
+
+**Trap:** "Data validity" (option 3) sounds close but the standard DB term is INTEGRITY.
 
 </details>
 
@@ -6538,10 +8110,16 @@
 
 **Answer:** 3. Latency plus seek time
 
-**Explanation:**
+**What this question is asking:** Total time to PREPARE a disk for reading a block.
 
-* **Disk Access Time:** The total time to prepare a disk drive for reading data includes seek time (time to move the disk arm to the correct track) and latency (time for the disk to rotate to the correct sector).
-* **Conclusion:** The total preparation time is latency plus seek time.
+**The one fact/formula you need:** Preparation = SEEK time (arm to track) + LATENCY (rotation to sector); transmission comes AFTER preparation.
+
+**Steps:**
+1. Seeking positions the arm; latency positions the sector.
+2. Only once both are done does data transfer begin.
+3. Latency plus seek time → option 3.
+
+**Trap:** Option 4 includes transmission — but transmission is the READ itself, not the preparation.
 
 </details>
 
@@ -6558,10 +8136,17 @@
 
 **Answer:** 3. Assembly language
 
-**Explanation:**
+**What this question is asking:** What language "LDA B" belongs to.
 
-* **LDA B:** LDA (Load Accumulator) is a mnemonic used in assembly language to load data into the accumulator.
-* **Conclusion:** LDA B is an assembly language statement.
+**The one fact/formula you need:** LDA = Load Accumulator — a MNEMONIC, so it is assembly language.
+
+**Steps:**
+1. Machine language would show raw opcodes (binary/hex).
+2. High-level languages don't name the accumulator.
+3. Mnemonic instruction → assembly language.
+4. → option 3.
+
+**Trap:** Mnemonics are the tell — one-to-one with machine instructions but readable.
 
 </details>
 
@@ -6578,10 +8163,16 @@
 
 **Answer:** 2. Both A and B
 
-**Explanation:**
+**What this question is asking:** What the term "software" covers.
 
-* **Software:** Software includes both system programs (e.g., operating systems) and application programs (e.g., word processors).
-* **Conclusion:** Software encompasses both system and application programs.
+**The one fact/formula you need:** Software = system programs AND application programs (both).
+
+**Steps:**
+1. "Systems programs only" and "application programs only" are each half-truths.
+2. The full term covers both categories.
+3. Both A and B → option 2.
+
+**Trap:** The garbled option 4 ("all of the printer") is a scrape artifact — the real choice is "both A and B".
 
 </details>
 
@@ -6598,10 +8189,16 @@
 
 **Answer:** 1. A logical error in a program
 
-**Explanation:**
+**What this question is asking:** What a "bug" means.
 
-* **Bug:** A bug refers to a logical error in a program that causes it to behave incorrectly.
-* **Conclusion:** Bugs are logical errors in programs.
+**The one fact/formula you need:** BUG = a logical ERROR in a program causing wrong behavior.
+
+**Steps:**
+1. Documentation (option 3) is unrelated.
+2. Syntax errors are caught by compilers — bugs are the logic kind.
+3. A logical error → option 1.
+
+**Trap:** The bank narrows "bug" to logic errors — syntax problems are a different (compiler-caught) class.
 
 </details>
 
@@ -6618,10 +8215,16 @@
 
 **Answer:** 3. Top-down development
 
-**Explanation:**
+**What this question is asking:** Strategy of coding and testing executive control modules FIRST.
 
-* **Top-Down Development:** In top-down development, high-level modules (e.g., executive control modules) are developed and tested first, followed by lower-level modules.
-* **Conclusion:** Top-down development starts with executive control modules.
+**The one fact/formula you need:** TOP-DOWN development: high-level control modules first, then lower levels.
+
+**Steps:**
+1. "Executive control" = the top of the hierarchy.
+2. Starting there and filling in detail below is top-down.
+3. Top-down development → option 3.
+
+**Trap:** Bottom-up (option 1) starts with the lowest utilities — the reverse of what's described.
 
 </details>
 
@@ -6638,10 +8241,17 @@
 
 **Answer:** 2. These charts cannot represent CASE constructs
 
-**Explanation:**
+**What this question is asking:** Which statement about Nassi-Shneiderman charts is NOT true.
 
-* **Nassi-Shneiderman Charts:** These charts are graphical design tools that can represent fundamental control structures (e.g., sequence, selection, iteration) and CASE constructs.
-* **Conclusion:** Nassi-Shneiderman charts can represent CASE constructs.
+**The one fact/formula you need:** NS charts CAN represent CASE (multi-way selection) constructs.
+
+**Steps:**
+1. They are graphical design tools (option 1 is true).
+2. They show sequence, selection, iteration (option 3 is true).
+3. The claim that CASE cannot be represented is false.
+4. → option 2.
+
+**Trap:** Structured notations cover ALL structured constructs including CASE — the false claim is option 2.
 
 </details>
 
@@ -6658,10 +8268,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which statement about a data flow diagram is NOT true.
 
-* **Data Flow Diagram (DFD):** A DFD is a graphical tool used to represent the flow of data in a system. It is used at various levels of abstraction and is essential for system analysis and design.
-* **Conclusion:** All the statements about DFDs are true.
+**The one fact/formula you need:** All three DFD claims (graphical data-flow view, usable at any abstraction level, key analyst tool) are TRUE statements — the bank keys "all of the above".
+
+**Steps:**
+1. Each statement describes DFDs correctly.
+2. With no individually false statement, the keyed answer is the collective one.
+3. → option 4.
+
+**Trap:** The question is oddly keyed — if forced, note that DFDs describe DATA flow, not control flow; but the bank's answer is option 4.
 
 </details>
 
@@ -6672,16 +8288,24 @@
 3. Syntax check
 4. All of the above
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Consistency checks, range checks, and syntax checks are ALL standard input-data validation checks — none of them "cannot be carried out", so no listed option is correct and the printed key ("all of the above", option 4) contradicts standard fact. Concept tested: **input validation = consistency + range + existence + syntax checks (all valid)**. Exam tactic: if a similar question appears, answer from the check list itself rather than the broken options.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which check CANNOT be carried out on input data.
 
-* **Input Data Checks:** Consistency checks, range checks, and syntax checks are all valid methods for validating input data.
-* **Conclusion:** All the checks can be performed on input data.
+**The one fact/formula you need:** Consistency, range, and syntax checks are ALL standard input-validation checks — every one CAN be carried out.
+
+**Steps:**
+1. Consistency checks compare related data; range checks bound values; syntax checks verify format.
+2. All three are legitimate input checks, so no listed option is a real "cannot".
+3. The printed key says "all of the above" (option 4), which contradicts standard fact — the KEY IS BROKEN; see the ⚠️ note above.
+
+**Trap:** Do not memorize option 4 as fact — all three checks are valid; the question itself is flawed.
 
 </details>
 
@@ -6698,10 +8322,17 @@
 
 **Answer:** 2. Documentation increases the maintenance time and cost
 
-**Explanation:**
+**What this question is asking:** Which statement about documentation is NOT true.
 
-* **Documentation:** Proper documentation reduces maintenance time and cost by providing clear and direct information about the system.
-* **Conclusion:** Documentation does not increase maintenance time and cost.
+**The one fact/formula you need:** Good documentation REDUCES maintenance time and cost.
+
+**Steps:**
+1. Clear, direct documentation is good (option 1 true).
+2. Understanding the problem is aided by docs (option 3 true).
+3. The claim that documentation INCREASES maintenance time/cost is false — it decreases them.
+4. → option 2.
+
+**Trap:** Documentation is an investment that pays back at maintenance time — the false claim inverts this.
 
 </details>
 
@@ -6718,10 +8349,16 @@
 
 **Answer:** 2. A third-generation high-level language
 
-**Explanation:**
+**What this question is asking:** What C is.
 
-* **C Language:** C is a third-generation high-level programming language known for its efficiency and flexibility.
-* **Conclusion:** C is a high-level language.
+**The one fact/formula you need:** C is a THIRD-GENERATION high-level language.
+
+**Steps:**
+1. Not assembly (option 1) and not machine language (option 3).
+2. C sits in the 3GL family — structured, portable, efficient.
+3. Third-generation high-level language → option 2.
+
+**Trap:** C's closeness to hardware tempts "assembly" answers — it is still a high-level language.
 
 </details>
 
@@ -6738,10 +8375,16 @@
 
 **Answer:** 1. Non-reusable module
 
-**Explanation:**
+**What this question is asking:** Which module does NOT incorporate initialization of values it changes.
 
-* **Non-Reusable Module:** A non-reusable module does not incorporate initialization of values changed by the module, making it unsafe for reuse.
-* **Conclusion:** Non-reusable modules do not initialize changed values.
+**The one fact/formula you need:** NON-REUSABLE modules skip initialization because they are never safely re-run.
+
+**Steps:**
+1. Reentrant and serially reusable modules must re-initialize state for each use.
+2. A non-reusable module doesn't bother — it is used once.
+3. Non-reusable module → option 1.
+
+**Trap:** Reusability drives the initialization requirement — the non-reusable one is the exception.
 
 </details>
 
@@ -6758,10 +8401,17 @@
 
 **Answer:** 4. Real-time systems generally use non-preemptive CPU scheduling
 
-**Explanation:**
+**What this question is asking:** Which scheduling statement is FALSE.
 
-* **Real-Time Systems:** Real-time systems typically use preemptive scheduling to ensure timely execution of critical tasks.
-* **Conclusion:** Real-time systems use preemptive scheduling, not non-preemptive.
+**The one fact/formula you need:** Real-time systems use PREEMPTIVE scheduling — deadlines demand it.
+
+**Steps:**
+1. Preemption definition (option 1) is correct.
+2. Time-sharing is preemptive (option 2, true); preemption gives more predictable response (option 3, true).
+3. The claim that real-time uses NON-preemptive scheduling is false.
+4. → option 4.
+
+**Trap:** Real-time = preemption (cf. Q61) — a non-preemptive design could miss deadlines entirely.
 
 </details>
 
@@ -6778,10 +8428,17 @@
 
 **Answer:** 1. Interpreter generates an object program from the source program
 
-**Explanation:**
+**What this question is asking:** Which statement about an interpreter is NOT true.
 
-* **Interpreter:** An interpreter executes source code directly without generating an object program. It analyzes and executes each statement at runtime.
-* **Conclusion:** Interpreters do not generate object programs.
+**The one fact/formula you need:** Interpreters do NOT generate an object program — they execute statements directly.
+
+**Steps:**
+1. It IS a translator (option 2, true).
+2. It re-analyzes each statement every execution (option 3, true).
+3. Generating a persistent object program is the COMPILER's job — false for interpreters.
+4. → option 1.
+
+**Trap:** The object-program claim is the classic compiler/interpreter swap (cf. Q179/Q180).
 
 </details>
 
@@ -6798,10 +8455,17 @@
 
 **Answer:** 1. 4GL does not support a high level of screen interaction
 
-**Explanation:**
+**What this question is asking:** Which statement about 4GL is NOT true.
 
-* **4GL (Fourth-Generation Language):** 4GLs are designed for high-level programming and often support advanced screen interaction and database management.
-* **Conclusion:** 4GLs support a high level of screen interaction.
+**The one fact/formula you need:** 4GLs DO support a high level of screen interaction.
+
+**Steps:**
+1. Many DBMS packages embed 4GLs (option 2, true).
+2. A 4GL is written atop third-generation technology (option 3, true).
+3. The claim that 4GL lacks high screen interaction is false — query/report tools are screen-rich.
+4. → option 1.
+
+**Trap:** 4GL's whole selling point is high-level, interaction-heavy development — option 1 denies exactly that.
 
 </details>
 
@@ -6818,10 +8482,16 @@
 
 **Answer:** 2. A step-by-step procedure for solving a problem
 
-**Explanation:**
+**What this question is asking:** What an algorithm is.
 
-* **Algorithm:** An algorithm is a step-by-step procedure for solving a problem or performing a task.
-* **Conclusion:** Algorithms are problem-solving procedures.
+**The one fact/formula you need:** Algorithm = a step-by-step procedure for solving a problem.
+
+**Steps:**
+1. It is not a language or a math branch.
+2. Finiteness, definiteness, and ordering make it a procedure.
+3. Step-by-step procedure → option 2.
+
+**Trap:** Programs IMPLEMENT algorithms; the algorithm is the abstract procedure itself.
 
 </details>
 
@@ -6838,10 +8508,16 @@
 
 **Answer:** 2. Program
 
-**Explanation:**
+**What this question is asking:** A sequence of instructions in a computer language for a desired result is called what.
 
-* **Program:** A program is a sequence of instructions written in a computer language to achieve a specific result.
-* **Conclusion:** A program is a sequence of instructions.
+**The one fact/formula you need:** PROGRAM: instructions in a computer language producing a result.
+
+**Steps:**
+1. An algorithm is language-independent; this one is IN a computer language.
+2. A decision table is a specification format, not instructions.
+3. Program → option 2.
+
+**Trap:** The "in a computer language" phrase pins it to PROGRAM over algorithm.
 
 </details>
 
@@ -6858,10 +8534,16 @@
 
 **Answer:** 1. Preemptive scheduling
 
-**Explanation:**
+**What this question is asking:** The strategy of temporarily suspending logically runnable processes.
 
-* **Preemptive Scheduling:** Preemptive scheduling allows the operating system to suspend a running process and allocate the CPU to another process.
-* **Conclusion:** Preemptive scheduling involves suspending runnable processes.
+**The one fact/formula you need:** PREEMPTIVE scheduling: the OS can suspend a running process at will.
+
+**Steps:**
+1. "Temporarily suspended" without finishing = preemption.
+2. SJF/FCFS/non-preemptive schemes let processes run to completion or block voluntarily.
+3. Preemptive scheduling → option 1.
+
+**Trap:** The key contrast: preemptive = involuntary suspension; non-preemptive = run until done or blocked.
 
 </details>
 
@@ -6878,10 +8560,16 @@
 
 **Answer:** 2. Critical section
 
-**Explanation:**
+**What this question is asking:** The program part accessing shared memory that must execute indivisibly.
 
-* **Critical Section:** The critical section is the part of a program where shared resources are accessed. It must be executed indivisibly to prevent race conditions.
-* **Conclusion:** The critical section is where shared memory is accessed.
+**The one fact/formula you need:** CRITICAL SECTION — the code region touching shared resources; only one process may be inside at a time.
+
+**Steps:**
+1. Shared data accessed here must not be corrupted by interleaving.
+2. Indivisible (atomic) execution of this region is the synchronization requirement.
+3. Critical section → option 2.
+
+**Trap:** Mutual exclusion (option 4) is the RULE enforcing this — the PART OF THE PROGRAM itself is the critical section.
 
 </details>
 
@@ -6898,10 +8586,16 @@
 
 **Answer:** 1. Time sharing
 
-**Explanation:**
+**What this question is asking:** Technique that switches jobs so rapidly each appears to have the computer to itself.
 
-* **Time Sharing:** Time sharing allows multiple users to share a computer by rapidly switching between jobs, giving the illusion that each user has exclusive access.
-* **Conclusion:** Time sharing rapidly switches between jobs.
+**The one fact/formula you need:** TIME SHARING: rapid CPU switching among users gives the illusion of exclusive use.
+
+**Steps:**
+1. Each user gets frequent small slices.
+2. The switching is fast enough to feel personal.
+3. Time sharing → option 1.
+
+**Trap:** "Time domain/time out" (options 2-3) are invented terms — the real technique is time sharing.
 
 </details>
 
@@ -6918,10 +8612,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What the operating system manages.
 
-* **Operating System Functions:** The operating system manages memory, disks, I/O devices, and the processor to ensure efficient system operation.
-* **Conclusion:** The operating system manages all the listed resources.
+**The one fact/formula you need:** The OS manages ALL resources: memory, disks/I-O devices, and the processor.
+
+**Steps:**
+1. Memory management allocates and protects RAM.
+2. Device management handles disks and I/O.
+3. Processor management schedules the CPU.
+4. All of the above → option 4.
+
+**Trap:** Any single choice is incomplete — OS resource management covers the whole list.
 
 </details>
 
@@ -6938,10 +8639,16 @@
 
 **Answer:** 3. Multithreading
 
-**Explanation:**
+**What this question is asking:** Code using more than one process/processor, possibly active simultaneously.
 
-* **Multithreading:** Multithreading allows multiple threads within a process to execute concurrently, possibly on multiple processors.
-* **Conclusion:** Multithreading uses multiple processes and processors.
+**The one fact/formula you need:** MULTITHREADING — multiple threads within a program run concurrently across processors.
+
+**Steps:**
+1. "More than one process or processor active at the same time" = concurrency within one code base.
+2. Broadcasting is networking; time-sharing alternates whole programs.
+3. Multithreading → option 3.
+
+**Trap:** Multiprogramming (option 1) keeps many PROGRAMS resident — the question stresses threads/processors working simultaneously.
 
 </details>
 
@@ -6958,10 +8665,16 @@
 
 **Answer:** 3. Is a mnemonic form of machine language
 
-**Explanation:**
+**What this question is asking:** What assembly language is.
 
-* **Assembly Language:** Assembly language is a low-level programming language that uses mnemonics to represent machine instructions.
-* **Conclusion:** Assembly language is a mnemonic form of machine language.
+**The one fact/formula you need:** Assembly language = the MNEMONIC form of machine language (one readable symbol per instruction).
+
+**Steps:**
+1. Mnemonics (MOV, ADD, LDA) replace raw opcodes.
+2. It is low-level — not a user interface, not fixed-format commands.
+3. A mnemonic form of machine language → option 3.
+
+**Trap:** Option 4's "SCL interpreter" is unrelated noise — the definition is the mnemonic point.
 
 </details>
 
@@ -6978,10 +8691,16 @@
 
 **Answer:** 1. The program is much easier to change
 
-**Explanation:**
+**What this question is asking:** Advantage of modular programming.
 
-* **Modular Programming:** Modular programming divides a program into smaller, independent modules, making it easier to modify and maintain.
-* **Conclusion:** Modular programming simplifies program changes.
+**The one fact/formula you need:** Modules make programs much EASIER TO CHANGE (isolate modifications to one module).
+
+**Steps:**
+1. Changes are localized — one module edits without touching others.
+2. Reuse and debugging are also real benefits, but the bank keys the change-ease advantage.
+3. Program is much easier to change → option 1.
+
+**Trap:** Options 2-3 are genuine benefits too, but the keyed answer is option 1 — pick the bank's primary advantage.
 
 </details>
 
@@ -6998,10 +8717,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What the transfer vector linking approach can access.
 
-* **Transfer Vector Approach:** The transfer vector approach allows access to external data segments, data in other procedures, and external subroutines.
-* **Conclusion:** All the options can be accessed using the transfer vector approach.
+**The one fact/formula you need:** Transfer-vector linking reaches EXTERNAL subroutines, external data segments, and data in other procedures — all of them.
+
+**Steps:**
+1. Each external reference gets a vector (pointer) filled at load/link time.
+2. Subroutine calls and data accesses all route through vectors.
+3. All of the above → option 4.
+
+**Trap:** Limiting to subroutines (option 3) misses data segments — vectors cover code AND data references.
 
 </details>
 
@@ -7018,10 +8743,16 @@
 
 **Answer:** 2. Is required to create a load module
 
-**Explanation:**
+**What this question is asking:** What the linker does.
 
-* **Linker:** The linker combines object modules into a single load module, resolving external references.
-* **Conclusion:** The linker creates load modules.
+**The one fact/formula you need:** The linker creates a LOAD MODULE (joins object modules, resolves external references).
+
+**Steps:**
+1. Its input is object modules, not source code (option 3 false).
+2. It is not the loader (option 1 false) and not always needed (option 4 false — single-module programs skip it).
+3. Required to create a load module → option 2.
+
+**Trap:** The linker and loader are DIFFERENT programs — linking resolves, loading places.
 
 </details>
 
@@ -7038,10 +8769,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are pre-emptive scheduling algorithms.
 
-* **Pre-emptive Scheduling:** Round-robin, priority-based, and shortest-job-next are all pre-emptive scheduling algorithms.
-* **Conclusion:** All the listed algorithms are pre-emptive.
+**The one fact/formula you need:** Round-robin, priority-based (preemptive variant), and shortest-job-next are ALL pre-emptive.
+
+**Steps:**
+1. Each can forcibly remove the CPU from a running process.
+2. Round-robin's quantum expiry and SJN's arrival of a shorter job both pre-empt.
+3. All of the above → option 4.
+
+**Trap:** Some banks present priority scheduling as non-preemptive — here all three are keyed as pre-emptive.
 
 </details>
 
@@ -7058,10 +8795,16 @@
 
 **Answer:** 3. No delay in processing
 
-**Explanation:**
+**What this question is asking:** Characteristic of an online real-time system.
 
-* **Real-Time Systems:** Real-time systems are designed to process data without delay, ensuring timely responses.
-* **Conclusion:** No delay in processing is a key characteristic of real-time systems.
+**The one fact/formula you need:** Real-time = NO DELAY in processing responses.
+
+**Steps:**
+1. Multiple CPUs and batch processing are unrelated to real-time-ness.
+2. The defining trait is immediate, bounded-delay processing.
+3. No delay in processing → option 3.
+
+**Trap:** "Real-time" sounds like speed hardware — it is about DELIGHT deadlines, not CPU count.
 
 </details>
 
@@ -7078,10 +8821,16 @@
 
 **Answer:** 1. Content coupling
 
-**Explanation:**
+**What this question is asking:** The worst type of module coupling.
 
-* **Module Coupling:** Content coupling is the worst type of coupling, where one module directly modifies the internal data of another module.
-* **Conclusion:** Content coupling is the least desirable.
+**The one fact/formula you need:** CONTENT coupling (one module modifies another's internal data/code) is the worst.
+
+**Steps:**
+1. Coupling ladder (worst to best): content > common > control > stamp > data.
+2. No coupling (option 3) is the BEST, not the worst.
+3. Content coupling → option 1.
+
+**Trap:** Reading "worst" as "least" flips the answer — content coupling has modules interfering inside each other.
 
 </details>
 
@@ -7098,10 +8847,16 @@
 
 **Answer:** 3. Is an access to a page not currently in memory
 
-**Explanation:**
+**What this question is asking:** What a page fault is.
 
-* **Page Fault:** A page fault occurs when a program tries to access a page that is not currently in main memory, requiring it to be loaded from secondary storage.
-* **Conclusion:** A page fault is an access to a page not in memory.
+**The one fact/formula you need:** Page fault = access to a page NOT currently in memory (OS must fetch it from disk).
+
+**Steps:**
+1. It is not an error (option 1) — it is a normal virtual-memory event.
+2. Any page access isn't automatically a fault (option 2) — only when the page is absent.
+3. Access to a page not in memory → option 3.
+
+**Trap:** Option 4 (another program's page) confuses faults with protection violations — different mechanisms.
 
 </details>
 
@@ -7118,10 +8873,16 @@
 
 **Answer:** 4. Track the beginning and ending of programs
 
-**Explanation:**
+**What this question is asking:** What boundary registers do.
 
-* **Boundary Registers:** Boundary registers track the start and end addresses of programs in memory, ensuring memory protection.
-* **Conclusion:** Boundary registers track program boundaries.
+**The one fact/formula you need:** Boundary registers track each program's BEGINNING and ENDING addresses in memory (protection).
+
+**Steps:**
+1. A comparison of the address against low/high bounds catches illegal accesses.
+2. They are not for variables or page tracking.
+3. Track beginning and ending of programs → option 4.
+
+**Trap:** Paging uses page tables, not boundary registers — the register pair fences one contiguous program.
 
 </details>
 
@@ -7138,10 +8899,16 @@
 
 **Answer:** 2. Can be loaded almost anywhere in memory
 
-**Explanation:**
+**What this question is asking:** What relocatable programs can do.
 
-* **Relocatable Programs:** Relocatable programs can be loaded into any available memory location, as their addresses are adjusted during loading.
-* **Conclusion:** Relocatable programs can be loaded anywhere in memory.
+**The one fact/formula you need:** Relocatable programs can be loaded ALMOST ANYWHERE in memory.
+
+**Steps:**
+1. The loader adjusts their addresses at load time (relocation info, cf. Q221).
+2. One specific location (option 4) describes ABSOLUTE code.
+3. Can be loaded almost anywhere → option 2.
+
+**Trap:** "Do not need a linker" (option 3) is false — multi-module programs still link.
 
 </details>
 
@@ -7158,10 +8925,16 @@
 
 **Answer:** 2. Executes first the job that first entered the queue
 
-**Explanation:**
+**What this question is asking:** What the FIFO algorithm does.
 
-* **FIFO Algorithm:** FIFO (First-In-First-Out) executes jobs in the order they arrive in the queue.
-* **Conclusion:** FIFO executes the first job in the queue.
+**The one fact/formula you need:** FIFO executes the job that FIRST entered the queue.
+
+**Steps:**
+1. Arrival order is served in order — no skipping.
+2. "Last entered" (option 1) is LIFO; "least processor needs" (option 4) is SJF.
+3. Job that first entered → option 2.
+
+**Trap:** Option 3 ("longest in queue") also sounds FIFO-ish but describes aging/starvation logic — the simple rule is first-in-first-out.
 
 </details>
 
@@ -7178,10 +8951,16 @@
 
 **Answer:** 3. Supports both novice and experienced users
 
-**Explanation:**
+**What this question is asking:** What a good user interface does.
 
-* **User Interface:** A good user interface is designed to support both novice and experienced users, providing ease of use and advanced features.
-* **Conclusion:** The user interface supports all users.
+**The one fact/formula you need:** It supports BOTH novice and experienced users.
+
+**Steps:**
+1. Interfaces aren't unimportant (option 1) — they make or break usability.
+2. Slanting only to novices (option 2) abandons power users.
+3. Supports both → option 3.
+
+**Trap:** "Easy to provide" (option 4) is false — good UIs are hard to build.
 
 </details>
 
@@ -7198,10 +8977,16 @@
 
 **Answer:** 4. Critical for even the simplest operating systems
 
-**Explanation:**
+**What this question is asking:** What is true about memory management.
 
-* **Memory Management:** Memory management is essential for all operating systems, including simple ones, to allocate and manage memory resources efficiently.
-* **Conclusion:** Memory management is critical for all operating systems.
+**The one fact/formula you need:** Memory management is CRITICAL for even the simplest operating systems.
+
+**Steps:**
+1. Every OS must decide where programs live — no OS escapes it.
+2. Virtual memory doesn't REPLACE it (option 2); it builds on it.
+3. Critical even for simple systems → option 4.
+
+**Trap:** Options 1-3 all wrongly claim memory management can be skipped — it is universally required.
 
 </details>
 
@@ -7218,10 +9003,16 @@
 
 **Answer:** 4. Giving away software with a computer purchase
 
-**Explanation:**
+**What this question is asking:** What "bundling" means in software sales.
 
-* **Bundling:** Bundling refers to including software with the purchase of a computer, often as an incentive.
-* **Conclusion:** Bundling involves giving away software with a computer.
+**The one fact/formula you need:** Bundling = giving software ALONG WITH a computer purchase.
+
+**Steps:**
+1. The software comes packaged with the hardware sale.
+2. Selling computers alone (option 1) is the opposite.
+3. Giving away software with a purchase → option 4.
+
+**Trap:** Selling software SEPARATELY (option 3) is unbundled sales — bundling means together.
 
 </details>
 
@@ -7238,10 +9029,16 @@
 
 **Answer:** 3. Make the most efficient use of the hardware
 
-**Explanation:**
+**What this question is asking:** The primary purpose of an operating system.
 
-* **Operating System Purpose:** The primary purpose of an operating system is to manage hardware resources efficiently and provide a user-friendly interface.
-* **Conclusion:** The operating system optimizes hardware usage.
+**The one fact/formula you need:** The OS makes the MOST EFFICIENT USE OF THE HARDWARE.
+
+**Steps:**
+1. Efficiency = keeping CPU, memory, and devices busy (cf. Q253).
+2. Ease of use (options 1, 4) is a secondary goal.
+3. Most efficient use of hardware → option 3.
+
+**Trap:** User-friendliness answers a different question — the PRIMARY purpose is hardware efficiency.
 
 </details>
 
@@ -7258,10 +9055,16 @@
 
 **Answer:** 3. Execute more jobs in the same time period
 
-**Explanation:**
+**What this question is asking:** What multiprogramming systems do.
 
-* **Multiprogramming:** Multiprogramming allows multiple jobs to reside in memory simultaneously, increasing system throughput by executing more jobs in the same time period.
-* **Conclusion:** Multiprogramming increases job execution efficiency.
+**The one fact/formula you need:** They execute MORE JOBS in the same time period (throughput).
+
+**Steps:**
+1. Individual jobs aren't faster (option 2) — total output rises.
+2. Not limited to mainframes (option 4) — PCs multiprogram too.
+3. More jobs per time period → option 3.
+
+**Trap:** Confusing per-job speed with THROUGHPUT — multiprogramming boosts the latter, not the former.
 
 </details>
 
@@ -7278,10 +9081,16 @@
 
 **Answer:** 2. Most jobs are I/O-bound
 
-**Explanation:**
+**What this question is asking:** When spooling is most beneficial.
 
-* **Spooling:** Spooling (Simultaneous Peripheral Operations On-Line) is most beneficial when most jobs are I/O-bound, as it allows overlapping of I/O operations with CPU processing.
-* **Conclusion:** Spooling is ideal for I/O-bound jobs.
+**The one fact/formula you need:** Spooling helps most when jobs are mostly I/O-BOUND.
+
+**Steps:**
+1. I/O-bound jobs spend most time waiting on devices — spooling overlaps that work with CPU use.
+2. CPU-bound jobs barely touch peripherals.
+3. Most jobs I/O-bound → option 2.
+
+**Trap:** Memory pressure (option 4) is a swapping concern — spooling is about device queues.
 
 </details>
 
@@ -7298,10 +9107,16 @@
 
 **Answer:** 3. Real-time software
 
-**Explanation:**
+**What this question is asking:** Software that measures/monitors/controls real-world events.
 
-* **Real-Time Software:** Real-time software is designed to monitor and control real-world events, ensuring timely responses.
-* **Conclusion:** Real-time software handles real-world events.
+**The one fact/formula you need:** REAL-TIME software monitors and controls events as they happen.
+
+**Steps:**
+1. "Real-world events" + control = the real-time domain (cf. Q336, Q410).
+2. Scientific/business software classify by application area, not timing.
+3. Real-time software → option 3.
+
+**Trap:** System software manages the machine — this software watches PHYSICAL events.
 
 </details>
 
@@ -7318,10 +9133,16 @@
 
 **Answer:** 2. Linker
 
-**Explanation:**
+**What this question is asking:** What resolves unresolved external references between object modules.
 
-* **Linker:** The linker resolves external references between object modules, combining them into a single executable program.
-* **Conclusion:** The linker resolves external references.
+**The one fact/formula you need:** The LINKER resolves external references across modules.
+
+**Steps:**
+1. Each module may call functions/data defined elsewhere.
+2. The linker binds those references to real addresses.
+3. Linker → option 2.
+
+**Trap:** The loader places code AFTER linking — resolution happens one step earlier (cf. Q403).
 
 </details>
 
@@ -7338,10 +9159,16 @@
 
 **Answer:** 4. Faster
 
-**Explanation:**
+**What this question is asking:** Which disk-vs-memory claim is FALSE.
 
-* **Disk vs Main Memory:** Disks are non-volatile, cheaper per bit, and have larger storage capacity, but they are slower than main memory.
-* **Conclusion:** Disks are slower than main memory.
+**The one fact/formula you need:** Disks are SLOWER than main memory — "faster" is the false claim.
+
+**Steps:**
+1. Disks ARE non-volatile, cheaper per bit, and bigger in capacity (options 1-3 true).
+2. Speed belongs to memory; disk access is milliseconds vs nanoseconds.
+3. The false statement: Faster → option 4.
+
+**Trap:** Everything else about disks in this list is true — only the speed claim inverts reality.
 
 </details>
 
@@ -7358,10 +9185,16 @@
 
 **Answer:** 4. Multitasking
 
-**Explanation:**
+**What this question is asking:** What system capability runs several programs at once.
 
-* **Multitasking:** Multitasking is the capability of an operating system to execute multiple programs simultaneously by switching between them. This allows efficient utilization of CPU and other resources.
-* **Conclusion:** Multitasking is essential for executing multiple programs at the same time.
+**The one fact/formula you need:** Multitasking = the OS shares the CPU among multiple programs concurrently.
+
+**Steps:**
+1. "More than one program at a time" is the definition of multitasking.
+2. Compiling and virtual memory serve other purposes entirely.
+3. Multitasking → option 4.
+
+**Trap:** Virtual memory (option 3) lets programs EXIST beyond RAM limits — it does not run them concurrently.
 
 </details>
 
@@ -7378,10 +9211,16 @@
 
 **Answer:** 3. A program segment where shared resources are accessed
 
-**Explanation:**
+**What this question is asking:** What a critical region is.
 
-* **Critical Region:** A critical region is a segment of code where shared resources are accessed. To prevent race conditions, only one process can execute its critical region at a time.
-* **Conclusion:** The critical region is where shared resources are accessed.
+**The one fact/formula you need:** Critical region = the program segment where SHARED RESOURCES are accessed.
+
+**Steps:**
+1. Not about bugs or crashes (options 1-2) — it is about shared data access.
+2. Enclosing P/V operations (option 4) is how it is PROTECTED, not what it is.
+3. Segment accessing shared resources → option 3.
+
+**Trap:** Same concept as Q165/Q327 but a different option layout here — read the options before answering.
 
 </details>
 
@@ -7398,10 +9237,16 @@
 
 **Answer:** 2. Index
 
-**Explanation:**
+**What this question is asking:** Addressing mode for operands located RELATIVE TO the start of a data structure.
 
-* **Index Addressing Mode:** In index addressing mode, the effective address of the operand is calculated by adding a constant value to the contents of a register (index register). This is useful for accessing elements in arrays or data structures.
-* **Conclusion:** Index addressing mode facilitates access to operands relative to the beginning of a data structure.
+**The one fact/formula you need:** INDEX addressing: base of structure + index = operand location.
+
+**Steps:**
+1. Arrays/records are walked with a base register plus an index.
+2. "Ascending/sorting" (options 1, 3) are not addressing modes; indirect adds a level of pointing.
+3. Index → option 2.
+
+**Trap:** The "relative to the beginning" phrase is indexing's definition (cf. Q243).
 
 </details>
 
@@ -7418,10 +9263,16 @@
 
 **Answer:** 1. Pointer
 
-**Explanation:**
+**What this question is asking:** What a register or memory location holding an operand's EFFECTIVE ADDRESS is called.
 
-* **Pointer:** A pointer is a register or memory location that holds the effective address of an operand. It is used to indirectly access data.
-* **Conclusion:** The register or memory location containing the effective address is called a pointer.
+**The one fact/formula you need:** A POINTER holds an address that points to data.
+
+**Steps:**
+1. Holding an address for indirection = pointer semantics.
+2. An indexed register (option 3) is one specific kind; "pointer" is the general term.
+3. Pointer → option 1.
+
+**Trap:** Don't pick the specific register name — the question asks the general concept.
 
 </details>
 
@@ -7438,10 +9289,16 @@
 
 **Answer:** 1. Re-entrant
 
-**Explanation:**
+**What this question is asking:** How compilers (system programs) are designed for safe repeated use.
 
-* **Re-entrant Programs:** Re-entrant programs can be interrupted in the middle of execution and called again before the previous execution completes. This is essential for system programs like compilers to handle multiple users or tasks.
-* **Conclusion:** System programs like compilers are designed to be re-entrant.
+**The one fact/formula you need:** System programs like compilers are designed to be REENTRANT (shareable, cannot be corrupted by concurrent use).
+
+**Steps:**
+1. Many users may invoke one copy of the compiler concurrently.
+2. Reentrant code is read-only during execution, so re-entry is safe.
+3. Reentrant → option 1.
+
+**Trap:** "Recursive" (option 4) is a program property (calling itself) — not about safe sharing.
 
 </details>
 
@@ -7458,10 +9315,16 @@
 
 **Answer:** 3. Spooler
 
-**Explanation:**
+**What this question is asking:** Software that creates a job queue.
 
-* **Spooler:** A spooler is a software component that manages job queues, particularly for printing or other I/O operations. It allows multiple jobs to be queued and processed sequentially.
-* **Conclusion:** A spooler creates and manages job queues.
+**The one fact/formula you need:** A SPOOLER builds and manages job queues (SIMULTANEOUS PERIPHERAL OPERATIONS ON-LINE).
+
+**Steps:**
+1. Queued jobs wait on disk until a peripheral is free.
+2. Drives and interpreters don't queue jobs; linkage editors join modules.
+3. Spooler → option 3.
+
+**Trap:** The spooler's name hides its job-queue role — remember SPOOL = peripheral job queue.
 
 </details>
 
@@ -7478,10 +9341,16 @@
 
 **Answer:** 1. Carelessness by users
 
-**Explanation:**
+**What this question is asking:** The most common security failure.
 
-* **Security Failures:** The most common security failures are caused by human errors, such as weak passwords, sharing credentials, or falling for phishing attacks.
-* **Conclusion:** User carelessness is the primary cause of security failures.
+**The one fact/formula you need:** USER CARELESSNESS is the most common security failure.
+
+**Steps:**
+1. Weak passwords, shared credentials, and phishing are human errors.
+2. Technology gaps (option 4) matter but rank below human factors.
+3. Carelessness by users → option 1.
+
+**Trap:** The tempting "insufficient technology" answer loses to the human-factor reality every security survey cites.
 
 </details>
 
@@ -7498,10 +9367,16 @@
 
 **Answer:** 3. Allows only the correct receiver to decode the data
 
-**Explanation:**
+**What this question is asking:** Who can decode data in public key encryption.
 
-* **Public Key Encryption:** In public key encryption, the sender uses the receiver's public key to encrypt the data, and only the receiver's private key can decrypt it. This ensures that only the intended receiver can decode the data.
-* **Conclusion:** Public key encryption ensures secure communication by allowing only the correct receiver to decode the data.
+**The one fact/formula you need:** Sender encrypts with the RECEIVER's public key; only the receiver's PRIVATE key decrypts.
+
+**Steps:**
+1. Anyone could ENCRYPT (public keys are public) — but decoding needs the private key.
+2. The private key exists only at the intended receiver.
+3. Only the correct receiver can decode → option 3.
+
+**Trap:** "Anyone can decode" (option 1) confuses the public ENCRYPTION key with the secret DECRYPTION key.
 
 </details>
 
@@ -7518,10 +9393,16 @@
 
 **Answer:** 4. Only allowed to the operating system
 
-**Explanation:**
+**What this question is asking:** What supervisor state is.
 
-* **Supervisor State:** The supervisor state (or kernel mode) is a privileged mode of operation where the operating system can execute instructions that are not available to user programs. It is used for critical tasks like memory management and I/O operations.
-* **Conclusion:** The supervisor state is restricted to the operating system.
+**The one fact/formula you need:** Supervisor state (kernel mode) is reserved for the OPERATING SYSTEM only.
+
+**Steps:**
+1. Privileged instructions run only in this mode.
+2. User programs run in user mode and must trap to request OS services.
+3. Only allowed to the operating system → option 4.
+
+**Trap:** It IS entered for I/O (option 3) — but through controlled traps, and the defining fact is OS-exclusive access.
 
 </details>
 
@@ -7538,10 +9419,16 @@
 
 **Answer:** 1. May cause a high I/O rate
 
-**Explanation:**
+**What this question is asking:** What a high paging rate indicates.
 
-* **High Paging Rate:** A high paging rate indicates frequent page faults, which require data to be read from or written to secondary storage. This increases the I/O rate and can degrade system performance.
-* **Conclusion:** A high paging rate may lead to increased I/O activity.
+**The one fact/formula you need:** High paging rate → frequent faults → HIGH I/O RATE (pages fetched from disk).
+
+**Steps:**
+1. Each fault costs a disk read — paging rate directly drives I/O volume.
+2. It does not keep the system running well (option 2); it degrades it.
+3. May cause a high I/O rate → option 1.
+
+**Trap:** "Always creates a slow system" (option 4) overstates — the keyed claim is the I/O consequence; severe cases thrash (cf. Q413).
 
 </details>
 
@@ -7558,10 +9445,16 @@
 
 **Answer:** 1. FIFO
 
-**Explanation:**
+**What this question is asking:** Round robin is the preemptive version of which algorithm.
 
-* **Round Robin Scheduling:** Round robin scheduling is a preemptive version of FIFO (First-In-First-Out) scheduling. Each process is given a fixed time slice (quantum) to execute, and the CPU switches between processes after each quantum.
-* **Conclusion:** Round robin is the preemptive version of FIFO.
+**The one fact/formula you need:** Round robin = preemptive FIFO (queue order kept, but each job gets only a quantum).
+
+**Steps:**
+1. Jobs still enter and are served in arrival order.
+2. The quantum timer PREEMPTS each job mid-service — that's the added pre-emption.
+3. FIFO → option 1.
+
+**Trap:** FCFS (option 3) is the NON-preemptive name for the same ordering — the question asks which algorithm RR extends.
 
 </details>
 
@@ -7580,21 +9473,16 @@
 
 **Answer:** 4. 128
 
-**Explanation:**
+**What this question is asking:** Number of pages in a virtual address space with 12-bit addresses and 0.5 KB pages.
 
-* **Virtual Address Space:** The virtual address space is determined by the number of bits in the virtual address. For 12 bits, the total addressable space is:
+**The one fact/formula you need:** Pages = total address space ÷ page size = 2^12 bytes ÷ 512 bytes.
 
-  
-  2¹² = 4096  bytes
-  
-* **Page Size:** The page size is 0.5 KB (512 bytes). The number of pages is:
+**Steps:**
+1. 12-bit virtual address = 4096 bytes of addressable space.
+2. Page size 0.5 KB = 512 bytes → 4096 ÷ 512 = 8 pages.
+3. The true answer (8) is not even among the options, and the printed key (128) is wrong — the KEY IS BROKEN; see the ⚠️ note above.
 
-  
-  4096/512 = 8
-  
-* **Conclusion:** The number of pages is 8 (assuming a typo in the question).
-
-(Note: this explanation is unreliable — see warning above.)
+**Trap:** Do not memorize 128 — the division gives 8; the question's options and key are both defective.
 
 </details>
 
@@ -7611,10 +9499,16 @@
 
 **Answer:** 2. Worst fit
 
-**Explanation:**
+**What this question is asking:** Placement strategy using the LARGEST available hole.
 
-* **Worst Fit:** The worst fit strategy allocates the largest available hole in memory to a process. This can lead to inefficient memory utilization but may reduce fragmentation in some cases.
-* **Conclusion:** Worst fit places a program in the largest available hole.
+**The one fact/formula you need:** WORST FIT takes the biggest hole.
+
+**Steps:**
+1. Best fit (option 1) takes the smallest that fits; first fit (option 3) the first big enough.
+2. The stem explicitly says "largest available hole".
+3. Worst fit → option 2.
+
+**Trap:** Worst fit's "worst" = worst leftover strategy, NOT the search order — mirror of Q255.
 
 </details>
 
@@ -7631,10 +9525,16 @@
 
 **Answer:** 2. 2
 
-**Explanation:**
+**What this question is asking:** How many processes Dekker's algorithm implements mutual exclusion for.
 
-* **Dekker’s Algorithm:** Dekker’s algorithm is a mutual exclusion algorithm designed for two processes. It ensures that only one process can enter the critical section at a time.
-* **Conclusion:** Dekker’s algorithm works for two processes.
+**The one fact/formula you need:** Dekker's algorithm is a TWO-PROCESS mutual exclusion algorithm.
+
+**Steps:**
+1. It alternates flags and turns between exactly two processes.
+2. It does not generalize to 3+ (Peterson's algorithm does).
+3. Two processes → option 2.
+
+**Trap:** Don't confuse with Peterson's algorithm — Dekker's is strictly for 2.
 
 </details>
 
@@ -7651,10 +9551,16 @@
 
 **Answer:** 2. Scan
 
-**Explanation:**
+**What this question is asking:** Disk arm sweeps back and forth servicing requests along the way.
 
-* **SCAN Algorithm:** The SCAN algorithm moves the disk arm in one direction, servicing all requests in its path, and then reverses direction. This reduces seek time and improves efficiency.
-* **Conclusion:** The SCAN algorithm causes the disk arm to move back and forth.
+**The one fact/formula you need:** SCAN (elevator) moves the arm in one direction, servicing requests, reverses at the disk edge.
+
+**Steps:**
+1. FCFS serves in arrival order with zig-zag jumps; SSTF picks the nearest request.
+2. The described back-and-forth sweep IS the SCAN/elevator algorithm.
+3. SCAN → option 2.
+
+**Trap:** SSTF (option 3) minimizes each seek individually but never sweeps systematically.
 
 </details>
 
@@ -7671,10 +9577,16 @@
 
 **Answer:** 3. Gives each task the same chance at the processor
 
-**Explanation:**
+**What this question is asking:** What round-robin scheduling does.
 
-* **Round Robin Scheduling:** Round robin scheduling provides fair CPU allocation by giving each task an equal time slice (quantum). This ensures that all tasks get an equal chance to execute.
-* **Conclusion:** Round robin gives each task the same chance at the processor.
+**The one fact/formula you need:** Round robin gives each task the SAME CHANCE (equal time quantum) at the processor.
+
+**Steps:**
+1. Fairness = equal slices for everyone (cf. Q70, Q328).
+2. It is simple to implement (option 2 false) and doesn't favor processor-bound tasks (option 4 false).
+3. Same chance at the processor → option 3.
+
+**Trap:** Quicker access for interactive tasks (option 1) sounds nice but RR is deliberately BLIND — equal slices regardless of task type.
 
 </details>
 
@@ -7691,10 +9603,16 @@
 
 **Answer:** 4. Allows processes to synchronize activity
 
-**Explanation:**
+**What this question is asking:** What inter-process communication does.
 
-* **Inter-Process Communication (IPC):** IPC allows processes to communicate and synchronize their activities. Common IPC mechanisms include shared memory, message passing, and pipes.
-* **Conclusion:** IPC enables process synchronization.
+**The one fact/formula you need:** IPC allows processes to SYNCHRONIZE their activity (and exchange data).
+
+**Steps:**
+1. It is not required for ALL processes (option 1) — independent processes never communicate.
+2. Disk drives (option 2) are storage, not the IPC channel; shared memory/messages/pipes are.
+3. Allows processes to synchronize → option 4.
+
+**Trap:** "Never necessary" (option 3) is too absolute — cooperating processes REQUIRE IPC.
 
 </details>
 
@@ -7711,10 +9629,16 @@
 
 **Answer:** 3. The creation of a new process
 
-**Explanation:**
+**What this question is asking:** What the fork system call does.
 
-* **Fork:** The fork system call creates a new process by duplicating the existing process. The new process is called the child process, and the original process is called the parent process.
-* **Conclusion:** Fork is used to create a new process.
+**The one fact/formula you need:** FORK creates a NEW PROCESS (child, duplicating the parent).
+
+**Steps:**
+1. It is process creation, not dispatching or job creation.
+2. The child continues from the fork point; the parent returns separately.
+3. Creation of a new process → option 3.
+
+**Trap:** "New job" (option 2) suggests batch job submission — fork is a PROCESS-level system call.
 
 </details>
 
@@ -7731,10 +9655,16 @@
 
 **Answer:** 3. A task
 
-**Explanation:**
+**What this question is asking:** Another name for a process.
 
-* **Process:** A process is an instance of a program in execution. It is also referred to as a task in some contexts.
-* **Conclusion:** A process is another name for a task.
+**The one fact/formula you need:** Process = TASK (an instance of execution with its own state).
+
+**Steps:**
+1. "Job" evokes batch-era packaging; paging and the dispatcher are different concepts.
+2. In scheduling contexts, process and task are synonyms.
+3. A task → option 3.
+
+**Trap:** The dispatcher (option 4) RUNS tasks — it is not one.
 
 </details>
 
@@ -7751,10 +9681,16 @@
 
 **Answer:** 2. Assembler or translator
 
-**Explanation:**
+**What this question is asking:** Who generates the relocation bits used by a relocating loader.
 
-* **Relocation Bits:** Relocation bits are generated by the assembler or translator to indicate which parts of the program need to be adjusted during loading.
-* **Conclusion:** The assembler or translator generates relocation bits.
+**The one fact/formula you need:** The ASSEMBLER/TRANSLATOR marks relocatable addresses with relocation bits at translation time.
+
+**Steps:**
+1. Only the translator knows which addresses are absolute vs relative.
+2. It flags them so the loader knows what to adjust.
+3. Assembler or translator → option 2.
+
+**Trap:** The loader CONSUMES the bits — the assembler/translator GENERATES them.
 
 </details>
 
@@ -7771,10 +9707,16 @@
 
 **Answer:** 3. Allows programs to be written more easily
 
-**Explanation:**
+**What this question is asking:** What device independence does.
 
-* **Device Independence:** Device independence allows programs to interact with devices without needing to know the specific details of the hardware. This simplifies programming and improves portability.
-* **Conclusion:** Device independence makes programming easier.
+**The one fact/formula you need:** Device independence lets programs be written EASIER — without knowing device specifics.
+
+**Steps:**
+1. The OS presents a uniform interface; programs ignore hardware details.
+2. Devices don't all look identical to the OS (option 2) — drivers still differ.
+3. Programs are written more easily → option 3.
+
+**Trap:** "Makes all devices look the same" (option 2) overstates — independence is at the PROGRAM interface level.
 
 </details>
 
@@ -7791,10 +9733,16 @@
 
 **Answer:** 4. Becoming more common
 
-**Explanation:**
+**What this question is asking:** What is true about user-friendly systems.
 
-* **User-Friendly Systems:** Modern operating systems and applications are designed to be user-friendly, with intuitive interfaces and features that make them accessible to a wide range of users.
-* **Conclusion:** User-friendly systems are increasingly common.
+**The one fact/formula you need:** They are BECOMING MORE COMMON.
+
+**Steps:**
+1. Not required for object-oriented programming (option 1).
+2. Not easy to develop (option 2) and not the mainframe tradition (option 3).
+3. The trend is toward more user-friendly systems → option 4.
+
+**Trap:** Mainframes historically had command-line interfaces — friendliness is a GROWING trait, not an old one.
 
 </details>
 
@@ -7811,10 +9759,16 @@
 
 **Answer:** 2. The order in which disk access requests must be serviced
 
-**Explanation:**
+**What this question is asking:** What disk scheduling decides.
 
-* **Disk Scheduling:** Disk scheduling determines the order in which disk access requests are serviced to minimize seek time and improve performance.
-* **Conclusion:** Disk scheduling focuses on the order of disk access requests.
+**The one fact/formula you need:** Disk scheduling decides the ORDER in which access requests are serviced.
+
+**Steps:**
+1. It picks which pending request goes next (seek optimization).
+2. File locations are decided by the file system, not the scheduler.
+3. Order of servicing requests → option 2.
+
+**Trap:** Option 1 ("which disk") confuses drives — scheduling is within ONE device's request queue.
 
 </details>
 
@@ -7831,10 +9785,16 @@
 
 **Answer:** 1. Assembler
 
-**Explanation:**
+**What this question is asking:** Translator that converts assembly language to object code.
 
-* **Assembler:** An assembler converts assembly language programs into machine code (object programs).
-* **Conclusion:** The assembler translates assembly language to object code.
+**The one fact/formula you need:** ASSEMBLER: assembly language in, object (machine) code out.
+
+**Steps:**
+1. High-level input would mean a compiler; the stem says assembly language.
+2. The macro processor expands macros; the linker joins objects.
+3. Assembler → option 1.
+
+**Trap:** Compiler (option 3) takes HIGH-LEVEL language — the input here is assembly.
 
 </details>
 
@@ -7851,10 +9811,16 @@
 
 **Answer:** 2. Is mostly used by financial networks
 
-**Explanation:**
+**What this question is asking:** Where data encryption is mostly used.
 
-* **Data Encryption:** Data encryption is widely used in financial networks to protect sensitive information during transmission.
-* **Conclusion:** Financial networks heavily rely on data encryption.
+**The one fact/formula you need:** Encryption is mostly used by FINANCIAL networks.
+
+**Steps:**
+1. Money transfers demand confidentiality in transit.
+2. Private installations CAN use it (option 3 false) and interception IS possible (option 4 false).
+3. Financial networks → option 2.
+
+**Trap:** Public networks (option 1) also encrypt, but the bank keys financial networks as the primary domain.
 
 </details>
 
@@ -7871,10 +9837,16 @@
 
 **Answer:** 2. Is used for analyzing device busy problems
 
-**Explanation:**
+**What this question is asking:** What seeks analysis is used for.
 
-* **Seeks Analysis:** Seeks analysis is used to study and optimize disk access patterns, particularly to address device busy problems.
-* **Conclusion:** Seeks analysis helps analyze device busy problems.
+**The one fact/formula you need:** Seeks analysis diagnoses DEVICE-BUSY problems (disk arm contention).
+
+**Steps:**
+1. Seeks are disk-arm movements; analyzing them shows device overload.
+2. Paging problems and control-unit busy are different analyses.
+3. Device busy problems → option 2.
+
+**Trap:** The name suggests paging — but SEEKS belong to disk DEVICE analysis.
 
 </details>
 
@@ -7891,10 +9863,16 @@
 
 **Answer:** 3. Allows each program in turn to use the memory
 
-**Explanation:**
+**What this question is asking:** What swapping does.
 
-* **Swapping:** Swapping allows multiple programs to share memory by moving them between main memory and secondary storage. Each program gets a turn to use the memory.
-* **Conclusion:** Swapping enables programs to take turns using memory.
+**The one fact/formula you need:** Swapping lets EACH PROGRAM IN TURN use memory (others swapped out to disk).
+
+**Steps:**
+1. One program is resident at a time in the swapped region.
+2. Not many simultaneously (option 2) — that's multiprogramming; overlays also work with swapping (option 4 false).
+3. Each program in turn → option 3.
+
+**Trap:** Swapping and multiprogramming are different density strategies — swapping SEQUENCES programs through memory.
 
 </details>
 
@@ -7911,10 +9889,16 @@
 
 **Answer:** 2. Dispatch tasks according to execution characteristics
 
-**Explanation:**
+**What this question is asking:** What feedback queues do.
 
-* **Feedback Queue:** A feedback queue is a scheduling mechanism that adjusts the priority of tasks based on their execution history. Tasks that use too much CPU time are moved to lower-priority queues.
-* **Conclusion:** Feedback queues dispatch tasks based on execution characteristics.
+**The one fact/formula you need:** Feedback queues dispatch tasks according to their EXECUTION CHARACTERISTICS (history-based priority adjustment).
+
+**Steps:**
+1. Tasks that use full quanta drop to lower queues (multilevel feedback).
+2. This adapts scheduling to observed behavior.
+3. Dispatch by execution characteristics → option 2.
+
+**Trap:** It is not specifically for real-time favoring (option 3) — it is adaptive, behavior-driven scheduling.
 
 </details>
 
@@ -7931,10 +9915,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** VSAM file organization components.
 
-* **VSAM File Organization:** VSAM (Virtual Storage Access Method) supports multiple file organizations, including relative record, entry sequential, and keyed sequential data sets.
-* **Conclusion:** All the given options are components of VSAM file organization.
+**The one fact/formula you need:** VSAM supports ENTRY-SEQUENCED, KEY-SEQUENCED, and RELATIVE-RECORD datasets — all three.
+
+**Steps:**
+1. KSDS sorts by key; ESDS is sequential; RRDS addresses by record number.
+2. All are legitimate VSAM organizations.
+3. All of the above → option 4.
+
+**Trap:** Naming only keyed-sequential (option 3) is too narrow — VSAM spans all three.
 
 </details>
 
@@ -7951,10 +9941,16 @@
 
 **Answer:** 1. Relative organization
 
-**Explanation:**
+**What this question is asking:** File structure that numbers records from zero relative to a base.
 
-* **Relative Organization:** In relative file organization, records are accessed using relative record numbers, starting from zero.
-* **Conclusion:** Relative organization redefines the first record at a base of zero.
+**The one fact/formula you need:** RELATIVE ORGANIZATION: records accessed by relative record number.
+
+**Steps:**
+1. Record number = position relative to the start (base).
+2. Keyed/hashed files locate by CONTENT, not position.
+3. Relative organization → option 1.
+
+**Trap:** "Redefines its first record at a base of zero" = numbering from the start — that's relative addressing.
 
 </details>
 
@@ -7971,10 +9967,16 @@
 
 **Answer:** 4. Should be chosen to match the data characteristics
 
-**Explanation:**
+**What this question is asking:** How file record length should be chosen.
 
-* **File Record Length:** The record length should be chosen based on the characteristics of the data being stored. Fixed or variable record lengths can be used depending on the application.
-* **Conclusion:** Record length should match data characteristics.
+**The one fact/formula you need:** Record length should MATCH THE DATA CHARACTERISTICS.
+
+**Steps:**
+1. Neither always-fixed (option 1) nor always-variable (option 2) is universal.
+2. File size (option 3) doesn't determine record length.
+3. Choose to match the data → option 4.
+
+**Trap:** The absolute words "always" in options 1-2 are the giveaway — design follows the data.
 
 </details>
 
@@ -7991,10 +9993,16 @@
 
 **Answer:** 4. Saves only files that have recently changed
 
-**Explanation:**
+**What this question is asking:** What an incremental backup saves.
 
-* **Incremental Backup:** An incremental backup saves only the files that have changed since the last backup. This reduces the amount of data to be backed up and speeds up the process.
-* **Conclusion:** Incremental backups save only recently changed files.
+**The one fact/formula you need:** Incremental backup saves ONLY FILES CHANGED SINCE THE LAST BACKUP.
+
+**Steps:**
+1. Full (image) backups save everything; incrementals save deltas.
+2. That keeps tapes small and backups fast.
+3. Only recently changed files → option 4.
+
+**Trap:** "Saves all files" (option 3) is the FULL backup — incremental is the change-only cousin.
 
 </details>
 
@@ -8011,10 +10019,16 @@
 
 **Answer:** 1. Program or source library
 
-**Explanation:**
+**What this question is asking:** What partitioned data sets are most used for.
 
-* **Partitioned Data Set (PDS):** A PDS is commonly used to store program source code or libraries. It allows multiple members (files) to be stored within a single dataset.
-* **Conclusion:** PDS is primarily used for program or source libraries.
+**The one fact/formula you need:** PDS: storing PROGRAM/SOURCE LIBRARIES (many members in one dataset).
+
+**Steps:**
+1. Libraries of related programs need grouped storage — PDS provides it.
+2. Backup data and ISAM files use other structures.
+3. Program or source library → option 1.
+
+**Trap:** PDS is a LIBRARY container — think of it as a folder of program members.
 
 </details>
 
@@ -8031,10 +10045,16 @@
 
 **Answer:** 3. Varies in difficulty between systems
 
-**Explanation:**
+**What this question is asking:** What is true about system generation (sysgen).
 
-* **System Generation:** System generation (sysgen) is the process of configuring and installing an operating system. The difficulty of sysgen varies depending on the complexity of the system and the hardware.
-* **Conclusion:** System generation difficulty varies between systems.
+**The one fact/formula you need:** Sysgen difficulty VARIES BETWEEN SYSTEMS.
+
+**Steps:**
+1. Some systems generate trivially; complex ones need deep configuration.
+2. Neither "always simple" (option 1) nor "always difficult" (option 2) holds.
+3. Varies in difficulty → option 3.
+
+**Trap:** Absolute statements about sysgen are wrong — it depends entirely on the target system.
 
 </details>
 
@@ -8051,10 +10071,16 @@
 
 **Answer:** 3. Must be “loaded” before execution
 
-**Explanation:**
+**What this question is asking:** What is true about object code.
 
-* **Object Code:** Object code is the output of a compiler or assembler. It is not directly executable and must be linked and loaded into memory before execution.
-* **Conclusion:** Object code requires loading before execution.
+**The one fact/formula you need:** Object code must be LOADED before execution (and linked if multi-module).
+
+**Steps:**
+1. It is not directly executable (option 1 false).
+2. BOTH compilers and assemblers produce it (option 2 false).
+3. Loading precedes execution → option 3.
+
+**Trap:** "Ready to execute" (option 1) is the classic misconception — the loader step is mandatory.
 
 </details>
 
@@ -8071,10 +10097,16 @@
 
 **Answer:** 2. Used in all major commercial operating systems
 
-**Explanation:**
+**What this question is asking:** What is true about virtual memory.
 
-* **Virtual Memory:** Virtual memory is a widely used technique in modern operating systems to manage memory efficiently. It allows processes to use more memory than physically available by swapping data between RAM and secondary storage.
-* **Conclusion:** Virtual memory is used in all major commercial operating systems.
+**The one fact/formula you need:** Virtual memory is used in ALL MAJOR COMMERCIAL operating systems.
+
+**Steps:**
+1. It is not simple to implement (option 1) — page tables, faults, replacement policies.
+2. It IMPROVES memory utilization (option 3 false) by oversubscribing RAM.
+3. Universal in commercial OSs → option 2.
+
+**Trap:** Slow I/O (option 4) is what virtual memory suffers FROM, not what it helps when.
 
 </details>
 
@@ -8091,10 +10123,16 @@
 
 **Answer:** 2. Is necessary on all systems, regardless of how good
 
-**Explanation:**
+**What this question is asking:** What is true about system maintenance.
 
-* **System Maintenance:** System maintenance is essential to ensure the continued performance, security, and reliability of a system. It is necessary for all systems, regardless of their initial quality.
-* **Conclusion:** System maintenance is necessary for all systems.
+**The one fact/formula you need:** Maintenance is NECESSARY on ALL systems, however good they are.
+
+**Steps:**
+1. Software decays: bugs surface, environments change, hardware upgrades.
+2. Well-written systems (option 3) still need it.
+3. Necessary on all systems → option 2.
+
+**Trap:** "Not necessary if well written" (option 3) is the tempting myth — maintenance is universal.
 
 </details>
 
@@ -8111,10 +10149,16 @@
 
 **Answer:** 2. JCL is used only to communicate between systems programmers
 
-**Explanation:**
+**What this question is asking:** Which statement is NOT true.
 
-* **JCL (Job Control Language):** JCL is used to define and control batch jobs in mainframe systems. It is not limited to communication between systems programmers.
-* **Conclusion:** The statement about JCL is not true.
+**The one fact/formula you need:** JCL is NOT just communication between systems programmers — it defines and controls batch jobs for the OS.
+
+**Steps:**
+1. Time sharing IS multiprogramming (option 1 true); batch files ARE command series (option 3 true); OSs DO make hardware usable (option 4 true).
+2. JCL's role is job definition/control (cf. Q299, Q306) — far broader than programmer chatter.
+3. The false statement → option 2.
+
+**Trap:** JCL talks to the OPERATING SYSTEM, not between programmers — scope error is the flaw.
 
 </details>
 
@@ -8131,10 +10175,16 @@
 
 **Answer:** 1. Preemptive scheduling
 
-**Explanation:**
+**What this question is asking:** The strategy of temporarily suspending logically runnable processes.
 
-* **Preemptive Scheduling:** Preemptive scheduling allows the operating system to temporarily suspend a running process and allocate the CPU to another process. This ensures fair CPU allocation and responsiveness.
-* **Conclusion:** Preemptive scheduling allows processes to be temporarily suspended.
+**The one fact/formula you need:** PREEMPTIVE scheduling: the OS can suspend a running process at will.
+
+**Steps:**
+1. "Temporarily suspended" without finishing = preemption.
+2. SJF/FCFS/non-preemptive schemes let processes run to completion or block voluntarily.
+3. Preemptive scheduling → option 1.
+
+**Trap:** The key contrast: preemptive = involuntary suspension; non-preemptive = run until done or blocked.
 
 </details>
 
@@ -8151,10 +10201,16 @@
 
 **Answer:** 4. Inquiries to see if a terminal has any transaction to send
 
-**Explanation:**
+**What this question is asking:** What "polling" means.
 
-* **Polling:** Polling is a process where the CPU repeatedly checks the status of devices (e.g., terminals) to see if they have data to send or receive.
-* **Conclusion:** Polling involves inquiring about device status.
+**The one fact/formula you need:** Polling = repeatedly INQUIRING devices (terminals) whether they have data to send.
+
+**Steps:**
+1. The CPU checks each device in turn — no interrupt, just asking.
+2. It is not error correction or analysis.
+3. Inquiries to see if a terminal has a transaction → option 4.
+
+**Trap:** Interrupts are the alternative — polling is the "ask everyone" strategy that wastes cycles.
 
 </details>
 
@@ -8171,10 +10227,16 @@
 
 **Answer:** 3. Sectors
 
-**Explanation:**
+**What this question is asking:** What magnetic disk tracks are subdivided into.
 
-* **Sectors:** A magnetic disk is divided into concentric tracks, which are further subdivided into sectors. Each sector stores a fixed amount of data.
-* **Conclusion:** Tracks are subdivided into sectors.
+**The one fact/formula you need:** Tracks are subdivided into SECTORS (the smallest addressable unit).
+
+**Steps:**
+1. Each track splits into fixed-size sectors holding one block each.
+2. Zones/periods/groups are not the subdivision term.
+3. Sectors → option 3.
+
+**Trap:** Sector = track slice; cylinder = the same track position across all surfaces (different concept).
 
 </details>
 
@@ -8191,10 +10253,16 @@
 
 **Answer:** 4. The language which communicates with the computer using only the binary digits 1 and 0
 
-**Explanation:**
+**What this question is asking:** What is true for machine language.
 
-* **Machine Language:** Machine language consists of binary instructions that the computer's processor can execute directly. It uses only 1s and 0s to represent instructions and data.
-* **Conclusion:** Machine language communicates with the computer using binary digits.
+**The one fact/formula you need:** Machine language communicates using ONLY BINARY DIGITS 1 and 0.
+
+**Steps:**
+1. Options 1-3 describe algorithms/flowcharts, not languages.
+2. The CPU executes binary instructions directly.
+3. Binary 1s and 0s language → option 4.
+
+**Trap:** "Sequence of instructions solving a problem" (option 3) defines an ALGORITHM (cf. Q324).
 
 </details>
 
@@ -8211,10 +10279,16 @@
 
 **Answer:** 3. Pages out pages that have been least used recently
 
-**Explanation:**
+**What this question is asking:** What the LRU algorithm pages out.
 
-* **LRU Algorithm:** The Least Recently Used (LRU) page replacement algorithm replaces the page that has not been used for the longest time.
-* **Conclusion:** LRU pages out the least recently used pages.
+**The one fact/formula you need:** LRU evicts the LEAST RECENTLY USED page.
+
+**Steps:**
+1. "Used recently" pages (option 1) are exactly the ones LRU KEEPS.
+2. Least-used-recently = the page untouched for the longest time.
+3. Pages least used recently → option 3.
+
+**Trap:** Option 2's wording is close but option 3 is the bank's precise LRU phrasing — pick the direct match.
 
 </details>
 
@@ -8231,10 +10305,16 @@
 
 **Answer:** 1. Creates a load module
 
-**Explanation:**
+**What this question is asking:** What a linker does.
 
-* **Linker:** A linker combines object modules into a single load module, resolving external references and preparing the program for execution.
-* **Conclusion:** The linker creates a load module.
+**The one fact/formula you need:** The linker CREATES A LOAD MODULE (cf. Q334).
+
+**Steps:**
+1. It joins object modules and resolves external references.
+2. It runs BEFORE the loader (option 3 false) and is not skipped by good compilers (option 4 false).
+3. Creates a load module → option 1.
+
+**Trap:** Same fact as Q334 with different option positions — always re-read which option number holds what.
 
 </details>
 
@@ -8251,10 +10331,16 @@
 
 **Answer:** 2. Synchronize access to global resources
 
-**Explanation:**
+**What this question is asking:** What global locks synchronize.
 
-* **Global Locks:** Global locks are used to synchronize access to shared resources that are accessed by multiple processes or threads.
-* **Conclusion:** Global locks synchronize access to global resources.
+**The one fact/formula you need:** Global locks synchronize access to GLOBAL (system-wide shared) resources.
+
+**Steps:**
+1. "Global" in the name matches "global" in the answer.
+2. They don't prevent access (option 4) — they ORDER it.
+3. Synchronize access to global resources → option 2.
+
+**Trap:** Local locks handle per-node resources — the global lock spans the whole system.
 
 </details>
 
@@ -8271,10 +10357,16 @@
 
 **Answer:** 3. Control splits
 
-**Explanation:**
+**What this question is asking:** How VSAM dynamically allocates storage areas.
 
-* **VSAM Dynamic Allocation:** VSAM uses control splits to dynamically allocate storage areas when the dataset grows.
-* **Conclusion:** Control splits enable dynamic allocation in VSAM files.
+**The one fact/formula you need:** VSAM uses CONTROL SPLITS when datasets grow.
+
+**Steps:**
+1. A full CI (control interval) forces a split, redistributing records.
+2. Hashing and overflow areas handle other needs; relative recording is an organization.
+3. Control splits → option 3.
+
+**Trap:** Overflow areas (option 2) absorb transient growth — the STRUCTURAL reallocation is the control split.
 
 </details>
 
@@ -8291,10 +10383,16 @@
 
 **Answer:** 3. There is no need for an address, i.e., the data is used as an address
 
-**Explanation:**
+**What this question is asking:** What characterizes associative memory.
 
-* **Associative Memory:** Associative memory (or content-addressable memory) allows data to be accessed based on its content rather than a specific address.
-* **Conclusion:** Associative memory uses data as an address.
+**The one fact/formula you need:** Associative (content-addressable) memory: NO ADDRESS NEEDED — the DATA ITSELF is matched.
+
+**Steps:**
+1. Lookup is by content, in parallel across all cells (cf. Q256).
+2. CPU/user-supplied addresses (options 1-2) describe ordinary RAM.
+3. Data used as its own address → option 3.
+
+**Trap:** Sequential access (option 4) is the exact opposite — associative lookup is parallel.
 
 </details>
 
@@ -8311,10 +10409,16 @@
 
 **Answer:** 2. Is less secure than end-to-end encryption
 
-**Explanation:**
+**What this question is asking:** How link encryption compares to end-to-end encryption.
 
-* **Link Encryption:** Link encryption encrypts data only over a specific link (e.g., between two nodes). It is less secure than end-to-end encryption, which encrypts data from the source to the destination.
-* **Conclusion:** Link encryption is less secure than end-to-end encryption.
+**The one fact/formula you need:** Link encryption is LESS SECURE than end-to-end (data is exposed at every intermediate node).
+
+**Steps:**
+1. Link encryption protects only hop-by-hop; each router decrypts and re-encrypts.
+2. End-to-end protects the whole path — source to destination.
+3. Less secure → option 2.
+
+**Trap:** "More secure" (option 1) inverts it — intermediate nodes see plaintext under link encryption.
 
 </details>
 
@@ -8331,10 +10435,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Characteristics of an operating system.
 
-* **Operating System Characteristics:** An operating system manages resources, memory, and error recovery, among other tasks.
-* **Conclusion:** All the given options are characteristics of an operating system.
+**The one fact/formula you need:** OS characteristics include resource management, memory management, AND error recovery.
+
+**Steps:**
+1. Each listed item is a genuine OS responsibility (cf. Q329).
+2. None is excluded.
+3. All of the above → option 4.
+
+**Trap:** Error recovery (option 3) is easy to overlook — handling failures is squarely an OS job.
 
 </details>
 
@@ -8351,10 +10461,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What accesses files can have.
 
-* **File Access:** Files can have various access permissions, including read, write, and copy access.
-* **Conclusion:** Files can have all the given access types.
+**The one fact/formula you need:** Files can have read, write, and copy access — all listed.
+
+**Steps:**
+1. Read and write are the core permissions.
+2. Copy (duplicate) access is also a valid file operation.
+3. All of the above → option 4.
+
+**Trap:** All three are legitimate — no exclusion applies.
 
 </details>
 
@@ -8371,10 +10487,16 @@
 
 **Answer:** 3. Data set
 
-**Explanation:**
+**What this question is asking:** Another name for a file.
 
-* **File:** A file is a collection of related data stored as a single unit. It is also referred to as a data set in some contexts.
-* **Conclusion:** A file is sometimes called a data set.
+**The one fact/formula you need:** A file is also called a DATA SET.
+
+**Steps:**
+1. Mainframe terminology equates file and dataset.
+2. Input collections and temporary stores are narrower descriptions.
+3. Data set → option 3.
+
+**Trap:** "Program" (option 4) is one SPECIAL kind of file — the general synonym is dataset.
 
 </details>
 
@@ -8391,10 +10513,16 @@
 
 **Answer:** 1. OBJ and .COM or .EXE respectively
 
-**Explanation:**
+**What this question is asking:** MS-DOS extensions for relocatable object files and load modules.
 
-* **MS-DOS File Extensions:** In MS-DOS, relocatable object files have the .OBJ extension, and load modules have the .COM or .EXE extension.
-* **Conclusion:** The correct extensions are .OBJ and .COM/.EXE.
+**The one fact/formula you need:** Object files: .OBJ; load modules: .COM or .EXE.
+
+**Steps:**
+1. .OBJ marks translator output awaiting linking.
+2. .COM/.EXE mark the linked, loadable program.
+3. OBJ and .COM/.EXE respectively → option 1.
+
+**Trap:** Option 2 reverses the pair — O for OBJECT starts with O, and executables END in M/E.
 
 </details>
 
@@ -8411,10 +10539,16 @@
 
 **Answer:** 1. Linker
 
-**Explanation:**
+**What this question is asking:** Who resolves externally defined symbols.
 
-* **Externally Defined Symbols:** The linker resolves references to externally defined symbols by combining object modules and resolving external references.
-* **Conclusion:** The linker resolves externally defined symbols.
+**The one fact/formula you need:** The LINKER resolves external symbol references (cf. Q349).
+
+**Steps:**
+1. Compilers/assemblers produce objects with UNresolved externals.
+2. The linker binds them to definitions in other modules.
+3. Linker → option 1.
+
+**Trap:** Same job as Q349 at a different option position — read carefully which number says linker.
 
 </details>
 
@@ -8431,10 +10565,16 @@
 
 **Answer:** 1. FIFO
 
-**Explanation:**
+**What this question is asking:** Which page replacement policy suffers Belady's anomaly.
 
-* **Belady’s Anomaly:** Belady’s anomaly occurs in the FIFO page replacement algorithm, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Conclusion:** FIFO suffers from Belady’s anomaly.
+**The one fact/formula you need:** Belady's anomaly (more frames → more faults) occurs for FIFO ONLY.
+
+**Steps:**
+1. FIFO's age-based eviction can discard soon-needed pages when frames are added.
+2. LRU/NRU/LFU are stack-ish or frequency-based and don't exhibit it here.
+3. FIFO → option 1.
+
+**Trap:** Same fact as Q69/Q78 — FIFO is the anomaly's home; LRU and Optimal never suffer it.
 
 </details>
 
@@ -8451,10 +10591,16 @@
 
 **Answer:** 1. Hold and wait
 
-**Explanation:**
+**What this question is asking:** The fourth necessary deadlock condition (given mutual exclusion, no-preemption, circular wait).
 
-* **Deadlock Conditions:** The four necessary conditions for deadlock are mutual exclusion, no-preemption, circular wait, and hold and wait.
-* **Conclusion:** Hold and wait is the fourth condition for deadlock.
+**The one fact/formula you need:** The four Coffman conditions: mutual exclusion, hold AND WAIT, no preemption, circular wait.
+
+**Steps:**
+1. Hold-and-wait: processes hold resources while requesting more.
+2. Race conditions and buffer overflows are unrelated.
+3. Hold and wait → option 1.
+
+**Trap:** All four must HOLD SIMULTANEOUSLY for deadlock — breaking ANY one prevents it.
 
 </details>
 
@@ -8471,10 +10617,16 @@
 
 **Answer:** 2. Loader
 
-**Explanation:**
+**What this question is asking:** Program that sets up an executable program in main memory ready to run.
 
-* **Loader:** The loader is responsible for loading an executable program into memory and preparing it for execution.
-* **Conclusion:** The loader sets up the program in memory.
+**The one fact/formula you need:** LOADER: takes the object program and prepares it in memory for execution.
+
+**Steps:**
+1. The assembler produced object code earlier; this step is placement, not translation.
+2. The linker joins modules; the loader does the final memory setup.
+3. Loader → option 2.
+
+**Trap:** Linker (option 3) combines separately compiled modules — the question asks who puts the finished program INTO memory.
 
 </details>
 
@@ -8491,10 +10643,16 @@
 
 **Answer:** 4. Cache memory
 
-**Explanation:**
+**What this question is asking:** What the locality of reference principle justifies.
 
-* **Locality of Reference:** The principle of locality of reference states that programs tend to access the same set of memory locations repeatedly. This justifies the use of cache memory to store frequently accessed data.
-* **Conclusion:** Locality of reference supports the use of cache memory.
+**The one fact/formula you need:** Locality justifies CACHE MEMORY (keep recently/nearby-used items close and fast).
+
+**Steps:**
+1. Programs revisit the same locations — temporal and spatial locality.
+2. Caching exploits exactly that by holding hot data nearby.
+3. Cache memory → option 4.
+
+**Trap:** Virtual memory (option 2) also benefits from locality, but the bank keys CACHE as the classic justification.
 
 </details>
 
@@ -8511,10 +10669,16 @@
 
 **Answer:** 3. Translator
 
-**Explanation:**
+**What this question is asking:** Who provides external symbol and relocation details to the linker.
 
-* **Translator:** The translator (compiler or assembler) generates the relocation list and external symbol table, which are used by the linker to resolve references.
-* **Conclusion:** The translator provides relocation information to the linker.
+**The one fact/formula you need:** The TRANSLATOR (compiler/assembler) emits the symbol tables and relocation maps.
+
+**Steps:**
+1. Only the translator knows all symbols and relocatable spots.
+2. It records them in maps the linker consumes.
+3. Translator → option 3.
+
+**Trap:** The loader comes AFTER linking — the information flows translator → linker → loader.
 
 </details>
 
@@ -8531,10 +10695,17 @@
 
 **Answer:** 1. Allowing jobs to use the processor
 
-**Explanation:**
+**What this question is asking:** What scheduling is.
 
-* **Scheduling:** Scheduling is the process of allocating the CPU to jobs or processes. It ensures that all jobs get a fair share of the processor.
-* **Conclusion:** Scheduling allows jobs to use the processor.
+**The one fact/formula you need:** Scheduling = ALLOWING JOBS TO USE THE PROCESSOR.
+
+**Steps:**
+1. It is deeply tied to performance (option 2 false).
+2. Even uniprocessors need it among competing jobs (option 3 false).
+3. Its goals vary by system purpose (option 4 false).
+4. Allowing jobs to use the processor → option 1.
+
+**Trap:** The other options are all "scheduling is NOT" traps — the positive definition is CPU allocation.
 
 </details>
 
@@ -8551,10 +10722,16 @@
 
 **Answer:** 2. Used for monitoring events as they occur
 
-**Explanation:**
+**What this question is asking:** What real-time systems are used for.
 
-* **Real-Time Systems:** Real-time systems are designed to respond to events as they occur, often within strict time constraints.
-* **Conclusion:** Real-time systems monitor events in real-time.
+**The one fact/formula you need:** Real-time systems MONITOR EVENTS AS THEY OCCUR.
+
+**Steps:**
+1. Deadline-bound response to live events is the core use (cf. Q336, Q348).
+2. Not mainframe-exclusive and not for program analysis.
+3. Monitoring events as they occur → option 2.
+
+**Trap:** "Real-time interactive users" (option 4) muddles time-SHARING with real-time — different goals.
 
 </details>
 
@@ -8578,10 +10755,16 @@
 
 **Answer:** 1. Passwords
 
-**Explanation:**
+**What this question is asking:** The most common systems security method.
 
-* **Passwords:** Passwords are the most common and basic method of securing systems. They are used to authenticate users and restrict access to authorized individuals.
-* **Conclusion:** Passwords are the most widely used security method.
+**The one fact/formula you need:** PASSWORDS are the most common security method.
+
+**Steps:**
+1. Authentication by secret string is the baseline control everywhere.
+2. Firewalls and encryption are stronger but less universal.
+3. Passwords → option 1.
+
+**Trap:** The question asks COMMON, not BEST — firewalls (option 2) win on strength, passwords on prevalence.
 
 </details>
 
@@ -8598,10 +10781,17 @@
 
 **Answer:** 4. Any of the above
 
-**Explanation:**
+**What this question is asking:** What causes poor response times.
 
-* **Poor Response Times:** Poor response times can be caused by a busy processor, high paging rates (thrashing), or high I/O rates, all of which can lead to delays in processing user requests.
-* **Conclusion:** Any of the listed factors can cause poor response times.
+**The one fact/formula you need:** ANY of: busy processor, high paging rates, or high I/O rate can cause poor response.
+
+**Steps:**
+1. CPU saturation delays everything.
+2. Paging storms (thrashing) stall processes on disk (cf. Q360, Q416).
+3. I/O saturation blocks completion.
+4. Any of the above → option 4.
+
+**Trap:** Each cause alone is plausible — the question accepts ANY single one as sufficient.
 
 </details>
 
@@ -8618,10 +10808,16 @@
 
 **Answer:** 4. Disk
 
-**Explanation:**
+**What this question is asking:** Which is a block device.
 
-* **Block Device:** A block device is a storage device that reads and writes data in fixed-size blocks. Disks are examples of block devices.
-* **Conclusion:** Disks are block devices.
+**The one fact/formula you need:** DISK is a block device (fixed-size blocks); mouse/terminals/printer are character devices.
+
+**Steps:**
+1. Block devices transfer whole blocks — storage class.
+2. Character devices stream bytes — human-interface devices.
+3. Disk → option 4.
+
+**Trap:** Printers LOOK storage-ish but stream characters — the block/character split is about transfer granularity.
 
 </details>
 
@@ -8638,10 +10834,17 @@
 
 **Answer:** 2. Compaction does not involve relocation of programs
 
-**Explanation:**
+**What this question is asking:** Which compaction statement is FALSE.
 
-* **Compaction:** Compaction involves relocating programs to consolidate free memory into a single block. It is a form of memory management used to reduce fragmentation.
-* **Conclusion:** Compaction involves relocation of programs.
+**The one fact/formula you need:** Compaction DOES involve RELOCATING programs (moving them to consolidate free space).
+
+**Steps:**
+1. Compaction = garbage collection by moving occupied areas together (options 1, 3 true).
+2. Moving programs changes their addresses — relocation is inherent (option 2 claims it isn't).
+3. The system may need to pause during compaction (option 4 true).
+4. The false statement → option 2.
+
+**Trap:** "Does not involve relocation" inverts reality — every move is a relocation.
 
 </details>
 
@@ -8658,10 +10861,16 @@
 
 **Answer:** 1. The pages belonging to the working set of the programs are in main memory
 
-**Explanation:**
+**What this question is asking:** How to avoid thrashing.
 
-* **Thrashing:** Thrashing occurs when the system spends more time swapping pages in and out of memory than executing processes. Keeping the working set of pages in main memory reduces thrashing.
-* **Conclusion:** Thrashing can be avoided by ensuring the working set is in main memory.
+**The one fact/formula you need:** Keep each process's WORKING SET resident in main memory.
+
+**Steps:**
+1. Thrashing = spending more time swapping than executing (cf. Q275, Q420).
+2. Faster CPU or I/O (options 2-3) just speeds up the swapping, not fixes it.
+3. Working-set pages in memory → option 1.
+
+**Trap:** Hardware speedups mask symptoms — the cure is RESIDENCY (working set model).
 
 </details>
 
@@ -8678,10 +10887,16 @@
 
 **Answer:** 2. Provides a layered, user-friendly interface
 
-**Explanation:**
+**What this question is asking:** What an operating system does.
 
-* **Operating System Functions:** The operating system provides a user-friendly interface and manages resources, but it does not directly link subroutines or enable flowchart drawing.
-* **Conclusion:** The primary role of the OS is to provide a user-friendly interface.
+**The one fact/formula you need:** The OS provides a LAYERED, USER-FRIENDLY INTERFACE.
+
+**Steps:**
+1. Linking subroutines (option 1) is the linker's job.
+2. Drawing flowcharts (option 3) is a design-tool activity.
+3. Layered friendly interface → option 2.
+
+**Trap:** The OS wraps hardware in layers (syscalls, shell, utilities) — that layering IS the interface.
 
 </details>
 
@@ -8698,10 +10913,16 @@
 
 **Answer:** 4. Is waiting for something temporarily unavailable
 
-**Explanation:**
+**What this question is asking:** What a blocked task is doing.
 
-* **Blocked State:** A task in the blocked state is waiting for an event (e.g., I/O completion) or resource to become available.
-* **Conclusion:** A blocked task is waiting for something temporarily unavailable.
+**The one fact/formula you need:** Blocked = WAITING for something temporarily unavailable (I/O, event, resource).
+
+**Steps:**
+1. A blocked task is neither executable nor running (options 1-2 false).
+2. It is NOT in the run queue (option 3) — it sits in a wait queue.
+3. Waiting for something unavailable → option 4.
+
+**Trap:** Blocked vs ready: ready tasks ARE executable (just waiting for CPU); blocked tasks wait for EVENTS.
 
 </details>
 
@@ -8718,10 +10939,16 @@
 
 **Answer:** 4. As several incremental, followed by an image copy
 
-**Explanation:**
+**What this question is asking:** The recommended backup pattern.
 
-* **Backup Strategy:** A common backup strategy is to perform incremental backups regularly and a full image copy periodically. This balances storage requirements and recovery efficiency.
-* **Conclusion:** Incremental backups followed by an image copy is a recommended strategy.
+**The one fact/formula you need:** Several INCREMENTAL backups followed by an IMAGE COPY (full backup).
+
+**Steps:**
+1. Incrementals (cf. Q382) keep daily costs low.
+2. Periodic image copies anchor recovery — restores need a full base.
+3. Incrementals-then-image-copy → option 4.
+
+**Trap:** The reverse order (option 3) leaves too long since the last full copy — incrementals ride ON TOP of image copies.
 
 </details>
 
@@ -8738,10 +10965,17 @@
 
 **Answer:** 2. Thrashing is a natural consequence of virtual memory systems
 
-**Explanation:**
+**What this question is asking:** Which statement is TRUE.
 
-* **Thrashing:** Thrashing occurs when the system spends more time swapping pages than executing processes. It is a potential issue in virtual memory systems.
-* **Conclusion:** Thrashing is a natural consequence of virtual memory systems.
+**The one fact/formula you need:** Thrashing IS a natural consequence of virtual memory systems.
+
+**Steps:**
+1. LRU pages out LEAST-recently-used pages, not recently used (option 1 false).
+2. Seek analysis targets DEVICE-busy problems, not control-unit busy (option 3 false, cf. Q376).
+3. Oversubscribed virtual memory can thrash (cf. Q416) — true.
+4. → option 2.
+
+**Trap:** Two near-miss statements are subtly wrong on detail — verify each before trusting "all of the above".
 
 </details>
 
@@ -8758,10 +10992,16 @@
 
 **Answer:** 2. Data flow diagram
 
-**Explanation:**
+**What this question is asking:** Flowchart with predefined symbols showing data flow.
 
-* **Data Flow Diagram:** A data flow diagram (DFD) uses predefined symbols to represent the flow of data in a system.
-* **Conclusion:** A DFD describes data flow in a system.
+**The one fact/formula you need:** DATA FLOW DIAGRAM (DFD) — standardized symbols for data movement (cf. Q316).
+
+**Steps:**
+1. Program flowcharts show CONTROL logic; system flowcharts show processes/files.
+2. DFDs use a predefined symbol set (processes, data stores, flows).
+3. Data flow diagram → option 2.
+
+**Trap:** The "predefined symbols" phrase is DFD's signature — analysts use it at every abstraction level.
 
 </details>
 
@@ -8778,10 +11018,16 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** What pseudo code is, by language category.
 
-* **Pseudo Code:** Pseudo code is an informal way of describing algorithms using a mix of natural language and programming constructs. It is not a formal language.
-* **Conclusion:** Pseudo code is not a machine, high-level, or assembly language.
+**The one fact/formula you need:** Pseudo code is NOT a real language at all — informal algorithm description.
+
+**Steps:**
+1. It is not machine, high-level, or assembly language.
+2. It mixes natural language with programming-like constructs.
+3. None of the above → option 4.
+
+**Trap:** Pseudo code LOOKS like code but is never compiled or executed — it is a design notation.
 
 </details>
 
@@ -8798,10 +11044,16 @@
 
 **Answer:** 1. Compiler
 
-**Explanation:**
+**What this question is asking:** Program that converts high-level language to runnable instructions.
 
-* **Compiler:** A compiler translates high-level language code into machine code that can be executed by a computer.
-* **Conclusion:** A compiler performs this translation.
+**The one fact/formula you need:** COMPILER (cf. Q102, Q246).
+
+**Steps:**
+1. Editors and debuggers don't translate languages.
+2. Whole-program high-level-to-machine conversion is compiling.
+3. Compiler → option 1.
+
+**Trap:** Editors (option 2) edit text; debuggers (option 3) find errors — neither translates.
 
 </details>
 
@@ -8818,10 +11070,16 @@
 
 **Answer:** 2. A FORTRAN program, written for the IBM-PC, is totally different from a FORTRAN program written for execution on the SUN machine
 
-**Explanation:**
+**What this question is asking:** Which FORTRAN statement is NOT true.
 
-* **FORTRAN Portability:** FORTRAN programs are generally portable across different platforms, with minor modifications for system-specific features.
-* **Conclusion:** FORTRAN programs are not "totally different" across platforms.
+**The one fact/formula you need:** FORTRAN is PORTABLE — an IBM-PC FORTRAN program is NOT totally different from a SUN one.
+
+**Steps:**
+1. FORTRAN IS high-level (option 1 true) and standard for scientific computing (option 3 true).
+2. Portability means the same source compiles (with minor tweaks) anywhere — "totally different" is false.
+3. The false statement → option 2.
+
+**Trap:** High-level languages abstract hardware — the "totally different" claim breaks that promise.
 
 </details>
 
@@ -8838,10 +11096,16 @@
 
 **Answer:** 2. 1
 
-**Explanation:**
+**What this question is asking:** Semaphore initial value that admits only ONE process to the critical section.
 
-* **Semaphore Initialization:** A semaphore initialized to 1 allows only one process to enter the critical section at a time, enforcing mutual exclusion.
-* **Conclusion:** The initial value of the semaphore is 1.
+**The one fact/formula you need:** A binary semaphore initialized to 1 = mutual exclusion (one in, others wait).
+
+**Steps:**
+1. P() decrements: with value 1, the first process passes (value becomes 0).
+2. Every later P() finds 0 and blocks until V() restores it.
+3. Initial value 1 → option 2.
+
+**Trap:** 0 (option 4) would block EVERYONE forever; 8/16 (options 1, 3) would admit multiple processes.
 
 </details>
 
@@ -8858,10 +11122,16 @@
 
 **Answer:** 3. GO TO
 
-**Explanation:**
+**What this question is asking:** What structured programming forbids.
 
-* **Structured Programming:** Structured programming discourages the use of GO TO statements, as they can lead to unstructured and hard-to-maintain code.
-* **Conclusion:** GO TO is forbidden in structured programming.
+**The one fact/formula you need:** Structured programming FORBIDS GO TO statements.
+
+**Steps:**
+1. Only sequence, selection, and iteration are allowed.
+2. WHILE-DO/IF-THEN-ELSE/DO-WHILE ARE the structured constructs.
+3. GO TO → option 3.
+
+**Trap:** The other options are the building blocks OF structured programming — goto is the banned spaghetti source.
 
 </details>
 
@@ -8878,10 +11148,16 @@
 
 **Answer:** 3. Operating system
 
-**Explanation:**
+**What this question is asking:** What is necessary to work on a computer.
 
-* **Operating System:** The operating system is essential for managing hardware resources and providing a platform for running applications.
-* **Conclusion:** An operating system is necessary to work on a computer.
+**The one fact/formula you need:** The OPERATING SYSTEM is essential.
+
+**Steps:**
+1. Without an OS there is no boot, no device handling, no program execution environment (cf. Q91).
+2. Compilers/assemblers/interpreters are tools that run ON the OS.
+3. Operating system → option 3.
+
+**Trap:** The translators are optional extras — the OS is the non-negotiable foundation.
 
 </details>
 
@@ -8898,10 +11174,16 @@
 
 **Answer:** 1. Modular approach
 
-**Explanation:**
+**What this question is asking:** Dividing a project into segments/smaller units.
 
-* **Modular Approach:** Dividing a project into smaller, manageable modules simplifies analysis, design, and programming.
-* **Conclusion:** This is known as the modular approach.
+**The one fact/formula you need:** MODULAR APPROACH (cf. Q332).
+
+**Steps:**
+1. Top-down/bottom-up describe DEVELOPMENT ORDER, not division itself.
+2. Breaking into modules simplifies analysis, design, programming.
+3. Modular approach → option 1.
+
+**Trap:** "Left-right" (option 4) is invented; the direction words describe sequencing, not decomposition.
 
 </details>
 
@@ -8918,10 +11200,16 @@
 
 **Answer:** 1. Syntax errors
 
-**Explanation:**
+**What this question is asking:** Errors a compiler can point out.
 
-* **Compiler Errors:** Compilers detect syntax errors, which are violations of the programming language's rules.
-* **Conclusion:** Syntax errors are detected by the compiler.
+**The one fact/formula you need:** Compilers detect SYNTAX errors only (cf. Q152).
+
+**Steps:**
+1. Logic/semantic errors need testing — compilers cannot know intent.
+2. Grammar violations are exactly what parsing catches.
+3. Syntax errors → option 1.
+
+**Trap:** Semantic errors (option 3) sound compiler-ish but meaning-checking is a human responsibility.
 
 </details>
 
@@ -8938,10 +11226,16 @@
 
 **Answer:** 1. Actually schedules the tasks into the processor
 
-**Explanation:**
+**What this question is asking:** What the dispatcher does.
 
-* **Dispatcher:** The dispatcher is responsible for loading the selected process into the CPU for execution.
-* **Conclusion:** The dispatcher schedules tasks into the processor.
+**The one fact/formula you need:** The dispatcher actually PLACES tasks onto the processor (cf. Q280).
+
+**Steps:**
+1. The scheduler SELECTS; the dispatcher PERFORMS the switch and start.
+2. It doesn't put tasks in I/O wait or manage priorities.
+3. Actually schedules tasks into the processor → option 1.
+
+**Trap:** Scheduler-vs-dispatcher split: decision (scheduler) vs execution (dispatcher).
 
 </details>
 
@@ -8958,10 +11252,16 @@
 
 **Answer:** 4. With the least processor needs
 
-**Explanation:**
+**What this question is asking:** Which job SJF executes first.
 
-* **SJF Scheduling:** Shortest Job First (SJF) schedules the job with the shortest execution time first.
-* **Conclusion:** SJF prioritizes jobs with the least processor needs.
+**The one fact/formula you need:** SJF runs the job with the LEAST PROCESSOR NEEDS (shortest burst).
+
+**Steps:**
+1. Arrival order is irrelevant — burst length decides.
+2. Longest-waiting is aging, not SJF.
+3. Least processor needs → option 4.
+
+**Trap:** SJF optimizes average waiting (cf. Q67) precisely BECAUSE it picks the smallest jobs first.
 
 </details>
 
@@ -8978,10 +11278,16 @@
 
 **Answer:** 1. Synchronize critical resources to prevent deadlock
 
-**Explanation:**
+**What this question is asking:** What semaphores do.
 
-* **Semaphores:** Semaphores are used to synchronize access to critical resources and prevent deadlock.
-* **Conclusion:** Semaphores prevent deadlock by synchronizing resource access.
+**The one fact/formula you need:** Semaphores synchronize critical resources (the bank's framing: to prevent deadlock).
+
+**Steps:**
+1. P/V operations coordinate access to shared resources.
+2. They are not I/O or memory-management tools.
+3. Synchronize critical resources → option 1.
+
+**Trap:** The bank pairs synchronization with deadlock prevention (option 1) over mere contention (option 2) — go with the keyed answer.
 
 </details>
 
@@ -8998,10 +11304,16 @@
 
 **Answer:** 3. Can be temporarily removed by compaction
 
-**Explanation:**
+**What this question is asking:** What is true about file-system fragmentation.
 
-* **Fragmentation:** Fragmentation occurs when files are stored in non-contiguous blocks. Compaction can temporarily reduce fragmentation.
-* **Conclusion:** Fragmentation can be temporarily removed by compaction.
+**The one fact/formula you need:** It can be TEMPORARILY REMOVED BY COMPACTION.
+
+**Steps:**
+1. Fragmentation is normal wear (option 4 too strong) and not always preventable (option 2 false).
+2. Compaction reclaims contiguous space temporarily — files scatter again with use.
+3. Temporarily removed by compaction → option 3.
+
+**Trap:** "Temporarily" is the key word — compaction is a repair, not a permanent cure.
 
 </details>
 
@@ -9018,10 +11330,16 @@
 
 **Answer:** 1. Is usually the primary user interface
 
-**Explanation:**
+**What this question is asking:** What the command interpreter is.
 
-* **Command Interpreter:** The command interpreter (shell) is the primary user interface in many operating systems.
-* **Conclusion:** The command interpreter is the primary user interface.
+**The one fact/formula you need:** The command interpreter (shell) is USUALLY THE PRIMARY USER INTERFACE.
+
+**Steps:**
+1. Users type commands; the shell interprets them for the OS.
+2. Commands are free-form (option 2 false); menu-driven (option 3) is optional.
+3. Usually the primary user interface → option 1.
+
+**Trap:** Mirror of Q331: ASSEMBLY is the mnemonic form of MACHINE language; the SHELL is the interface form of the OS.
 
 </details>
 
@@ -9038,10 +11356,16 @@
 
 **Answer:** 3. A system software
 
-**Explanation:**
+**What this question is asking:** What category a translator belongs to.
 
-* **Translator:** A translator (e.g., compiler, assembler) is a system software that converts high-level or assembly language code into machine code.
-* **Conclusion:** A translator is a system software.
+**The one fact/formula you need:** Translators (compilers/assemblers/interpreters) are SYSTEM SOFTWARE.
+
+**Steps:**
+1. They serve the programming environment, not user tasks.
+2. Not hardware, not applications.
+3. System software → option 3.
+
+**Trap:** Translators sit in the systems-software family (cf. Q104) — applications run ON what translators produce.
 
 </details>
 
@@ -9058,10 +11382,16 @@
 
 **Answer:** 1. Operation code
 
-**Explanation:**
+**What this question is asking:** Which instruction part tells the CPU what to do.
 
-* **Operation Code:** The operation code (opcode) specifies the operation to be performed by the CPU.
-* **Conclusion:** The opcode tells the CPU what to do.
+**The one fact/formula you need:** The OPERATION CODE (opcode) specifies the operation.
+
+**Steps:**
+1. An instruction = opcode (what) + operands (where).
+2. Addresses locate data; the opcode names the action.
+3. Operation code → option 1.
+
+**Trap:** "Address" (option 3) answers WHERE, not WHAT — the question asks for the action field.
 
 </details>
 
@@ -9078,10 +11408,16 @@
 
 **Answer:** 3. IS A < 10
 
-**Explanation:**
+**What this question is asking:** What goes inside a flowchart's diamond.
 
-* **Flowchart Diamond:** The diamond-shaped box in a flowchart represents a decision or condition, such as "IS A < 10."
-* **Conclusion:** Decision steps are written in diamond-shaped boxes.
+**The one fact/formula you need:** Diamonds are DECISIONS — conditions like "IS A < 10".
+
+**Steps:**
+1. Rectangles process (S = B - C, PRINT A); diamonds test.
+2. Only option 3 is a condition with a yes/no outcome.
+3. IS A < 10 → option 3.
+
+**Trap:** Diamond = decision shape — anything that is not a question does not belong there.
 
 </details>
 
@@ -9098,10 +11434,16 @@
 
 **Answer:** 1. To improve disk performance
 
-**Explanation:**
+**What this question is asking:** What block/buffer caches are for.
 
-* **Block Caches:** Block caches store frequently accessed disk blocks in memory to reduce disk I/O and improve performance.
-* **Conclusion:** Block caches improve disk performance.
+**The one fact/formula you need:** Block caches IMPROVE DISK PERFORMANCE (hot disk blocks kept in memory).
+
+**Steps:**
+1. Repeatedly-read disk blocks stay cached — fewer slow disk reads.
+2. They don't handle interrupts or expand main memory.
+3. Improve disk performance → option 1.
+
+**Trap:** Caching speeds DISK access patterns — main memory reads (option 4) are already fast.
 
 </details>
 
@@ -9118,10 +11460,16 @@
 
 **Answer:** 2. 1
 
-**Explanation:**
+**What this question is asking:** Maximum processes simultaneously in the critical section (race-condition avoidance).
 
-* **Race Condition:** A race condition occurs when multiple processes access shared resources simultaneously. To avoid this, only one process should be in the critical section at a time.
-* **Conclusion:** Only one process can be in the critical section at a time.
+**The one fact/formula you need:** ONE (cf. Q288) — mutual exclusion is definitional.
+
+**Steps:**
+1. Two concurrent actors on shared data cause races.
+2. The critical-section rule: exactly one at a time.
+3. 1 → option 2.
+
+**Trap:** 0 (option 4) would mean NOBODY can enter — the limit is one, not zero.
 
 </details>
 
@@ -9138,10 +11486,16 @@
 
 **Answer:** 2. 1
 
-**Explanation:**
+**What this question is asking:** Semaphore initial value that admits only ONE process to the critical section.
 
-* **Semaphore Initialization:** A semaphore initialized to 1 allows only one process to enter the critical section at a time.
-* **Conclusion:** The initial value of the semaphore is 1.
+**The one fact/formula you need:** A binary semaphore initialized to 1 = mutual exclusion (one in, others wait).
+
+**Steps:**
+1. P() decrements: with value 1, the first process passes (value becomes 0).
+2. Every later P() finds 0 and blocks until V() restores it.
+3. Initial value 1 → option 2.
+
+**Trap:** 0 (option 4) would block EVERYONE forever; 8/16 (options 1, 3) would admit multiple processes.
 
 </details>
 
@@ -9158,10 +11512,17 @@
 
 **Answer:** 3. Swapping
 
-**Explanation:**
+**What this question is asking:** Technique that stores a program on disk and brings it into main storage as needed.
 
-* **Swapping:** Swapping involves moving processes between main memory and disk to free up memory for other processes.
-* **Conclusion:** Swapping transfers programs between disk and main storage as needed.
+**The one fact/formula you need:** SWAPPING: processes live on disk and are moved into main memory when needed (medium-term scheduling).
+
+**Steps:**
+1. The program is not permanently resident — it sits on disk.
+2. The system transfers it into main storage when it is needed.
+3. That back-and-forth movement is swapping.
+4. Swapping → option 3.
+
+**Trap:** Dynamic loading (Q482/Q517) fetches individual ROUTINES on call — this question describes whole-PROGRAM movement, which the bank keys as swapping.
 
 </details>
 
@@ -9178,10 +11539,16 @@
 
 **Answer:** 2. A decision table is directly understood by the computer
 
-**Explanation:**
+**What this question is asking:** Which claim about a decision table is NOT true.
 
-* **Decision Table:** A decision table is a tool for representing complex logic in a tabular format. It is not directly understood by the computer but is used by programmers to design logic.
-* **Conclusion:** Decision tables are not directly understood by computers.
+**The one fact/formula you need:** A decision table is a HUMAN design tool — the computer never reads it directly.
+
+**Steps:**
+1. It IS easy to modify and easy to understand (options 1, 3 true).
+2. The computer does not execute decision tables — programmers turn them into code.
+3. The false claim → option 2.
+
+**Trap:** Decision tables look machine-ish (tabular logic) but they are documentation for humans.
 
 </details>
 
@@ -9198,10 +11565,16 @@
 
 **Answer:** 1. Segmentation
 
-**Explanation:**
+**What this question is asking:** Which memory-allocation scheme suffers from EXTERNAL fragmentation.
 
-* **External Fragmentation:** Segmentation can lead to external fragmentation, where free memory is divided into small, non-contiguous blocks.
-* **Conclusion:** Segmentation is subject to external fragmentation.
+**The one fact/formula you need:** EXTERNAL fragmentation = variable-sized allocations leave scattered free gaps; segmentation is the classic sufferer.
+
+**Steps:**
+1. Variable-size segments are allocated/deallocated freely, leaving unusable small gaps.
+2. Paging's fixed frames only cause INTERNAL fragmentation, not external.
+3. Segmentation → option 1.
+
+**Trap:** Paging = internal fragmentation; segmentation = external fragmentation — the pair is memorized together.
 
 </details>
 
@@ -9218,10 +11591,17 @@
 
 **Answer:** 2. The command set being common across different hardware configurations
 
-**Explanation:**
+**What this question is asking:** Advantage of a command processor running only built-in commands.
 
-* **Built-in Commands:** Built-in commands are consistent across different hardware configurations, providing a standardized interface.
-* **Conclusion:** Built-in commands ensure a common command set across hardware.
+**The one fact/formula you need:** Built-in commands are part of the shell itself — the SAME command set works across hardware configurations.
+
+**Steps:**
+1. No external files to install, so availability is uniform.
+2. Batch command files (option 1) and user-created commands (option 3) need user-defined commands.
+3. Speed (option 4) is not the keyed benefit.
+4. Common command set across hardware → option 2.
+
+**Trap:** The advantage is CONSISTENCY/PORTABILITY of the command set, not speed or user scripting.
 
 </details>
 
@@ -9238,10 +11618,17 @@
 
 **Answer:** 1. Virtual memory is used only in multiuser systems
 
-**Explanation:**
+**What this question is asking:** Which statement about memory management is NOT true.
 
-* **Virtual Memory:** Virtual memory is used in both single-user and multiuser systems to extend the available memory.
-* **Conclusion:** Virtual memory is not limited to multiuser systems.
+**The one fact/formula you need:** Virtual memory is used in BOTH single-user and multi-user systems.
+
+**Steps:**
+1. Segmentation does suffer external fragmentation (option 2 true).
+2. Paging does suffer internal fragmentation (option 3 true); segmented memory can be paged (option 4 true).
+3. The "only multiuser systems" restriction is false.
+4. Virtual memory used only in multiuser systems → option 1.
+
+**Trap:** Any PC with virtual memory proves option 1 wrong — single machines use it too.
 
 </details>
 
@@ -9258,10 +11645,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Ways a macro processor for assembly language can be implemented.
 
-* **Macro Processor Implementation:** A macro processor can be implemented as an independent two-pass or one-pass processor or integrated into the assembler.
-* **Conclusion:** All the listed methods are valid.
+**The one fact/formula you need:** A macro processor can stand ALONE (one-pass or two-pass) or be built INTO the assembler.
+
+**Steps:**
+1. Independent two-pass processor: expand macros, then assemble.
+2. Independent one-pass processor: expand as it assembles.
+3. Integrated version rides inside pass 1 of a standard two-pass assembler.
+4. All of the above → option 4.
+
+**Trap:** Every listed implementation is legitimate — no exclusion applies.
 
 </details>
 
@@ -9278,10 +11672,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Disadvantages of the "Compile and GO" loading scheme.
 
-* **Compile and GO:** This scheme has several disadvantages, including memory waste, retranslation, and difficulty handling multiple segments.
-* **Conclusion:** All the listed disadvantages apply to the Compile and GO scheme.
+**The one fact/formula you need:** Compile-and-go keeps the assembler resident with the program — wasting memory, forcing retranslation every run, and handling multi-segment work poorly.
+
+**Steps:**
+1. The assembler's memory is unavailable to the object program.
+2. No saved object code means retranslating the deck every time it runs.
+3. Multiple segments in different languages are awkward to manage.
+4. All of the above → option 4.
+
+**Trap:** All three are standard textbook drawbacks of compile-and-go — the scheme saves no object code.
 
 </details>
 
@@ -9298,10 +11699,17 @@
 
 **Answer:** 1. Recognition of basic syntactic constructs through reductions
 
-**Explanation:**
+**What this question is asking:** What "syntax analysis" means in PL/I compilation analysis.
 
-* **Syntax Analysis:** Syntax analysis involves recognizing the structure of the program and reducing it to basic syntactic constructs.
-* **Conclusion:** Syntax analysis is associated with recognizing syntactic constructs.
+**The one fact/formula you need:** Syntax analysis = recognizing STRUCTURES (constructs) through reductions of the token stream.
+
+**Steps:**
+1. Reductions collapse token sequences into syntactic constructs.
+2. Recognition of basic elements + uniform symbols is LEXICAL analysis (cf. Q236).
+3. The "optimal matrix" belongs to machine-independent optimization (cf. Q237).
+4. Recognition of constructs through reductions → option 1.
+
+**Trap:** The lexical/syntax split keeps coming back — elements first, constructs next.
 
 </details>
 
@@ -9318,10 +11726,17 @@
 
 **Answer:** 3. Consists of a full or partial list of the tokens as they appear in the program, created by lexical analysis and used for syntax analysis and interpretation
 
-**Explanation:**
+**What this question is asking:** What the uniform symbols table contains.
 
-* **Uniform Symbols Table:** This table contains tokens generated by the lexical analyzer and is used during syntax analysis.
-* **Conclusion:** The uniform symbols table consists of tokens used for syntax analysis.
+**The one fact/formula you need:** It holds the TOKENS produced by lexical analysis, feeding syntax analysis.
+
+**Steps:**
+1. Constants live in the literal table (option 1); keywords in the terminal table (option 4).
+2. Decision-rule patterns (option 2) are not this table.
+3. Tokens as they appear in the program, created by lexical analysis, used by syntax analysis.
+4. → option 3.
+
+**Trap:** "Uniform symbols" = normalized TOKENS — the lexical-analyzer's output stream.
 
 </details>
 
@@ -9338,10 +11753,17 @@
 
 **Answer:** 4. Both A and B
 
-**Explanation:**
+**What this question is asking:** Functions of the scheduler.
 
-* **Scheduler Functions:** The scheduler selects the next process to run and may specify the time slice for time-sharing systems.
-* **Conclusion:** The scheduler performs both functions.
+**The one fact/formula you need:** The scheduler SELECTS the next ready process and (in time-sharing) sets the time slice.
+
+**Steps:**
+1. Selection of the next process is the core function.
+2. Specifying the time slice is also a scheduler decision.
+3. Waiting for an event (option 3) is a process STATE, not a scheduler function.
+4. Both A and B → option 4.
+
+**Trap:** The actual CPU handover belongs to the dispatcher — the scheduler only DECIDES.
 
 </details>
 
@@ -9358,10 +11780,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Functions of the file system.
 
-* **File System Functions:** The file system provides file naming, storage management, security, and controlled sharing of files. It also ensures data integrity and recovery in case of system failures.
-* **Conclusion:** All the listed functions are responsibilities of the file system.
+**The one fact/formula you need:** File systems provide naming + controlled sharing, economical long/short-term storage, and failure protection.
+
+**Steps:**
+1. Naming freedom and sharing control are core services.
+2. Storage tradeoffs (fast vs archival) are managed by the file system.
+3. Protection against loss from system failure is included.
+4. All of the above → option 4.
+
+**Trap:** Each option is a real file-system responsibility — none is excluded.
 
 </details>
 
@@ -9378,10 +11807,17 @@
 
 **Answer:** 2. Swapping
 
-**Explanation:**
+**What this question is asking:** Name for moving a process from main memory to disk.
 
-* **Swapping:** Swapping is the process of moving a process from main memory to disk (secondary storage) to free up memory for other processes.
-* **Conclusion:** Swapping is used to manage memory in multiprogramming systems.
+**The one fact/formula you need:** SWAPPING: processes move between main memory and disk to free memory.
+
+**Steps:**
+1. Scheduling (option 1) decides WHO runs; this question is about MOVEMENT.
+2. Caching (option 3) keeps hot data in memory; spooling (option 4) queues I/O jobs.
+3. Memory-to-disk process movement is swapping.
+4. Swapping → option 2.
+
+**Trap:** Same family as Q441 — swapping is the movement; scheduling is the decision.
 
 </details>
 
@@ -9398,10 +11834,16 @@
 
 **Answer:** 2. 1
 
-**Explanation:**
+**What this question is asking:** Initial value of a binary semaphore that admits only one process to the critical section.
 
-* **Binary Semaphore:** A binary semaphore is initialized to 1 to allow only one process to enter the critical section at a time. The semaphore is decremented to 0 when a process enters the critical section and incremented back to 1 when the process exits.
-* **Conclusion:** Binary semaphores are initialized to 1 for mutual exclusion.
+**The one fact/formula you need:** Binary semaphore initialized to 1 = mutual exclusion.
+
+**Steps:**
+1. Value 1: the first P() passes (value drops to 0).
+2. Every later P() sees 0 and waits until V() restores 1.
+3. Initialized to 1 → option 2.
+
+**Trap:** 0 (option 1) blocks EVERYONE forever; 2 or 3 (options 3-4) would admit multiple processes.
 
 </details>
 
@@ -9418,10 +11860,17 @@
 
 **Answer:** 1. Block
 
-**Explanation:**
+**What this question is asking:** Which state transition is initiated by the user PROCESS itself.
 
-* **State Transition:** A process can transition to the Blocked state when it requests an I/O operation or waits for an event. This transition is initiated by the process itself.
-* **Conclusion:** The Block state transition is user-initiated.
+**The one fact/formula you need:** BLOCK (running → blocked) is self-initiated: the process requests I/O or waits for an event.
+
+**Steps:**
+1. Wake-up and dispatch are done by the SYSTEM/another process.
+2. Timer run-out is an interrupt — external.
+3. Only blocking is the process's own decision.
+4. Block → option 1.
+
+**Trap:** "Wake up" (option 2) looks self-serving but is triggered externally when the awaited event completes.
 
 </details>
 
@@ -9438,10 +11887,16 @@
 
 **Answer:** 4. Data integrity
 
-**Explanation:**
+**What this question is asking:** The term for accuracy and correctness of database data.
 
-* **Data Integrity:** Data integrity refers to the accuracy, consistency, and correctness of data in a database system. It ensures that data remains reliable and valid over its lifecycle.
-* **Conclusion:** Data integrity ensures the accuracy and correctness of data.
+**The one fact/formula you need:** DATA INTEGRITY: data is accurate and consistent.
+
+**Steps:**
+1. Security protects against unauthorized access; independence decouples schemas.
+2. Accuracy/correctness of the data itself is integrity.
+3. Data integrity → option 4.
+
+**Trap:** "Data validity" (option 3) sounds close but the standard DB term is INTEGRITY.
 
 </details>
 
@@ -9458,12 +11913,16 @@
 
 **Answer:** 3. Latency plus seek time
 
-**Explanation:**
+**What this question is asking:** Total time to PREPARE a disk for reading a block.
 
-* **Disk Access Time:** The total time to prepare a disk drive for reading a block of data includes:
-  * **Seek Time:** Time to move the disk arm to the correct track.
-  * **Latency:** Time for the disk to rotate to the correct sector.
-* **Conclusion:** The total preparation time is the sum of seek time and latency.
+**The one fact/formula you need:** Preparation = SEEK time (arm to track) + LATENCY (rotation to sector); transmission comes AFTER preparation.
+
+**Steps:**
+1. Seeking positions the arm; latency positions the sector.
+2. Only once both are done does data transfer begin.
+3. Latency plus seek time → option 3.
+
+**Trap:** Option 4 includes transmission — but transmission is the READ itself, not the preparation.
 
 </details>
 
@@ -9480,10 +11939,17 @@
 
 **Answer:** 4. Increases as the number of page faults increases
 
-**Explanation:**
+**What this question is asking:** What the paging rate tracks.
 
-* **Paging Rate:** The paging rate is the rate at which pages are swapped in and out of memory. It increases as the number of page faults increases, indicating higher memory contention.
-* **Conclusion:** The paging rate is directly related to the number of page faults.
+**The one fact/formula you need:** Paging rate rises with the number of PAGE FAULTS — each fault brings a page in.
+
+**Steps:**
+1. There is no fixed cap like 100/second (option 1 false).
+2. Large programs are not inherently higher (option 2 false).
+3. It is not the I/O interrupt count (option 3).
+4. Increases as page faults increase → option 4.
+
+**Trap:** Paging rate and fault count move together — that link is the whole point.
 
 </details>
 
@@ -9500,10 +11966,17 @@
 
 **Answer:** 4. Can be caused by poor paging algorithms
 
-**Explanation:**
+**What this question is asking:** What is true about thrashing.
 
-* **Thrashing:** Thrashing occurs when the system spends more time swapping pages in and out of memory than executing processes. It is often caused by poor paging algorithms or insufficient memory.
-* **Conclusion:** Thrashing can be caused by inefficient paging algorithms.
+**The one fact/formula you need:** Thrashing CAN BE CAUSED BY POOR PAGING ALGORITHMS (evicting pages the process needs soon).
+
+**Steps:**
+1. Swapping does not ALWAYS avoid it (option 2) — it is often the cause.
+2. It does not always occur on large computers (option 3).
+3. Poor algorithms (or too little memory) drive the fault-storm behavior.
+4. Can be caused by poor paging algorithms → option 4.
+
+**Trap:** "Natural consequence of virtual memory" (option 1) is defensible in general, but the bank keys option 4 here — pick the stated cause.
 
 </details>
 
@@ -9520,10 +11993,17 @@
 
 **Answer:** 4. Hashing
 
-**Explanation:**
+**What this question is asking:** Technique that computes the disk address of individual records.
 
-* **Hashing:** Hashing is a technique used to compute the disk storage address of individual records by applying a hash function to the record's key. It allows for efficient data retrieval.
-* **Conclusion:** Hashing is used to compute disk storage addresses.
+**The one fact/formula you need:** HASHING: apply a hash function to the record's key to compute its address directly.
+
+**Steps:**
+1. Bubble memory (option 1) is storage hardware, unrelated.
+2. Dynamic reallocation (option 2) and key fielding (option 3) are not address-computation techniques.
+3. The key-to-address mapping is hashing.
+4. Hashing → option 4.
+
+**Trap:** Hashing gives O(1)-style direct access — the reason hashed files are fast for single-record lookups.
 
 </details>
 
@@ -9540,10 +12020,17 @@
 
 **Answer:** 1. Requires detailed system performance information
 
-**Explanation:**
+**What this question is asking:** What characterizes capacity planning.
 
-* **Capacity Planning:** Capacity planning involves analyzing system performance data to ensure that the system can handle future workloads. It requires detailed performance metrics and monitoring tools.
-* **Conclusion:** Capacity planning relies on detailed system performance information.
+**The one fact/formula you need:** Capacity planning REQUIRES DETAILED SYSTEM PERFORMANCE INFORMATION.
+
+**Steps:**
+1. You cannot plan capacity without measured performance data.
+2. It is NOT independent of the OS (option 2) and DEPENDS on monitoring tools (option 3).
+3. Small installations need it too (option 4).
+4. Requires detailed performance information → option 1.
+
+**Trap:** Planning without data is guessing — monitoring feeds every capacity decision.
 
 </details>
 
@@ -9560,14 +12047,17 @@
 
 **Answer:** 3. Process suspension
 
-**Explanation:**
+**What this question is asking:** Which is NOT one of the four necessary deadlock conditions.
 
-* **Deadlock Conditions:** The four necessary conditions for deadlock are:
-  1. Mutual Exclusion
-  2. Hold and Wait
-  3. No Preemption
-  4. Circular Wait
-* **Conclusion:** Process suspension is not a condition for deadlock.
+**The one fact/formula you need:** The Coffman conditions: mutual exclusion, HOLD AND WAIT, no preemption, circular wait.
+
+**Steps:**
+1. Non-preemption (option 1) and circular wait (option 4) ARE conditions.
+2. Partial assignment of resources (option 2) is the bank's phrasing of hold-and-wait.
+3. "Process suspension" is not among the four.
+4. Process suspension → option 3.
+
+**Trap:** The four conditions must ALL hold simultaneously — breaking any one prevents deadlock.
 
 </details>
 
@@ -9584,10 +12074,16 @@
 
 **Answer:** 3. FIFO
 
-**Explanation:**
+**What this question is asking:** Which algorithm Belady's anomaly occurs in.
 
-* **Belady's Anomaly:** Belady's anomaly occurs in the FIFO page replacement algorithm, where increasing the number of page frames can lead to an increase in the number of page faults.
-* **Conclusion:** FIFO is the algorithm that suffers from Belady's anomaly.
+**The one fact/formula you need:** Belady's anomaly (more frames → MORE faults) is a FIFO property.
+
+**Steps:**
+1. Optimal (option 1) and LRU (option 2) never suffer it — they are stack-algorithm family.
+2. FIFO can discard a soon-needed page when frames are added.
+3. FIFO → option 3.
+
+**Trap:** Same fact as Q69/Q404 — FIFO is the anomaly's home; option 4 wrongly implicates LRU too.
 
 </details>
 
@@ -9604,10 +12100,17 @@
 
 **Answer:** 4. Branches off to the interrupt service routine after completion of the current instruction
 
-**Explanation:**
+**What this question is asking:** What the CPU does after receiving an I/O interrupt.
 
-* **Interrupt Handling:** When the CPU receives an interrupt, it completes the current instruction before branching to the interrupt service routine (ISR) to handle the interrupt.
-* **Conclusion:** The CPU processes interrupts after completing the current instruction.
+**The one fact/formula you need:** The CPU finishes the CURRENT INSTRUCTION first, then branches to the interrupt service routine.
+
+**Steps:**
+1. It does not halt for a fixed time (option 1).
+2. Handing over buses (option 2) is DMA behavior, not interrupt handling.
+3. Branching IMMEDIATELY (option 3) would corrupt mid-instruction state.
+4. Branch to ISR after the current instruction completes → option 4.
+
+**Trap:** Interrupts are honored at instruction boundaries — atomicity of the current instruction is preserved.
 
 </details>
 
@@ -9624,10 +12127,17 @@
 
 **Answer:** 1. Priority is programmable
 
-**Explanation:**
+**What this question is asking:** Which is NOT a characteristic of daisy-chaining priority control.
 
-* **Daisy Chaining:** In a daisy chaining priority control scheme, the priority of devices is fixed by their physical position in the chain. It is not programmable.
-* **Conclusion:** Priority is not programmable in daisy chaining.
+**The one fact/formula you need:** In daisy chaining, priority is FIXED BY PHYSICAL POSITION in the chain — not programmable.
+
+**Steps:**
+1. Adding devices is easy (option 2 true); one device's failure can block the chain (option 3 true).
+2. Control lines stay few regardless of device count (option 4 true).
+3. Priority is NOT programmable — it is wiring order.
+4. Priority is programmable → option 1.
+
+**Trap:** The chain's order IS the priority — changing it means rewiring, not programming.
 
 </details>
 
@@ -9644,10 +12154,17 @@
 
 **Answer:** 4. Language translators
 
-**Explanation:**
+**What this question is asking:** Which is an example of a system development program.
 
-* **System Development Programs:** Language translators, such as compilers and assemblers, are examples of system development programs used to convert high-level code into machine code.
-* **Conclusion:** Language translators are system development programs.
+**The one fact/formula you need:** LANGUAGE TRANSLATORS (compilers, assemblers, interpreters) are system development programs.
+
+**Steps:**
+1. The OS (option 1) and DBMS (option 2) are system/platform software, not development tools.
+2. Performance monitors (option 3) are analysis utilities.
+3. Translators BUILD programs from source.
+4. Language translators → option 4.
+
+**Trap:** Development programs TURN SOURCE into runnable code — monitors and platforms do other jobs.
 
 </details>
 
@@ -9664,10 +12181,17 @@
 
 **Answer:** 3. Performance monitor
 
-**Explanation:**
+**What this question is asking:** Which item is NOT part of the operating system.
 
-* **Operating System Components:** The supervisor, job-control program, and I/O control program are core components of the operating system. Performance monitors are typically external tools.
-* **Conclusion:** Performance monitors are not part of the operating system.
+**The one fact/formula you need:** A performance monitor is a UTILITY — supervisor, JCP, and I/O control are core OS components.
+
+**Steps:**
+1. The supervisor and job-control program are OS internals.
+2. The I/O control program mediates devices — also OS.
+3. Performance monitoring is an add-on utility tool.
+4. Performance monitor → option 3.
+
+**Trap:** Performance monitors SOUND core but are utilities installed alongside the OS.
 
 </details>
 
@@ -9684,10 +12208,16 @@
 
 **Answer:** 1. JCL
 
-**Explanation:**
+**What this question is asking:** How a programmer specifies special output-printing forms.
 
-* **Job Control Language (JCL):** JCL is used to specify special forms, printer configurations, and other job-related parameters in batch processing systems.
-* **Conclusion:** Special forms are specified using JCL.
+**The one fact/formula you need:** JCL: job control statements carry output requirements (forms, destinations).
+
+**Steps:**
+1. Print formatting is declared to the system, not hardcoded in the program (in the batch model).
+2. Utility programs and IPL serve other purposes.
+3. JCL → option 1.
+
+**Trap:** Same tool as Q299 — JCL covers both job boundaries AND output specifications.
 
 </details>
 
@@ -9704,10 +12234,17 @@
 
 **Answer:** 3. Decreased operating system overhead
 
-**Explanation:**
+**What this question is asking:** Which is NOT an advantage of multiprogramming.
 
-* **Multiprogramming Advantages:** Multiprogramming increases throughput, reduces response time, and allows priority-based scheduling. However, it increases operating system overhead due to process management.
-* **Conclusion:** Multiprogramming does not decrease operating system overhead.
+**The one fact/formula you need:** Multiprogramming INCREASES operating-system overhead (context switching, process management).
+
+**Steps:**
+1. Increased throughput and shorter response times are real advantages.
+2. Priority assignment is supported — also real.
+3. OS overhead goes UP, not down — the claimed decrease is false.
+4. Decreased operating system overhead → option 3.
+
+**Trap:** The false claim is about overhead DIRECTION — more resident programs means more management work.
 
 </details>
 
@@ -9724,10 +12261,16 @@
 
 **Answer:** 1. Program structure
 
-**Explanation:**
+**What this question is asking:** What significantly affects the problem of thrashing.
 
-* **Thrashing:** Thrashing is influenced by the program's memory access patterns (program structure). Poor locality of reference can lead to excessive page faults and thrashing.
-* **Conclusion:** Program structure significantly affects thrashing.
+**The one fact/formula you need:** Thrashing is driven mainly by PROGRAM STRUCTURE — its locality of reference decides how many frames a process truly needs.
+
+**Steps:**
+1. Poor locality (spread-out access pattern) forces constant page misses.
+2. Storage size and program size matter, but the bank keys the structural cause here.
+3. Program structure → option 1.
+
+**Trap:** Compare Q275, whose "all of the above" key includes storage/program size — same concept, different keyed option set.
 
 </details>
 
@@ -9738,16 +12281,24 @@
 3. Multi-tasking
 4. Both (A) and (B)
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Time sharing is the textbook logical extension of multiprogramming; single programming is the OPPOSITE of multiprogramming and cannot be an extension, so the printed key ("both (A) and (B)", option 4) is wrong. Concept tested: **time sharing = logical extension of multiprogramming**. Exam tactic: answer time sharing (option 1) on similar questions rather than the broken pairing.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 4. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** What is the logical extension of multiprogramming.
 
-* **Multiprogramming Extension:** Time sharing and multi-tasking are logical extensions of multiprogramming, allowing multiple processes to share CPU time and resources.
-* **Conclusion:** Both time sharing and multi-tasking extend multiprogramming.
+**The one fact/formula you need:** TIME SHARING is the textbook logical extension of multiprogramming (interactive CPU sharing).
+
+**Steps:**
+1. Multiprogramming keeps several jobs resident; time sharing extends that with rapid switching for interactivity.
+2. Single programming (option 2) is the OPPOSITE of multiprogramming — it cannot be an extension.
+3. The printed key says "both (A) and (B)" (option 4), which wrongly includes single programming — the KEY IS BROKEN; see the ⚠️ note above.
+
+**Trap:** Do not memorize option 4 — the standard answer is time sharing (option 1); the key's pairing is defective.
 
 </details>
 
@@ -9764,10 +12315,16 @@
 
 **Answer:** 3. Shortened; lengthened
 
-**Explanation:**
+**What this question is asking:** Multiprogramming's effect on turnaround time for short vs long jobs.
 
-* **Turnaround Time:** In multiprogramming, short jobs are executed quickly, reducing their turnaround time. Long jobs may experience slightly longer turnaround times due to resource contention.
-* **Conclusion:** Turnaround time for short jobs is shortened, while for long jobs, it is slightly lengthened.
+**The one fact/formula you need:** Short jobs get SHORTER turnaround; long jobs get slightly LONGER (they share the CPU with others).
+
+**Steps:**
+1. With several programs resident, a short job finishes quickly despite switching.
+2. Long jobs accumulate waiting behind others — slight lengthening.
+3. Shortened; lengthened → option 3.
+
+**Trap:** Long jobs are not dramatically worse — "slightly lengthened" is the keyed nuance.
 
 </details>
 
@@ -9784,10 +12341,16 @@
 
 **Answer:** 4. Real-time processing
 
-**Explanation:**
+**What this question is asking:** Remote computing service combines time sharing with what.
 
-* **Remote Computing:** Remote computing services often use time-sharing and real-time processing to provide interactive and responsive user experiences.
-* **Conclusion:** Real-time processing is used in remote computing services.
+**The one fact/formula you need:** The bank's printed key for THIS question is real-time processing.
+
+**Steps:**
+1. Remote services pair interactive timesharing sessions with responsive, deadline-aware processing.
+2. The printed key here is real-time processing → option 4.
+3. Note the inconsistency: Q277 (same concept) keyed batch processing — follow each question's own printed key.
+
+**Trap:** The bank keys this fact TWO WAYS (batch at Q277, real-time at Q472) — never argue from one to override the other.
 
 </details>
 
@@ -9804,10 +12367,16 @@
 
 **Answer:** 1. When a process switches from running to waiting state, when a process terminates
 
-**Explanation:**
+**What this question is asking:** When is scheduling NON-preemptive.
 
-* **Non-Preemptive Scheduling:** In non-preemptive scheduling, the CPU is not forcibly taken from a running process. The process releases the CPU voluntarily when it switches to the waiting state or terminates.
-* **Conclusion:** Non-preemptive scheduling occurs when a process voluntarily releases the CPU.
+**The one fact/formula you need:** Non-preemptive = the process RELEASES the CPU voluntarily (switch to waiting, or terminate).
+
+**Steps:**
+1. Running → waiting and termination are voluntary releases — the CPU is never stolen.
+2. Waiting → ready (options 2-3) involves no CPU allocation at all.
+3. Running → waiting plus termination → option 1.
+
+**Trap:** The mirror of Q474: voluntary release = non-preemptive; forced removal = preemptive.
 
 </details>
 
@@ -9818,16 +12387,25 @@
 3. When a process switches from waiting to the ready state
 4. Both (B) and (C)
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Preemption occurs only when the OS forcibly removes the CPU from a RUNNING process (running → ready, e.g. quantum expiry); waiting → ready involves no CPU at all, so the printed key ("both (B) and (C)", option 4) is wrong. Concept tested: **preemptive switch = running → ready**. Exam tactic: answer running → ready (option 2) on similar questions.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** Under which circumstance the scheduling scheme is PREEMPTIVE.
 
-* **Preemptive Scheduling:** Preemptive scheduling occurs when the CPU is forcibly taken from a running process, such as when a higher-priority process becomes ready or when a time slice expires.
-* **Conclusion:** Preemptive scheduling occurs when the CPU is forcibly reallocated.
+**The one fact/formula you need:** Preemption = the OS forcibly takes the CPU from a RUNNING process — that is running → ready.
+
+**Steps:**
+1. Running → waiting (option 1) is voluntary — not preemption.
+2. Running → ready happens when the quantum expires or a higher-priority process arrives — THAT is preemption.
+3. Waiting → ready (option 3) involves no CPU at all.
+4. The printed key says "both (B) and (C)" (option 4), but only (B) is the preemption circumstance — the KEY IS BROKEN; see the ⚠️ note above.
+
+**Trap:** Do not memorize option 4 — the verifiable circumstance is running → ready (option 2); the key wrongly adds waiting → ready.
 
 </details>
 
@@ -9844,10 +12422,17 @@
 
 **Answer:** 2. Dispatcher
 
-**Explanation:**
+**What this question is asking:** What gives the CPU to the process chosen by the short-term scheduler.
 
-* **Dispatcher:** The dispatcher is responsible for giving control of the CPU to the process selected by the short-term scheduler. It performs context switching and sets up the CPU registers for the new process.
-* **Conclusion:** The dispatcher transfers control to the selected process.
+**The one fact/formula you need:** The DISPATCHER performs the handover the short-term scheduler decides.
+
+**Steps:**
+1. The short-term scheduler SELECTS; someone must EXECUTE the switch.
+2. The dispatcher context-switches and starts the chosen process.
+3. Long-term (option 1) and medium-term (option 3) schedulers admit/swap processes — different layers.
+4. Dispatcher → option 2.
+
+**Trap:** Scheduler DECIDES, dispatcher DISPATCHES — the classic split (cf. Q280, Q430).
 
 </details>
 
@@ -9864,10 +12449,17 @@
 
 **Answer:** 2. Jumping to the proper location in the user program to restart that program
 
-**Explanation:**
+**What this question is asking:** Which is a function of the dispatcher.
 
-* **Dispatcher Functions:** The dispatcher's primary function is to load the CPU registers and jump to the proper location in the user program to restart execution.
-* **Conclusion:** The dispatcher ensures the selected process resumes execution correctly.
+**The one fact/formula you need:** The dispatcher JUMPS to the proper location in the user program to restart it (after restoring state).
+
+**Steps:**
+1. Swapping (option 1) is the medium-term scheduler's work.
+2. Scheduling (option 3) is the SELECTOR's decision — the dispatcher acts on it.
+3. The dispatcher restores registers and jumps to the resume point.
+4. Jumping to the proper location to restart → option 2.
+
+**Trap:** Dispatcher = the ACTUATOR of scheduling: save old state, load new state, jump to restart address.
 
 </details>
 
@@ -9884,10 +12476,16 @@
 
 **Answer:** 4. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** Which options are CPU scheduling criteria.
 
-* **CPU Scheduling Criteria:** CPU utilization and waiting time are key criteria for evaluating CPU scheduling algorithms. Dispatcher latency is also important as it affects the responsiveness of the system.
-* **Conclusion:** Both CPU utilization and dispatcher latency are scheduling criteria.
+**The one fact/formula you need:** The standard criteria are CPU utilization, throughput, turnaround time, WAITING TIME, and response time — "dispatcher latency" is not among them.
+
+**Steps:**
+1. CPU utilization (option 1) is a genuine criterion; waiting time (option 3) is too.
+2. Dispatcher latency (option 2) is not a standard scheduling criterion.
+3. The printed key says "both (A) and (B)" (option 4), pairing utilization with the non-standard item — the bank's odd key; follow it on this question.
+
+**Trap:** If a similar question appears, answer from the standard five criteria — waiting time beats dispatcher latency every time.
 
 </details>
 
@@ -9904,10 +12502,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which algorithms allocate regions of contiguous memory.
 
-* **Memory Allocation Algorithms:** First-fit, best-fit, and next-fit are all algorithms used for allocating contiguous memory regions. They differ in how they search for and allocate memory blocks.
-* **Conclusion:** All the listed algorithms are used for contiguous memory allocation.
+**The one fact/formula you need:** First-fit, best-fit, and next-fit are ALL contiguous-allocation strategies.
+
+**Steps:**
+1. First fit scans from the start for the first hole big enough.
+2. Best fit picks the smallest hole that fits; next fit continues from the last allocation.
+3. All three are legitimate region-allocation algorithms.
+4. All of the above → option 4.
+
+**Trap:** These three differ only in SEARCH order — the allocation decision itself is the same.
 
 </details>
 
@@ -9924,10 +12529,16 @@
 
 **Answer:** 1. Scan memory region list from start for first fit
 
-**Explanation:**
+**What this question is asking:** What the first-fit algorithm does.
 
-* **First-Fit Algorithm:** The first-fit algorithm scans the memory region list from the start and allocates the first block that is large enough to satisfy the request.
-* **Conclusion:** First-fit scans from the start for the first suitable block.
+**The one fact/formula you need:** FIRST FIT scans the region list FROM THE START for the first hole big enough.
+
+**Steps:**
+1. Scanning from the last allocation point (option 2) is NEXT fit.
+2. Small unusable leftovers with full-list searches (option 3) misdescribes it — first fit stops early.
+3. Scan from start for first fit → option 1.
+
+**Trap:** First fit is the FASTEST strategy precisely because it stops at the first success.
 
 </details>
 
@@ -9944,10 +12555,17 @@
 
 **Answer:** 2. Pick the closest free region in the entire list
 
-**Explanation:**
+**What this question is asking:** What the best-fit algorithm does.
 
-* **Best-Fit Algorithm:** The best-fit algorithm searches the entire memory region list to find the smallest free block that is large enough to satisfy the request.
-* **Conclusion:** Best-fit picks the closest free region in the entire list.
+**The one fact/formula you need:** BEST FIT picks the CLOSEST (smallest sufficient) free region in the whole list.
+
+**Steps:**
+1. Scanning from the start for the first fit (option 1) is first fit — not this.
+2. "Worst fit" (option 4) takes the LARGEST hole; the algorithm obviously exists (option 3 false).
+3. Smallest sufficient region = closest fit.
+4. Pick the closest free region → option 2.
+
+**Trap:** Best fit's "best" = least leftover space, and it must check the ENTIRE list.
 
 </details>
 
@@ -9964,10 +12582,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are scheduling algorithms.
 
-* **Scheduling Algorithms:** FCFS, priority scheduling, and SJF are all common CPU scheduling algorithms used in operating systems.
-* **Conclusion:** All the listed algorithms are scheduling algorithms.
+**The one fact/formula you need:** FCFS, priority scheduling, and shortest-job-first are ALL classic CPU scheduling algorithms.
+
+**Steps:**
+1. FCFS serves in arrival order; SJF by shortest burst; priority by rank.
+2. None of them is excluded by the question.
+3. All of the above → option 4.
+
+**Trap:** All three appear in every textbook scheduling chapter — no traps here.
 
 </details>
 
@@ -9984,10 +12608,17 @@
 
 **Answer:** 3. Dynamic loading
 
-**Explanation:**
+**What this question is asking:** Loading scheme where a routine is not loaded until it is called (routines kept on disk meanwhile).
 
-* **Dynamic Loading:** Dynamic loading allows routines to be loaded into memory only when they are called. This reduces memory usage by loading only the necessary parts of a program.
-* **Conclusion:** Dynamic loading is used to load routines on demand.
+**The one fact/formula you need:** DYNAMIC LOADING: routines load into memory only at the moment they are called.
+
+**Steps:**
+1. The main program is loaded and runs; other routines wait on disk.
+2. When a routine is called, only that routine is brought in.
+3. This keeps memory usage minimal.
+4. Dynamic loading → option 3.
+
+**Trap:** Dynamic LINKING (option 2) resolves references at run time; overlays (option 4) are programmer-managed swaps — here the loader fetches on call.
 
 </details>
 
@@ -10004,10 +12635,16 @@
 
 **Answer:** 1. Seek time
 
-**Explanation:**
+**What this question is asking:** Which is a crucial time when accessing data on disk.
 
-* **Seek Time:** Seek time is the time taken to move the disk arm to the correct track. It is a crucial factor in disk access time.
-* **Conclusion:** Seek time is the most critical factor in disk access time.
+**The one fact/formula you need:** SEEK TIME (arm movement to the track) dominates disk access cost.
+
+**Steps:**
+1. Transmission (option 2) and rotation (option 3) are real components, but seek dominates.
+2. Waiting time (option 4) is queueing, not device mechanics.
+3. Seek time → option 1.
+
+**Trap:** Seek time is WHY disk scheduling algorithms (FCFS/SSTF/etc.) exist — minimizing seeks is their goal.
 
 </details>
 
@@ -10024,11 +12661,17 @@
 
 **Answer:** 2. Polling and Interrupt
 
-**Explanation:**
+**What this question is asking:** The busy-bit checking loop is called what, and the controller's CPU-notification mechanism is called what.
 
-* **Polling:** Polling is the process of repeatedly checking the status of a device to determine if it is ready.
-* **Interrupt:** An interrupt is a mechanism for the hardware controller to notify the CPU that it is ready.
-* **Conclusion:** Polling and interrupt are the correct terms.
+**The one fact/formula you need:** Repeated status checking = POLLING; hardware notifying the CPU when ready = INTERRUPT.
+
+**Steps:**
+1. The host looping on the busy bit is polling (cf. Q390).
+2. The ready-notification mechanism is the interrupt.
+3. Order matters: polling first, interrupt second.
+4. Polling and interrupt → option 2.
+
+**Trap:** Option 1 reverses the order — read which blank comes first in the stem.
 
 </details>
 
@@ -10045,10 +12688,17 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** What kind of operating system Unix is.
 
-* **Unix OS:** Unix is a time-sharing, multi-tasking, and multi-user operating system. It allows multiple users to run multiple tasks simultaneously.
-* **Conclusion:** Unix is all of the listed types of operating systems.
+**The one fact/formula you need:** Unix is time-sharing, multi-tasking, AND multi-user — all at once.
+
+**Steps:**
+1. Many users run simultaneously (multi-user).
+2. Many tasks per user run concurrently (multi-tasking).
+3. CPU time is shared rapidly among them (time-sharing).
+4. All of the above → option 4.
+
+**Trap:** Unix earns every label in the list — none is excluded.
 
 </details>
 
@@ -10065,10 +12715,16 @@
 
 **Answer:** 1. Segmentation
 
-**Explanation:**
+**What this question is asking:** Which memory-allocation scheme suffers from EXTERNAL fragmentation.
 
-* **External Fragmentation:** Segmentation suffers from external fragmentation because memory is divided into variable-sized segments, leaving small, unusable gaps between segments.
-* **Conclusion:** Segmentation is prone to external fragmentation.
+**The one fact/formula you need:** EXTERNAL fragmentation = variable-sized allocations leave scattered free gaps; segmentation is the classic sufferer.
+
+**Steps:**
+1. Variable-size segments are allocated/deallocated freely, leaving unusable small gaps.
+2. Paging's fixed frames only cause INTERNAL fragmentation, not external.
+3. Segmentation → option 1.
+
+**Trap:** Paging = internal fragmentation; segmentation = external fragmentation — the pair is memorized together.
 
 </details>
 
@@ -10085,10 +12741,17 @@
 
 **Answer:** 2. Process Control Block
 
-**Explanation:**
+**What this question is asking:** Where information about a process is maintained.
 
-* **Process Control Block (PCB):** The PCB contains all the information about a process, including its state, program counter, registers, and memory allocation.
-* **Conclusion:** The PCB maintains process information.
+**The one fact/formula you need:** The PROCESS CONTROL BLOCK (PCB) holds all process information.
+
+**Steps:**
+1. The stack (option 1) holds one process's call frames — not all process info.
+2. The TLB (option 3) caches address translations.
+3. "Program control block" (option 4) is a decoy name.
+4. Process Control Block → option 2.
+
+**Trap:** PCB is THE per-process record: state, program counter, registers, memory limits, open files.
 
 </details>
 
@@ -10105,10 +12768,17 @@
 
 **Answer:** 3. Single system images
 
-**Explanation:**
+**What this question is asking:** The principle a distributed operating system works on.
 
-* **Distributed OS:** A distributed operating system provides a single system image, making multiple networked computers appear as a single system to users.
-* **Conclusion:** Distributed OS works on the single system image principle.
+**The one fact/formula you need:** A distributed OS presents a SINGLE SYSTEM IMAGE — many machines look like one computer.
+
+**Steps:**
+1. Users should not need to know where resources physically live.
+2. File foundation (option 1) and networking image (option 4) are not the principle.
+3. "Multi system image" (option 2) says the opposite of the goal.
+4. Single system images → option 3.
+
+**Trap:** The whole point of distribution is TRANSPARENCY — one logical system hiding many physical ones.
 
 </details>
 
@@ -10125,10 +12795,17 @@
 
 **Answer:** 4. Heap allocation
 
-**Explanation:**
+**What this question is asking:** Where the fragmentation problem arises.
 
-* **Fragmentation:** Fragmentation occurs in heap allocation due to the dynamic allocation and deallocation of memory blocks, leading to small, unusable gaps.
-* **Conclusion:** Fragmentation is a problem in heap allocation.
+**The one fact/formula you need:** Fragmentation arises in HEAP ALLOCATION — dynamic allocate/free cycles scatter free space.
+
+**Steps:**
+1. Static allocation (option 1) has fixed, pre-divided regions — no dynamic gaps.
+2. Stack allocation (options 2-3) is contiguous LIFO — it never fragments internally.
+3. The heap's random-size alloc/dealloc creates holes.
+4. Heap allocation → option 4.
+
+**Trap:** Heap fragmentation is both internal (within blocks) and external (between blocks) — compaction fixes the external kind (cf. Q433).
 
 </details>
 
@@ -10145,10 +12822,17 @@
 
 **Answer:** 1. FAT16
 
-**Explanation:**
+**What this question is asking:** File system DOS typically uses.
 
-* **DOS File System:** DOS typically uses the FAT16 file system, which supports 16-bit file allocation tables.
-* **Conclusion:** FAT16 is the file system used by DOS.
+**The one fact/formula you need:** DOS uses FAT16 (16-bit file allocation table).
+
+**Steps:**
+1. NTFS (option 2) is the modern Windows NT-family system.
+2. FAT32 (option 3) came later for bigger disks; WNFS (option 4) is not real.
+3. Classic DOS → FAT16.
+4. FAT16 → option 1.
+
+**Trap:** FAT versions escalate over time: FAT16 (DOS) → FAT32 (later Windows) → NTFS (NT family).
 
 </details>
 
@@ -10165,10 +12849,17 @@
 
 **Answer:** 4. Shell
 
-**Explanation:**
+**What this question is asking:** The program that interacts with the kernel as the user-facing interface.
 
-* **Shell:** The shell is a program that acts as an interface between the user and the kernel. It interprets user commands and passes them to the kernel for execution.
-* **Conclusion:** The shell interacts with the kernel to execute user commands.
+**The one fact/formula you need:** The SHELL sits between users and the kernel, interpreting commands.
+
+**Steps:**
+1. Compilers (option 1) translate programs; protocols (option 2) govern communication.
+2. Device drivers (option 3) talk to hardware, not to users.
+3. The shell interprets user commands and passes them to the kernel.
+4. Shell → option 4.
+
+**Trap:** Driver = hardware-facing interface; shell = USER-facing interface — different audiences.
 
 </details>
 
@@ -10185,10 +12876,17 @@
 
 **Answer:** 3. Seek Time
 
-**Explanation:**
+**What this question is asking:** Name for the time the disk arm takes to locate a sector's track.
 
-* **Seek Time:** Seek time is the time taken by the disk arm to move to the specific track where the data is located.
-* **Conclusion:** Seek time is the time required to position the disk arm.
+**The one fact/formula you need:** SEEK TIME = arm movement to the target track.
+
+**Steps:**
+1. Rotational latency (option 1) is waiting for the sector to spin under the head.
+2. Search time (option 2) and response time (option 4) are not the standard terms.
+3. Arm movement to the track is seek time.
+4. Seek time → option 3.
+
+**Trap:** Seek (where) vs rotational latency (when) — the two positioning costs are always tested together.
 
 </details>
 
@@ -10205,10 +12903,17 @@
 
 **Answer:** 3. FAT32
 
-**Explanation:**
+**What this question is asking:** File system Windows 95 typically uses.
 
-* **Windows 95 File System:** Windows 95 primarily uses the FAT32 file system, which supports larger disk sizes and more efficient storage compared to FAT16.
-* **Conclusion:** FAT32 is the default file system for Windows 95.
+**The one fact/formula you need:** Windows 95 (OSR2 and later eras) uses FAT32 for larger disks.
+
+**Steps:**
+1. NTFS (option 2) belongs to the NT line (NT/2000/XP), not Windows 95.
+2. FAT16 (option 1) caps at 4 GB partitions — too small for later 95 installs; LMFS (option 4) is a Linux variant.
+3. Windows 95 → FAT32.
+4. FAT32 → option 3.
+
+**Trap:** The 9x line (95/98) stayed on FAT families; only NT went to NTFS.
 
 </details>
 
@@ -10225,10 +12930,16 @@
 
 **Answer:** 2. Error detection and correction
 
-**Explanation:**
+**What this question is asking:** The odd one out among operating system services.
 
-* **Operating System Services:** Accounting, protection, and deadlock handling are standard services provided by an operating system. Error detection and correction are typically handled by hardware or specific software, not the OS.
-* **Conclusion:** Error detection and correction are not primary OS services.
+**The one fact/formula you need:** Accounting, protection, and deadlock handling ARE OS services; error detection/correction is not (hardware/lower layers handle it).
+
+**Steps:**
+1. Accounting tracks usage; protection controls access; deadlock handling manages blocking.
+2. Error detection and correction sits with hardware and device controllers.
+3. The odd service → option 2.
+
+**Trap:** OS services list = programs, devices, system programs, communications, protection, accounting, deadlock — error correction is absent from that list.
 
 </details>
 
@@ -10245,10 +12956,17 @@
 
 **Answer:** 2. Protection
 
-**Explanation:**
+**What this question is asking:** Where cryptography techniques are used.
 
-* **Cryptography:** Cryptography is used to secure data and communications, providing protection against unauthorized access and ensuring data integrity.
-* **Conclusion:** Cryptography is primarily used for protection.
+**The one fact/formula you need:** Cryptography serves PROTECTION — securing data against unauthorized access.
+
+**Steps:**
+1. Polling (option 1) is I/O status checking; job scheduling (option 3) orders CPU work.
+2. File management (option 4) organizes storage — encryption's home is protection.
+3. Cryptography hides data's meaning → protection.
+4. Protection → option 2.
+
+**Trap:** Encryption is a PROTECTION mechanism — same family as passwords, access control, and auditing.
 
 </details>
 
@@ -10265,10 +12983,17 @@
 
 **Answer:** 3. Decreased operating system overhead
 
-**Explanation:**
+**What this question is asking:** Which is NOT an advantage of multiprogramming.
 
-* **Multiprogramming:** Multiprogramming increases throughput and allows for priority-based scheduling. However, it increases operating system overhead due to the need for process management and context switching.
-* **Conclusion:** Decreased operating system overhead is not an advantage of multiprogramming.
+**The one fact/formula you need:** Multiprogramming INCREASES operating-system overhead (context switching, process management).
+
+**Steps:**
+1. Increased throughput and shorter response times are real advantages.
+2. Priority assignment is supported — also real.
+3. OS overhead goes UP, not down — the claimed decrease is false.
+4. Decreased operating system overhead → option 3.
+
+**Trap:** The false claim is about overhead DIRECTION — more resident programs means more management work.
 
 </details>
 
@@ -10285,10 +13010,17 @@
 
 **Answer:** 4. Real-time
 
-**Explanation:**
+**What this question is asking:** In which OS response time is very critical.
 
-* **Real-Time OS:** In real-time operating systems, response time is critical as tasks must be completed within strict deadlines.
-* **Conclusion:** Real-time systems prioritize response time.
+**The one fact/formula you need:** REAL-TIME systems must respond within strict deadlines.
+
+**Steps:**
+1. Multitasking (option 1) shares the CPU but has no deadline promises.
+2. Online (option 2) and batch (option 3) systems tolerate delays.
+3. Deadline-bound response is real-time's defining requirement.
+4. Real-time → option 4.
+
+**Trap:** Response time vs turnaround time — real-time cares about RESPONSE (first output), batch about completion.
 
 </details>
 
@@ -10305,10 +13037,17 @@
 
 **Answer:** 3. Shortest job-first scheduling algorithm
 
-**Explanation:**
+**What this question is asking:** The scheduling algorithm that minimizes average waiting time.
 
-* **SJF Scheduling:** The Shortest Job First (SJF) scheduling algorithm minimizes the average waiting time by prioritizing shorter jobs.
-* **Conclusion:** SJF is optimal for minimizing average waiting time.
+**The one fact/formula you need:** SJF (shortest job first) is provably optimal for average waiting time.
+
+**Steps:**
+1. FCFS (option 1) lets long jobs block many short ones behind them.
+2. Round robin (option 2) trades waiting time for fairness.
+3. Serving the shortest bursts first minimizes the average.
+4. Shortest job-first → option 3.
+
+**Trap:** SJF needs burst-time KNOWLEDGE (or prediction) — that is its practical weakness despite being optimal.
 
 </details>
 
@@ -10325,10 +13064,16 @@
 
 **Answer:** 2. Used for monitoring events as they occur
 
-**Explanation:**
+**What this question is asking:** What real-time systems are used for.
 
-* **Real-Time Systems:** Real-time systems are designed to monitor and respond to events as they occur, often within strict time constraints.
-* **Conclusion:** Real-time systems are used for event monitoring.
+**The one fact/formula you need:** Real-time systems MONITOR EVENTS AS THEY OCCUR.
+
+**Steps:**
+1. Deadline-bound response to live events is the core use (cf. Q336, Q348).
+2. Not mainframe-exclusive and not for program analysis.
+3. Monitoring events as they occur → option 2.
+
+**Trap:** "Real-time interactive users" (option 4) muddles time-SHARING with real-time — different goals.
 
 </details>
 
@@ -10345,10 +13090,17 @@
 
 **Answer:** 4. Multiprogramming
 
-**Explanation:**
+**What this question is asking:** Technique introduced because a single job could not keep both the CPU and I/O devices busy.
 
-* **Multiprogramming:** Multiprogramming allows multiple jobs to reside in memory simultaneously, ensuring that the CPU and I/O devices are kept busy.
-* **Conclusion:** Multiprogramming improves resource utilization.
+**The one fact/formula you need:** MULTIPROGRAMMING: several jobs resident in memory, so when one waits on I/O another uses the CPU.
+
+**Steps:**
+1. A single job alternating CPU bursts with I/O waits leaves devices idle.
+2. Keeping multiple jobs resident fills those idle gaps.
+3. CPU and devices both stay busy.
+4. Multiprogramming → option 4.
+
+**Trap:** Time-sharing (option 1) slices the CPU for fairness; spooling (option 3) queues I/O — neither targets the CPU-vs-device overlap directly.
 
 </details>
 
@@ -10365,10 +13117,17 @@
 
 **Answer:** 3. Messages
 
-**Explanation:**
+**What this question is asking:** Mechanism through which inter-process communication is done.
 
-* **Inter-Process Communication (IPC):** IPC mechanisms include message passing, shared memory, and pipes. Messages are a common method for processes to communicate.
-* **Conclusion:** Messages are used for inter-process communication.
+**The one fact/formula you need:** MESSAGE PASSING is a classic IPC mechanism (with shared memory and pipes).
+
+**Steps:**
+1. Mail (option 1) is a user application, not the OS IPC primitive.
+2. System calls (option 2) request OS services; traps (option 4) are the hardware exception path.
+3. Processes exchange MESSAGES through the kernel.
+4. Messages → option 3.
+
+**Trap:** The IPC trio to memorize: shared memory, message passing, pipes.
 
 </details>
 
@@ -10385,10 +13144,17 @@
 
 **Answer:** 3. Aging
 
-**Explanation:**
+**What this question is asking:** What resolves starvation in priority scheduling.
 
-* **Aging:** Aging is a technique used to prevent starvation by gradually increasing the priority of long-waiting processes.
-* **Conclusion:** Aging resolves the problem of starvation in priority scheduling.
+**The one fact/formula you need:** AGING: gradually raise the priority of long-waiting processes.
+
+**Steps:**
+1. Without aging, low-priority processes can wait forever.
+2. Aging adds priority over time until the process eventually runs.
+3. Termination (option 1) and semaphores (option 4) are unrelated fixes.
+4. Aging → option 3.
+
+**Trap:** Starvation (priority) vs deadlock (circular wait) — aging fixes the former; prevention/avoidance fix the latter.
 
 </details>
 
@@ -10405,10 +13171,16 @@
 
 **Answer:** 1. Throughput
 
-**Explanation:**
+**What this question is asking:** How CPU performance is measured.
 
-* **Throughput:** Throughput measures the number of processes completed per unit time and is a key metric for CPU performance.
-* **Conclusion:** Throughput is used to measure CPU performance.
+**The one fact/formula you need:** Throughput (processes completed per unit time) measures CPU performance here.
+
+**Steps:**
+1. Flops (option 2) measures raw arithmetic speed; MHz (option 3) is clock rate — neither is the OS-level measure asked.
+2. Throughput captures useful work done per unit time.
+3. Throughput → option 1.
+
+**Trap:** The question is OS-flavored — among scheduling metrics, throughput is the performance yardstick.
 
 </details>
 
@@ -10425,10 +13197,16 @@
 
 **Answer:** 3. Process Control Block
 
-**Explanation:**
+**What this question is asking:** What PCB stands for.
 
-* **PCB:** The Process Control Block (PCB) is a data structure used by the operating system to store information about a process, such as its state, program counter, and registers.
-* **Conclusion:** PCB stands for Process Control Block.
+**The one fact/formula you need:** PCB = PROCESS CONTROL BLOCK.
+
+**Steps:**
+1. It is about PROCESSES, not programs (option 1) and not communication (option 2).
+2. The block stores state, program counter, registers, memory limits, open files.
+3. Process Control Block → option 3.
+
+**Trap:** "Program Control Block" (option 1) is the classic decoy expansion.
 
 </details>
 
@@ -10445,10 +13223,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Types of the software that directs a computer's operation, facilitates use, and interacts with users.
 
-* **Software Types:** The software that directs the overall operation of a computer includes the operating system, utilities, and language compilers.
-* **Conclusion:** All the listed types are part of system software.
+**The one fact/formula you need:** That software family includes the operating system, utilities, AND language compilers.
+
+**Steps:**
+1. The OS directs overall operation; utilities assist; compilers translate.
+2. All three serve the system-software role described.
+3. All of the above → option 4.
+
+**Trap:** The stem describes SYSTEM software broadly — each named type belongs to it.
 
 </details>
 
@@ -10465,10 +13249,17 @@
 
 **Answer:** 1. Kernel
 
-**Explanation:**
+**What this question is asking:** Software that manages microprocessor time so time-critical events process efficiently, dividing activities into tasks.
 
-* **Kernel:** The kernel is the core component of an operating system that manages system resources and ensures efficient processing of time-critical events.
-* **Conclusion:** The kernel manages microprocessor time and system tasks.
+**The one fact/formula you need:** The KERNEL is the core component that manages tasks and time-critical processing.
+
+**Steps:**
+1. A processor (option 2) is hardware; shells (option 3) are user interfaces.
+2. Device drivers (option 4) handle one device class.
+3. The kernel owns scheduling, task management, and resource control.
+4. Kernel → option 1.
+
+**Trap:** Kernel = the brain of the OS; everything else in the list is either hardware or a peripheral layer.
 
 </details>
 
@@ -10485,10 +13276,17 @@
 
 **Answer:** 3. Manage Resources
 
-**Explanation:**
+**What this question is asking:** The primary job of an operating system.
 
-* **Operating System Role:** The primary job of an operating system is to manage hardware and software resources, such as CPU, memory, and I/O devices.
-* **Conclusion:** Resource management is the primary function of an OS.
+**The one fact/formula you need:** The OS MANAGES RESOURCES (CPU, memory, devices).
+
+**Steps:**
+1. Commanding resources (option 1) is not the term; utilities (option 2) are add-ons.
+2. User-friendliness (option 4) is a quality, not the primary job.
+3. Resource management is the OS's core mission (cf. Q329, Q507 family).
+4. Manage resources → option 3.
+
+**Trap:** Every other option is secondary — management of the hardware/software resource pool is THE job.
 
 </details>
 
@@ -10505,10 +13303,17 @@
 
 **Answer:** 1. Using very large time slices degenerates into the first-come-first-served algorithm
 
-**Explanation:**
+**What this question is asking:** What happens with very large (or very small) time slices in round-robin scheduling.
 
-* **Round Robin Scheduling:** If the time slice is very large, round-robin scheduling behaves like FCFS, as each process completes before the next one starts.
-* **Conclusion:** Large time slices make round-robin similar to FCFS.
+**The one fact/formula you need:** HUGE time slices degenerate round-robin into FCFS — each job finishes before the next starts.
+
+**Steps:**
+1. With slices ≥ job lengths, no preemption ever occurs — pure arrival order.
+2. Extremely small slices (option 2) do NOT improve performance — context-switch overhead dominates.
+3. LIFO (option 3) and SJF (option 4) are not what slices produce.
+4. Very large slices degenerate into FCFS → option 1.
+
+**Trap:** Slice-size extremes: huge = FCFS; tiny = switch-overhead thrashing — the sweet spot is medium.
 
 </details>
 
@@ -10525,10 +13330,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Criteria to evaluate a scheduling algorithm.
 
-* **Scheduling Criteria:** CPU utilization, throughput, and waiting time are key criteria for evaluating scheduling algorithms.
-* **Conclusion:** All the listed criteria are used to evaluate scheduling algorithms.
+**The one fact/formula you need:** CPU utilization, throughput, and waiting time are ALL standard criteria.
+
+**Steps:**
+1. Utilization should be maximized; throughput counts completions per unit time.
+2. Waiting time measures ready-but-not-running time.
+3. All three are canonical evaluation criteria.
+4. All of the above → option 4.
+
+**Trap:** The full criteria set also includes turnaround time and response time — see Q477 for the bank's odd variant.
 
 </details>
 
@@ -10545,10 +13357,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** What is contained in the Process Control Block.
 
-* **PCB Contents:** The Process Control Block (PCB) contains information such as the process number, memory limits, and a list of open files.
-* **Conclusion:** All the listed items are part of the PCB.
+**The one fact/formula you need:** The PCB holds process number, memory limits, AND the list of open files.
+
+**Steps:**
+1. Each item is a genuine PCB field (process ID, memory management info, resources).
+2. Nothing listed is excluded.
+3. All of the above → option 4.
+
+**Trap:** PCB = everything the OS must remember about a process — the list is intentionally inclusive.
 
 </details>
 
@@ -10565,10 +13383,17 @@
 
 **Answer:** 3. Multiprocessors OS
 
-**Explanation:**
+**What this question is asking:** What supercomputers typically employ.
 
-* **Supercomputers:** Supercomputers use multiprocessor operating systems to manage multiple CPUs and achieve high performance.
-* **Conclusion:** Multiprocessor OS is used in supercomputers.
+**The one fact/formula you need:** Supercomputers use MULTIPROCESSOR operating systems — many coordinated CPUs.
+
+**Steps:**
+1. Real-time (option 1) is about deadlines; desktop OSs (option 2) target single users.
+2. Supercomputer power comes from MANY processors working together.
+3. A multiprocessors OS manages that parallelism.
+4. Multiprocessors OS → option 3.
+
+**Trap:** Parallelism is the supercomputer signature — the OS's job there is processor coordination.
 
 </details>
 
@@ -10585,10 +13410,17 @@
 
 **Answer:** 1. FIFO
 
-**Explanation:**
+**What this question is asking:** Round-robin scheduling is essentially the preemptive version of which algorithm.
 
-* **Round Robin:** Round-robin scheduling is a preemptive version of FIFO, where each process is given a fixed time slice.
-* **Conclusion:** Round-robin is a preemptive FIFO.
+**The one fact/formula you need:** Round robin = preemptive FIFO (same arrival-order service, plus a quantum timer).
+
+**Steps:**
+1. Jobs still queue in arrival order — the FIFO backbone.
+2. The quantum expiry PREEMPTS each job mid-service.
+3. Shortest-remaining (option 2) and SJF (option 3) reorder by burst length — RR does not.
+4. FIFO → option 1.
+
+**Trap:** RR keeps FIFO's ordering and ADDS preemption — it never reorders by length (cf. Q361).
 
 </details>
 
@@ -10605,10 +13437,17 @@
 
 **Answer:** 1. When the page is not in the memory
 
-**Explanation:**
+**What this question is asking:** When a page fault occurs.
 
-* **Page Fault:** A page fault occurs when a process tries to access a page that is not currently in main memory.
-* **Conclusion:** Page faults occur when the required page is not in memory.
+**The one fact/formula you need:** A page fault happens when the referenced page is NOT in memory.
+
+**Steps:**
+1. Page present in memory (option 2) → access proceeds, no fault.
+2. Blocking (option 3) and ready state (option 4) are process states, unrelated to the fault condition.
+3. Absent page → the OS must fetch it from disk.
+4. When the page is not in the memory → option 1.
+
+**Trap:** Fault = page ABSENT; high fault rates cause thrashing (cf. Q416/Q458) — opposite of Q338's option layout.
 
 </details>
 
@@ -10625,10 +13464,16 @@
 
 **Answer:** 4. Both (A) and (C)
 
-**Explanation:**
+**What this question is asking:** What determines your choice of systems software for a computer.
 
-* **System Software Choice:** The choice of system software depends on compatibility with both applications software and hardware.
-* **Conclusion:** Both compatibility with applications and hardware are important factors.
+**The one fact/formula you need:** Choose by COMPATIBILITY: with your hardware AND with the applications you want to run.
+
+**Steps:**
+1. Price (option 2) matters commercially but is not the technical criterion asked.
+2. Applications must run on the OS; the OS must run on the hardware.
+3. Both (A) and (C) → option 4.
+
+**Trap:** Both compatibility checks are needed — picking only one misses the full requirement.
 
 </details>
 
@@ -10645,10 +13490,17 @@
 
 **Answer:** 3. Deadlock
 
-**Explanation:**
+**What this question is asking:** What the two-semaphore, two-process wait/signal scenario depicts.
 
-* **Deadlock:** The processes P0 and P1 are waiting for each other to release semaphores S and Q, leading to a deadlock.
-* **Conclusion:** The situation depicts a deadlock.
+**The one fact/formula you need:** Each process holds one semaphore and waits for the other's — a circular wait = DEADLOCK.
+
+**Steps:**
+1. P0: wait(S) then wait(Q); P1: wait(Q) then wait(S) — opposite orders.
+2. Each holds its first semaphore and blocks on the second — forever.
+3. No signal can ever execute; nobody progresses.
+4. Deadlock → option 3.
+
+**Trap:** This is the textbook lock-ordering deadlock — reversing one process's order would fix it.
 
 </details>
 
@@ -10665,10 +13517,17 @@
 
 **Answer:** 3. It is a command interpreter
 
-**Explanation:**
+**What this question is asking:** What a shell is.
 
-* **Shell:** The shell is a command interpreter that allows users to interact with the operating system by executing commands.
-* **Conclusion:** The shell acts as a command interpreter.
+**The one fact/formula you need:** The shell is the COMMAND INTERPRETER between users and the OS.
+
+**Steps:**
+1. It is software, not hardware (option 1) and not a compiler part (option 2).
+2. CPU scheduling (option 4) is internal OS machinery users never touch.
+3. The shell interprets typed commands for the kernel.
+4. Command interpreter → option 3.
+
+**Trap:** Shell = interface layer; kernel = executor layer (cf. Q491).
 
 </details>
 
@@ -10685,10 +13544,17 @@
 
 **Answer:** 3. Dynamic loading
 
-**Explanation:**
+**What this question is asking:** Loading scheme where a routine is not loaded until it is called (routines kept on disk meanwhile).
 
-* **Dynamic Loading:** Dynamic loading allows routines to be loaded into memory only when they are called, improving memory utilization.
-* **Conclusion:** This is an example of dynamic loading.
+**The one fact/formula you need:** DYNAMIC LOADING: routines load into memory only at the moment they are called.
+
+**Steps:**
+1. The main program is loaded and runs; other routines wait on disk.
+2. When a routine is called, only that routine is brought in.
+3. This keeps memory usage minimal.
+4. Dynamic loading → option 3.
+
+**Trap:** Dynamic LINKING (option 2) resolves references at run time; overlays (option 4) are programmer-managed swaps — here the loader fetches on call.
 
 </details>
 
@@ -10705,10 +13571,17 @@
 
 **Answer:** 1. The processes waiting for I/O are found
 
-**Explanation:**
+**What this question is asking:** What is found in the blocked state.
 
-* **Blocked State:** Processes in the blocked state are waiting for I/O operations to complete.
-* **Conclusion:** Blocked processes are waiting for I/O.
+**The one fact/formula you need:** BLOCKED processes are WAITING FOR IO (or an event) to complete.
+
+**Steps:**
+1. The RUNNING process (option 2) is in the running state, not blocked.
+2. Processes waiting for the PROCESSOR (option 3) are READY — they sit in the ready queue.
+3. Blocked = event wait, typically I/O.
+4. Processes waiting for I/O → option 1.
+
+**Trap:** Ready = wants CPU; blocked = wants I/O/event — the states are never confused.
 
 </details>
 
@@ -10725,10 +13598,17 @@
 
 **Answer:** 4. Conventional Memory
 
-**Explanation:**
+**What this question is asking:** What the memory from 1K to 640K is called.
 
-* **Conventional Memory:** The memory range from 1K to 640K is called conventional memory and is used by DOS and early operating systems.
-* **Conclusion:** This memory range is known as conventional memory.
+**The one fact/formula you need:** That first 640 KB is CONVENTIONAL MEMORY (DOS's usable base region).
+
+**Steps:**
+1. Extended memory (option 1) is ABOVE 1 MB; low memory (option 2) is the reserved bottom 640 KB region below 1K usage talk.
+2. "Normal memory" (option 3) is not a standard term.
+3. The 1K-640K band is conventional memory.
+4. Conventional memory → option 4.
+
+**Trap:** The 640K boundary is DOS history — below it: conventional; above it: upper/extended.
 
 </details>
 
@@ -10745,10 +13625,17 @@
 
 **Answer:** 2. System Call
 
-**Explanation:**
+**What this question is asking:** What performs process control, file/device management, and system-info requests from higher-level languages.
 
-* **System Calls:** System calls provide an interface for higher-level languages to request services from the operating system, such as process control, file management, and device management.
-* **Conclusion:** System calls handle these requests.
+**The one fact/formula you need:** SYSTEM CALLS are the programming interface to OS services.
+
+**Steps:**
+1. Editors (option 1) and compilers (option 3) are user-facing tools.
+2. Caching (option 4) is a performance technique.
+3. Higher-level code requests OS services THROUGH system calls.
+4. System call → option 2.
+
+**Trap:** Syscall = the bridge from user programs into kernel mode — every OS service request passes through it.
 
 </details>
 
@@ -10765,18 +13652,21 @@
 
 **Answer:** 4. 321
 
-**Explanation:**
+**What this question is asking:** Total disk head movement under FCFS from cylinder 32 for queue 98, 37, 14, 124, 65, 67.
 
-* **FCFS Disk Scheduling:** The disk arm moves in the order of requests: 32 → 98 → 37 → 14 → 124 → 65 → 67.
-* **Total Moves:**
-  * 32 → 98: |32 - 98| = 66
-  * 98 → 37: |98 - 37| = 61
-  * 37 → 14: |37 - 14| = 23
-  * 14 → 124: |14 - 124| = 110
-  * 124 → 65: |124 - 65| = 59
-  * 65 → 67: |65 - 67| = 2
-  * **Total:** 66 + 61 + 23 + 110 + 59 + 2 = 321
-* **Conclusion:** The total number of disk moves is 321.
+**The one fact/formula you need:** FCFS visits requests in QUEUE ORDER; total movement = sum of absolute differences between consecutive positions.
+
+**Steps:**
+1. 32 → 98: |98 - 32| = 66.
+2. 98 → 37: |37 - 98| = 61.
+3. 37 → 14: |14 - 37| = 23.
+4. 14 → 124: |124 - 14| = 110.
+5. 124 → 65: |65 - 124| = 59.
+6. 65 → 67: |67 - 65| = 2.
+7. Total = 66 + 61 + 23 + 110 + 59 + 2 = 321.
+8. 321 → option 4.
+
+**Trap:** FCFS never reorders — reversing any two queue entries changes the total; always follow the printed order.
 
 </details>
 
@@ -10793,10 +13683,16 @@
 
 **Answer:** 3. Execute more jobs in the same time
 
-**Explanation:**
+**What this question is asking:** What multiprogramming systems do.
 
-* **Multiprogramming:** Multiprogramming allows multiple jobs to reside in memory simultaneously, increasing system throughput.
-* **Conclusion:** Multiprogramming executes more jobs in the same time.
+**The one fact/formula you need:** They execute MORE JOBS in the same time period (throughput).
+
+**Steps:**
+1. Individual jobs aren't faster (option 2) — total output rises.
+2. Not limited to mainframes (option 4) — PCs multiprogram too.
+3. More jobs per time period → option 3.
+
+**Trap:** Confusing per-job speed with THROUGHPUT — multiprogramming boosts the latter, not the former.
 
 </details>
 
@@ -10813,10 +13709,16 @@
 
 **Answer:** 4. Privileged
 
-**Explanation:**
+**What this question is asking:** Which is NOT a process state.
 
-* **Process States:** The primary states of a process are blocked, ready, and running. Privileged is not a process state.
-* **Conclusion:** Privileged is not a process state.
+**The one fact/formula you need:** The process states are NEW, READY, RUNNING, WAITING/BLOCKED, TERMINATED — "privileged" is not one.
+
+**Steps:**
+1. Blocked (option 1), ready (option 2), and running (option 3) are the classic three.
+2. Privileged (option 4) describes a CPU MODE (kernel/user), not a process state.
+3. Privileged → option 4.
+
+**Trap:** Mode (privileged vs user) and state (ready vs running vs blocked) are different axes — the classic confusion.
 
 </details>
 
@@ -10833,10 +13735,17 @@
 
 **Answer:** 3. The statement is true
 
-**Explanation:**
+**What this question is asking:** Whether the critical-section solution requirements (mutual exclusion, progress, bounded waiting) are true.
 
-* **Critical Section Problem:** The solution to the critical section problem requires mutual exclusion, progress, and bounded waiting.
-* **Conclusion:** The statement is true.
+**The one fact/formula you need:** A correct critical-section solution MUST satisfy all three requirements.
+
+**Steps:**
+1. Mutual exclusion: one process at a time; progress: others don't block unnecessarily.
+2. Bounded waiting: no process waits forever.
+3. The statement listing all three is TRUE.
+4. The statement is true → option 3.
+
+**Trap:** All three requirements are needed together — dropping any one permits races or starvation.
 
 </details>
 
@@ -10853,10 +13762,16 @@
 
 **Answer:** 1. Program structure
 
-**Explanation:**
+**What this question is asking:** What significantly affects the problem of thrashing.
 
-* **Thrashing:** Thrashing occurs when the system spends more time swapping pages than executing processes. It is influenced by the program's memory access patterns (program structure).
-* **Conclusion:** Program structure significantly affects thrashing.
+**The one fact/formula you need:** Thrashing is driven mainly by PROGRAM STRUCTURE — its locality of reference decides how many frames a process truly needs.
+
+**Steps:**
+1. Poor locality (spread-out access pattern) forces constant page misses.
+2. Storage size and program size matter, but the bank keys the structural cause here.
+3. Program structure → option 1.
+
+**Trap:** Compare Q275, whose "all of the above" key includes storage/program size — same concept, different keyed option set.
 
 </details>
 
@@ -10873,10 +13788,17 @@
 
 **Answer:** 3. Blocked/Waiting
 
-**Explanation:**
+**What this question is asking:** The state of a process after it executes an I/O instruction.
 
-* **I/O Instruction:** When a process encounters an I/O instruction, it moves to the blocked/waiting state until the I/O operation completes.
-* **Conclusion:** The process enters the blocked/waiting state.
+**The one fact/formula you need:** Issuing I/O blocks the process until the operation completes.
+
+**Steps:**
+1. Ready (option 1) would mean it could run again immediately — but it is now waiting.
+2. Idle (option 2) is not a process state.
+3. The process moves to blocked/waiting until I/O finishes.
+4. Blocked/Waiting → option 3.
+
+**Trap:** I/O instruction → blocked; I/O COMPLETION (interrupt) → ready — two opposite transitions.
 
 </details>
 
@@ -10893,10 +13815,17 @@
 
 **Answer:** 3. Throughput
 
-**Explanation:**
+**What this question is asking:** Name for the number of processes completed per unit time.
 
-* **Throughput:** Throughput measures the number of processes completed per unit time.
-* **Conclusion:** Throughput is the correct term.
+**The one fact/formula you need:** Throughput = completions per unit time.
+
+**Steps:**
+1. Output (option 1) is results produced; efficiency (option 2) is resource utilization ratio.
+2. Capacity (option 4) is maximum load, not achieved rate.
+3. The completion-rate measure is throughput.
+4. Throughput → option 3.
+
+**Trap:** Throughput (rate achieved) vs capacity (maximum possible) — same family as Q503.
 
 </details>
 
@@ -10913,10 +13842,16 @@
 
 **Answer:** 1. Deadlock
 
-**Explanation:**
+**What this question is asking:** The situation where processes wait in a circle on each other and none progresses.
 
-* **Deadlock:** Deadlock occurs when processes are waiting for each other in a circular chain, preventing any progress.
-* **Conclusion:** This situation describes deadlock.
+**The one fact/formula you need:** That circular wait with no progress is DEADLOCK.
+
+**Steps:**
+1. Dormant (option 2) is not a scheduling term; starvation (option 3) is one process waiting indefinitely WITHOUT a circle.
+2. A → B → C → … → A dependency chain is the deadlock signature.
+3. Deadlock → option 1.
+
+**Trap:** Deadlock = circular; starvation = unlucky but breakable — aging fixes starvation (Q502), not deadlock.
 
 </details>
 
@@ -10933,10 +13868,17 @@
 
 **Answer:** 4. Multiprogramming
 
-**Explanation:**
+**What this question is asking:** Technique introduced because a single job could not keep both the CPU and I/O devices busy.
 
-* **Multiprogramming:** Multiprogramming allows multiple jobs to reside in memory, ensuring that the CPU and I/O devices are kept busy.
-* **Conclusion:** Multiprogramming improves resource utilization.
+**The one fact/formula you need:** MULTIPROGRAMMING: several jobs resident in memory, so when one waits on I/O another uses the CPU.
+
+**Steps:**
+1. A single job alternating CPU bursts with I/O waits leaves devices idle.
+2. Keeping multiple jobs resident fills those idle gaps.
+3. CPU and devices both stay busy.
+4. Multiprogramming → option 4.
+
+**Trap:** Time-sharing (option 1) slices the CPU for fairness; spooling (option 3) queues I/O — neither targets the CPU-vs-device overlap directly.
 
 </details>
 
@@ -10953,10 +13895,17 @@
 
 **Answer:** 2. Demand Paging
 
-**Explanation:**
+**What this question is asking:** Mechanism that brings a page into memory only when needed.
 
-* **Demand Paging:** Demand paging loads pages into memory only when they are needed, reducing memory usage.
-* **Conclusion:** This mechanism is called demand paging.
+**The one fact/formula you need:** DEMAND PAGING loads pages on reference, not upfront.
+
+**Steps:**
+1. Segmentation (option 1) is a different memory scheme; fragmentation (option 3) is a problem, not a mechanism.
+2. Page replacement (option 4) evicts pages — it works AFTER demand paging brought one in.
+3. Loading only on demand is demand paging.
+4. Demand paging → option 2.
+
+**Trap:** Demand paging = lazy loading; replacement = eviction policy — they cooperate but answer different blanks.
 
 </details>
 
@@ -10973,10 +13922,17 @@
 
 **Answer:** 3. Context Switch
 
-**Explanation:**
+**What this question is asking:** Name for saving the old process's state and loading the new one's when switching CPU.
 
-* **Context Switch:** A context switch involves saving the state of the current process and loading the state of the next process.
-* **Conclusion:** This process is called a context switch.
+**The one fact/formula you need:** CONTEXT SWITCH: state save + state load (the dispatcher performs it).
+
+**Steps:**
+1. Process blocking (option 1) is a state transition, not the switch mechanism.
+2. Time sharing (option 2) is the SYSTEM built on top of switching.
+3. The save/restore dance itself is the context switch.
+4. Context switch → option 3.
+
+**Trap:** Context switch is pure overhead — no user work happens during it.
 
 </details>
 
@@ -10993,10 +13949,17 @@
 
 **Answer:** 2. Tree directory structure
 
-**Explanation:**
+**What this question is asking:** Which directory implementation most operating systems use.
 
-* **Directory Implementation:** Most operating systems use a tree directory structure, which allows for hierarchical organization of files and directories.
-* **Conclusion:** The tree directory structure is widely used.
+**The one fact/formula you need:** Most OSs use a TREE directory structure (hierarchical folders).
+
+**Steps:**
+1. Single-level (option 1) allows name collisions; two-level (option 3) still collides across users.
+2. Acyclic-graph (option 4) adds sharing complexity most systems avoid by default.
+3. The tree gives clean hierarchy and naming.
+4. Tree directory structure → option 2.
+
+**Trap:** Trees dominate because hierarchies map naturally to projects/users — cf. Q536 for their benefit.
 
 </details>
 
@@ -11013,10 +13976,17 @@
 
 **Answer:** 1. To prevent deadlock in operating systems
 
-**Explanation:**
+**What this question is asking:** What the Banker's algorithm is used for (per this question's options).
 
-* **Banker’s Algorithm:** The Banker’s algorithm is used to prevent deadlock by ensuring that the system is always in a safe state.
-* **Conclusion:** It is used for deadlock prevention.
+**The one fact/formula you need:** This bank keys Banker's as deadlock PREVENTION here (keeping the system in a safe state).
+
+**Steps:**
+1. Detection (option 2) and rectification (option 3) come AFTER deadlock exists — the Banker's algorithm acts before.
+2. Its safe-state test keeps grants from ever leading to deadlock.
+3. The bank's framing here: to prevent deadlock.
+4. To prevent deadlock → option 1.
+
+**Trap:** Note Q285 keys the same algorithm as AVOIDANCE — the bank uses prevention/avoidance loosely; pick per-question options.
 
 </details>
 
@@ -11033,10 +14003,17 @@
 
 **Answer:** 1. Is a lightweight process where the context switching is low
 
-**Explanation:**
+**What this question is asking:** What a thread is.
 
-* **Thread:** A thread is a lightweight process that shares resources with other threads in the same process. Context switching between threads is faster than between processes.
-* **Conclusion:** Threads have low context switching overhead.
+**The one fact/formula you need:** A thread is a LIGHTWEIGHT PROCESS — context switching between threads of one process is CHEAP.
+
+**Steps:**
+1. Threads share the process's memory, so no full state save/restore is needed.
+2. Switching cost is LOW, not high (option 2 wrong).
+3. Threads have nothing to do with paging (option 3).
+4. Lightweight process with low context-switching cost → option 1.
+
+**Trap:** Threads within a process share address space — that sharing is why their switches are fast.
 
 </details>
 
@@ -11053,10 +14030,17 @@
 
 **Answer:** 2. Monitor
 
-**Explanation:**
+**What this question is asking:** What is a high-level abstraction over semaphores.
 
-* **Monitor:** A monitor is a high-level synchronization construct that encapsulates shared resources and provides controlled access to them.
-* **Conclusion:** Monitors abstract over semaphores.
+**The one fact/formula you need:** A MONITOR packages mutual exclusion (semaphore-like control) behind a clean interface.
+
+**Steps:**
+1. Shared memory (option 1) is a communication mechanism; message passing (option 3) another.
+2. Mutual exclusion (option 4) is the GOAL monitors achieve, not the construct.
+3. Monitors encapsulate locks and condition variables — the high-level tool over raw semaphores.
+4. Monitor → option 2.
+
+**Trap:** Semaphore = raw P/V; monitor = packaged, language-supported equivalent (cf. Q262).
 
 </details>
 
@@ -11073,10 +14057,17 @@
 
 **Answer:** 1. Allows easy storage and retrieval of file names
 
-**Explanation:**
+**What this question is asking:** What a tree-structured file directory system does.
 
-* **Tree Directory Structure:** A tree-structured directory system organizes files hierarchically, making it easier to store and retrieve files.
-* **Conclusion:** It simplifies file management.
+**The one fact/formula you need:** Tree directories make file names easy to STORE and RETRIEVE (unique paths).
+
+**Steps:**
+1. Hierarchical organization gives every file one clear path.
+2. It is not a debated extra (option 2) and is MORE essential with millions of files (option 3).
+3. Easy storage and retrieval of names is the benefit.
+4. Allows easy storage and retrieval → option 1.
+
+**Trap:** The tree solves the NAMING problem (collisions) — cf. Q532 for why it is the default choice.
 
 </details>
 
@@ -11093,10 +14084,17 @@
 
 **Answer:** 1. Assembler
 
-**Explanation:**
+**What this question is asking:** The translator for low-level programming language.
 
-* **Assembler:** An assembler translates low-level assembly language into machine code.
-* **Conclusion:** Assemblers are used for low-level languages.
+**The one fact/formula you need:** An ASSEMBLER translates assembly (low-level) language to machine code.
+
+**Steps:**
+1. Linkers (option 2) join modules; loaders (option 4) place programs in memory.
+2. Compilers (option 3) handle HIGH-level languages.
+3. Low-level source → assembly language → its translator is the assembler.
+4. Assembler → option 1.
+
+**Trap:** The translator family splits by source level: compiler (high), assembler (low), interpreter (either, on the fly).
 
 </details>
 
@@ -11113,10 +14111,17 @@
 
 **Answer:** 1. Semantic analysis
 
-**Explanation:**
+**What this question is asking:** Analysis that determines a statement's MEANING once its grammar is known.
 
-* **Semantic Analysis:** Semantic analysis determines the meaning of a statement after its syntax is understood.
-* **Conclusion:** This is called semantic analysis.
+**The one fact/formula you need:** SEMANTIC ANALYSIS checks meaning; syntax analysis checks structure.
+
+**Steps:**
+1. Regular analysis (option 2) is not a compiler phase name.
+2. Syntax analysis (option 3) is the PREVIOUS phase — grammar only.
+3. Once structure parses, semantics decide what it MEANS.
+4. Semantic analysis → option 1.
+
+**Trap:** Syntax = FORM; semantics = MEANING — the phases always come in that order.
 
 </details>
 
@@ -11133,10 +14138,16 @@
 
 **Answer:** 3. Load address origin
 
-**Explanation:**
+**What this question is asking:** Name for the load address of the program's first word.
 
-* **Load Address Origin:** The load address origin is the starting address where the first word of the program is loaded.
-* **Conclusion:** This is called the load address origin.
+**The one fact/formula you need:** LOAD ADDRESS ORIGIN = starting address where the program is placed.
+
+**Steps:**
+1. Linker-origin (option 1) and the library options (options 2, 4) are not standard terms.
+2. The first word's load location has one name: load address origin.
+3. Load address origin → option 3.
+
+**Trap:** Origin = WHERE loading starts — pairs with relocation info from Q221/Q370.
 
 </details>
 
@@ -11153,10 +14164,17 @@
 
 **Answer:** 3. Data or instruction
 
-**Explanation:**
+**What this question is asking:** What symbolic names can be associated with.
 
-* **Symbolic Names:** Symbolic names are used to represent data or instructions in assembly language.
-* **Conclusion:** Symbolic names are associated with data or instructions.
+**The one fact/formula you need:** Symbolic names label DATA or INSTRUCTIONS (variables, labels, mnemonics targets).
+
+**Steps:**
+1. Information (option 1) is too vague; operands (option 2) are only half the story.
+2. Mnemonic operation (option 4) is the opcode's own name, not what symbols label.
+3. Labels name both data locations and instruction addresses.
+4. Data or instruction → option 3.
+
+**Trap:** Symbolic addressing covers the program's TWO noun kinds — data and instructions.
 
 </details>
 
@@ -11173,10 +14191,17 @@
 
 **Answer:** 1. Macro processor
 
-**Explanation:**
+**What this question is asking:** The translator that performs macro expansion.
 
-* **Macro Processor:** A macro processor expands macros into their corresponding code during assembly.
-* **Conclusion:** This is called a macro processor.
+**The one fact/formula you need:** A MACRO PROCESSOR expands macro invocations into their full code.
+
+**Steps:**
+1. "Micro pre-processor" (option 2) is invented; the macro pre-processor (option 3) is a decoy near-name.
+2. The assembler (option 4) may CONTAIN a macro processor, but the expanding component itself is the macro processor.
+3. Macro expansion is its defining job (cf. Q446).
+4. Macro processor → option 1.
+
+**Trap:** Macro processor can be standalone or embedded in the assembler — the NAME of the expander never changes.
 
 </details>
 
@@ -11193,10 +14218,17 @@
 
 **Answer:** 1. UNIX
 
-**Explanation:**
+**What this question is asking:** The system of which the shell is an exclusive feature (per the bank).
 
-* **Shell:** The shell is a command interpreter primarily associated with UNIX-based operating systems.
-* **Conclusion:** The shell is a feature of UNIX.
+**The one fact/formula you need:** The bank keys the shell as UNIX's signature feature.
+
+**Steps:**
+1. System/application software (options 2, 4) are categories, not systems with "exclusive" features.
+2. DOS has command.com but the shell-as-concept is UNIX's.
+3. The bank's keyed answer: UNIX.
+4. UNIX → option 1.
+
+**Trap:** Historically loose (shells exist elsewhere) — but the bank treats THE shell as UNIX's exclusive feature.
 
 </details>
 
@@ -11213,10 +14245,17 @@
 
 **Answer:** 1. Process
 
-**Explanation:**
+**What this question is asking:** What a program in execution is called.
 
-* **Process:** A process is a program in execution.
-* **Conclusion:** This is called a process.
+**The one fact/formula you need:** PROCESS = program in execution (same fact as Q264).
+
+**Steps:**
+1. Procedure (option 2) and function (option 4) are language-level units.
+2. Instruction (option 3) is a single step.
+3. The running instance is the process.
+4. Process → option 1.
+
+**Trap:** Program on disk ≠ process; EXECUTION is what makes it one (cf. Q264, Q369).
 
 </details>
 
@@ -11233,10 +14272,17 @@
 
 **Answer:** 3. Turnaround time
 
-**Explanation:**
+**What this question is asking:** Name for the interval between job submission and completion.
 
-* **Turnaround Time:** Turnaround time is the total time taken from job submission to completion.
-* **Conclusion:** This is called turnaround time.
+**The one fact/formula you need:** Turnaround time = submission → completion.
+
+**Steps:**
+1. Waiting time (option 1) counts only ready-queue time.
+2. Throughput (option 2) is completions per unit time; response time (option 4) is time to FIRST output.
+3. The full submission-to-completion span is turnaround.
+4. Turnaround time → option 3.
+
+**Trap:** Turnaround (whole job) vs response (first sign of life) vs waiting (queue only) — three distinct intervals.
 
 </details>
 
@@ -11253,10 +14299,17 @@
 
 **Answer:** 3. Long-term scheduler
 
-**Explanation:**
+**What this question is asking:** The scheduler that selects processes from secondary storage.
 
-* **Long-Term Scheduler:** The long-term scheduler selects processes from secondary storage and loads them into memory.
-* **Conclusion:** This is the long-term scheduler.
+**The one fact/formula you need:** The LONG-TERM (job) scheduler admits processes from disk into ready memory queues.
+
+**Steps:**
+1. Short-term (option 1) picks among RESIDENT ready processes.
+2. Medium-term (option 2) swaps processes out/in.
+3. Admission from secondary storage is the long-term scheduler's job.
+4. Long-term scheduler → option 3.
+
+**Trap:** Long-term ADMITS, medium-term SWAPS, short-term DISPATCHES — three schedulers, three jobs.
 
 </details>
 
@@ -11273,10 +14326,17 @@
 
 **Answer:** 3. Shortest job-first Scheduling
 
-**Explanation:**
+**What this question is asking:** Scheduling that gives the CPU to the least CPU-burst process.
 
-* **SJF Scheduling:** Shortest Job First (SJF) scheduling allocates the CPU to the process with the shortest CPU burst time.
-* **Conclusion:** This is called SJF scheduling.
+**The one fact/formula you need:** That is SHORT JOB FIRST (SJF).
+
+**Steps:**
+1. Priority (option 1) ranks by importance; round robin (option 2) cycles equally.
+2. Multilevel queue (option 4) groups processes into classes first.
+3. Smallest burst wins the CPU — SJF.
+4. Shortest job-first → option 3.
+
+**Trap:** SJF is optimal for average waiting (Q498) precisely because short bursts clear quickly.
 
 </details>
 
@@ -11293,10 +14353,17 @@
 
 **Answer:** 3. The movement of pages in and out of memory
 
-**Explanation:**
+**What this question is asking:** What the term "page traffic" describes.
 
-* **Page Traffic:** Page traffic refers to the movement of pages between memory and secondary storage.
-* **Conclusion:** This describes page traffic.
+**The one fact/formula you need:** Page traffic = the MOVEMENT of pages in and out of memory.
+
+**Steps:**
+1. Instantaneous page counts (options 1, 4) are occupancy, not traffic.
+2. "Papers required" (option 2) is a pun on the word, not the concept.
+3. Traffic implies flow — pages swapping in and out.
+4. Movement of pages in and out → option 3.
+
+**Trap:** Heavy page traffic = high fault rate = thrashing risk (cf. Q457/Q458).
 
 </details>
 
@@ -11313,10 +14380,17 @@
 
 **Answer:** 1. Time since its submission to the time its results become available
 
-**Explanation:**
+**What this question is asking:** What the "turn-around" time of a user job is.
 
-* **Turnaround Time:** Turnaround time is the total time from job submission to completion.
-* **Conclusion:** This is the correct definition.
+**The one fact/formula you need:** Turnaround = from submission until RESULTS become available.
+
+**Steps:**
+1. CPU allotment duration (option 2) is service time only.
+2. Total execution time (option 3) excludes queueing and I/O waits.
+3. Option 4's assembly-to-completion phrasing is not standard.
+4. Submission → results available → option 1.
+
+**Trap:** Turnaround includes WAITING — that is why multiprogramming lengthens long jobs slightly (Q471).
 
 </details>
 
@@ -11333,30 +14407,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Criteria for classifying data structures used in language processing.
 
-* **Data Structure Classification:** Data structures can be classified based on their nature, lifetime, and purpose.
-* **Conclusion:** All the listed criteria are valid.
+**The one fact/formula you need:** Data structures classify by NATURE, LIFETIME, and PURPOSE — all of them.
 
-</details>
+**Steps:**
+1. Nature: static vs dynamic; lifetime: compile-time vs run-time.
+2. Purpose: what the structure is used for in the compiler.
+3. All three are valid classification axes.
+4. All of the above → option 4.
 
-### 550. Memory utilization factor shall be computed as follows:
-
-1. Memory in use/allocated memory
-2. Memory in use/total memory connected
-3. Memory allocated/free existing memory
-4. Memory committed/total memory available
-
-<details>
-
-<summary>Show me the answer</summary>
-
-**Answer:** 1. Memory in use/allocated memory
-
-**Explanation:**
-
-* **Memory Utilization:** Memory utilization is calculated as the ratio of memory in use to allocated memory.
-* **Conclusion:** This is the correct formula.
+**Trap:** Language-processing structures (symbol tables, stacks, ASTs) are each characterized on all three axes.
 
 </details>
 
@@ -11373,10 +14434,44 @@
 
 **Answer:** 1. Memory in use/allocated memory
 
-**Explanation:**
+**What this question is asking:** How the memory utilization factor is computed.
 
-* **Memory Utilization Factor:** The memory utilization factor measures how efficiently memory is being used. It is calculated as the ratio of memory in use to the total allocated memory.
-* **Conclusion:** Memory utilization factor is computed as memory in use divided by allocated memory.
+**The one fact/formula you need:** Memory utilization factor = MEMORY IN USE ÷ ALLOCATED MEMORY.
+
+**Steps:**
+1. The ratio compares active usage against what was handed out.
+2. Total connected/available memory (options 2, 4) answers a different ratio (allocation efficiency).
+3. Option 3's allocated/free mix is not a utilization factor.
+4. Memory in use / allocated memory → option 1.
+
+**Trap:** Utilization measures USE of what is ALLOCATED — not use of everything installed.
+
+</details>
+
+### 550. Memory utilization factor shall be computed as follows:
+
+1. Memory in use/allocated memory
+2. Memory in use/total memory connected
+3. Memory allocated/free existing memory
+4. Memory committed/total memory available
+
+<details>
+
+<summary>Show me the answer</summary>
+
+**Answer:** 1. Memory in use/allocated memory
+
+**What this question is asking:** How the memory utilization factor is computed.
+
+**The one fact/formula you need:** Memory utilization factor = MEMORY IN USE ÷ ALLOCATED MEMORY.
+
+**Steps:**
+1. The ratio compares active usage against what was handed out.
+2. Total connected/available memory (options 2, 4) answers a different ratio (allocation efficiency).
+3. Option 3's allocated/free mix is not a utilization factor.
+4. Memory in use / allocated memory → option 1.
+
+**Trap:** Utilization measures USE of what is ALLOCATED — not use of everything installed.
 
 </details>
 
@@ -11393,10 +14488,17 @@
 
 **Answer:** 1. Forced deallocation of the CPU from a program which is executing on the CPU
 
-**Explanation:**
+**What this question is asking:** What program "preemption" means.
 
-* **Preemption:** Preemption occurs when the operating system forcibly removes a running process from the CPU to allocate it to another process, typically in a time-sharing system.
-* **Conclusion:** Preemption involves forced deallocation of the CPU from a running process.
+**The one fact/formula you need:** PREEMPTION = forced removal of the CPU from a RUNNING program.
+
+**Steps:**
+1. Voluntary release after finishing (option 2) is the opposite — that is non-preemptive behavior.
+2. Self-allotment (option 3) and error-termination (option 4) are not preemption.
+3. The OS forcibly takes the CPU away.
+4. Forced deallocation of the CPU → option 1.
+
+**Trap:** Forced vs voluntary is the whole definition (cf. Q473-Q474, Q624-Q625).
 
 </details>
 
@@ -11413,10 +14515,17 @@
 
 **Answer:** 2. Machine dependent
 
-**Explanation:**
+**What this question is asking:** What kind of dependency an assembler has.
 
-* **Assembler:** An assembler is a program that converts assembly language code into machine code. It is machine-dependent because the generated machine code is specific to the target processor architecture.
-* **Conclusion:** Assemblers are machine-dependent.
+**The one fact/formula you need:** An assembler is MACHINE DEPENDENT — its output is that processor's machine code.
+
+**Steps:**
+1. Assembly language is tied 1:1 to one instruction set.
+2. The same assembly source will not assemble for a different CPU.
+3. That makes the assembler machine-dependent.
+4. Machine dependent → option 2.
+
+**Trap:** High-level compilers aim for portability; assemblers are bound to the hardware.
 
 </details>
 
@@ -11433,10 +14542,16 @@
 
 **Answer:** 2. Executing
 
-**Explanation:**
+**What this question is asking:** Which term is NOT a fundamental process state.
 
-* **Process States:** The fundamental process states are Ready, Running, Blocked, and Terminated. "Executing" is not a standard process state; it is synonymous with the Running state.
-* **Conclusion:** Executing is not a fundamental process state.
+**The one fact/formula you need:** The fundamental states are NEW, READY, RUNNING, WAITING/BLOCKED, TERMINATED.
+
+**Steps:**
+1. Ready (option 1), terminated (option 3), and blocked (option 4) are fundamental.
+2. The bank's canonical name for the CPU state is "Running" — "Executing" (option 2) is keyed as the non-standard term here.
+3. Executing → option 2.
+
+**Trap:** The five-state diagram says RUNNING — this bank treats "Executing" as the odd label; know both names.
 
 </details>
 
@@ -11453,10 +14568,16 @@
 
 **Answer:** 2. Least Recently Used
 
-**Explanation:**
+**What this question is asking:** What LRU stands for.
 
-* **LRU Policy:** The Least Recently Used (LRU) page replacement policy replaces the page that has not been used for the longest time.
-* **Conclusion:** LRU stands for Least Recently Used.
+**The one fact/formula you need:** LRU = LEAST RECENTLY USED page replacement policy.
+
+**Steps:**
+1. It evicts the page untouched for the longest time.
+2. The other expansions are invented phrases.
+3. Least Recently Used → option 2.
+
+**Trap:** LRU exploits locality (Q598) and never suffers Belady's anomaly (Q462).
 
 </details>
 
@@ -11473,10 +14594,17 @@
 
 **Answer:** 3. Both (A) and (B)
 
-**Explanation:**
+**What this question is asking:** Whether block cipher and stream cipher are encryption techniques.
 
-* **Encryption Techniques:** Block cipher and stream cipher are both encryption techniques. Block cipher encrypts data in fixed-size blocks, while stream cipher encrypts data bit by bit.
-* **Conclusion:** Both block cipher and stream cipher are encryption techniques.
+**The one fact/formula you need:** BOTH are encryption techniques — block works on fixed-size chunks, stream bit-by-bit.
+
+**Steps:**
+1. Block cipher encrypts data in fixed blocks (DES, AES).
+2. Stream cipher encrypts continuously, bit by bit.
+3. Both are legitimate encryption families.
+4. Both (A) and (B) → option 3.
+
+**Trap:** Neither is excluded — the two families divide ALL symmetric encryption.
 
 </details>
 
@@ -11493,10 +14621,17 @@
 
 **Answer:** 3. Deadlock prevention
 
-**Explanation:**
+**What this question is asking:** Which deadlock approach does NOT need knowledge of the system state.
 
-* **Deadlock Prevention:** Deadlock prevention techniques do not require knowledge of the system state. They ensure that at least one of the necessary conditions for deadlock (mutual exclusion, hold and wait, no preemption, circular wait) is never satisfied.
-* **Conclusion:** Deadlock prevention does not require knowledge of the system state.
+**The one fact/formula you need:** PREVENTION breaks a necessary condition statically — no runtime state tracking needed.
+
+**Steps:**
+1. Detection and avoidance (options 1-2) both examine the CURRENT allocation state.
+2. Prevention merely forbids one condition (e.g., no hold-and-wait) up front.
+3. No state knowledge required.
+4. Deadlock prevention → option 3.
+
+**Trap:** Avoidance (banker's) is the state-HUNGIEST approach; prevention is the state-FREE one.
 
 </details>
 
@@ -11513,10 +14648,16 @@
 
 **Answer:** 1. Automatic generation of program
 
-**Explanation:**
+**What this question is asking:** What program generation activity aims at.
 
-* **Program Generation:** Program generation involves automatically creating programs based on predefined templates or specifications.
-* **Conclusion:** Program generation aims at the automatic generation of programs.
+**The one fact/formula you need:** Program generation = AUTOMATIC generation of programs (from templates/specifications).
+
+**Steps:**
+1. Organizing execution (option 2) is the OS's job; skipping (option 3) and merely speeding (option 4) miss the point.
+2. Generators produce program code automatically from what you specify.
+3. Automatic generation of program → option 1.
+
+**Trap:** The emphasis is AUTOMATIC — humans specify, machines generate.
 
 </details>
 
@@ -11533,10 +14674,17 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** Which is NOT an advantage of distributed systems.
 
-* **Advantages of Distributed Systems:** Distributed systems offer reliability, resource sharing, and incremental growth. All the listed options are advantages.
-* **Conclusion:** None of the options are disadvantages of distributed systems.
+**The one fact/formula you need:** Reliability, resource sharing, and incremental growth are ALL advantages.
+
+**Steps:**
+1. Distribution adds reliability (no single point of failure).
+2. Resources are shared across machines, and growth is incremental (add machines cheaply).
+3. Nothing listed fails to be an advantage.
+4. None of the above → option 4.
+
+**Trap:** All three classic advantages are listed — the "not" in the stem finds no victim.
 
 </details>
 
@@ -11553,10 +14701,17 @@
 
 **Answer:** 2. Indicates an action to be performed during execution of assembled program
 
-**Explanation:**
+**What this question is asking:** What an imperative statement indicates.
 
-* **Imperative Statement:** An imperative statement in assembly language specifies an action to be performed during the execution of the program.
-* **Conclusion:** Imperative statements indicate actions to be performed during execution.
+**The one fact/formula you need:** An imperative statement specifies an ACTION to perform when the program EXECUTES.
+
+**Steps:**
+1. Memory reservation with names (option 1) is a DIRECTIVE's job, not an imperative's.
+2. Optimization-time action (option 3) is not a thing here.
+3. Imperatives become machine instructions executed at run time.
+4. Indicates an action during execution → option 2.
+
+**Trap:** Directive = tells the ASSEMBLER what to do; imperative = tells the CPU what to do.
 
 </details>
 
@@ -11573,10 +14728,17 @@
 
 **Answer:** 2. Bootstrap loader
 
-**Explanation:**
+**What this question is asking:** Which loader runs when the system is first turned on or restarted.
 
-* **Bootstrap Loader:** The bootstrap loader is a small program that runs when the system is first turned on or restarted. It loads the operating system into memory.
-* **Conclusion:** The bootstrap loader is executed during system startup.
+**The one fact/formula you need:** The BOOTSTRAP LOADER (in firmware/ROM) loads the OS at power-on.
+
+**Steps:**
+1. "Boot loader" (option 1) is a near-decoy phrasing; the standard term is bootstrap loader.
+2. Compile-and-go (option 3) and "relating loader" (option 4) serve other purposes.
+3. Small ROM-resident program pulls the OS into memory.
+4. Bootstrap loader → option 2.
+
+**Trap:** Bootstrap = pulling yourself up by bootstraps — the first loader of all, from ROM.
 
 </details>
 
@@ -11593,10 +14755,17 @@
 
 **Answer:** 4. Any of the above
 
-**Explanation:**
+**What this question is asking:** What causes poor response times.
 
-* **Poor Response Time:** Poor response time can be caused by a busy process, high paging rates, or high I/O rates, as all these factors can delay the execution of user requests.
-* **Conclusion:** Any of the listed factors can cause poor response time.
+**The one fact/formula you need:** ANY of: busy processor, high paging rates, or high I/O rate can cause poor response.
+
+**Steps:**
+1. CPU saturation delays everything.
+2. Paging storms (thrashing) stall processes on disk (cf. Q360, Q416).
+3. I/O saturation blocks completion.
+4. Any of the above → option 4.
+
+**Trap:** Each cause alone is plausible — the question accepts ANY single one as sufficient.
 
 </details>
 
@@ -11613,10 +14782,17 @@
 
 **Answer:** 3. The number of logical records in one physical record
 
-**Explanation:**
+**What this question is asking:** What a file's "blocking factor" is.
 
-* **Blocking Factor:** The blocking factor is the number of logical records stored in one physical block or record.
-* **Conclusion:** The blocking factor refers to the number of logical records in one physical record.
+**The one fact/formula you need:** Blocking factor = number of LOGICAL RECORDS packed into one PHYSICAL block/record.
+
+**Steps:**
+1. Accessible blocks (option 1) and allocated blocks (option 2) count blocks, not records-per-block.
+2. The packing ratio of records into a block is the blocking factor.
+3. It affects I/O efficiency — bigger factor, fewer I/Os per scan.
+4. Logical records in one physical record → option 3.
+
+**Trap:** Blocking factor is a PACKING ratio (records per block) — never a count of blocks.
 
 </details>
 
@@ -11633,10 +14809,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Components of a process precedence sequence.
 
-* **Process Precedence Sequence:** A process precedence sequence includes process names, concurrency operators, and sequence operators to define the order of process execution.
-* **Conclusion:** All the listed options are components of a process precedence sequence.
+**The one fact/formula you need:** Precedence sequences use process NAMES, concurrency operators, and the sequencing operator ';'.
+
+**Steps:**
+1. Names identify which process each fragment belongs to.
+2. Concurrency operators spawn parallel paths.
+3. The sequence operator orders steps.
+4. All of the above → option 4.
+
+**Trap:** A precedence graph needs all three ingredients — names, parallelism, and ordering.
 
 </details>
 
@@ -11653,10 +14836,17 @@
 
 **Answer:** 1. Fork
 
-**Explanation:**
+**What this question is asking:** Valid syntax of the Fork and Join primitive.
 
-* **Fork and Join Primitive:** The Fork and Join primitives are used in parallel programming. The valid syntax for Fork is `Fork <label>`, where `<label>` specifies the starting point of the new process.
-* **Conclusion:** The correct syntax is `Fork <label>`.
+**The one fact/formula you need:** Fork takes a LABEL marking where the new process starts: "Fork <label>".
+
+**Steps:**
+1. The bank's valid form is the FORK statement with a label.
+2. This scrape's options are mangled (all printed identically) — the bank keys option 1.
+3. Join then merges the forked paths back.
+4. Fork → option 1.
+
+**Trap:** The option text is corrupted by scraping; rely on the hint's form: Fork <label>, with Join rejoining.
 
 </details>
 
@@ -11673,10 +14863,16 @@
 
 **Answer:** 3. LIFO (Last in First out)
 
-**Explanation:**
+**What this question is asking:** Rule followed when nested macro calls are expanded.
 
-* **Nested Macro Calls:** Nested macro calls are expanded using the Last In First Out (LIFO) rule, similar to a stack.
-* **Conclusion:** LIFO is used for expanding nested macro calls.
+**The one fact/formula you need:** Nested macros expand in LIFO order — like a stack, the most recently invoked macro body expands first.
+
+**Steps:**
+1. Macro invocations stack up as the assembler meets them.
+2. Expansion pops from the top — newest invocation first.
+3. LIFO → option 3.
+
+**Trap:** FIFO/FILO/LILO distractors describe queue-like rules — macro expansion is strictly stack-ordered.
 
 </details>
 
@@ -11693,10 +14889,17 @@
 
 **Answer:** 2. LL(1) parser
 
-**Explanation:**
+**What this question is asking:** Top-down parser variant that needs NO backtracking.
 
-* **LL(1) Parser:** The LL(1) parser is a variant of top-down parsing that does not require backtracking. It uses a lookahead of one token to make parsing decisions.
-* **Conclusion:** The LL(1) parser is a top-down parser without backtracking.
+**The one fact/formula you need:** The LL(1) parser decides productions using ONE token of lookahead — no backtracking needed.
+
+**Steps:**
+1. Plain recursive descent (option 1) DOES backtrack.
+2. Operator precedence (option 3) and LALR (option 4) are bottom-up methods.
+3. LL(1)'s single-token lookahead picks the right rule deterministically.
+4. LL(1) parser → option 2.
+
+**Trap:** The "1" in LL(1) IS the anti-backtracking trick — one lookahead token suffices.
 
 </details>
 
@@ -11713,10 +14916,16 @@
 
 **Answer:** 3. LIFO rule
 
-**Explanation:**
+**What this question is asking:** Rule followed when nested macro calls are expanded.
 
-* **Nested Macro Calls:** Nested macro calls are expanded using the Last In First Out (LIFO) rule, similar to a stack.
-* **Conclusion:** LIFO is used for expanding nested macro calls.
+**The one fact/formula you need:** Nested macros expand in LIFO order — like a stack, the most recently invoked macro body expands first.
+
+**Steps:**
+1. Macro invocations stack up as the assembler meets them.
+2. Expansion pops from the top — newest invocation first.
+3. LIFO → option 3.
+
+**Trap:** FIFO/FILO/LILO distractors describe queue-like rules — macro expansion is strictly stack-ordered.
 
 </details>
 
@@ -11733,10 +14942,17 @@
 
 **Answer:** 4. Synthesize the target program
 
-**Explanation:**
+**What this question is asking:** What Pass II of a two-pass assembler does.
 
-* **Pass II of Assembler:** In a two-pass assembler, Pass II synthesizes the target program by generating machine code using the symbol table built in Pass I.
-* **Conclusion:** Pass II synthesizes the target program.
+**The one fact/formula you need:** Pass I builds the symbol table; Pass II SYNTHESIZES the target program.
+
+**Steps:**
+1. Field separation (option 1) and symbol-table building (option 2) are PASS I work.
+2. With addresses now known, pass II emits the machine code.
+3. Intermediate code construction (option 3) is not an assembler task.
+4. Synthesize the target program → option 4.
+
+**Trap:** Pass 1 DEFINES (table, location counter); pass 2 GENERATES — the division is always tested.
 
 </details>
 
@@ -11753,10 +14969,17 @@
 
 **Answer:** 3. Links the program with other programs needed for its execution
 
-**Explanation:**
+**What this question is asking:** What a linker program does.
 
-* **Linker Program:** The linker combines object modules into a single executable program and resolves external references between them.
-* **Conclusion:** The linker links the program with other programs needed for its execution.
+**The one fact/formula you need:** The linker LINKS the program with other programs/modules needed for execution.
+
+**Steps:**
+1. Placing in memory (option 1) is the LOADER's job.
+2. Relocation to an allocated area (option 2) is the relocating loader's work.
+3. Input-data interfacing (option 4) is not linking.
+4. Links with other needed programs → option 3.
+
+**Trap:** Linker JOINS modules and resolves externals; loader PLACES the result in memory (cf. Q334, Q595).
 
 </details>
 
@@ -11773,10 +14996,17 @@
 
 **Answer:** 2. Round-Robin
 
-**Explanation:**
+**What this question is asking:** The scheduling policy most suitable for a time-shared OS.
 
-* **Time-Shared Systems:** Round-Robin scheduling is most suitable for time-shared systems because it provides fair CPU allocation to all processes by giving each process a fixed time slice (quantum).
-* **Conclusion:** Round-Robin is ideal for time-shared operating systems.
+**The one fact/formula you need:** ROUND ROBIN — equal quanta give every user a fair slice.
+
+**Steps:**
+1. SJF (option 1) needs burst estimates and favors short jobs — unfair to interactive users.
+2. Elevator (option 3) is DISK scheduling, a decoy here.
+3. FCFS (option 4) lets one long job monopolize the machine.
+4. RR's fixed quantum gives every user a fair slice → option 2.
+
+**Trap:** Time sharing = fairness by design — RR is its canonical policy (cf. Q328, Q508).
 
 </details>
 
@@ -11793,10 +15023,17 @@
 
 **Answer:** 3. Where shared resources are accessed
 
-**Explanation:**
+**What this question is asking:** What a critical section IS.
 
-* **Critical Section:** A critical section is a segment of code where shared resources are accessed. It must be executed atomically to prevent race conditions.
-* **Conclusion:** The critical section is where shared resources are accessed.
+**The one fact/formula you need:** A critical section is the code segment where SHARED RESOURCES are accessed.
+
+**Steps:**
+1. Timing requirements (option 1) and deadlock avoidance (option 2) are not its definition.
+2. Being enclosed in P/V operations (option 4) is how it is PROTECTED, not what it is.
+3. Shared-resource access is the essence.
+4. Where shared resources are accessed → option 3.
+
+**Trap:** Same family as Q352/Q636 — the definition (shared access) vs the protection (P/V bracket) are different blanks.
 
 </details>
 
@@ -11813,20 +15050,18 @@
 
 **Answer:** 1. 4
 
-**Explanation:**
+**What this question is asking:** Minimum units of resource R so 3 processes (each needing 2 units) can NEVER deadlock.
 
-* **Deadlock Prevention:** To prevent deadlock, the system must ensure that the total number of resources is sufficient to satisfy the maximum demand of at least one process. For n processes, each requiring k units of a resource, the minimum number of resources required to avoid deadlock is given by:
+**The one fact/formula you need:** Deadlock-free guarantee: n processes each needing k units → minimum units = n*(k-1) + 1.
 
-  
-  Minimum Resources = n × (k - 1) + 1
-  
+**Steps:**
+1. n = 3 processes, k = 2 units each.
+2. Worst case: every process holds k-1 = 1 unit → 3 units held, nobody can finish.
+3. One extra unit lets SOME process reach its 2 and complete, releasing resources.
+4. n*(k-1)+1 = 3*1 + 1 = 4.
+5. 4 → option 1.
 
-  For 3 processes, each requiring 2 units:
-
-  
-  Minimum Resources = 3 × (2 - 1) + 1 = 4
-  
-* **Conclusion:** The minimum number of units of R required to avoid deadlock is 4.
+**Trap:** With only 3 units all three could hold one each and wait forever — the +1 is what guarantees progress.
 
 </details>
 
@@ -11843,10 +15078,17 @@
 
 **Answer:** 2. Is likely to be the one of the pages used in the last few page references
 
-**Explanation:**
+**What this question is asking:** What locality of reference implies about the next page reference.
 
-* **Locality of Reference:** Locality of reference refers to the tendency of a program to access the same set of memory locations repeatedly over a short period of time. This property can be spatial (nearby locations) or temporal (recently accessed locations).
-* **Conclusion:** Locality of reference implies that a process is likely to access pages used in the last few references.
+**The one fact/formula you need:** Locality: the next reference is LIKELY to be among the pages used RECENTLY (temporal locality).
+
+**Steps:**
+1. "Always the previous page" (option 1) is too strict — locality is a tendency, not a chain.
+2. Pages in memory (option 3) and forced faults (option 4) are unrelated claims.
+3. Recent references predict future ones.
+4. Likely among pages used in the last few references → option 2.
+
+**Trap:** Locality powers LRU and caching — "likely", never "always" (cf. Q407, Q598).
 
 </details>
 
@@ -11863,10 +15105,16 @@
 
 **Answer:** 3. Perform LC processing
 
-**Explanation:**
+**What this question is asking:** Which task is NOT part of the assembler's synthesis phase.
 
-* **Synthesis Phase:** The synthesis phase of an assembler involves generating machine code from assembly instructions. LC (Location Counter) processing is part of the analysis phase, not the synthesis phase.
-* **Conclusion:** LC processing is not part of the synthesis phase.
+**The one fact/formula you need:** Location-counter (LC) processing belongs to the ANALYSIS phase, not synthesis.
+
+**Steps:**
+1. Fetching opcodes from the mnemonic table (option 1), addresses from the symbol table (option 2), and emitting instructions/constants (option 4) ARE synthesis.
+2. LC bookkeeping happens while ANALYZING instructions.
+3. LC processing → option 3.
+
+**Trap:** Analysis = understand and locate; synthesis = emit machine code — LC is an analysis bookkeeping task.
 
 </details>
 
@@ -11883,10 +15131,17 @@
 
 **Answer:** 3. EQU
 
-**Explanation:**
+**What this question is asking:** The syntax of the assembler directive EQU.
 
-* **EQU Directive:** The EQU directive in assembly language is used to define a symbol and assign it a value. The correct syntax is `<symbol> EQU <address space>`.
-* **Conclusion:** The correct syntax is `<symbol> EQU <address space>`.
+**The one fact/formula you need:** EQU assigns a value to a symbol: "<symbol> EQU <expression>".
+
+**Steps:**
+1. EQU defines a symbolic constant (no memory allocated).
+2. This scrape's options are mangled (all printed as bare "EQU") — the bank keys option 3.
+3. The hint's form is the standard one.
+4. EQU → option 3.
+
+**Trap:** Options are corrupted by scraping; the directive's real syntax is symbol EQU value.
 
 </details>
 
@@ -11903,10 +15158,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Features needed to implement top-down parsing.
 
-* **Top-Down Parsing:** Top-down parsing requires a source string marker, matching and backtracking, and a prediction-making mechanism to determine the correct production rule.
-* **Conclusion:** All the listed features are needed for top-down parsing.
+**The one fact/formula you need:** Top-down parsing needs a source-string marker, matching with BACKTRACKING, and a prediction mechanism.
+
+**Steps:**
+1. The marker tracks progress through the input string.
+2. Matching plus backtracking explores wrong productions.
+3. Prediction picks which rule to try first (LL(1) uses lookahead to avoid it — cf. Q566).
+4. All of the above → option 4.
+
+**Trap:** Backtracking is listed as REQUIRED for general top-down parsing — LL(1) is the special no-backtrack case.
 
 </details>
 
@@ -11923,10 +15185,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What a macro definition consists of.
 
-* **Macro Definition:** A macro definition includes a macro prototype statement, macro pre-processor statements, and one or more model statements.
-* **Conclusion:** All the listed components are part of a macro definition.
+**The one fact/formula you need:** A macro definition = macro prototype statement + pre-processor statements + one or more model (body) statements.
+
+**Steps:**
+1. The prototype names the macro and its parameters.
+2. Pre-processor statements set expansion context.
+3. Model statements form the body injected at each call.
+4. All of the above → option 4.
+
+**Trap:** Definition (macro name/body) vs invocation (the call site) — this question is the DEFINITION's parts.
 
 </details>
 
@@ -11943,10 +15212,17 @@
 
 **Answer:** 3. Secure it for transmission
 
-**Explanation:**
+**What this question is asking:** The main reason to encrypt a file.
 
-* **File Encryption:** The primary purpose of encrypting a file is to secure it during transmission or storage, preventing unauthorized access.
-* **Conclusion:** Encryption is used to secure files for transmission.
+**The one fact/formula you need:** Encryption SECURES data for transmission/storage — confidentiality.
+
+**Steps:**
+1. Encryption does not shrink files (option 1) — that is compression.
+2. Backup preparation (option 2) and start-up inclusion (option 4) are unrelated.
+3. Protecting contents from unauthorized readers is the purpose.
+4. Secure it for transmission → option 3.
+
+**Trap:** Encryption ≠ compression ≠ backup — confidentiality is the only goal here.
 
 </details>
 
@@ -11963,10 +15239,16 @@
 
 **Answer:** 3. A reference for the disk block that stores the page
 
-**Explanation:**
+**What this question is asking:** Which is NOT stored in a single page table entry (pure paging).
 
-* **Page Table Entry:** A page table entry typically includes the frame number and a bit indicating whether the page is in memory or on disk. It does not include a reference to the disk block.
-* **Conclusion:** A reference to the disk block is not stored in a page table entry.
+**The one fact/formula you need:** A PTE holds the FRAME NUMBER + valid bit (+ protection/reference bits) — NOT a disk-block pointer.
+
+**Steps:**
+1. Frame number (option 1) and the in-memory/on-disk bit (option 2) are core PTE fields.
+2. When off-memory, the page's disk location is found via the page table's structure elsewhere, not per-entry disk references in this model.
+3. The odd item out → option 3.
+
+**Trap:** PTE = where-in-memory + status bits; the bank keys the disk-block reference as absent.
 
 </details>
 
@@ -11983,10 +15265,17 @@
 
 **Answer:** 1. Structured into two halves called top half and bottom half
 
-**Explanation:**
+**What this question is asking:** How a UNIX device driver is structured.
 
-* **UNIX Device Driver:** A UNIX device driver is structured into two halves: the top half (interrupt handler) and the bottom half (deferred processing).
-* **Conclusion:** UNIX device drivers are structured into top and bottom halves.
+**The one fact/formula you need:** UNIX drivers split into a TOP HALF (interrupt handler) and a BOTTOM HALF (deferred work).
+
+**Steps:**
+1. The top half runs at interrupt time — quick, minimal work.
+2. The bottom half does the slow processing later, with interrupts enabled.
+3. Not three equal partitions (option 2) and not unstructured (option 3).
+4. Two halves: top and bottom → option 1.
+
+**Trap:** Splitting keeps interrupt latency SHORT — the classic UNIX driver design.
 
 </details>
 
@@ -12003,10 +15292,17 @@
 
 **Answer:** 4. MCS (Management Control System)
 
-**Explanation:**
+**What this question is asking:** Which is NOT a layer of the I/O management module.
 
-* **IO Management Module:** The IO management module includes PIOCS, LIOCS, and FS. MCS is not a standard layer of the IO management module.
-* **Conclusion:** MCS is not part of the IO management module.
+**The one fact/formula you need:** The I/O layers are PIOCS, LIOCS, and the file system — "MCS" is not one.
+
+**Steps:**
+1. LIOCS handles logical I/O; PIOCS handles physical device control.
+2. The file system sits atop them, mapping files to I/O.
+3. "Management Control System" (option 4) is an invented layer.
+4. MCS → option 4.
+
+**Trap:** The real stack: programs → LIOCS → file system → PIOCS → devices; MCS appears nowhere.
 
 </details>
 
@@ -12023,10 +15319,16 @@
 
 **Answer:** 3. RU policy (Recurrently used)
 
-**Explanation:**
+**What this question is asking:** Which is NOT a valid page replacement policy.
 
-* **Page Replacement Policies:** LRU, FIFO, and Optimal are valid page replacement policies. RU (Recurrently Used) is not a standard policy.
-* **Conclusion:** RU is not a valid page replacement policy.
+**The one fact/formula you need:** Valid policies: OPTIMAL, LRU, FIFO (plus NRU, LFU, clock) — "RU (Recurrently Used)" does not exist.
+
+**Steps:**
+1. LRU (option 1), FIFO (option 2), and optimal (option 4) are all real.
+2. The RU expansion is a fabricated name.
+3. RU policy → option 3.
+
+**Trap:** Watch for invented acronyms — every real policy has a standard expansion you should recognize.
 
 </details>
 
@@ -12043,14 +15345,17 @@
 
 **Answer:** 4. None of the above
 
-**Explanation:**
+**What this question is asking:** Value to load in the relocation register (linked origin 5000, allocated start 70000).
 
-* **Relocation Register:** The relocation register contains the difference between the linked origin and the actual start address. Here:
+**The one fact/formula you need:** Relocation register = ACTUAL start − linked origin.
 
-  
-  Relocation Register = 70000 - 5000 = 65000
-  
-* **Conclusion:** The correct value is 65000, which is not listed in the options.
+**Steps:**
+1. Actual start = 70000; linked origin = 5000.
+2. Register value = 70000 − 5000 = 65000.
+3. The options offer 20000, 50000, 70000 — none equals 65000.
+4. None of the above → option 4.
+
+**Trap:** Do NOT pick 70000 (the raw start) — the register carries the OFFSET between origins.
 
 </details>
 
@@ -12067,10 +15372,17 @@
 
 **Answer:** 1. Low-level programming language
 
-**Explanation:**
+**What this question is asking:** What level of language assembly language is.
 
-* **Assembly Language:** Assembly language is a low-level programming language that is closely related to machine code and provides direct control over hardware.
-* **Conclusion:** Assembly language is a low-level programming language.
+**The one fact/formula you need:** Assembly language is a LOW-LEVEL language.
+
+**Steps:**
+1. High-level (option 3) and middle-level (option 2) languages abstract away hardware.
+2. Assembly keeps 1:1 mapping to machine instructions — direct hardware control.
+3. "Internet-based" (option 4) is invented.
+4. Low-level programming language → option 1.
+
+**Trap:** Mnemonic ≠ high-level: readability does not change the level — closeness to the opcode does.
 
 </details>
 
@@ -12087,10 +15399,16 @@
 
 **Answer:** 1. Table of Incomplete Instructions
 
-**Explanation:**
+**What this question is asking:** What TII stands for.
 
-* **TII:** TII stands for Table of Incomplete Instructions, which is used in assembly language processing to track instructions that are not fully resolved.
-* **Conclusion:** TII refers to the Table of Incomplete Instructions.
+**The one fact/formula you need:** TII = TABLE OF INCOMPLETE INSTRUCTIONS (assembler bookkeeping for unresolved instructions).
+
+**Steps:**
+1. It tracks instructions not yet fully resolved during assembly.
+2. The other expansions are fabricated word-salad.
+3. Table of Incomplete Instructions → option 1.
+
+**Trap:** "Incomplete" is the key word — TII holds items awaiting resolution, not information.
 
 </details>
 
@@ -12107,10 +15425,17 @@
 
 **Answer:** 2. Syntax Analysis
 
-**Explanation:**
+**What this question is asking:** Analysis that determines the SYNTACTIC structure of a source statement.
 
-* **Syntax Analysis:** Syntax analysis is the phase of compilation that checks the syntactic structure of source code to ensure it conforms to the language's grammar rules.
-* **Conclusion:** Syntax analysis determines the syntactic structure of source statements.
+**The one fact/formula you need:** Syntax analysis checks structure against the grammar.
+
+**Steps:**
+1. Semantic analysis (option 1) checks MEANING — the later phase.
+2. Process/function analysis (options 3-4) are not compiler phases.
+3. Structure determination is parsing's job.
+4. Syntax analysis → option 2.
+
+**Trap:** Syntax = form, semantics = meaning (cf. Q538, Q601) — the same split recurs.
 
 </details>
 
@@ -12127,10 +15452,17 @@
 
 **Answer:** 2. Instruction Execution
 
-**Explanation:**
+**What this question is asking:** Which step actually carries out the actions implementing an instruction's meaning.
 
-* **Instruction Execution:** The execution phase of the CPU carries out the actions specified by the instruction, such as performing arithmetic operations or accessing memory.
-* **Conclusion:** Instruction execution implements the meaning of instructions.
+**The one fact/formula you need:** The EXECUTION phase performs the operations (fetch → decode → EXECUTE).
+
+**Steps:**
+1. Fetch (option 1) retrieves the instruction; decode (option 3) interprets it.
+2. Neither fetch nor decode performs the operation.
+3. "Instruction program" (option 4) is not a phase.
+4. Instruction execution → option 2.
+
+**Trap:** Decode UNDERSTANDS the opcode; execution DOES the work — understanding ≠ doing.
 
 </details>
 
@@ -12147,10 +15479,17 @@
 
 **Answer:** 2. Segment Field
 
-**Explanation:**
+**What this question is asking:** Name of the field holding a segment index or internal index.
 
-* **Segment Field:** In segmented memory systems, the segment field contains the segment index or internal index used to locate the segment in memory.
-* **Conclusion:** The segment field contains the segment index.
+**The one fact/formula you need:** The SEGMENT FIELD names which segment/index an address belongs to.
+
+**Steps:**
+1. The target datum (option 1) and target offset (option 3) name the INSIDE of a segment, not the segment itself.
+2. "Fis data" (option 4) is scrape noise.
+3. The indexing field is the segment field.
+4. Segment field → option 2.
+
+**Trap:** Segment FIELD = which segment; offset = where within it — the pair completes a logical address.
 
 </details>
 
@@ -12167,10 +15506,17 @@
 
 **Answer:** 1. Process
 
-**Explanation:**
+**What this question is asking:** What a program in execution is called.
 
-* **Process:** A process is an instance of a program in execution. It includes the program code, data, and resources allocated to it.
-* **Conclusion:** A program in execution is called a process.
+**The one fact/formula you need:** PROCESS = a program in execution.
+
+**Steps:**
+1. CPU (option 2) and memory (option 4) are hardware the process uses.
+2. Function (option 3) is a language-level unit.
+3. The running instance is the process.
+4. Process → option 1.
+
+**Trap:** Same definition as Q543/Q608 — execution is what converts program into process.
 
 </details>
 
@@ -12187,10 +15533,17 @@
 
 **Answer:** 1. Long-term scheduling
 
-**Explanation:**
+**What this question is asking:** What the admitting of jobs into the system for processing is called.
 
-* **Long-Term Scheduling:** Long-term scheduling involves admitting jobs to the system and placing them in the job queue for processing.
-* **Conclusion:** Jobs admitted to the system are handled by long-term scheduling.
+**The one fact/formula you need:** Long-term (job) SCHEDULING is the admission function.
+
+**Steps:**
+1. Medium-term (option 2) swaps processes; short-term (option 3) selects ready ones for CPU.
+2. Queuing (option 4) is where jobs wait, not the act of admission.
+3. Admitting jobs from secondary storage is long-term scheduling.
+4. Long-term scheduling → option 1.
+
+**Trap:** Three schedulers, three moments: admit (long), swap (medium), dispatch-select (short).
 
 </details>
 
@@ -12207,10 +15560,17 @@
 
 **Answer:** 3. Virtual Memory
 
-**Explanation:**
+**What this question is asking:** Set of techniques allowing execution of a program not entirely in memory.
 
-* **Virtual Memory:** Virtual memory is a technique that allows a program to execute even if it is not entirely loaded into physical memory. It uses paging or segmentation to manage memory.
-* **Conclusion:** Virtual memory enables programs to execute without being fully loaded into memory.
+**The one fact/formula you need:** VIRTUAL MEMORY — programs run with only parts resident.
+
+**Steps:**
+1. Demand paging (option 1) is one IMPLEMENTATION of it.
+2. Auxiliary/secondary memory (options 2, 4) are the storage used, not the technique.
+3. The umbrella technique is virtual memory.
+4. Virtual memory → option 3.
+
+**Trap:** Demand paging implements virtual memory — technique vs implementation, different blanks.
 
 </details>
 
@@ -12227,10 +15587,16 @@
 
 **Answer:** 1. Shortest-Seek-Time-First scheduling
 
-**Explanation:**
+**What this question is asking:** What SSTF stands for.
 
-* **SSTF:** SSTF (Shortest-Seek-Time-First) is a disk scheduling algorithm that selects the request with the shortest seek time from the current head position.
-* **Conclusion:** SSTF stands for Shortest-Seek-Time-First scheduling.
+**The one fact/formula you need:** SSTF = SHORTEST-SEEK-TIME-FIRST disk scheduling.
+
+**Steps:**
+1. It services the request closest to the current head position.
+2. The other expansions are fabricated.
+3. Shortest-Seek-Time-First scheduling → option 1.
+
+**Trap:** SSTF minimizes each individual seek but can STARVE distant requests — FCFS never starves.
 
 </details>
 
@@ -12247,10 +15613,17 @@
 
 **Answer:** 1. Hold and Wait
 
-**Explanation:**
+**What this question is asking:** The condition related to acquiring all needed resources before execution proceeds.
 
-* **Hold and Wait:** Hold and wait is a condition for deadlock where a process holds at least one resource and waits for additional resources.
-* **Conclusion:** Hold and wait describes a process acquiring all needed resources before execution.
+**The one fact/formula you need:** This behavior targets the HOLD AND WAIT condition (requiring everything upfront BREAKS it).
+
+**Steps:**
+1. Circular wait (option 2) is a cycle of dependencies; no preemption (option 3) is about forced removal.
+2. Starvation (option 4) is priority unfairness.
+3. The bank keys this behavior to hold and wait.
+4. Hold and wait → option 1.
+
+**Trap:** Demanding ALL resources at once is a PREVENTION strategy against hold-and-wait — the condition it addresses is option 1.
 
 </details>
 
@@ -12267,10 +15640,17 @@
 
 **Answer:** 3. Assembler or Translator
 
-**Explanation:**
+**What this question is asking:** Who specifies the relocation bits used by a relocating loader.
 
-* **Relocation Bits:** Relocation bits are specified by the assembler or translator to indicate which parts of the program need to be relocated during loading.
-* **Conclusion:** The assembler or translator specifies relocation bits.
+**The one fact/formula you need:** The ASSEMBLER/TRANSLATOR marks relocatable spots at translation time.
+
+**Steps:**
+1. The loader itself (option 1) CONSUMES the bits — it cannot know which addresses are relocatable.
+2. A macro processor (option 2) expands macros — unrelated.
+3. Only the translator knows absolute vs relative addresses.
+4. Assembler or translator → option 3.
+
+**Trap:** Generator vs consumer: translator GENERATES relocation bits; loader CONSUMES them (cf. Q370).
 
 </details>
 
@@ -12287,10 +15667,17 @@
 
 **Answer:** 1. Linker
 
-**Explanation:**
+**What this question is asking:** Who resolves externally defined symbols.
 
-* **Linker:** The linker resolves externally defined symbols by combining object modules and resolving references between them.
-* **Conclusion:** The linker performs resolution of externally defined symbols.
+**The one fact/formula you need:** The LINKER binds external references between object modules.
+
+**Steps:**
+1. The compiler (option 2) produces objects with UNresolved externals.
+2. The loader (option 3) places the linked program in memory; the editor (option 4) edits text.
+3. Cross-module symbol binding is the linker's job.
+4. Linker → option 1.
+
+**Trap:** Same fact recurs at Q349/Q403 with different option positions — always read which number says linker.
 
 </details>
 
@@ -12307,10 +15694,16 @@
 
 **Answer:** 2. Can be loaded almost anywhere in memory
 
-**Explanation:**
+**What this question is asking:** What relocatable programs can do.
 
-* **Relocation Programs:** Relocation programs can be loaded into different memory locations because they use relative addressing.
-* **Conclusion:** Relocation programs can be loaded almost anywhere in memory.
+**The one fact/formula you need:** Relocatable programs can be loaded ALMOST ANYWHERE in memory.
+
+**Steps:**
+1. The loader adjusts their addresses at load time (relocation info, cf. Q221).
+2. One specific location (option 4) describes ABSOLUTE code.
+3. Can be loaded almost anywhere → option 2.
+
+**Trap:** "Do not need a linker" (option 3) is false — multi-module programs still link.
 
 </details>
 
@@ -12327,10 +15720,17 @@
 
 **Answer:** 1. Security Context
 
-**Explanation:**
+**What this question is asking:** What context authentication is a fundamental building block of.
 
-* **Authentication:** Authentication verifies the identity of users or systems and is a fundamental part of computer security.
-* **Conclusion:** Authentication is part of the security context.
+**The one fact/formula you need:** Authentication belongs to the SECURITY context.
+
+**Steps:**
+1. Verifying identity is about protecting the system — security.
+2. Execution, control, and performance contexts (options 2-4) don't concern identity.
+3. Authentication anchors security.
+4. Security context → option 1.
+
+**Trap:** Authentication (who are you) vs authorization (what may you do) — both live in security.
 
 </details>
 
@@ -12347,10 +15747,17 @@
 
 **Answer:** 4. Locality of reference is applicable to the process
 
-**Explanation:**
+**What this question is asking:** What reduces page fault frequency.
 
-* **Locality of Reference:** If a process exhibits strong locality of reference, it accesses the same set of memory locations repeatedly, reducing page faults.
-* **Conclusion:** Locality of reference reduces page fault frequency.
+**The one fact/formula you need:** LOCALITY OF REFERENCE — hot pages stay resident, so faults drop.
+
+**Steps:**
+1. I/O-bound (option 1) and CPU-bound (option 3) behavior doesn't directly cut faults.
+2. Smaller pages (option 2) INCREASE faults — more pages to miss.
+3. Locality keeps the working set in memory.
+4. Locality of reference applies → option 4.
+
+**Trap:** Locality is THE fault-reduction principle — every replacement policy exists to exploit it (cf. Q304).
 
 </details>
 
@@ -12367,10 +15774,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which are language processors.
 
-* **Language Processors:** Assemblers, interpreters, and compilers are all language processors that convert high-level or assembly code into machine code.
-* **Conclusion:** All of the above are language processors.
+**The one fact/formula you need:** Assemblers, interpreters, and compilers are ALL language processors (translators).
+
+**Steps:**
+1. Each converts source language to machine-executable form.
+2. Assembler: low-level source; compiler: high-level source; interpreter: on-the-fly.
+3. None is excluded.
+4. All of the above → option 4.
+
+**Trap:** "Language processor" is the umbrella term for all three translators.
 
 </details>
 
@@ -12387,10 +15801,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What virtual memory can be implemented with.
 
-* **Virtual Memory Implementation:** Virtual memory can be implemented using paging, segmentation, or a combination of both.
-* **Conclusion:** Virtual memory can be implemented with paging, segmentation, or both.
+**The one fact/formula you need:** Virtual memory can be built on PAGING or SEGMENTATION (or both).
+
+**Steps:**
+1. Paging maps pages to frames; segmentation maps variable segments.
+2. Both are legitimate implementation bases.
+3. The bank's key is "all of the above" despite the odd "None" option.
+4. All of the above → option 4.
+
+**Trap:** The option list is sloppy (contains "None" AND "all") — the fact to keep: paging and segmentation BOTH implement VM.
 
 </details>
 
@@ -12407,10 +15828,17 @@
 
 **Answer:** 3. Syntax Analysis
 
-**Explanation:**
+**What this question is asking:** Which phase recognizes basic syntactic constructs through reductions.
 
-* **Syntax Analysis:** Syntax analysis recognizes the syntactic structure of source code by reducing it to basic constructs.
-* **Conclusion:** Syntax analysis performs this task.
+**The one fact/formula you need:** Syntax analysis recognizes STRUCTURES by reducing the token stream into constructs.
+
+**Steps:**
+1. Lexical analysis (option 1) handles basic ELEMENTS, not constructs.
+2. Semantic analysis (option 2) checks meaning — the later phase.
+3. Reductions to basic syntactic constructs = syntax analysis.
+4. Syntax analysis → option 3.
+
+**Trap:** The same fact is keyed at option 1 in Q448 — always read which option number names the phase.
 
 </details>
 
@@ -12427,10 +15855,17 @@
 
 **Answer:** 1. Syntax
 
-**Explanation:**
+**What this question is asking:** What a grammar formally describes about a programming language.
 
-* **Grammar:** A grammar defines the syntax of a programming language, specifying how valid programs are structured.
-* **Conclusion:** Grammar describes the syntax of a language.
+**The one fact/formula you need:** A grammar formally describes the language's SYNTAX.
+
+**Steps:**
+1. Syntax = the rules for building valid programs.
+2. Semantics (option 3) describes MEANING; code (option 4) is the program itself.
+3. Structure description is the grammar's job.
+4. Syntax → option 1.
+
+**Trap:** Grammar = syntax; semantics is a separate, later concern (cf. Q538, Q586).
 
 </details>
 
@@ -12447,10 +15882,17 @@
 
 **Answer:** 1. Swapping
 
-**Explanation:**
+**What this question is asking:** Technique for temporarily removing inactive programs from memory.
 
-* **Swapping:** Swapping involves moving inactive processes out of memory to secondary storage to free up memory for active processes.
-* **Conclusion:** Swapping temporarily removes inactive programs from memory.
+**The one fact/formula you need:** SWAPPING moves inactive processes to secondary storage to free memory.
+
+**Steps:**
+1. Semaphore (option 2) synchronizes processes; spooling (option 3) queues I/O jobs.
+2. The scheduler (option 4) decides WHO runs — it does not move programs.
+3. Moving inactive programs out of memory is swapping.
+4. Swapping → option 1.
+
+**Trap:** Swapping = the MOVEMENT; scheduling = the DECISION (cf. Q441, Q452).
 
 </details>
 
@@ -12467,10 +15909,17 @@
 
 **Answer:** 3. Aging
 
-**Explanation:**
+**What this question is asking:** Technique that raises the priority of processes waiting for the CPU.
 
-* **Aging:** Aging gradually increases the priority of long-waiting processes to prevent starvation.
-* **Conclusion:** Aging improves the priority of waiting processes.
+**The one fact/formula you need:** AGING gradually boosts the priority of long-waiting processes.
+
+**Steps:**
+1. Starvation (option 1) is the PROBLEM aging fixes.
+2. Revocation (option 2) and relocation (option 4) are unrelated.
+3. Longer wait → higher priority, until the process runs.
+4. Aging → option 3.
+
+**Trap:** Aging is the standard starvation cure (cf. Q502, Q620).
 
 </details>
 
@@ -12487,10 +15936,17 @@
 
 **Answer:** 3. Latency Time
 
-**Explanation:**
+**What this question is asking:** Time required for a sector to rotate under the read/write head.
 
-* **Latency Time:** Latency time is the time required for the desired sector to rotate under the read/write head.
-* **Conclusion:** Latency time is the time for a sector to reach the read/write head.
+**The one fact/formula you need:** ROTATIONAL LATENCY = waiting for the desired sector to arrive under the head.
+
+**Steps:**
+1. Seek time (option 1) is arm movement to the track — a different positioning cost.
+2. Access time (option 2) is the TOTAL (seek + latency + transfer).
+3. The sector arriving under the head is latency time.
+4. Latency time → option 3.
+
+**Trap:** Seek = WHERE; latency = WHEN — the two positioning costs are always tested together (cf. Q492).
 
 </details>
 
@@ -12507,10 +15963,17 @@
 
 **Answer:** 1. Context-Sensitive
 
-**Explanation:**
+**What this question is asking:** The most general phase-structured grammar.
 
-* **Context-Sensitive Grammar:** Context-sensitive grammar is the most general phase-structured grammar, allowing rules that depend on the context of symbols.
-* **Conclusion:** Context-sensitive grammar is the most general.
+**The one fact/formula you need:** Chomsky hierarchy: context-sensitive is the broadest class listed (it contains context-free, which contains regular).
+
+**Steps:**
+1. Regular (option 3) and context-free (option 2) are more restrictive.
+2. Context-sensitive rules may depend on surrounding symbols — the widest power here.
+3. The most general is context-sensitive.
+4. Context-sensitive → option 1.
+
+**Trap:** "Most general" = the LARGEST language class among the choices.
 
 </details>
 
@@ -12527,10 +15990,16 @@
 
 **Answer:** 4. Should be chosen to match the data characteristics
 
-**Explanation:**
+**What this question is asking:** How file record length should be chosen.
 
-* **File Record Length:** The length of file records should be chosen based on the characteristics of the data being stored.
-* **Conclusion:** File record length should match data characteristics.
+**The one fact/formula you need:** Record length should MATCH THE DATA CHARACTERISTICS.
+
+**Steps:**
+1. Neither always-fixed (option 1) nor always-variable (option 2) is universal.
+2. File size (option 3) doesn't determine record length.
+3. Choose to match the data → option 4.
+
+**Trap:** The absolute words "always" in options 1-2 are the giveaway — design follows the data.
 
 </details>
 
@@ -12547,10 +16016,17 @@
 
 **Answer:** 1. An instance of a program in execution
 
-**Explanation:**
+**What this question is asking:** What a process is (this question's phrasing).
 
-* **Process:** A process is an instance of a program in execution, including the program code, data, and resources.
-* **Conclusion:** A process is an executing instance of a program.
+**The one fact/formula you need:** A process is an INSTANCE OF A PROGRAM IN EXECUTION — code, data, and resources together.
+
+**Steps:**
+1. A program only (option 2) is passive — on disk, not running.
+2. Processor state (option 3) is only PART of what a process carries.
+3. The running instance is the process.
+4. An instance of a program in execution → option 1.
+
+**Trap:** Same definition family as Q589/Q609 — execution is what turns a program into a process.
 
 </details>
 
@@ -12567,10 +16043,17 @@
 
 **Answer:** 3. Active
 
-**Explanation:**
+**What this question is asking:** Program vs process — which one is active.
 
-* **Program vs. Process:** A program is a passive entity stored on disk, while a process is an active entity that executes the program.
-* **Conclusion:** A process is active, while a program is passive.
+**The one fact/formula you need:** A program is PASSIVE (on disk); a process is ACTIVE (executing).
+
+**Steps:**
+1. Inactive (option 1) is the opposite of what a running process is.
+2. Spontaneous (option 2) is not a systems term.
+3. The process is the active entity.
+4. Active → option 3.
+
+**Trap:** Passive = the file on disk; active = the execution in memory (cf. Q608).
 
 </details>
 
@@ -12587,10 +16070,17 @@
 
 **Answer:** 1. Ready queue
 
-**Explanation:**
+**What this question is asking:** Where a newly created process is initially placed.
 
-* **Process Creation:** When a process is created, it is placed in the ready queue, waiting to be scheduled for execution.
-* **Conclusion:** A new process is placed in the ready queue.
+**The one fact/formula you need:** A new process enters the READY QUEUE, waiting to be scheduled.
+
+**Steps:**
+1. Device output (option 2) is not a queue processes enter at creation.
+2. "Any of the above" (option 3) is too loose — there is one specific queue.
+3. The PCB is built and the process waits in the ready queue.
+4. Ready queue → option 1.
+
+**Trap:** Created → ready → (dispatch) running → (I/O) blocked — the state cycle starts at ready.
 
 </details>
 
@@ -12607,10 +16097,17 @@
 
 **Answer:** 2. Normal termination
 
-**Explanation:**
+**What this question is asking:** What the Exit() system call produces.
 
-* **Exit() System Call:** The exit() system call terminates a process normally, releasing its resources.
-* **Conclusion:** Exit() results in normal termination.
+**The one fact/formula you need:** Exit() terminates a process NORMALLY, releasing its resources.
+
+**Steps:**
+1. Forced (option 1) and abnormal (option 3) terminations come from errors or external kills.
+2. Exit() is the process's own orderly finish.
+3. Normal termination with cleanup.
+4. Normal termination → option 2.
+
+**Trap:** Exit() = voluntary/normal; error or parent kill = abnormal/forced.
 
 </details>
 
@@ -12627,10 +16124,17 @@
 
 **Answer:** 4. Lightweight process
 
-**Explanation:**
+**What this question is asking:** What a thread is.
 
-* **Thread:** A thread is a lightweight process that shares memory and resources with other threads in the same process.
-* **Conclusion:** A thread is a lightweight process.
+**The one fact/formula you need:** A thread is a LIGHTWEIGHT PROCESS sharing its process's memory.
+
+**Steps:**
+1. A task (option 1) and program (option 3) are too vague or wrong.
+2. A full process (option 2) has its own address space — a thread does not.
+3. Threads are lightweight: shared resources, cheap switches.
+4. Lightweight process → option 4.
+
+**Trap:** Mirror of Q629: process = heavyweight, thread = lightweight.
 
 </details>
 
@@ -12647,10 +16151,17 @@
 
 **Answer:** 2. Kernel-level thread
 
-**Explanation:**
+**What this question is asking:** The thread family that pairs with user-level threads.
 
-* **Thread Types:** Threads can be user-level (managed by the application) or kernel-level (managed by the operating system).
-* **Conclusion:** Kernel-level threads complement user-level threads.
+**The one fact/formula you need:** Threads come in USER-LEVEL (managed by the application) and KERNEL-LEVEL (managed by the OS).
+
+**Steps:**
+1. "Programmer-level" (option 1) and "program-level" (option 3) are invented names.
+2. The OS manages the second family.
+3. The pairing is user-level + kernel-level.
+4. Kernel-level thread → option 2.
+
+**Trap:** User-level = fast, invisible to the OS; kernel-level = scheduled by the OS.
 
 </details>
 
@@ -12667,10 +16178,17 @@
 
 **Answer:** 2. Messages
 
-**Explanation:**
+**What this question is asking:** The mechanism IPC is done through (this question's option layout).
 
-* **IPC Mechanisms:** Inter-process communication (IPC) can be done through messages, shared memory, pipes, and other mechanisms.
-* **Conclusion:** Messages are a common IPC mechanism.
+**The one fact/formula you need:** MESSAGES are a classic IPC mechanism (with shared memory and pipes).
+
+**Steps:**
+1. Mail (option 1) is a user application, not the OS IPC primitive.
+2. System calls (option 3) request services; traps (option 4) are the hardware exception path.
+3. Processes exchange messages through the kernel.
+4. Messages → option 2.
+
+**Trap:** Same fact as Q501 but a different option layout — messages is option 2 here, option 3 there.
 
 </details>
 
@@ -12687,10 +16205,17 @@
 
 **Answer:** 1. FIFO
 
-**Explanation:**
+**What this question is asking:** RR scheduling is the preemptive version of which algorithm.
 
-* **Round Robin (RR):** RR scheduling is a preemptive version of FIFO, where each process is given a fixed time slice.
-* **Conclusion:** RR is a preemptive version of FIFO.
+**The one fact/formula you need:** ROUND ROBIN = PREEMPTIVE FIFO (arrival-order service plus a quantum timer).
+
+**Steps:**
+1. Jobs still queue in arrival order — the FIFO backbone.
+2. SJF (option 2) and MLQ (option 3) reorder by length or class; RR does not.
+3. Quantum expiry adds preemption to FIFO.
+4. FIFO → option 1.
+
+**Trap:** Same fact as Q512 — RR keeps FIFO's ordering and adds a clock.
 
 </details>
 
@@ -12707,10 +16232,17 @@
 
 **Answer:** 2. Multilevel feedback scheduling
 
-**Explanation:**
+**What this question is asking:** Scheduling where jobs are allowed to move between queues.
 
-* **Multilevel Feedback Scheduling:** This scheduling algorithm allows processes to move between queues based on their behavior and priority.
-* **Conclusion:** Multilevel feedback scheduling allows job movement between queues.
+**The one fact/formula you need:** MULTILEVEL FEEDBACK QUEUES let processes move between queues based on observed behavior.
+
+**Steps:**
+1. Plain multilevel queue (option 1) has fixed classes — no movement.
+2. RR (option 3) cycles within one queue.
+3. Feedback queues demote long-running jobs and promote interactive ones.
+4. Multilevel feedback scheduling → option 2.
+
+**Trap:** The keyword is MOVE — plain multilevel queue cannot move jobs between queues.
 
 </details>
 
@@ -12727,10 +16259,17 @@
 
 **Answer:** 1. Circular queue
 
-**Explanation:**
+**What this question is asking:** How the ready queue is treated in RR scheduling.
 
-* **Round Robin (RR):** In RR scheduling, the ready queue is treated as a circular queue, where processes are given time slices in a cyclic manner.
-* **Conclusion:** The ready queue in RR is a circular queue.
+**The one fact/formula you need:** The RR ready queue is a CIRCULAR QUEUE (FIFO ring).
+
+**Steps:**
+1. A doubly linked list (option 2) is an implementation detail, not the queue's character.
+2. A stack (option 3) would be LIFO — the opposite of fair rotation.
+3. Each process takes a slice, then goes to the rear.
+4. Circular queue → option 1.
+
+**Trap:** Circular = the quantum cycle; the queue itself stays FIFO.
 
 </details>
 
@@ -12747,10 +16286,17 @@
 
 **Answer:** 2. Non-preemptive
 
-**Explanation:**
+**What this question is asking:** Whether FIFO scheduling is preemptive.
 
-* **FIFO Scheduling:** FIFO (First-In-First-Out) scheduling is non-preemptive, meaning a process runs to completion once it starts.
-* **Conclusion:** FIFO is non-preemptive.
+**The one fact/formula you need:** FIFO is NON-PREEMPTIVE — once started, a process runs to completion.
+
+**Steps:**
+1. No timer interrupts a running job in plain FCFS.
+2. Deadline scheduling (option 3) is a different family.
+3. A process keeps the CPU until it completes or blocks.
+4. Non-preemptive → option 2.
+
+**Trap:** FCFS non-preemptive; RR preemptive — same ordering, different CPU policy (cf. Q615).
 
 </details>
 
@@ -12767,10 +16313,17 @@
 
 **Answer:** 1. Starvation
 
-**Explanation:**
+**What this question is asking:** Name for the indefinite blocking of low-priority processes.
 
-* **Starvation:** Starvation occurs when low-priority processes are indefinitely blocked by high-priority processes.
-* **Conclusion:** Starvation describes indefinite blocking of low-priority processes.
+**The one fact/formula you need:** STARVATION = a process waits forever because higher-priority jobs keep arriving.
+
+**Steps:**
+1. Deadlock (option 2) is a circular hold-and-wait — a different failure.
+2. Aging (option 3) is the CURE, not the problem.
+3. Low-priority processes blocked indefinitely = starvation.
+4. Starvation → option 1.
+
+**Trap:** Starvation = unlucky but breakable; deadlock = circular and permanent (cf. Q528).
 
 </details>
 
@@ -12787,10 +16340,17 @@
 
 **Answer:** 1. Aging
 
-**Explanation:**
+**What this question is asking:** Name for gradually increasing the priority of long-waiting processes.
 
-* **Aging:** Aging increases the priority of long-waiting processes to prevent starvation.
-* **Conclusion:** Aging gradually increases the priority of waiting processes.
+**The one fact/formula you need:** That technique is AGING.
+
+**Steps:**
+1. Throughput (option 2) and FCFS (option 3) are unrelated.
+2. Longer wait → priority creeps up until the process runs.
+3. The technique's name is aging.
+4. Aging → option 1.
+
+**Trap:** Aging is the starvation cure (Q502, Q604) — same concept, different option positions.
 
 </details>
 
@@ -12807,10 +16367,17 @@
 
 **Answer:** 3. Both A and B
 
-**Explanation:**
+**What this question is asking:** Main objective of scheduling.
 
-* **Scheduling Objectives:** The main objectives of scheduling are to maximize CPU utilization and throughput.
-* **Conclusion:** Scheduling aims to improve CPU utilization and throughput.
+**The one fact/formula you need:** Scheduling aims to maximize CPU utilization AND throughput.
+
+**Steps:**
+1. CPU utilization (option 1) alone is only half the goal.
+2. Throughput (option 2) alone is the other half.
+3. The bank keys both together.
+4. Both A and B → option 3.
+
+**Trap:** The full objective list also includes turnaround, waiting, and response time — cf. Q509.
 
 </details>
 
@@ -12827,10 +16394,17 @@
 
 **Answer:** 3. Turnaround time
 
-**Explanation:**
+**What this question is asking:** Name for the total time from submission to completion.
 
-* **Turnaround Time:** Turnaround time is the total time from job submission to completion.
-* **Conclusion:** Turnaround time measures the total time for job completion.
+**The one fact/formula you need:** TURNAROUND TIME = submission → completion.
+
+**Steps:**
+1. Response time (option 1) is time to FIRST output.
+2. Waiting time (option 2) counts only ready-queue time.
+3. The full submission-to-completion span is turnaround time.
+4. Turnaround time → option 3.
+
+**Trap:** Three intervals to keep straight: turnaround (whole job), response (first sign), waiting (queue only) — cf. Q544.
 
 </details>
 
@@ -12847,10 +16421,17 @@
 
 **Answer:** 2. CPU utilization
 
-**Explanation:**
+**What this question is asking:** Name for the average fraction of time the CPU is busy.
 
-* **CPU Utilization:** CPU utilization measures the fraction of time the CPU is busy executing tasks.
-* **Conclusion:** CPU utilization measures the busy time of the CPU.
+**The one fact/formula you need:** CPU UTILIZATION = the fraction of time the CPU executes work.
+
+**Steps:**
+1. Throughput (option 1) counts completions per unit time — a RATE, not a fraction.
+2. Response time (option 3) and waiting time (option 4) are per-process measures.
+3. "Fraction of time busy" is utilization by definition.
+4. CPU utilization → option 2.
+
+**Trap:** Utilization = fraction busy; throughput = jobs per second — different yardsticks (cf. Q503).
 
 </details>
 
@@ -12867,10 +16448,17 @@
 
 **Answer:** 2. Non-preemptive scheduling
 
-**Explanation:**
+**What this question is asking:** Scheduling where, once the CPU is allocated, it cannot be taken away.
 
-* **Non-Preemptive Scheduling:** In non-preemptive scheduling, once a process starts execution, it cannot be interrupted until it completes.
-* **Conclusion:** Non-preemptive scheduling does not allow CPU reallocation.
+**The one fact/formula you need:** NON-PREEMPTIVE scheduling never steals the CPU from a running process.
+
+**Steps:**
+1. Pre-emptive (option 1) is the opposite — it CAN take the CPU away.
+2. "Both A and C" (option 3) pairs opposites — contradictory.
+3. Once allocated, the process keeps the CPU until it completes or blocks.
+4. Non-preemptive scheduling → option 2.
+
+**Trap:** Mirror of Q625 — the same fact asked from both sides.
 
 </details>
 
@@ -12887,10 +16475,17 @@
 
 **Answer:** 1. Pre-emptive scheduling
 
-**Explanation:**
+**What this question is asking:** Scheduling where the CPU can be taken away before completion.
 
-* **Pre-emptive Scheduling:** In pre-emptive scheduling, the CPU can be taken away from a process before it completes.
-* **Conclusion:** Pre-emptive scheduling allows CPU reallocation.
+**The one fact/formula you need:** PRE-EMPTIVE scheduling forcibly removes the CPU (e.g., quantum expiry).
+
+**Steps:**
+1. Non-preemptive (option 2) never interrupts a running process.
+2. "Both A and B" (option 3) contradicts itself — the two are opposites.
+3. Early removal = preemption.
+4. Pre-emptive scheduling → option 1.
+
+**Trap:** Mirror of Q624; the definition also tested at Q551.
 
 </details>
 
@@ -12907,10 +16502,17 @@
 
 **Answer:** 1. Round robin algorithm
 
-**Explanation:**
+**What this question is asking:** Which algorithm the quoted 1/n quantum principle describes.
 
-* **Round Robin (RR):** RR scheduling allocates CPU time in fixed time slices (quantum) to each process in the ready queue.
-* **Conclusion:** This principle describes the Round Robin algorithm.
+**The one fact/formula you need:** Each of n processes gets at most q time per round, waiting for the other n-1 to be served — that is ROUND ROBIN.
+
+**Steps:**
+1. SJF (option 2) and FCFS (option 3) have no quantum rotation.
+2. The formula describes equal shares in chunks of at most q.
+3. That is RR's fairness principle.
+4. Round robin algorithm → option 1.
+
+**Trap:** The quoted wait for the other n-1 processes is RR's worst case between quanta — the formula is RR's signature.
 
 </details>
 
@@ -12927,10 +16529,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which states a process can be in.
 
-* **Process States:** A process can be in states such as New, Ready, Running, Waiting, Blocked, or Terminated.
-* **Conclusion:** All of the above are valid process states.
+**The one fact/formula you need:** The full state set: NEW, READY, RUNNING, WAITING/BLOCKED, TERMINATED.
+
+**Steps:**
+1. New+ready (option 1), running (option 2), waiting/blocked/terminated (option 3) are all genuine states.
+2. None is excluded.
+3. All listed states are valid.
+4. All of the above → option 4.
+
+**Trap:** The three options together ARE the five-state diagram — cf. Q523, Q553.
 
 </details>
 
@@ -12947,10 +16556,17 @@
 
 **Answer:** 1. Loosely coupled
 
-**Explanation:**
+**What this question is asking:** How processes are coupled (vs threads).
 
-* **Process Coupling:** Processes are loosely coupled, meaning they operate independently and communicate through inter-process communication mechanisms.
-* **Conclusion:** Processes are loosely coupled.
+**The one fact/formula you need:** Processes are LOOSELY COUPLED — independent, communicating through IPC.
+
+**Steps:**
+1. Tightly coupled (option 2) describes THREADS, which share memory.
+2. "Both A and B" (option 3) contradicts itself.
+3. Processes run independently with separate address spaces.
+4. Loosely coupled → option 1.
+
+**Trap:** Process = loose coupling; thread = tight coupling (cf. Q629).
 
 </details>
 
@@ -12967,10 +16583,17 @@
 
 **Answer:** 2. Heavyweight process
 
-**Explanation:**
+**What this question is asking:** Process vs thread weight.
 
-* **Process vs. Thread:** A process is a heavyweight entity with its own memory space, while a thread is a lightweight entity that shares memory with other threads.
-* **Conclusion:** A process is a heavyweight entity.
+**The one fact/formula you need:** A process is a HEAVYWEIGHT entity (own address space); a thread is lightweight.
+
+**Steps:**
+1. Lightweight (option 1) is the THREAD's label.
+2. Tightly coupled (option 3) again describes threads.
+3. The process carries its own memory — the heavier unit.
+4. Heavyweight process → option 2.
+
+**Trap:** Mirror of Q628 and Q612 — weight and coupling both mark threads as light.
 
 </details>
 
@@ -12987,10 +16610,17 @@
 
 **Answer:** 2. Thrashing
 
-**Explanation:**
+**What this question is asking:** Name for high paging activity.
 
-* **Thrashing:** Thrashing occurs when the system spends more time swapping pages in and out of memory than executing processes.
-* **Conclusion:** High paging activity is called thrashing.
+**The one fact/formula you need:** THRASHING = the system spends more time swapping pages than executing.
+
+**Steps:**
+1. Segmentation (option 1) is a memory scheme; demand paging (option 3) is a loading technique.
+2. Constant page traffic with no progress is thrashing.
+3. High paging activity → thrashing.
+4. Thrashing → option 2.
+
+**Trap:** Heavy page traffic = high fault rate = thrashing risk (cf. Q547, Q633).
 
 </details>
 
@@ -13007,10 +16637,17 @@
 
 **Answer:** 2. Coalescing
 
-**Explanation:**
+**What this question is asking:** Name for merging adjacent holes into one larger hole.
 
-* **Coalescing:** Coalescing is the process of merging adjacent free memory blocks to form a larger contiguous block.
-* **Conclusion:** Coalescing merges adjacent holes.
+**The one fact/formula you need:** COALESCING merges adjacent free blocks.
+
+**Steps:**
+1. Fragmentation (option 1) is the PROBLEM coalescing reduces.
+2. Swapping (option 3) moves whole processes — different granularity.
+3. Adjacent free blocks fuse into one.
+4. Coalescing → option 2.
+
+**Trap:** Coalescing fights EXTERNAL fragmentation — same family as compaction (cf. Q433, Q489).
 
 </details>
 
@@ -13027,10 +16664,17 @@
 
 **Answer:** 3. Long-term scheduler
 
-**Explanation:**
+**What this question is asking:** What controls the degree of multiprogramming.
 
-* **Long-Term Scheduler:** The long-term scheduler controls the degree of multiprogramming by deciding which jobs are admitted to the system.
-* **Conclusion:** The long-term scheduler controls multiprogramming.
+**The one fact/formula you need:** The LONG-TERM SCHEDULER controls it by deciding which jobs enter memory.
+
+**Steps:**
+1. The CPU scheduler (option 1) picks among resident processes.
+2. Context switching (option 2) is a mechanism; the medium-term scheduler (option 4) swaps.
+3. Admission from disk sets how many processes are resident.
+4. Long-term scheduler → option 3.
+
+**Trap:** More admitted processes = higher degree of multiprogramming — long-term scheduling is the dial.
 
 </details>
 
@@ -13047,10 +16691,17 @@
 
 **Answer:** 1. When excessive swapping takes place
 
-**Explanation:**
+**What this question is asking:** When thrashing occurs.
 
-* **Thrashing:** Thrashing occurs when the system spends more time swapping pages than executing processes, leading to poor performance.
-* **Conclusion:** Thrashing is caused by excessive swapping.
+**The one fact/formula you need:** Thrashing occurs when EXCESSIVE SWAPPING/paging dominates execution.
+
+**Steps:**
+1. "When you thrash your computer" (option 2) is a joke option.
+2. Deadlock (option 3) is a different failure; no swapping (option 4) is the healthy state.
+3. A page-storm of swapping is the trigger.
+4. When excessive swapping takes place → option 1.
+
+**Trap:** Thrashing = fault storm; locality and admission control are the fixes (cf. Q598, Q632).
 
 </details>
 
@@ -13067,10 +16718,17 @@
 
 **Answer:** 3. Track the beginning and ending of programs
 
-**Explanation:**
+**What this question is asking:** What boundary registers do.
 
-* **Boundary Registers:** Boundary registers track the start and end addresses of programs in memory.
-* **Conclusion:** Boundary registers track program boundaries.
+**The one fact/formula you need:** BOUNDARY REGISTERS track the START and END addresses of a program in memory.
+
+**Steps:**
+1. They are not for temporary program variables (option 1).
+2. They are needed in variable partitions too, not only fixed ones (option 2).
+3. Page boundaries (option 4) are handled by the page table, not boundary registers.
+4. Track the beginning and ending of programs → option 3.
+
+**Trap:** Boundary register = the guard rails of a partition — an early protection mechanism.
 
 </details>
 
@@ -13087,10 +16745,17 @@
 
 **Answer:** 1. If no process faces starvation
 
-**Explanation:**
+**What this question is asking:** What makes a scheduling algorithm fair.
 
-* **Fair Scheduling:** A fair scheduling algorithm ensures that no process is starved of CPU time.
-* **Conclusion:** Fairness in scheduling prevents starvation.
+**The one fact/formula you need:** FAIR = NO PROCESS STARVES.
+
+**Steps:**
+1. Detecting and boosting starved processes (option 2) is aging — a cure, not the definition.
+2. Semaphores (option 3) synchronize; queues (option 4) are just a structure.
+3. Fairness means nobody waits indefinitely.
+4. If no process faces starvation → option 1.
+
+**Trap:** Fairness is about the OUTCOME (no starvation); aging is one way to achieve it.
 
 </details>
 
@@ -13107,10 +16772,17 @@
 
 **Answer:** 1. Is a piece of code which only one process executes at a time
 
-**Explanation:**
+**What this question is asking:** What a critical region is.
 
-* **Critical Region:** A critical region is a segment of code where shared resources are accessed, and only one process can execute it at a time to prevent race conditions.
-* **Conclusion:** A critical region is executed by only one process at a time.
+**The one fact/formula you need:** A critical region is code that only ONE process may execute at a time.
+
+**Steps:**
+1. It is not deadlock-prone by nature (option 2).
+2. "A finite number of processes" (option 3) understates it — the limit is ONE.
+3. It exists in every OS, not just Windows NT (option 4).
+4. Only one process executes at a time → option 1.
+
+**Trap:** Critical region vs critical section — same idea (cf. Q571); mutual exclusion = one at a time.
 
 </details>
 
@@ -13127,10 +16799,17 @@
 
 **Answer:** 3. Circular wait
 
-**Explanation:**
+**What this question is asking:** Which deadlock condition the total-ordering rule violates.
 
-* **Circular Wait:** Imposing a total ordering of resources prevents circular wait, as processes cannot request resources in a cyclic manner.
-* **Conclusion:** This method violates the circular wait condition.
+**The one fact/formula you need:** Requesting resources in increasing enumeration order makes CYCLES impossible — breaking CIRCULAR WAIT.
+
+**Steps:**
+1. Mutual exclusion (option 1) and no preemption (option 4) are untouched by ordering.
+2. Hold and wait (option 2) is broken by requesting ALL resources upfront (cf. Q593).
+3. A strict total order forbids any cycle of requests.
+4. Circular wait → option 3.
+
+**Trap:** Ordering breaks the CIRCLE; pre-allocation breaks HOLD AND WAIT — two different prevention rules.
 
 </details>
 
@@ -13147,10 +16826,17 @@
 
 **Answer:** 3. Synchronization
 
-**Explanation:**
+**What this question is asking:** What semaphores are used for.
 
-* **Semaphore:** Semaphores are used for process synchronization, ensuring that processes access shared resources in a controlled manner.
-* **Conclusion:** Semaphores solve synchronization problems.
+**The one fact/formula you need:** Semaphores solve SYNCHRONIZATION (and mutual exclusion).
+
+**Steps:**
+1. "Wait and signal" (option 1) names the OPERATIONS, not the problem solved.
+2. Semaphores do not solve deadlock (option 2) — they can even cause it (cf. Q515).
+3. Controlled access to shared resources = synchronization.
+4. Synchronization → option 3.
+
+**Trap:** P/V are the tools; synchronization is the goal; monitors are the high-level wrapper (cf. Q535).
 
 </details>
 
@@ -13167,10 +16853,17 @@
 
 **Answer:** 2. Interrupt
 
-**Explanation:**
+**What this question is asking:** The hardware mechanism by which a device notifies the CPU.
 
-* **Interrupt:** An interrupt is a hardware mechanism that allows a device to notify the CPU of an event requiring attention.
-* **Conclusion:** Interrupts enable devices to notify the CPU.
+**The one fact/formula you need:** An INTERRUPT is the device-to-CPU notification signal.
+
+**Steps:**
+1. Polling (option 1) is the CPU asking the device — the reverse direction.
+2. A system call (option 3) is software requesting a service.
+3. The device raises a signal when it needs attention.
+4. Interrupt → option 2.
+
+**Trap:** Interrupt = device notifies CPU; polling = CPU checks device — opposite directions (cf. Q484).
 
 </details>
 
@@ -13187,10 +16880,17 @@
 
 **Answer:** 2. Absolute path name
 
-**Explanation:**
+**What this question is asking:** The path name that begins at the root directory.
 
-* **Absolute Path Name:** An absolute path name starts at the root directory and specifies the complete path to a file.
-* **Conclusion:** Absolute path names begin at the root.
+**The one fact/formula you need:** An ABSOLUTE PATH starts at the root and gives the full route.
+
+**Steps:**
+1. A relative path (option 1) starts from the CURRENT directory.
+2. "Standalone name" (option 3) is not a path type.
+3. Root-to-file route = absolute.
+4. Absolute path name → option 2.
+
+**Trap:** Absolute = full route from root; relative = short route from here.
 
 </details>
 
@@ -13207,10 +16907,17 @@
 
 **Answer:** 1. Process control block
 
-**Explanation:**
+**What this question is asking:** Where the process state is stored.
 
-* **Process Control Block (PCB):** The PCB contains information about a process, including its state.
-* **Conclusion:** Process state is part of the PCB.
+**The one fact/formula you need:** The PCB holds the process's STATE.
+
+**Steps:**
+1. A node (option 2) is a graph/list element; the FAT (option 3) tracks disk allocation.
+2. State (running/ready/blocked) is a per-process record field.
+3. The PCB is that record.
+4. Process control block → option 1.
+
+**Trap:** The PCB stores everything about a process: state, program counter, registers, limits, open files (cf. Q510, Q645).
 
 </details>
 
@@ -13227,10 +16934,17 @@
 
 **Answer:** 3. Demand paging
 
-**Explanation:**
+**What this question is asking:** How virtual memory is commonly implemented.
 
-* **Demand Paging:** Virtual memory is commonly implemented using demand paging, where pages are loaded into memory only when needed.
-* **Conclusion:** Demand paging is the most common implementation of virtual memory.
+**The one fact/formula you need:** DEMAND PAGING — pages load only when referenced.
+
+**Steps:**
+1. Segmentation (option 1) is an alternative scheme; plain swapping (option 2) moves whole processes.
+2. Lazy page loading on demand is the common VM implementation.
+3. It keeps only the working set resident.
+4. Demand paging → option 3.
+
+**Trap:** Virtual memory is the umbrella; demand paging is its most common implementation (cf. Q530, Q591).
 
 </details>
 
@@ -13247,10 +16961,17 @@
 
 **Answer:** 1. Solves the memory fragmentation problem
 
-**Explanation:**
+**What this question is asking:** What paging solves.
 
-* **Paging:** Paging divides memory into fixed-size pages, reducing external fragmentation.
-* **Conclusion:** Paging solves the memory fragmentation problem.
+**The one fact/formula you need:** Paging's fixed frames eliminate EXTERNAL fragmentation.
+
+**Steps:**
+1. Modular/structured programming (options 2-3) are language concerns, not memory-management effects.
+2. Deadlock (option 4) is a resource problem.
+3. Any free frame can host any page — no scattered gaps.
+4. Solves the memory fragmentation problem → option 1.
+
+**Trap:** Paging kills EXTERNAL fragmentation but keeps INTERNAL (last page partially used) — cf. Q443, Q489.
 
 </details>
 
@@ -13267,10 +16988,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Criteria to evaluate a scheduling algorithm.
 
-* **Scheduling Criteria:** CPU utilization, throughput, and waiting time are key criteria for evaluating scheduling algorithms.
-* **Conclusion:** All of the above are valid criteria.
+**The one fact/formula you need:** CPU utilization, throughput, and waiting time are ALL standard criteria.
+
+**Steps:**
+1. Utilization should be maximized; throughput counts completions per unit time.
+2. Waiting time measures ready-but-not-running time.
+3. All three are canonical evaluation criteria.
+4. All of the above → option 4.
+
+**Trap:** The full criteria set also includes turnaround time and response time — see Q477 for the bank's odd variant.
 
 </details>
 
@@ -13287,10 +17015,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What is contained in the Process Control Block.
 
-* **PCB Contents:** The PCB contains information such as the process number, list of open files, and memory limits.
-* **Conclusion:** All of the above are contained in the PCB.
+**The one fact/formula you need:** The PCB holds process number, memory limits, AND the list of open files.
+
+**Steps:**
+1. Each item is a genuine PCB field (process ID, memory management info, resources).
+2. Nothing listed is excluded.
+3. All of the above → option 4.
+
+**Trap:** PCB = everything the OS must remember about a process — the list is intentionally inclusive.
 
 </details>
 
@@ -13307,9 +17041,16 @@
 
 **Answer:** 1. Using very large time slice degenerates into the first-come-first-served algorithm
 
-**Explanation:**
+**What this question is asking:** What happens with very large (or very small) time slices in round-robin scheduling.
 
-* **Round Robin (RR):** In RR scheduling, if the time slice is very large, it behaves like FCFS, as each process runs to completion within its time slice.
-* **Conclusion:** A very large time slice makes RR similar to FCFS.
+**The one fact/formula you need:** HUGE time slices degenerate round-robin into FCFS — each job finishes before the next starts.
+
+**Steps:**
+1. With slices ≥ job lengths, no preemption ever occurs — pure arrival order.
+2. Extremely small slices (option 2) do NOT improve performance — context-switch overhead dominates.
+3. LIFO (option 3) and SJF (option 4) are not what slices produce.
+4. Very large slices degenerate into FCFS → option 1.
+
+**Trap:** Slice-size extremes: huge = FCFS; tiny = switch-overhead thrashing — the sweet spot is medium.
 
 </details>

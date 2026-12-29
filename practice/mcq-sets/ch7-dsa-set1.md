@@ -19,11 +19,16 @@
 
 **Answer:** 3. Primitive data types are defined by the programming language, while abstract data types are defined by the programmer.
 
-**Explanation:**
+**What this question is asking:** The difference between a primitive data type and an abstract data type.
 
-* **Primitive Data Types:** These are the basic data types provided by the programming language itself, such as `int`, `float`, `char`, etc. They are predefined and cannot be broken down into simpler data types.
-* **Abstract Data Types (ADTs):** These are data types that are defined by the programmer. They are more complex and can be composed of primitive data types or other ADTs. Examples include stacks, queues, and lists. ADTs are defined by their behavior (operations) rather than their implementation.
-* **Conclusion:** The key difference is that primitive data types are built into the language, while ADTs are user-defined and can encapsulate both data and operations.
+**The one fact/formula you need:** Primitive types (int, float, char) are built into the LANGUAGE; an ADT (stack, queue, list) is defined by the PROGRAMMER as data + its operations.
+
+**Steps:**
+1. Primitive = predefined by the language, atomic values, cannot be broken down further.
+2. ADT = user-defined type specified by its BEHAVIOR (operations), not its implementation.
+3. Language-defined vs programmer-defined → option 3.
+
+**Trap:** "Primitive types cannot be changed" (option 1) — the real distinction is WHO defines them (the language vs the programmer), not mutability.
 
 </details>
 
@@ -40,13 +45,16 @@
 
 **Answer:** 2. Queue
 
-**Explanation:**
+**What this question is asking:** Which option is a linear data structure.
 
-* **Linear Data Structure:** A linear data structure is one where elements are arranged in a sequential manner, and each element is connected to its previous and next element. Examples include arrays, linked lists, stacks, and queues.
-* **Queue:** A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle, where the first element added is the first one to be removed.
-* **Graph and Tree:** These are non-linear data structures where elements are connected in a hierarchical or networked manner.
-* **Hash Table:** This is a data structure that uses a hash function to map keys to values, and it is not linear.
-* **Conclusion:** The queue is the only linear data structure among the options.
+**The one fact/formula you need:** Linear = elements arranged sequentially, one after another (array, linked list, stack, queue); graphs and trees are non-linear.
+
+**Steps:**
+1. A queue stores elements in a straight FIFO line — each has one predecessor and one successor.
+2. A graph connects vertices arbitrarily; a tree branches hierarchically; a hash table maps keys to buckets.
+3. Queue → option 2.
+
+**Trap:** A hash table can feel "sequential", but it is a key-to-bucket mapping, not a linear arrangement.
 
 </details>
 
@@ -63,11 +71,16 @@
 
 **Answer:** 1. A constant time algorithm
 
-**Explanation:**
+**What this question is asking:** What O(1) means in big-O notation.
 
-* **Big O Notation:** Big O notation is used to describe the time complexity of an algorithm, i.e., how the runtime of an algorithm grows as the input size increases.
-* O(1)**:** This represents constant time complexity, meaning the algorithm takes the same amount of time to execute regardless of the input size. For example, accessing an element in an array by index is an O(1) operation.
-* **Conclusion:** O(1) indicates that the algorithm's runtime is constant and does not depend on the input size.
+**The one fact/formula you need:** O(1) = CONSTANT time — the runtime does not grow with input size, no matter how big n gets.
+
+**Steps:**
+1. Big-O classes growth rates: O(1) flat, O(n) linear, O(log n) slow growth, O(2^n) explosive.
+2. O(1) work is the same whether n is 10 or 10 million.
+3. Constant time → option 1.
+
+**Trap:** O(1) does not mean "fast code" in absolute seconds — it means the time is INDEPENDENT of n.
 
 </details>
 
@@ -84,11 +97,16 @@
 
 **Answer:** 1. The worst-case time complexity of an algorithm
 
-**Explanation:**
+**What this question is asking:** What big-O notation represents in analysis.
 
-* **Big O Notation:** Big O notation is used to describe the upper bound of an algorithm's runtime, i.e., the worst-case scenario. It provides an upper limit on the time an algorithm takes to complete as a function of the input size.
-* **Worst-Case Scenario:** It represents the maximum amount of time an algorithm could take to complete, assuming the worst possible input.
-* **Conclusion:** Big O notation is primarily used to describe the worst-case time complexity of an algorithm.
+**The one fact/formula you need:** Big-O = an UPPER BOUND on growth — by convention it describes the WORST-CASE time complexity.
+
+**Steps:**
+1. Big-O answers "how bad can it get as n grows?" — constants and lower-order terms are ignored.
+2. That makes it the standard tool for worst-case guarantees.
+3. Worst-case time complexity → option 1.
+
+**Trap:** Big-O is not an exact measurement (option 4) — it is a growth-rate bound, not a stopwatch reading.
 
 </details>
 
@@ -105,11 +123,16 @@
 
 **Answer:** 2. The algorithm takes a linear amount of time proportional to the size of the input.
 
-**Explanation:**
+**What this question is asking:** What O(n) tells you about an algorithm.
 
-* O(n)**:** This represents linear time complexity, meaning the runtime of the algorithm grows linearly with the size of the input. For example, iterating through an array of size n takes O(n) time.
-* **Linear Growth:** If the input size doubles, the runtime also doubles.
-* **Conclusion:** O(n) indicates that the algorithm's runtime is directly proportional to the input size.
+**The one fact/formula you need:** O(n) = LINEAR — the time grows in direct proportion to input size (double the input, double the work).
+
+**Steps:**
+1. Example: visiting each element of an array once = n operations.
+2. n = 10 → about 10 steps; n = 10,000 → about 10,000 steps.
+3. Time proportional to input size → option 2.
+
+**Trap:** Logarithmic (option 3) grows much slower than linear — it halves the search space each step instead of touching every element.
 
 </details>
 
@@ -126,12 +149,16 @@
 
 **Answer:** 3. O(log n)
 
-**Explanation:**
+**What this question is asking:** The complexity of binary search.
 
-* **Binary Search:** Binary search is an efficient algorithm for finding an item in a sorted list. It works by repeatedly dividing the search interval in half.
-* **Time Complexity:** The time complexity of binary search is O(log n), where n is the number of elements in the list. This is because the search space is halved with each step.
-* **Mathematical Explanation:** If the list has n elements, the maximum number of steps required to find the target is log2 n.
-* **Conclusion:** Binary search has a logarithmic time complexity, making it very efficient for large datasets.
+**The one fact/formula you need:** Binary search = O(log n) — on a SORTED list, each comparison eliminates half of the remaining elements.
+
+**Steps:**
+1. Compare with the middle element, then go left or right.
+2. The search space shrinks: n → n/2 → n/4 → ... until one element remains.
+3. About log n steps → option 3.
+
+**Trap:** Binary search needs sorted data, and it is not O(1) — even 1 million elements take about 20 comparisons, but never zero.
 
 </details>
 
@@ -148,11 +175,16 @@
 
 **Answer:** 3. Bubble sort
 
-**Explanation:**
+**What this question is asking:** Which of these algorithms is O(n²).
 
-* **Bubble Sort:** Bubble sort is a simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. This process is repeated until the list is sorted.
-* **Time Complexity:** The worst-case time complexity of bubble sort is O(n²), where n is the number of elements in the list. This is because, in the worst case, the algorithm may need to make n × n comparisons.
-* **Conclusion:** Bubble sort is an example of an algorithm with quadratic time complexity, making it inefficient for large datasets.
+**The one fact/formula you need:** Bubble sort = O(n²) — each of n elements gets compared against up to n neighbors across nested passes.
+
+**Steps:**
+1. Bubble sort: about n passes, each comparing adjacent pairs across the list → n × n comparisons.
+2. Binary search is O(log n); linear search is O(n); quicksort averages O(n log n).
+3. Bubble sort → option 3.
+
+**Trap:** Quicksort CAN be O(n²) in its worst case, but the complexity asked for standard practice is O(n log n) — bubble sort is the reliable O(n²) here.
 
 </details>
 
@@ -169,11 +201,16 @@
 
 **Answer:** 2. It gives us an approximation of the time complexity of an algorithm, taking into account the worst-case scenario.
 
-**Explanation:**
+**What this question is asking:** What big-O tells us about efficiency.
 
-* **Big O Notation:** Big O notation provides an upper bound on the growth rate of an algorithm's runtime as a function of the input size. It describes the worst-case scenario, i.e., the maximum amount of time an algorithm could take.
-* **Approximation:** It does not give an exact measurement but rather an approximation of how the runtime scales with input size.
-* **Conclusion:** Big O notation is used to describe the worst-case time complexity of an algorithm, helping us understand its efficiency.
+**The one fact/formula you need:** Big-O gives an APPROXIMATION of growth — a worst-case upper bound — not exact timing.
+
+**Steps:**
+1. It describes how runtime scales with n, ignoring machine speed and constant factors.
+2. That is exactly why it is an approximation rather than a measurement.
+3. Worst-case approximation → option 2.
+
+**Trap:** Option 1 claims an exact measurement — big-O never gives exact times, only how work grows.
 
 </details>
 
@@ -190,11 +227,16 @@
 
 **Answer:** 1. A data structure that stores data in a sequential manner
 
-**Explanation:**
+**What this question is asking:** The definition of a linear data structure.
 
-* **Linear Data Structure:** A linear data structure is one where elements are arranged in a sequential order, and each element is connected to its previous and next element. Examples include arrays, linked lists, stacks, and queues.
-* **Sequential Storage:** In a linear data structure, elements are stored one after another in memory, making it easy to traverse the structure in a linear fashion.
-* **Conclusion:** Linear data structures store data in a sequential manner, making them suitable for applications where elements need to be accessed in a specific order.
+**The one fact/formula you need:** Linear = data stored SEQUENTIALLY, each element connected to its predecessor and successor (array, linked list, stack, queue).
+
+**Steps:**
+1. One element follows another in a straight line.
+2. Hierarchical storage is a tree (non-linear); random storage is hash-like; circular is just a traversal style.
+3. Stored in a sequential manner → option 1.
+
+**Trap:** "Circular" (option 4) describes circular queues/linked lists — implementation variations, not the definition of linear.
 
 </details>
 
@@ -211,11 +253,16 @@
 
 **Answer:** 2. Stack
 
-**Explanation:**
+**What this question is asking:** Which option is a linear data structure.
 
-* **Stack:** A stack is a linear data structure that follows the Last-In-First-Out (LIFO) principle, where the last element added is the first one to be removed.
-* **Linear Structure:** Elements in a stack are stored in a sequential manner, and operations like push and pop are performed at one end of the stack.
-* **Conclusion:** The stack is an example of a linear data structure, as it stores elements in a sequential order.
+**The one fact/formula you need:** Stack = linear (LIFO line); tree and graph are non-linear; hash tables are key-based mappings.
+
+**Steps:**
+1. A stack arranges elements in a single sequence — push and pop happen at one end.
+2. A tree branches parent-to-child; a graph connects vertices arbitrarily; a hash table scatters by key.
+3. Stack → option 2.
+
+**Trap:** A tree can feel "ordered", but its branching shape makes it NON-linear.
 
 </details>
 
@@ -232,11 +279,16 @@
 
 **Answer:** 2. A stack stores and retrieves data in a last-in, first-out (LIFO) manner, while a queue stores and retrieves data in a first-in, first-out (FIFO) manner.
 
-**Explanation:**
+**What this question is asking:** The storage/retrieval difference between a stack and a queue.
 
-* **Stack:** A stack follows the Last-In-First-Out (LIFO) principle, meaning the last element added to the stack is the first one to be removed. Operations like push (add) and pop (remove) are performed at the top of the stack.
-* **Queue:** A queue follows the First-In-First-Out (FIFO) principle, meaning the first element added to the queue is the first one to be removed. Operations like enqueue (add) and dequeue (remove) are performed at the front and rear of the queue.
-* **Conclusion:** The key difference between a stack and a queue is the order in which elements are stored and retrieved: LIFO for stacks and FIFO for queues.
+**The one fact/formula you need:** Stack = LIFO (last in, first out); queue = FIFO (first in, first out).
+
+**Steps:**
+1. Stack: push and pop at the SAME end (the top) — the newest element leaves first.
+2. Queue: insert at the rear, remove from the front — the oldest element leaves first.
+3. LIFO vs FIFO → option 2.
+
+**Trap:** Option 1 SWAPS the two acronyms — lock in: stack = LIFO, queue = FIFO.
 
 </details>
 
@@ -247,17 +299,24 @@
 3. O(log n)
 4. O(n log n)
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Inserting or deleting at the BEGINNING of a singly linked list is O(1): you only update the head pointer (insert: node.next = head, then head = node; delete: head = head.next) — no traversal. The explanation's own first bullet says exactly this, yet its second bullet falsely claims the whole list must be traversed, and the printed key is O(n); the correct value O(1) is option 1. Concept tested: **head insert/delete in a singly linked list = O(1); tail insert without a tail pointer = O(n)**. Exam tactic: flag in Pass 1; in Pass 2, trust the fact over the key — the correct value is among the options, so answer O(1) within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** The time complexity of inserting or deleting at the BEGINNING of a singly linked list.
 
-* **Singly Linked List:** In a singly linked list, each node points to the next node in the sequence. To insert or delete an element at the beginning of the list, you need to update the head pointer, which takes O(1) time.
-* **Insertion/Deletion at the Beginning:** However, if you need to insert or delete an element at the beginning of the list, you must traverse the entire list to update the pointers, which takes O(n) time in the worst case.
-* **Conclusion:** The time complexity of inserting or deleting an element from the beginning of a singly linked list is O(n).
+**The one fact/formula you need:** The true complexity is O(1) — head insert/delete only updates the head pointer; no traversal is needed.
+
+**Steps:**
+1. Insert at head: create the node, point it at the current head, move head to it — three pointer operations, O(1).
+2. Delete at head: head = head.next — also O(1).
+3. The explanation's own first bullet admits O(1), yet the printed key says O(n) — this item is broken (see the ⚠️ note above); the correct value is option 1. Do not memorize the key.
+
+**Trap:** The tempting O(n) comes from confusing HEAD with TAIL — inserting at the end does require a traversal; the head does not.
 
 </details>
 
@@ -274,11 +333,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** The time complexity of inserting or deleting at the END of a linked list.
 
-* **Linked List:** In a linked list, each node points to the next node in the sequence. To insert or delete an element at the end of the list, you need to traverse the entire list to reach the last node.
-* **Traversal:** Traversing the list to reach the last node takes O(n) time, where n is the number of elements in the list.
-* **Conclusion:** The time complexity of inserting or deleting an element from the end of a linked list is O(n).
+**The one fact/formula you need:** Without a tail pointer you must walk from head to the last node — O(n).
+
+**Steps:**
+1. To reach the end of a singly linked list, every node must be visited in turn.
+2. n nodes visited → O(n) (a list that keeps a tail pointer would make the append O(1) — the standard question assumes none).
+3. O(n) → option 2.
+
+**Trap:** O(1) (option 1) applies to the HEAD of a linked list — the end is the expensive side.
 
 </details>
 
@@ -295,11 +359,16 @@
 
 **Answer:** 3. A way of organizing and storing data in a computer so that it can be accessed and manipulated efficiently
 
-**Explanation:**
+**What this question is asking:** What a data structure is.
 
-* **Data Structure:** A data structure is a way of organizing and storing data in a computer so that it can be accessed and manipulated efficiently. It provides a means to manage large amounts of data effectively.
-* **Efficiency:** The choice of data structure affects the efficiency of operations like insertion, deletion, and search.
-* **Conclusion:** Data structures are essential for efficient data management and manipulation in computer programs.
+**The one fact/formula you need:** A data structure = a way of ORGANIZING AND STORING data in a computer so it can be accessed and modified EFFICIENTLY.
+
+**Steps:**
+1. It is an organization scheme, not a bundle of algorithms.
+2. The whole point is efficient access/modification — that is why we choose arrays vs lists vs trees for different jobs.
+3. Organizing and storing data for efficient access → option 3.
+
+**Trap:** "Stored in a database" (option 4) is too narrow — data structures exist in every program, database or not.
 
 </details>
 
@@ -316,11 +385,16 @@
 
 **Answer:** 1. Linear and non-linear
 
-**Explanation:**
+**What this question is asking:** The two main categories of data structures.
 
-* **Linear Data Structures:** These are data structures where elements are arranged in a sequential manner, such as arrays, linked lists, stacks, and queues.
-* **Non-linear Data Structures:** These are data structures where elements are not arranged sequentially, such as trees, graphs, and hash tables.
-* **Conclusion:** The two main types of data structures are linear and non-linear, depending on how the elements are organized.
+**The one fact/formula you need:** The classification is LINEAR (array, list, stack, queue) vs NON-LINEAR (tree, graph).
+
+**Steps:**
+1. Linear structures arrange elements sequentially.
+2. Non-linear structures arrange them hierarchically or networked.
+3. Linear and non-linear → option 1.
+
+**Trap:** "Primitive and non-primitive" (option 3) is a DATA TYPE classification, not a data-structure one.
 
 </details>
 
@@ -337,11 +411,16 @@
 
 **Answer:** 1. A collection of data elements stored in a sequential manner
 
-**Explanation:**
+**What this question is asking:** How an array stores its elements.
 
-* **Array:** An array is a collection of data elements stored in a sequential manner. Each element in the array is accessed using an index, and the elements are stored in contiguous memory locations.
-* **Sequential Storage:** Arrays allow for efficient access to elements using their indices, making them suitable for applications where random access is required.
-* **Conclusion:** Arrays are a fundamental linear data structure that stores elements in a sequential manner.
+**The one fact/formula you need:** Array = elements stored SEQUENTIALLY in CONTIGUOUS memory, each accessed by its index.
+
+**Steps:**
+1. Each slot occupies the next memory location: element i sits at base address + i × element size.
+2. That contiguity is exactly what makes index access O(1).
+3. Stored in a sequential manner → option 1.
+
+**Trap:** "Hierarchical" (option 3) confuses an array with a tree — an array is a flat, straight line.
 
 </details>
 
@@ -358,11 +437,16 @@
 
 **Answer:** 4. A linked list consists of nodes where each node contains a data field and a reference (link) to the next node in the list
 
-**Explanation:**
+**What this question is asking:** What a linked list is.
 
-* **Linked List:** A linked list is a linear data structure where each element (called a node) contains two parts: the data and a reference (or link) to the next node in the sequence.
-* **Node Structure:** Each node stores the data and a pointer to the next node, allowing dynamic memory allocation and efficient insertion/deletion operations.
-* **Conclusion:** A linked list is a dynamic data structure where elements are connected via pointers, making it flexible for various operations.
+**The one fact/formula you need:** Linked list = a chain of NODES; each node holds a data field plus a reference (link) to the next node.
+
+**Steps:**
+1. Nodes can sit anywhere in memory; the links connect them in sequence.
+2. The last node's link is NULL, marking the end.
+3. Nodes with data + a link to the next → option 4.
+
+**Trap:** Option 1 ("stored in a sequential manner") describes an ARRAY — a linked list is logically sequential but physically scattered.
 
 </details>
 
@@ -379,11 +463,16 @@
 
 **Answer:** 4. A collection of data elements stored in a last-in, first-out (LIFO) manner
 
-**Explanation:**
+**What this question is asking:** How a stack stores data.
 
-* **Stack:** A stack is a linear data structure that follows the Last-In-First-Out (LIFO) principle. The last element added to the stack is the first one to be removed.
-* **Operations:** The two main operations on a stack are `push` (to add an element) and `pop` (to remove the top element).
-* **Conclusion:** A stack is a LIFO data structure, making it suitable for applications like function call management and expression evaluation.
+**The one fact/formula you need:** Stack = LIFO — last in, first out; everything is added to and removed from the TOP.
+
+**Steps:**
+1. Push adds to the top; pop removes from the top.
+2. The most recently added element is always the first one out.
+3. Stored in a last-in, first-out manner → option 4.
+
+**Trap:** "Sequential" storage (option 1) is just any list — a stack's defining trait is the LIFO REVERSAL of order.
 
 </details>
 
@@ -400,12 +489,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Where stacks get used.
 
-* **Backtracking:** Stacks are used in backtracking algorithms to store the state of the problem at each step.
-* **Evaluation of Arithmetic Expressions:** Stacks are used to evaluate arithmetic expressions, especially in converting infix expressions to postfix or prefix notation.
-* **Function Calls:** Stacks are used to manage function calls in programming languages, storing the return address and local variables.
-* **Conclusion:** Stacks have a wide range of applications, including backtracking, expression evaluation, and function call management.
+**The one fact/formula you need:** Stacks power BACKTRACKING, arithmetic EXPRESSION EVALUATION, and FUNCTION CALLS (the call stack) — all three.
+
+**Steps:**
+1. Backtracking: the stack remembers previous states to undo back to.
+2. Expression evaluation: operators wait on the stack until their operands arrive.
+3. Function calls: every call pushes a stack frame; every return pops it.
+4. All three are real stack applications → option 4.
+
+**Trap:** People associate function calls with queues — but the call stack is LIFO: the most recently called function returns FIRST.
 
 </details>
 
@@ -422,11 +516,16 @@
 
 **Answer:** 1. O(1)
 
-**Explanation:**
+**What this question is asking:** The time complexity of pushing onto a stack.
 
-* **Push Operation:** The push operation in a stack involves adding an element to the top of the stack. This operation takes constant time because it only requires updating the top pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
-* **Conclusion:** Pushing an element onto a stack is an O(1) operation.
+**The one fact/formula you need:** Push = O(1) — the element goes to the top and only the top pointer is updated.
+
+**Steps:**
+1. No traversal is involved: the insertion end is fixed and already accessible.
+2. One pointer update → constant time.
+3. O(1) → option 1.
+
+**Trap:** O(n) would fit inserting into the middle of an array that must shift elements — a stack never shifts anything.
 
 </details>
 
@@ -443,11 +542,16 @@
 
 **Answer:** 1. O(1)
 
-**Explanation:**
+**What this question is asking:** The time complexity of popping from a stack.
 
-* **Pop Operation:** The pop operation in a stack involves removing the top element from the stack. This operation takes constant time because it only requires updating the top pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
-* **Conclusion:** Popping an element from a stack is an O(1) operation.
+**The one fact/formula you need:** Pop = O(1) — remove the top element and move the top pointer down.
+
+**Steps:**
+1. The element is already at the accessible end; nothing is searched for.
+2. Return the top value, decrement the pointer → constant time.
+3. O(1) → option 1.
+
+**Trap:** Popping is not searching — there is no scan, so there is no n to pay for.
 
 </details>
 
@@ -464,11 +568,16 @@
 
 **Answer:** 2. To store and retrieve data in a last-in, first-out (LIFO) manner
 
-**Explanation:**
+**What this question is asking:** How a stack retrieves data.
 
-* **LIFO Principle:** A stack follows the Last-In-First-Out (LIFO) principle, meaning the last element added is the first one to be removed.
-* **Applications:** Stacks are used in various applications such as function call management, expression evaluation, and backtracking.
-* **Conclusion:** The primary use of a stack is to store and retrieve data in a LIFO manner.
+**The one fact/formula you need:** Stack = LIFO retrieval — the last element stored is the first one retrieved.
+
+**Steps:**
+1. Push and pop both happen at the same end (the top).
+2. That forces retrieval in last-in, first-out order.
+3. LIFO → option 2.
+
+**Trap:** FIFO (option 1) is the QUEUE's rule — the stack is its exact mirror image.
 
 </details>
 
@@ -485,10 +594,16 @@
 
 **Answer:** 3. Balancing parentheses in a mathematical expression
 
-**Explanation:**
+**What this question is asking:** Which problem is naturally solved with a stack.
 
-* **Balancing Parentheses:** A stack can be used to check if the parentheses in a mathematical expression are balanced. For every opening parenthesis, it is pushed onto the stack, and for every closing parenthesis, the top element is popped and checked for a match.
-* **Conclusion:** Balancing parentheses is a classic problem that can be efficiently solved using a stack.
+**The one fact/formula you need:** Parentheses balancing = a stack problem: push every opening bracket, pop and match on each closing one.
+
+**Steps:**
+1. Read "(" → push; read ")" → the top must be the matching "(".
+2. Nested brackets mirror LIFO perfectly: the most recently opened must close first.
+3. Balanced expression = stack empty at the end → option 3.
+
+**Trap:** Shortest path (option 2) is graph work (BFS/Dijkstra), and sorting is not naturally stack work.
 
 </details>
 
@@ -505,11 +620,16 @@
 
 **Answer:** 1. A stack stores and retrieves data in a last-in, first-out (LIFO) manner, while a queue stores and retrieves data in a first-in, first-out (FIFO) manner.
 
-**Explanation:**
+**What this question is asking:** The core difference between a stack and a queue.
 
-* **Stack:** A stack follows the Last-In-First-Out (LIFO) principle, meaning the last element added is the first one to be removed.
-* **Queue:** A queue follows the First-In-First-Out (FIFO) principle, meaning the first element added is the first one to be removed.
-* **Conclusion:** The key difference between a stack and a queue is the order in which elements are stored and retrieved: LIFO for stacks and FIFO for queues.
+**The one fact/formula you need:** Stack = LIFO, queue = FIFO — both are linear and both can be dynamic; the ORDER RULE is the difference.
+
+**Steps:**
+1. Both are linear structures, so option 3 is out.
+2. Both can grow and shrink at runtime, so option 4 is out.
+3. The difference is retrieval order: LIFO vs FIFO → option 1.
+
+**Trap:** "A queue is non-linear" (option 3) is false — a queue is a straight line, just like a stack.
 
 </details>
 
@@ -526,10 +646,16 @@
 
 **Answer:** 3. Stacks allow for efficient retrieval of data in a last-in, first-out (LIFO) manner, making them well-suited for certain problems.
 
-**Explanation:**
+**What this question is asking:** Why a stack beats other structures for certain problems.
 
-* **LIFO Principle:** The LIFO nature of stacks makes them ideal for problems where the most recently added element needs to be accessed first, such as backtracking, expression evaluation, and function call management.
-* **Conclusion:** The primary advantage of using a stack is its ability to efficiently handle problems that require LIFO data retrieval.
+**The one fact/formula you need:** A stack's advantage is efficient LIFO retrieval — ideal when the MOST RECENT item must be handled first.
+
+**Steps:**
+1. Push and pop are both O(1), and the newest element is always on top.
+2. Undo operations, parentheses checking, and recursion all need exactly that order.
+3. Efficient LIFO retrieval suits those problems → option 3.
+
+**Trap:** Stacks are not universally faster or smaller (options 1 and 4) — the advantage is ORDER-SPECIFIC, not raw speed.
 
 </details>
 
@@ -546,10 +672,16 @@
 
 **Answer:** 1. An error that occurs when a stack exceeds its maximum size.
 
-**Explanation:**
+**What this question is asking:** What a stack overflow error is.
 
-* **Stack Overflow:** A stack overflow occurs when the stack grows beyond its allocated memory limit, typically due to excessive recursion or deep nesting of function calls.
-* **Conclusion:** A stack overflow error is caused by exceeding the stack's maximum size, leading to program termination or undefined behavior.
+**The one fact/formula you need:** Stack overflow = the stack EXCEEDS ITS MAXIMUM SIZE — typically from runaway or very deep recursion.
+
+**Steps:**
+1. Every function call consumes stack space (a stack frame).
+2. Recursion that never bottoms out keeps allocating frames until the limit is hit.
+3. The stack exceeds its maximum size → option 1.
+
+**Trap:** "Not properly initialized" (option 2) — overflow is about SIZE running out, not about setup mistakes.
 
 </details>
 
@@ -566,11 +698,16 @@
 
 **Answer:** 4. A stack is used for program execution, while a heap is used for memory allocation.
 
-**Explanation:**
+**What this question is asking:** The difference between the stack and the heap in program memory.
 
-* **Stack:** The stack is used for managing function calls, local variables, and control flow during program execution. It follows the LIFO principle.
-* **Heap:** The heap is used for dynamic memory allocation, where memory is allocated and deallocated as needed during runtime.
-* **Conclusion:** The stack is used for program execution, while the heap is used for dynamic memory management.
+**The one fact/formula you need:** The STACK holds execution state (function calls, local variables — LIFO, automatic); the HEAP holds dynamically allocated memory (malloc/new — manual lifetime).
+
+**Steps:**
+1. Stack: frames are pushed and popped as functions run — it manages program execution.
+2. Heap: memory requested at runtime with no fixed order — it serves allocation.
+3. Program execution vs memory allocation → option 4.
+
+**Trap:** "Heap" here means the dynamic MEMORY POOL, not the heap DATA STRUCTURE (priority queue) used in algorithms — two different meanings of one word.
 
 </details>
 
@@ -587,11 +724,16 @@
 
 **Answer:** 1. A unit of memory that stores data for a single function call in a stack.
 
-**Explanation:**
+**What this question is asking:** What a stack frame is.
 
-* **Stack Frame:** A stack frame is a block of memory that stores data related to a single function call, including local variables, return addresses, and parameters.
-* **Function Execution:** Each time a function is called, a new stack frame is created and pushed onto the stack. When the function returns, the stack frame is popped.
-* **Conclusion:** A stack frame is used to manage data for individual function calls during program execution.
+**The one fact/formula you need:** Stack frame = the memory block for ONE function call: its local variables, parameters, and return address.
+
+**Steps:**
+1. A call pushes one frame; the matching return pops it.
+2. Each frame belongs to exactly one invocation — frames are never shared.
+3. Data for a single function call → option 1.
+
+**Trap:** Option 3 says "multiple function calls" — each call gets its OWN frame; that separation is what makes recursion work.
 
 </details>
 
@@ -608,10 +750,16 @@
 
 **Answer:** 3. An operation to add an element to the top of the stack
 
-**Explanation:**
+**What this question is asking:** What the push operation does.
 
-* **Push Operation:** The push operation adds an element to the top of the stack. It updates the top pointer to point to the newly added element.
-* **Conclusion:** The push operation is used to add elements to the top of the stack.
+**The one fact/formula you need:** Push = ADD an element to the TOP of the stack.
+
+**Steps:**
+1. A stack is LIFO — new elements must enter where the last one is: the top.
+2. Push updates the top pointer to the newly added element.
+3. Add to the top → option 3.
+
+**Trap:** "Add to the bottom" (option 2) would break LIFO — the bottom element is the oldest and leaves last.
 
 </details>
 
@@ -628,10 +776,16 @@
 
 **Answer:** 1. An operation to remove an element from the top of the stack
 
-**Explanation:**
+**What this question is asking:** What the pop operation does.
 
-* **Pop Operation:** The pop operation removes the top element from the stack. It updates the top pointer to point to the next element in the stack.
-* **Conclusion:** The pop operation is used to remove elements from the top of the stack.
+**The one fact/formula you need:** Pop = REMOVE the element from the TOP of the stack.
+
+**Steps:**
+1. LIFO: the most recently added element sits at the top — that is the one that leaves.
+2. Pop returns the top value and moves the top pointer down.
+3. Remove from the top → option 1.
+
+**Trap:** Option 3 is push — pop and push are mirror operations at the SAME end.
 
 </details>
 
@@ -648,10 +802,16 @@
 
 **Answer:** 1. An error that occurs when a stack exceeds its maximum size
 
-**Explanation:**
+**What this question is asking:** What stack overflow means.
 
-* **Stack Overflow:** A stack overflow occurs when the stack grows beyond its allocated memory limit, typically due to excessive recursion or deep nesting of function calls.
-* **Conclusion:** A stack overflow error is caused by exceeding the stack's maximum size, leading to program termination or undefined behavior.
+**The one fact/formula you need:** Stack overflow = an error when the stack EXCEEDS ITS MAXIMUM SIZE (often from deep recursion).
+
+**Steps:**
+1. The stack has a fixed memory limit.
+2. Pushing too much — e.g., infinite recursion — blows past that limit.
+3. The stack exceeds its maximum size → option 1.
+
+**Trap:** Overflow is not about initialization, deallocation, or alignment — it is purely a CAPACITY problem.
 
 </details>
 
@@ -668,10 +828,16 @@
 
 **Answer:** 1. An error that occurs when a stack is empty and an attempt is made to remove an element from it
 
-**Explanation:**
+**What this question is asking:** What stack underflow means.
 
-* **Stack Underflow:** A stack underflow occurs when an attempt is made to pop an element from an empty stack. This is an invalid operation and results in an error.
-* **Conclusion:** Stack underflow is an error that occurs when trying to remove an element from an empty stack.
+**The one fact/formula you need:** Stack underflow = POPPING FROM AN EMPTY STACK — there is nothing to remove.
+
+**Steps:**
+1. Mirror image of overflow: overflow = pushing too much; underflow = popping when empty.
+2. The stack is empty and a pop is attempted → error.
+3. Removing from an empty stack → option 1.
+
+**Trap:** Option 2 ("full and attempting to add") describes OVERFLOW — underflow is the EMPTY side.
 
 </details>
 
@@ -688,11 +854,16 @@
 
 **Answer:** 1. Sequential collection with insertion at one end and deletion at the other end
 
-**Explanation:**
+**What this question is asking:** What a queue is.
 
-* **Queue:** A queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. Elements are inserted at the rear and removed from the front.
-* **Operations:** The two main operations on a queue are `enqueue` (to add an element) and `dequeue` (to remove an element).
-* **Conclusion:** A queue is a sequential collection where insertion and deletion occur at opposite ends.
+**The one fact/formula you need:** Queue = a sequential collection where insertion happens at ONE end (rear) and deletion at the OTHER (front) — FIFO.
+
+**Steps:**
+1. Elements enter at the rear and leave from the front.
+2. First in → first out, like people standing in a line.
+3. Insertion at one end, deletion at the other → option 1.
+
+**Trap:** A circular queue (option 4) is an implementation trick for arrays — the DEFINITION is about the two ends.
 
 </details>
 
@@ -709,11 +880,16 @@
 
 **Answer:** 1. O(1)
 
-**Explanation:**
+**What this question is asking:** The time complexity of inserting into a queue.
 
-* **Enqueue Operation:** The enqueue operation in a queue involves adding an element to the rear of the queue. This operation takes constant time because it only requires updating the rear pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
-* **Conclusion:** Inserting an element into a queue is an O(1) operation.
+**The one fact/formula you need:** Enqueue = O(1) — append at the rear and update the rear pointer.
+
+**Steps:**
+1. No traversal: the insertion end is fixed and accessible.
+2. One pointer update → constant time.
+3. O(1) → option 1.
+
+**Trap:** O(n) would be inserting in the MIDDLE — queue operations happen only at the ends.
 
 </details>
 
@@ -730,11 +906,16 @@
 
 **Answer:** 1. O(1)
 
-**Explanation:**
+**What this question is asking:** The time complexity of removing from a queue.
 
-* **Dequeue Operation:** The dequeue operation in a queue involves removing an element from the front of the queue. This operation takes constant time because it only requires updating the front pointer.
-* **Time Complexity:** Since no traversal or additional processing is needed, the time complexity is O(1).
-* **Conclusion:** Removing an element from a queue is an O(1) operation.
+**The one fact/formula you need:** Dequeue = O(1) — remove from the front and update the front pointer.
+
+**Steps:**
+1. The front element is already at the accessible end.
+2. Return it and advance the front pointer → constant time.
+3. O(1) → option 1.
+
+**Trap:** Removing from the front does NOT shift everything the way an array-based list would — a pointer-based queue just moves an index.
 
 </details>
 
@@ -751,11 +932,16 @@
 
 **Answer:** 2. To store and retrieve data in a first-in, first-out (FIFO) manner
 
-**Explanation:**
+**What this question is asking:** How a queue retrieves data.
 
-* **FIFO Principle:** A queue follows the First-In-First-Out (FIFO) principle, meaning the first element added is the first one to be removed.
-* **Applications:** Queues are used in various applications such as task scheduling, print spooling, and breadth-first search (BFS) in graphs.
-* **Conclusion:** The primary use of a queue is to store and retrieve data in a FIFO manner.
+**The one fact/formula you need:** Queue = FIFO — the FIRST element stored is the FIRST one retrieved.
+
+**Steps:**
+1. Insert at the rear, remove from the front.
+2. The oldest element always leaves first — fair, arrival-order service.
+3. First-in, first-out → option 2.
+
+**Trap:** LIFO (option 1) is the STACK's rule — queues preserve arrival order; stacks reverse it.
 
 </details>
 
@@ -772,11 +958,16 @@
 
 **Answer:** 2. Breadth-first search in a graph
 
-**Explanation:**
+**What this question is asking:** Which problem is naturally solved with a queue.
 
-* **Queue:** A queue is a data structure that follows the First-In-First-Out (FIFO) principle, meaning the first element added is the first one to be removed.
-* **Breadth-First Search (BFS):** BFS is a graph traversal algorithm that explores all the nodes at the present depth level before moving on to nodes at the next depth level. It uses a queue to keep track of the nodes to be explored.
-* **Conclusion:** Queues are essential for implementing BFS, making them suitable for solving graph traversal problems.
+**The one fact/formula you need:** Breadth-first search (BFS) uses a queue — explore everything at the current distance before moving outward.
+
+**Steps:**
+1. BFS processes vertices level by level: the OLDEST discovered vertex goes next.
+2. That "oldest first" rule is exactly FIFO.
+3. BFS → option 2.
+
+**Trap:** Parentheses (option 3) is STACK work — nesting is LIFO; remember DFS uses a stack, BFS uses a queue.
 
 </details>
 
@@ -793,13 +984,16 @@
 
 **Answer:** 2. 3
 
-**Explanation:**
+**What this question is asking:** The minimum number of fields in each node of a doubly linked list.
 
-* **Doubly Linked List:** In a doubly linked list, each node contains three fields:
-  1. **Data Field:** Stores the actual data.
-  2. **Next Pointer:** Points to the next node in the list.
-  3. **Previous Pointer:** Points to the previous node in the list.
-* **Conclusion:** The minimum number of fields in each node of a doubly linked list is 3.
+**The one fact/formula you need:** A node needs THREE fields: data, a pointer to the PREVIOUS node, and a pointer to the NEXT node.
+
+**Steps:**
+1. Data holds the value (1 field).
+2. prev and next links let you walk both directions (2 fields).
+3. 1 + 2 = 3 → option 2.
+
+**Trap:** 2 (option 1) is a SINGLY linked list node (data + next) — "doubly" adds the backward pointer.
 
 </details>
 
@@ -816,10 +1010,16 @@
 
 **Answer:** 2. Regular graph
 
-**Explanation:**
+**What this question is asking:** What a graph is called when all vertices have equal degree.
 
-* **Regular Graph:** A graph is called a regular graph if all its vertices have the same degree. For example, in a 3-regular graph, every vertex has a degree of 3.
-* **Conclusion:** A graph where all vertices have equal degree is referred to as a regular graph.
+**The one fact/formula you need:** Regular graph = every vertex has the SAME degree (a 3-regular graph: every vertex touches exactly 3 edges).
+
+**Steps:**
+1. Degree = the number of edges touching a vertex.
+2. "Complete" means every PAIR of vertices is connected; "regular" means all degrees are equal.
+3. Equal degrees → regular graph → option 2.
+
+**Trap:** "Complete graph" (option 1) is tempting — but complete describes connectivity between all pairs, not equal degrees.
 
 </details>
 
@@ -830,16 +1030,24 @@
 3. Sink
 4. Articulation point
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Standard terminology (Wikipedia and every discrete-maths text): a vertex with IN-degree 0 is a SOURCE (nothing flows in), and a vertex with OUT-degree 0 is a SINK (nothing flows out). This item keys "sink" for in-degree 0 and its explanation redefines sink accordingly — the reverse of standard usage — and the correct term "source" is not among the options. Concept tested: **in-degree 0 = source; out-degree 0 = sink**. Exam tactic: flag in Pass 1; in Pass 2, do not spend more than 60 seconds — remember the true rule (in-degree 0 = source) and note this book's key is an outlier.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 3. Sink
 
-**Explanation:**
+**What this question is asking:** What a vertex with in-degree zero in a directed graph is called.
 
-* **Sink:** In a directed graph, a sink is a vertex with an in-degree of zero, meaning no edges are directed into it.
-* **Conclusion:** A vertex with in-degree zero in a directed graph is called a sink.
+**The one fact/formula you need:** Standard terminology: in-degree 0 = SOURCE (nothing flows in); out-degree 0 = SINK (nothing flows out).
+
+**Steps:**
+1. In-degree counts edges arriving at the vertex; zero means nothing enters.
+2. By the standard convention (Wikipedia and every discrete-maths text), such a vertex is a SOURCE — and "source" is not among the options.
+3. This item keys "sink" and even redefines sink as in-degree 0 — the reverse of standard usage (see the ⚠️ note above). The printed key is option 3; do not memorize it as fact.
+
+**Trap:** The true rule to carry into the exam: in-degree 0 = SOURCE, out-degree 0 = SINK — this book's key inverts them.
 
 </details>
 
@@ -856,12 +1064,16 @@
 
 **Answer:** 2. It must contain no cycles
 
-**Explanation:**
+**What this question is asking:** The condition a graph must meet to be a tree.
 
-* **Tree:** A tree is a type of graph that must satisfy the following conditions:
-  1. **No Cycles:** A tree must be acyclic, meaning it contains no cycles.
-  2. **Connected:** A tree must be connected, meaning there is a path between any two vertices.
-* **Conclusion:** A graph must be acyclic and connected to be considered a tree.
+**The one fact/formula you need:** Tree = a CONNECTED graph with NO CYCLES (equivalently: exactly one path between any two vertices).
+
+**Steps:**
+1. A tree must be connected — one single piece.
+2. And it must contain no cycles — adding any edge would create one.
+3. Among the options, the tested defining condition is acyclicity → option 2.
+
+**Trap:** "Completely connected" (option 4) alone is not enough — a fully connected graph full of cycles is NOT a tree; and planarity (option 3) is irrelevant.
 
 </details>
 
@@ -878,10 +1090,16 @@
 
 **Answer:** 3. Anywhere the computer has space for them
 
-**Explanation:**
+**What this question is asking:** Where linked list elements are stored in memory.
 
-* **Linked List:** In a linked list, elements (nodes) are not stored in contiguous memory locations. Instead, each node contains a data field and a pointer to the next node, allowing the elements to be stored anywhere in memory.
-* **Conclusion:** The elements of a linked list can be stored anywhere in memory, as long as each node points to the next node.
+**The one fact/formula you need:** Linked list nodes are NOT contiguous — they sit ANYWHERE in memory, joined together by pointers.
+
+**Steps:**
+1. Arrays need one contiguous block; linked lists have no such requirement.
+2. Each node can land wherever free memory exists; the links connect them logically.
+3. Anywhere the computer has space → option 3.
+
+**Trap:** "Contiguous memory locations" (option 4) is the ARRAY property — the classic array-vs-linked-list contrast.
 
 </details>
 
@@ -898,10 +1116,16 @@
 
 **Answer:** 3. Stack
 
-**Explanation:**
+**What this question is asking:** The best data structure for a parentheses checker.
 
-* **Parentheses Checker:** A stack is ideal for checking balanced parentheses because it follows the Last-In-First-Out (LIFO) principle. When an opening parenthesis is encountered, it is pushed onto the stack. When a closing parenthesis is encountered, it is matched with the top element of the stack.
-* **Conclusion:** A stack is the best data structure for implementing a parentheses checker program.
+**The one fact/formula you need:** Stack — LIFO matches nested parentheses exactly: the most recently opened bracket must be the first closed.
+
+**Steps:**
+1. Push every opening bracket as it is read.
+2. On a closing bracket, pop — it must match the MOST RECENT opener.
+3. Balanced = the stack is empty at the end → option 3.
+
+**Trap:** A queue (option 2) would pair the FIRST opener with the FIRST closer — wrong for nesting like (()[).
 
 </details>
 
@@ -918,10 +1142,16 @@
 
 **Answer:** 2. Queue
 
-**Explanation:**
+**What this question is asking:** The data structure needed for level-order traversal of a binary tree.
 
-* **Level-Order Traversal:** Level-order traversal visits nodes level by level, starting from the root. A queue is used to keep track of the nodes at the current level and their children.
-* **Conclusion:** A queue is required to perform level-order traversal on a binary tree.
+**The one fact/formula you need:** Level-order traversal requires a QUEUE — visit nodes level by level, oldest discovered node first.
+
+**Steps:**
+1. Enqueue the root; dequeue it and enqueue its children.
+2. The queue's FIFO rule guarantees level-by-level order.
+3. (Preorder/inorder/postorder use recursion or a STACK; level-order uses a queue) → option 2.
+
+**Trap:** A stack (option 4) powers DEPTH-first traversals — level-order is BREADTH-first, so it needs a queue.
 
 </details>
 
@@ -938,10 +1168,16 @@
 
 **Answer:** 4. None of above
 
-**Explanation:**
+**What this question is asking:** The data structure required to convert infix to postfix.
 
-* **Infix to Postfix Conversion:** The conversion of an infix expression to postfix notation typically requires a stack. The stack is used to keep track of operators and parentheses during the conversion process.
-* **Conclusion:** A stack is the data structure required for converting an infix expression to postfix notation.
+**The one fact/formula you need:** The conversion uses a STACK (to hold operators and parentheses by precedence) — and a stack is NOT among the options.
+
+**Steps:**
+1. The standard algorithm keeps pending operators on a stack, popping them by precedence.
+2. The options are queue, linked list, and binary search tree — none of these is the needed structure.
+3. Correct structure absent → "None of above" → option 4.
+
+**Trap:** Don't pick the queue (option 1) just because it is "sequential" — operator precedence handling needs LIFO, i.e., a stack.
 
 </details>
 
@@ -958,10 +1194,16 @@
 
 **Answer:** 2. Complete binary tree
 
-**Explanation:**
+**What this question is asking:** The binary tree type where all levels are full except the last, and the last level is filled from the left.
 
-* **Complete Binary Tree:** A complete binary tree is a binary tree in which all levels except possibly the last are completely filled, and all nodes are as far left as possible.
-* **Conclusion:** A complete binary tree satisfies the given conditions.
+**The one fact/formula you need:** Complete binary tree = all levels completely filled EXCEPT possibly the last, and the last level's nodes are as far LEFT as possible.
+
+**Steps:**
+1. "All levels except the last filled with maximum nodes" = every level above the last is full.
+2. The last level's nodes cluster at the left (the stem is worded loosely — read it as "left-justified").
+3. That is the definition of a complete binary tree → option 2.
+
+**Trap:** "Full binary tree" (option 4) is the tempting distractor — a FULL tree means every node has 0 or 2 children, a completely different condition.
 
 </details>
 
@@ -978,10 +1220,16 @@
 
 **Answer:** 3. Stack
 
-**Explanation:**
+**What this question is asking:** The data structure for implementing quick sort ITERATIVELY.
 
-* **Quick Sort Iteratively:** Quick sort can be implemented iteratively using a stack to simulate the recursive calls. The stack is used to keep track of the subarrays that need to be sorted.
-* **Conclusion:** A stack is the most appropriate data structure for implementing quick sort iteratively.
+**The one fact/formula you need:** Stack — it simulates the recursion by remembering which subarrays still need partitioning.
+
+**Steps:**
+1. Recursive quicksort's call stack becomes an explicit stack you manage yourself.
+2. Push subarray bounds; pop one, partition it, push the two new bounds.
+3. Stack → option 3.
+
+**Trap:** Quick sort's recursion is depth-first — a queue (option 2) would simulate breadth-first partitioning instead, changing the algorithm.
 
 </details>
 
@@ -998,14 +1246,16 @@
 
 **Answer:** 2. (n(n-1))/2
 
-**Explanation:**
+**What this question is asking:** The number of edges in a complete graph with n vertices.
 
-* **Complete Graph:** In a complete graph, every pair of distinct vertices is connected by a unique edge. The number of edges in a complete graph with n vertices is given by the formula:
+**The one fact/formula you need:** Complete graph = every PAIR of vertices joined by exactly one edge → n(n-1)/2 edges.
 
-  
-  (n(n-1))/2
-  
-* **Conclusion:** The number of edges in a complete graph of n vertices is (n(n-1))/2.
+**Steps:**
+1. Each of the n vertices can connect to n-1 others: n(n-1) ordered pairs.
+2. Each edge is counted twice (A-B equals B-A), so divide by 2.
+3. n(n-1)/2 → option 2.
+
+**Trap:** n(n+1)/2 (option 1) counts pairs that include self-pairs — a complete graph has no self-loops, so the -1 is correct.
 
 </details>
 
@@ -1022,11 +1272,16 @@
 
 **Answer:** 1. O(1)
 
-**Explanation:**
+**What this question is asking:** The SPACE complexity of bubble sort.
 
-* **Bubble Sort:** Bubble sort is an in-place sorting algorithm, meaning it does not require additional memory proportional to the input size. It sorts the array by swapping adjacent elements.
-* **Space Complexity:** The space complexity of bubble sort is O(1) because it uses a constant amount of extra space.
-* **Conclusion:** The space complexity of bubble sort is O(1).
+**The one fact/formula you need:** Bubble sort sorts IN PLACE — it needs only one extra variable for swapping, so space = O(1).
+
+**Steps:**
+1. All rearranging happens by swapping elements inside the original array.
+2. Only a temp variable and loop counters are added — constant extra space.
+3. O(1) → option 1.
+
+**Trap:** Do not confuse TIME with SPACE — bubble sort's time is O(n²), but its extra space is O(1).
 
 </details>
 
@@ -1043,9 +1298,15 @@
 
 **Answer:** 3. Equivalent trees
 
-**Explanation:**
+**What this question is asking:** What two trees with identical structure and node content are called.
 
-* **Equivalent Trees:** Two trees are called equivalent if they have the same structure and the same content in corresponding nodes.
-* **Conclusion:** Trees with the same structure and node content are called equivalent trees.
+**The one fact/formula you need:** Equivalent trees = the SAME shape AND the same data in corresponding nodes.
+
+**Steps:**
+1. Structure: identical parent-child arrangement.
+2. Content: corresponding nodes hold identical values.
+3. Both conditions together → equivalent trees → option 3.
+
+**Trap:** "Similar trees" (option 4) is not a standard term — equivalence demands BOTH shape and content match exactly.
 
 </details>

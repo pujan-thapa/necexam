@@ -19,10 +19,16 @@
 
 **Answer:** 3. Searching
 
-**Explanation:**
+**What this question is asking:** The name for finding an item's location in a collection.
 
-* **Searching:** Searching is the process of finding the location of a specific item in a collection of items. It involves checking each element in the collection until the desired item is found.
-* **Conclusion:** The process of finding the location of a given item in a collection is called searching.
+**The one fact/formula you need:** Searching = the process of locating a specific item in a collection (linear search, binary search).
+
+**Steps:**
+1. You check elements one by one (or via a smarter strategy) until the target's position is found.
+2. Sorting arranges, traversal visits all, "mining" extracts patterns — none is this.
+3. Finding the location of an item → searching → option 3.
+
+**Trap:** Traversal (not offered, but related) visits EVERY element; searching stops once the target is found.
 
 </details>
 
@@ -39,11 +45,16 @@
 
 **Answer:** 4. O(n log n)
 
-**Explanation:**
+**What this question is asking:** The time complexity of quicksort.
 
-* **Quicksort:** Quicksort is a divide-and-conquer algorithm that works by selecting a pivot element and partitioning the array into two subarrays, one with elements less than the pivot and one with elements greater than the pivot. It then recursively sorts the subarrays.
-* **Time Complexity:** The average-case time complexity of quicksort is O(n log n). However, in the worst case (e.g., when the pivot is always the smallest or largest element), the time complexity can degrade to O(n²).
-* **Conclusion:** The average-case time complexity of quicksort is O(n log n).
+**The one fact/formula you need:** Quicksort = O(n log n) average — partitioning halves the problem each level, and there are about log n levels.
+
+**Steps:**
+1. Pick a pivot, partition the array around it: n work per level.
+2. A balanced split gives about log n levels of recursion.
+3. n × log n levels of work → O(n log n) → option 4.
+
+**Trap:** O(n²) (option 3) IS quicksort's worst case (bad pivots, e.g., already-sorted input) — but the standard complexity quoted for the algorithm is O(n log n).
 
 </details>
 
@@ -60,10 +71,16 @@
 
 **Answer:** 4. Partition and exchange sort
 
-**Explanation:**
+**What this question is asking:** Another name for quicksort.
 
-* **Quicksort:** Quicksort is also known as partition and exchange sort because it works by partitioning the array around a pivot element and exchanging elements to sort the array.
-* **Conclusion:** Quicksort is commonly referred to as partition and exchange sort.
+**The one fact/formula you need:** Quicksort is also called PARTITION-EXCHANGE sort — it partitions around a pivot and exchanges elements.
+
+**Steps:**
+1. The algorithm's whole mechanism: partition the array around a chosen pivot.
+2. Elements are exchanged (swapped) into their correct halves during partitioning.
+3. Merge sort and tree sort are DIFFERENT algorithms; partition and exchange sort → option 4.
+
+**Trap:** "Tree sort" sounds tree-related but is a separate algorithm built from BSTs — don't confuse names.
 
 </details>
 
@@ -80,11 +97,16 @@
 
 **Answer:** 3. Radix
 
-**Explanation:**
+**What this question is asking:** Which sort suits alphabetizing a large list of names.
 
-* **Radix Sort:** Radix sort is a non-comparative sorting algorithm that works by distributing elements into buckets based on their digits or characters. It is particularly efficient for sorting strings or numbers with a fixed number of digits.
-* **Alphabetizing Names:** Radix sort is well-suited for alphabetizing a large list of names because it can sort strings lexicographically.
-* **Conclusion:** Radix sort is a good choice for alphabetizing a large list of names.
+**The one fact/formula you need:** Radix sort = NON-COMPARATIVE; it distributes items into buckets by digit/character — ideal for long strings like names.
+
+**Steps:**
+1. Comparing names pairwise (merge/heap/bubble) is slower for large text lists.
+2. Radix sort processes characters in fixed positions — no comparisons at all.
+3. Great for strings/numbers with fixed-width keys → option 3.
+
+**Trap:** Merge sort is the general-purpose champion, but for ALPHABETIZING large name lists the bucket-by-character radix approach is the intended answer.
 
 </details>
 
@@ -101,11 +123,16 @@
 
 **Answer:** 3. O(n²)
 
-**Explanation:**
+**What this question is asking:** Total comparisons in bubble sort.
 
-* **Bubble Sort:** Bubble sort is a simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. This process is repeated until the list is sorted.
-* **Number of Comparisons:** In the worst case, bubble sort makes n(n-1)/2 comparisons, which is O(n²).
-* **Conclusion:** The total number of comparisons in bubble sort is O(n²).
+**The one fact/formula you need:** Bubble sort = O(n²) — about n passes, each comparing up to n adjacent pairs.
+
+**Steps:**
+1. Pass 1 compares all adjacent pairs: n-1 comparisons.
+2. Pass 2 nearly as many, and so on for about n passes.
+3. n × n total → O(n²) → option 3.
+
+**Trap:** O(2n) (option 2) looks like "2n = linear-ish" — but the NESTED passes multiply, giving n², not 2n.
 
 </details>
 
@@ -122,11 +149,16 @@
 
 **Answer:** 2. FIFO, First In First Out
 
-**Explanation:**
+**What this question is asking:** The access order used by a queue.
 
-* **Queue:** A queue is a data structure that follows the First-In-First-Out (FIFO) principle, meaning the first element added is the first one to be removed.
-* **Access Method:** Nodes are added to the rear of the queue and removed from the front, ensuring FIFO access.
-* **Conclusion:** The form of access used to add and remove nodes from a queue is FIFO.
+**The one fact/formula you need:** Queue = FIFO — first in, first out; insertion at the rear, removal from the front.
+
+**Steps:**
+1. Elements wait in arrival order, like people standing in a line.
+2. The oldest element at the front is always the next one out.
+3. First In First Out → option 2.
+
+**Trap:** LIFO (option 1) is the STACK's rule — queues preserve arrival order, stacks reverse it.
 
 </details>
 
@@ -143,10 +175,16 @@
 
 **Answer:** 2. Adding item into a queue
 
-**Explanation:**
+**What this question is asking:** What "enqueue" means.
 
-* **Enqueue:** Enqueue is the process of adding an item to the rear of a queue.
-* **Conclusion:** Enqueue refers to adding an item into a queue.
+**The one fact/formula you need:** Enqueue = ADD an item to the queue (at the rear); dequeue = remove (from the front).
+
+**Steps:**
+1. "En-" suggests entering; the item enters at the rear.
+2. Removal has its own name (dequeue), so options about removing/searching are out.
+3. Adding an item into a queue → option 2.
+
+**Trap:** Don't mix up the pair: enqueue ADDS, dequeue REMOVES — each is O(1).
 
 </details>
 
@@ -163,10 +201,16 @@
 
 **Answer:** 3. Stacks
 
-**Explanation:**
+**What this question is asking:** Which structure uses the terms "push" and "pop".
 
-* **Push and Pop:** These are operations associated with stacks. "Push" adds an element to the top of the stack, and "pop" removes the top element from the stack.
-* **Conclusion:** The terms "push" and "pop" are related to stacks.
+**The one fact/formula you need:** Push (add to top) and pop (remove top) are STACK operations.
+
+**Steps:**
+1. Push places an element at the top; pop takes the top element out.
+2. Both happen at the SAME end — the LIFO signature.
+3. Queues say enqueue/dequeue; arrays index; trees recurse → stacks → option 3.
+
+**Trap:** Queues also "add and remove", but with enqueue/dequeue vocabulary and FIFO order — push/pop names belong to stacks.
 
 </details>
 
@@ -183,13 +227,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Known applications of a stack.
 
-* **Stack Applications:** Stacks are used in various applications, including:
-  1. **Finding Factorial:** Recursive algorithms often use stacks to manage function calls.
-  2. **Tower of Hanoi:** The problem can be solved using a stack-based approach.
-  3. **Infix to Postfix Conversion:** Stacks are used to convert infix expressions to postfix notation.
-* **Conclusion:** All of the above are applications of stacks.
+**The one fact/formula you need:** Stack applications: recursion/factorial, Tower of Hanoi, infix-to-postfix conversion, expression evaluation, function calls, backtracking.
+
+**Steps:**
+1. Factorial via recursion: each call's frame waits on the stack (LIFO).
+2. Tower of Hanoi: the classic recursive solution — stack-driven.
+3. Infix to postfix: operator-precedence handling needs a stack.
+4. All three are genuine stack uses → option 4.
+
+**Trap:** Each individual option is true — that is exactly why "All of the above" is correct here; check every option before rejecting one.
 
 </details>
 
@@ -206,10 +254,16 @@
 
 **Answer:** 4. Traversal
 
-**Explanation:**
+**What this question is asking:** The name for processing each element of a list once.
 
-* **Traversal:** Traversal is the process of visiting each element in a list or data structure exactly once.
-* **Conclusion:** The operation of processing each element in a list is called traversal.
+**The one fact/formula you need:** Traversal = visiting every element of a data structure exactly once, in order.
+
+**Steps:**
+1. Sorting rearranges, merging combines, inserting adds — none means "visit each".
+2. Walking through the list element by element (e.g., a for loop over indices) is traversal.
+3. Processing each element in order → option 4.
+
+**Trap:** Searching also touches elements, but it STOPS at the target; traversal visits ALL of them.
 
 </details>
 
@@ -226,10 +280,16 @@
 
 **Answer:** 1. Underflow
 
-**Explanation:**
+**What this question is asking:** The condition called when a linked list's START pointer is NULL.
 
-* **Underflow:** In a linked list, if START=NULL, it means the list is empty. Attempting to remove an element from an empty list results in an underflow condition.
-* **Conclusion:** When START=NULL in a linked list, it is called underflow.
+**The one fact/formula you need:** START = NULL means the list is EMPTY — trying to remove from it is an UNDERFLOW condition.
+
+**Steps:**
+1. No nodes exist, so any delete attempt has nothing to remove.
+2. Overflow is the opposite (structure FULL); "houseful"/"saturated" are not terms.
+3. Empty-list removal attempt → underflow → option 1.
+
+**Trap:** Overflow = adding when full; underflow = removing when empty — mirror images, easy to swap under pressure.
 
 </details>
 
@@ -246,10 +306,16 @@
 
 **Answer:** 4. List traversed in two directions
 
-**Explanation:**
+**What this question is asking:** What "two-way lists" means.
 
-* **Two-Way Lists:** A two-way list, also known as a doubly linked list, allows traversal in both forward and backward directions. Each node contains pointers to both the next and previous nodes.
-* **Conclusion:** Two-way lists are lists that can be traversed in two directions.
+**The one fact/formula you need:** Two-way list = doubly linked list — each node has next AND previous pointers, so it can be traversed BOTH directions.
+
+**Steps:**
+1. "Two-way" refers to walking: forward via next, backward via prev.
+2. Header/trail node options describe bookkeeping variants, not the meaning of "two-way".
+3. Traversable in two directions → option 4.
+
+**Trap:** "Circular header list" (option 2) mixes two unrelated concepts — circularity is about the last node looping to the first.
 
 </details>
 
@@ -266,10 +332,16 @@
 
 **Answer:** 2. AVAIL
 
-**Explanation:**
+**What this question is asking:** The pointer used with the availability list.
 
-* **Availability List:** In memory management, the AVAIL pointer points to the list of available (free) nodes that can be allocated for use.
-* **Conclusion:** The pointer associated with the availability list is AVAIL.
+**The one fact/formula you need:** AVAIL pointer = head of the list of FREE (available) nodes ready for allocation in dynamic memory management.
+
+**Steps:**
+1. When a program needs a node, it takes one from the availability list.
+2. Freed nodes are returned to that list via the AVAIL chain.
+3. FIRST/REAR/TOP belong to queues/stacks → AVAIL → option 2.
+
+**Trap:** The name gives it away — AVAILability list uses the AVAIL pointer.
 
 </details>
 
@@ -286,11 +358,16 @@
 
 **Answer:** 1. Arrays
 
-**Explanation:**
+**What this question is asking:** Which structure cannot store mixed-type (non-homogeneous) data.
 
-* **Arrays:** Arrays are homogeneous data structures, meaning they can only store elements of the same data type.
-* **Non-Homogeneous Data:** Structures like records or objects can store non-homogeneous data (e.g., different data types).
-* **Conclusion:** Arrays cannot store non-homogeneous data elements.
+**The one fact/formula you need:** Arrays are HOMOGENEOUS — every element must be the SAME data type.
+
+**Steps:**
+1. An array's memory layout assumes each slot has identical size and type.
+2. Records group different fields by design; pointers/stacks can hold any node type.
+3. Same-type-only restriction → arrays → option 1.
+
+**Trap:** "Records" (option 2) is exactly the heterogeneous container — it stores different types side by side.
 
 </details>
 
@@ -307,11 +384,16 @@
 
 **Answer:** 4. Trees
 
-**Explanation:**
+**What this question is asking:** Which option is a non-linear data structure.
 
-* **Non-Linear Data Structure:** A non-linear data structure is one where elements are not arranged sequentially. Examples include trees and graphs.
-* **Trees:** Trees are hierarchical data structures where each node can have multiple children.
-* **Conclusion:** Trees are an example of a non-linear data structure.
+**The one fact/formula you need:** Non-linear = not arranged sequentially: TREES and GRAPHS branch; stacks, lists, strings are linear.
+
+**Steps:**
+1. Stack, list, and string each form a single straight sequence.
+2. A tree branches from a root into multiple children — one element can have several successors.
+3. Branching structure → trees → option 4.
+
+**Trap:** Strings can feel complex, but each character has exactly one neighbor on each side — strictly linear.
 
 </details>
 
@@ -328,10 +410,16 @@
 
 **Answer:** 3. Tree
 
-**Explanation:**
+**What this question is asking:** The structure that represents hierarchical relationships.
 
-* **Hierarchical Relationships:** Trees are ideal for representing hierarchical relationships because they have a root node and child nodes that form a hierarchy.
-* **Conclusion:** Trees are suitable for representing hierarchical relationships between elements.
+**The one fact/formula you need:** Tree = the hierarchy structure: one root, parent-child levels (org charts, file systems, company structures).
+
+**Steps:**
+1. Hierarchies need levels: a root with children, grandchildren, etc.
+2. Dequeues and priority queues are flat; a graph allows arbitrary connections (no strict hierarchy).
+3. Root + child levels → tree → option 3.
+
+**Trap:** Graphs (option 4) connect things too, but WITHOUT a required hierarchy — a graph can have cycles and multiple roots.
 
 </details>
 
@@ -348,10 +436,16 @@
 
 **Answer:** 1. Input restricted dequeue
 
-**Explanation:**
+**What this question is asking:** The structure allowing deletion at both ends but insertion at only one end.
 
-* **Input Restricted Dequeue:** An input restricted dequeue allows deletions at both ends but only allows insertions at one end.
-* **Conclusion:** An input restricted dequeue is the data structure that fits the given description.
+**The one fact/formula you need:** Input-restricted dequeue = insertions at ONE end only, deletions at BOTH ends.
+
+**Steps:**
+1. Read the question by its verbs: deletion is free at both ends; insertion is restricted.
+2. "Input restricted" names exactly that limitation (insert = input).
+3. Output-restricted is the mirror (insert both ends, delete one) → option 1.
+
+**Trap:** Option 2 (output-restricted) FLIPS the restriction — remember: INPUT-restricted limits where data goes IN.
 
 </details>
 
@@ -368,13 +462,16 @@
 
 **Answer:** 1. Root, Left, Right
 
-**Explanation:**
+**What this question is asking:** The visiting order of pre-order traversal.
 
-* **Pre-order Traversal:** In pre-order traversal, the nodes are visited in the following order:
-  1. **Root:** Visit the root node first.
-  2. **Left:** Traverse the left subtree.
-  3. **Right:** Traverse the right subtree.
-* **Conclusion:** The order of visiting nodes in a pre-order traversal is Root, Left, Right.
+**The one fact/formula you need:** Pre-order = ROOT, then LEFT subtree, then RIGHT subtree — the root is visited FIRST.
+
+**Steps:**
+1. "Pre" means before the subtrees — the root comes first.
+2. Within each subtree the same rule recurses: root, left, right.
+3. Root, Left, Right → option 1.
+
+**Trap:** "Left, Root, Right" (option 2) is IN-order — pre-order's signature is the root leading.
 
 </details>
 
@@ -385,19 +482,24 @@
 3. Right, Left, Root
 4. Left, Right, Root
 
+> ⚠️ **BROKEN QUESTION — do not memorize the answer.** Standard post-order traversal visits the LEFT subtree, then the RIGHT subtree, then the ROOT — i.e., "Left, Right, Root" (option 4). This item's printed key says "Right, Left, Root" (option 3), and the block's own explanation concludes "Left, Right, Root" — the key contradicts both the explanation and the standard definition. Concept tested: **pre-order = Root, Left, Right; in-order = Left, Root, Right; post-order = Left, Right, Root**. Exam tactic: flag in Pass 1; in Pass 2, trust the fact over the key — the correct value is among the options, so answer Left, Right, Root within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 3. Right, Left, Root
 
-**Explanation:**
+**What this question is asking:** The visiting order of post-order traversal.
 
-* **Post-order Traversal:** In post-order traversal, the nodes are visited in the following order:
-  1. **Left:** Traverse the left subtree.
-  2. **Right:** Traverse the right subtree.
-  3. **Root:** Visit the root node last.
-* **Conclusion:** The order of visiting nodes in a post-order traversal is Left, Right, Root.
+**The one fact/formula you need:** Post-order = LEFT subtree, then RIGHT subtree, then the ROOT — the root is visited LAST.
+
+**Steps:**
+1. "Post" means after the subtrees — the root waits until both are done.
+2. Standard order: Left, Right, Root (this is option 4, and the block's own explanation says exactly this).
+3. The printed key instead marks "Right, Left, Root" (option 3) — the key contradicts the explanation and the standard definition; see the ⚠️ note above. Do not memorize the key.
+
+**Trap:** The real rule to carry into the exam: post-order = Left, Right, ROOT — the root always leaves last.
 
 </details>
 
@@ -414,13 +516,16 @@
 
 **Answer:** 2. Left, Root, Right
 
-**Explanation:**
+**What this question is asking:** The visiting order of in-order traversal.
 
-* **In-order Traversal:** In in-order traversal, the nodes are visited in the following order:
-  1. **Left:** Traverse the left subtree.
-  2. **Root:** Visit the root node.
-  3. **Right:** Traverse the right subtree.
-* **Conclusion:** The order of visiting nodes in an in-order traversal is Left, Root, Right.
+**The one fact/formula you need:** In-order = LEFT subtree, then ROOT, then RIGHT subtree — the root is visited IN THE MIDDLE.
+
+**Steps:**
+1. "In" means between the subtrees — left first, root second, right last.
+2. On a BST, in-order output comes out sorted — its signature use.
+3. Left, Root, Right → option 2.
+
+**Trap:** "Root, Left, Right" (option 1) is PRE-order — in-order's signature is the root in the MIDDLE.
 
 </details>
 
@@ -437,10 +542,16 @@
 
 **Answer:** 3. O(log n)
 
-**Explanation:**
+**What this question is asking:** Average-case search time in a binary search tree.
 
-* **Binary Search Tree (BST):** In a balanced BST, the height of the tree is log n, where n is the number of nodes. Searching for an element involves traversing from the root to a leaf, which takes O(log n) time on average.
-* **Conclusion:** The average time complexity of searching for an element in a binary search tree is O(log n).
+**The one fact/formula you need:** Balanced BST search = O(log n) — each comparison halves the remaining subtree, like binary search.
+
+**Steps:**
+1. At each node, decide left or right by comparing — one comparison per level.
+2. A balanced tree's height is about log n, so the path is about log n long.
+3. Average case → O(log n) → option 3.
+
+**Trap:** O(n) (option 2) is the WORST case — when insertions are in sorted order the tree degenerates into a chain.
 
 </details>
 
@@ -457,10 +568,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** Worst-case search time in a binary search tree.
 
-* **Worst-Case Scenario:** In the worst case, a binary search tree can degenerate into a linked list (e.g., when elements are inserted in sorted order). In this case, the height of the tree becomes n, and searching for an element takes O(n) time.
-* **Conclusion:** The worst-case time complexity of searching for an element in a binary search tree is O(n).
+**The one fact/formula you need:** Worst case = O(n) — inserting sorted data makes the tree degenerate into a linked list (height n).
+
+**Steps:**
+1. Each new value larger than all previous ones attaches as a right child.
+2. The "tree" becomes a straight chain — searching it is linear scanning.
+3. Height n → O(n) → option 2.
+
+**Trap:** O(log n) (option 3) is the AVERAGE/balanced case — the question asks for the worst case, so think "degenerated chain".
 
 </details>
 
@@ -477,10 +594,16 @@
 
 **Answer:** 3. O(log n)
 
-**Explanation:**
+**What this question is asking:** Average-case insertion time in a binary search tree.
 
-* **Binary Search Tree (BST):** In a balanced BST, the height of the tree is log n, where n is the number of nodes. Inserting an element involves traversing from the root to the appropriate leaf, which takes O(log n) time on average.
-* **Conclusion:** The average time complexity of inserting an element into a binary search tree is O(log n).
+**The one fact/formula you need:** Balanced BST insert = O(log n) — walk down one root-to-leaf path (about log n steps), then attach.
+
+**Steps:**
+1. Compare and descend: left if smaller, right if larger — one node per level.
+2. Balanced height ≈ log n, so the descent is short.
+3. Attach the new node at the leaf → O(log n) → option 3.
+
+**Trap:** Same average-vs-worst split as search: O(n) is the degenerate case, but "average" is what is asked.
 
 </details>
 
@@ -497,10 +620,16 @@
 
 **Answer:** 1. O(1)
 
-**Explanation:**
+**What this question is asking:** Complexity of inserting at the beginning of a linked list.
 
-* **Insertion at the Beginning:** In a linked list, inserting an element at the beginning involves updating the head pointer, which takes constant time, O(1).
-* **Conclusion:** The time complexity of inserting an element at the beginning of a linked list is O(1).
+**The one fact/formula you need:** Head insertion in a linked list = O(1) — only the head pointer changes; no traversal.
+
+**Steps:**
+1. Create the node, set node.next = current head, then head = node.
+2. Three pointer assignments regardless of list size.
+3. Constant time → O(1) → option 1.
+
+**Trap:** O(n) belongs to END insertion (or any operation needing a traversal) — this very fact is keyed WRONG in set 1's Q12; here it is keyed right. Head = O(1), always.
 
 </details>
 
@@ -517,10 +646,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** Complexity of deleting an element from the middle of a linked list.
 
-* **Deletion from the Middle:** To delete an element from the middle of a linked list, you must first traverse the list to find the element, which takes O(n) time in the worst case.
-* **Conclusion:** The time complexity of deleting an element from the middle of a linked list is O(n).
+**The one fact/formula you need:** Finding the middle element first requires traversal = O(n); only the pointer relink is O(1).
+
+**Steps:**
+1. Walk from the head until you reach the target (and its predecessor) — up to n steps.
+2. Then fix two pointers to bypass the node — cheap.
+3. The traversal dominates → O(n) → option 2.
+
+**Trap:** The relinking itself is O(1), but "delete element X" implicitly includes FINDING X — the scan is the cost.
 
 </details>
 
@@ -537,10 +672,16 @@
 
 **Answer:** 1. A linked list where the last node points to the first node
 
-**Explanation:**
+**What this question is asking:** The definition of a circular linked list.
 
-* **Circular Linked List:** In a circular linked list, the last node points back to the first node, creating a circular structure.
-* **Conclusion:** A circular linked list is one where the last node points to the first node.
+**The one fact/formula you need:** Circular linked list = the LAST node points back to the FIRST node — no NULL terminator.
+
+**Steps:**
+1. Traversal never hits an empty link; it loops around (stop when you return to the start).
+2. First → second → ... → last → FIRST forms a ring.
+3. Last node points to the first node → option 1.
+
+**Trap:** "First node points to the last" (option 2) reverses the direction — the loop closes from the END back to the START.
 
 </details>
 
@@ -557,10 +698,16 @@
 
 **Answer:** 3. A linked list where each node points to the next and previous nodes
 
-**Explanation:**
+**What this question is asking:** The definition of a doubly linked list.
 
-* **Doubly Linked List:** In a doubly linked list, each node contains two pointers: one pointing to the next node and one pointing to the previous node.
-* **Conclusion:** A doubly linked list is one where each node points to both the next and previous nodes.
+**The one fact/formula you need:** Doubly linked list = each node stores BOTH a next and a previous pointer.
+
+**Steps:**
+1. One pointer (next only) gives a singly linked list — one-way.
+2. Two pointers let you walk forward AND backward.
+3. Next + previous in every node → option 3.
+
+**Trap:** Option 4 (first and last connected) describes a CIRCULAR list — a different variation; "doubly" refers to the two pointers per node.
 
 </details>
 
@@ -577,10 +724,16 @@
 
 **Answer:** 3. A doubly linked list allows for traversal in both directions
 
-**Explanation:**
+**What this question is asking:** The main advantage of a doubly linked list.
 
-* **Doubly Linked List:** The main advantage of a doubly linked list is that it allows traversal in both forward and backward directions, making it easier to navigate the list.
-* **Conclusion:** The ability to traverse in both directions is the primary advantage of a doubly linked list over a singly linked list.
+**The one fact/formula you need:** Doubly linked list advantage = bidirectional traversal (prev pointers); it costs MORE memory, not less.
+
+**Steps:**
+1. Extra prev pointers let you move backward — e.g., previous element in O(1).
+2. Memory is worse (2 pointers per node) and cache behavior is not better.
+3. Traversal in both directions → option 3.
+
+**Trap:** "Less memory" (option 1) is backwards — a doubly linked list uses strictly MORE memory than a singly one.
 
 </details>
 
@@ -597,10 +750,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** Complexity of reversing a linked list.
 
-* **Reversing a Linked List:** To reverse a linked list, you must traverse the entire list and update the pointers of each node, which takes O(n) time.
-* **Conclusion:** The time complexity of reversing a linked list is O(n).
+**The one fact/formula you need:** Reversal = O(n) — every node's pointer must be flipped exactly once (three-pointer iterative method).
+
+**Steps:**
+1. Walk the list once, reversing next-links as you go (prev, current, next).
+2. n nodes each get touched once — no way around visiting them all.
+3. Single full pass → O(n) → option 2.
+
+**Trap:** Reversal is linear, not logarithmic — there is no halving trick here; every node must be visited.
 
 </details>
 
@@ -617,10 +776,16 @@
 
 **Answer:** 3. O(log n)
 
-**Explanation:**
+**What this question is asking:** Time complexity of finding an element in a binary tree.
 
-* **Binary Tree Search:** In a balanced binary tree, the height of the tree is log n, where n is the number of nodes. Searching for an element involves traversing from the root to a leaf, which takes O(log n) time on average.
-* **Conclusion:** The time complexity of finding an element in a binary tree is O(log n).
+**The one fact/formula you need:** The book's answer assumes a BALANCED tree (or BST): search follows one root-to-leaf path = O(log n).
+
+**Steps:**
+1. In a balanced tree, height ≈ log n — the search path is that long.
+2. Each level eliminates one branch by comparison.
+3. Balanced/BST assumption → O(log n) → option 3.
+
+**Trap:** On a general (skewed) binary tree there is NO ordering to exploit — searching is O(n). The key assumes balance; note that Q83/84 in this set key O(n) for min/max on the same assumption-free wording.
 
 </details>
 
@@ -637,10 +802,16 @@
 
 **Answer:** 3. O(log n)
 
-**Explanation:**
+**What this question is asking:** Time complexity of inserting into a binary tree.
 
-* **Binary Tree Insertion:** In a balanced binary tree, the height of the tree is log n, where n is the number of nodes. Inserting an element involves traversing from the root to the appropriate leaf, which takes O(log n) time on average.
-* **Conclusion:** The time complexity of inserting an element in a binary tree is O(log n).
+**The one fact/formula you need:** Balanced assumption again: insertion walks one root-to-leaf path ≈ O(log n), then attaches the node.
+
+**Steps:**
+1. Descend comparing keys (or following the tree's insertion rule) — one node per level.
+2. Balanced height ≈ log n bounds the descent.
+3. O(log n) → option 3.
+
+**Trap:** Worst case (sorted insertions → degenerate chain) is O(n); the key follows the balanced-tree convention.
 
 </details>
 
@@ -657,10 +828,16 @@
 
 **Answer:** 3. O(log n)
 
-**Explanation:**
+**What this question is asking:** Time complexity of deleting from a binary tree.
 
-* **Binary Tree Deletion:** In a balanced binary tree, the height of the tree is log n, where n is the number of nodes. Deleting an element involves traversing from the root to the appropriate node, which takes O(log n) time on average.
-* **Conclusion:** The time complexity of deleting an element in a binary tree is O(log n).
+**The one fact/formula you need:** Balanced assumption: find the node (O(log n)), then relink (handling the 0/1/2-children cases locally) = O(log n).
+
+**Steps:**
+1. Search the balanced tree for the target — about log n steps.
+2. Replacement cases (leaf / one child / two children → in-order successor) are all local work.
+3. O(log n) → option 3.
+
+**Trap:** As with search/insert here, O(n) is the skewed worst case — the key assumes a balanced tree.
 
 </details>
 
@@ -677,10 +854,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** Complexity of finding the minimum element in a binary tree.
 
-* **Minimum Element in Binary Tree:** In a binary tree, the minimum element is typically found in the leftmost node. However, in the worst case (e.g., a skewed tree), you may need to traverse all n nodes to find the minimum element.
-* **Conclusion:** The time complexity of searching for the minimum element in a binary tree is O(n).
+**The one fact/formula you need:** A plain binary tree has NO ordering rule, so the minimum may hide anywhere — worst case visits all n nodes = O(n).
+
+**Steps:**
+1. Unlike a BST (where min = leftmost chain, O(log n) balanced), an unordered tree gives no shortcut.
+2. To be SURE you have the minimum, every node may need checking.
+3. Skewed/unordered worst case → O(n) → option 2.
+
+**Trap:** If the question said BINARY SEARCH tree, the answer would lean O(log n) — here "binary tree" alone means no exploitable order.
 
 </details>
 
@@ -697,10 +880,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** Complexity of finding the maximum element in a binary tree.
 
-* **Maximum Element in Binary Tree:** In a binary tree, the maximum element is typically found in the rightmost node. However, in the worst case (e.g., a skewed tree), you may need to traverse all n nodes to find the maximum element.
-* **Conclusion:** The time complexity of searching for the maximum element in a binary tree is O(n).
+**The one fact/formula you need:** Mirror of Q83: no ordering in a plain binary tree, so worst case scans all n nodes = O(n).
+
+**Steps:**
+1. The maximum could sit at any node; nothing tells you to look left or right.
+2. Certainty requires checking every node in the worst case.
+3. O(n) → option 2.
+
+**Trap:** Same BST caveat as Q83 — in a BINARY SEARCH tree max would be the rightmost chain, but this question says plain binary tree.
 
 </details>
 
@@ -717,10 +906,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** Complexity of an in-order traversal.
 
-* **In-order Traversal:** In-order traversal visits each node of the binary tree exactly once. Since there are n nodes, the time complexity is O(n).
-* **Conclusion:** The time complexity of performing an in-order traversal of a binary tree is O(n).
+**The one fact/formula you need:** Any full traversal = O(n) — every one of the n nodes is visited exactly once.
+
+**Steps:**
+1. In-order, pre-order, post-order all touch each node once and only once.
+2. n nodes × constant work per node = linear.
+3. O(n) → option 2.
+
+**Trap:** O(log n) describes SEARCHING a balanced tree, not traversing it — traversal has no choosing to do; it visits everything.
 
 </details>
 
@@ -737,10 +932,16 @@
 
 **Answer:** 2. O(n)
 
-**Explanation:**
+**What this question is asking:** Complexity of a pre-order traversal.
 
-* **Pre-order Traversal:** Pre-order traversal visits each node of the binary tree exactly once. Since there are n nodes, the time complexity is O(n).
-* **Conclusion:** The time complexity of performing a pre-order traversal of a binary tree is O(n).
+**The one fact/formula you need:** Every traversal visits each node exactly once = O(n), regardless of order (pre/in/post).
+
+**Steps:**
+1. The ROOT-LEFT-RIGHT order changes the sequence, not the count of visits.
+2. n nodes, one visit each → linear time.
+3. O(n) → option 2.
+
+**Trap:** The recursion depth may be log n (balanced) or n (skewed), but TOTAL work is always n node-visits.
 
 </details>
 
@@ -757,10 +958,16 @@
 
 **Answer:** 2. Access to elements in the array is relatively easy
 
-**Explanation:**
+**What this question is asking:** The advantage of arrays among the options.
 
-* **Array Advantages:** Arrays provide constant-time access to elements using their indices, making it easy to retrieve or modify elements.
-* **Conclusion:** The primary advantage of using an array is that access to elements is relatively easy and efficient.
+**The one fact/formula you need:** Array advantage = O(1) access by index — base address + i × element size gives direct access.
+
+**Steps:**
+1. Contiguous memory makes any index computable in one step.
+2. Mixed types are NOT allowed (arrays are homogeneous), and indexing starts at 0, not 1.
+3. Easy random access → option 2.
+
+**Trap:** Option 3 is a classic false statement — array indices start at 0 (in C/Java/Python and most languages this book covers).
 
 </details>
 
@@ -777,13 +984,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Known applications of the queue data structure.
 
-* **Queue Applications:** Queues are used in various applications, including:
-  1. **Resource Sharing:** Queues manage access to shared resources among multiple users.
-  2. **Load Balancing:** Queues distribute tasks evenly across multiple servers or processes.
-  3. **Asynchronous Data Transfer:** Queues are used to transfer data between processes or systems asynchronously.
-* **Conclusion:** All of the above are applications of the queue data structure.
+**The one fact/formula you need:** Queues serve ANY first-come-first-served sharing: shared resources, load balancing, asynchronous data transfer (buffers, print spoolers, BFS).
+
+**Steps:**
+1. Shared resource among users: requests wait in arrival order.
+2. Load balancing: tasks queue up and get served in order.
+3. Asynchronous transfer: producer/consumer buffers are queues.
+4. All three are real applications → option 4.
+
+**Trap:** Each option alone looks plausible but narrow — "All of the above" is correct because every listed use is genuine FIFO work.
 
 </details>
 
@@ -800,13 +1011,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which structures can be used to implement a queue.
 
-* **Queue Implementation:** Queues can be implemented using:
-  1. **Linked List:** A linked list can efficiently implement a queue by maintaining pointers to the front and rear of the list.
-  2. **Array:** A circular array can be used to implement a queue with fixed size.
-  3. **Stack:** Two stacks can be used to simulate a queue.
-* **Conclusion:** All of the above data structures can be used to implement queues.
+**The one fact/formula you need:** Queues can be built on arrays, linked lists — and even TWO stacks (two-stack queue technique).
+
+**Steps:**
+1. Array: fixed buffer with front/rear indices (circular array solves wrap-around).
+2. Linked list: nodes with front/rear pointers — natural FIFO.
+3. Two stacks: one for input, one for output; transfer on empty output — a known trick.
+4. All work → option 4.
+
+**Trap:** "Stack" (option 3) looks wrong since a stack is LIFO — but the two-stack construction IS a valid queue implementation; the trick question tests exactly that.
 
 </details>
 
@@ -823,10 +1038,16 @@
 
 **Answer:** 4. Dequeue
 
-**Explanation:**
+**What this question is asking:** The structure allowing insertion and deletion at BOTH ends.
 
-* **Dequeue:** A dequeue (double-ended queue) allows insertion and deletion from both the front and rear ends.
-* **Conclusion:** A dequeue is the data structure that allows insertion and deletion from both ends.
+**The one fact/formula you need:** Deque (double-ended queue) = insert AND delete at both front and rear.
+
+**Steps:**
+1. Queue: one end in, other end out — not both-ways everywhere.
+2. Stack: one end only.
+3. Deque: free movement at both ends → option 4.
+
+**Trap:** A plain queue deletes at ONE end only (and a stack operates at one end only) — "insert AND delete at both ends" is the exact definition of a DEQUE.
 
 </details>
 
@@ -843,10 +1064,16 @@
 
 **Answer:** 4. Merge sort
 
-**Explanation:**
+**What this question is asking:** Which sort has the best WORST-CASE complexity.
 
-* **Merge Sort:** Merge sort has a worst-case time complexity of O(n log n), which is the best among the given options.
-* **Conclusion:** Merge sort achieves the best time complexity in the worst-case scenario.
+**The one fact/formula you need:** Merge sort = O(n log n) guaranteed worst case — the only option with that guarantee.
+
+**Steps:**
+1. Bubble and selection sorts: O(n²) worst case.
+2. Quicksort: O(n log n) average but O(n²) worst case (bad pivots).
+3. Merge sort splits in halves every time — worst case stays O(n log n) → option 4.
+
+**Trap:** Quick sort feels fastest because of its great average — but the question says WORST case, where merge sort's guarantee wins.
 
 </details>
 
@@ -863,10 +1090,16 @@
 
 **Answer:** 1. Underflow
 
-**Explanation:**
+**What this question is asking:** The term for removing from an empty stack.
 
-* **Underflow:** Underflow occurs when an attempt is made to remove an element from an empty stack.
-* **Conclusion:** The term used to describe this scenario is underflow.
+**The one fact/formula you need:** Underflow = pop/attempt-removal on an EMPTY stack (overflow = push on a FULL one).
+
+**Steps:**
+1. Nothing is there to remove — the operation cannot proceed.
+2. This empty-side error is called underflow.
+3. Overflow is the full-side twin → option 1.
+
+**Trap:** Option 3 (overflow) is the mirror error — remember: EMPTY + remove = underflow; FULL + add = overflow.
 
 </details>
 
@@ -883,10 +1116,16 @@
 
 **Answer:** 3. n(n-1)
 
-**Explanation:**
+**What this question is asking:** Maximum non-zero entries in the adjacency matrix of a simple graph with n vertices.
 
-* **Adjacency Matrix:** In a simple graph with n vertices, the adjacency matrix is an n × n matrix. The maximum number of non-zero values (edges) is n(n-1), as each vertex can be connected to every other vertex except itself.
-* **Conclusion:** The maximum number of non-zero values in an adjacency matrix of a simple graph with n vertices is n(n-1).
+**The one fact/formula you need:** Simple undirected graph: at most n(n-1)/2 edges, and each edge fills TWO matrix cells (both [i][j] and [j][i]) → n(n-1) non-zeros.
+
+**Steps:**
+1. No self-loops (simple graph) and no multi-edges: max edges = n(n-1)/2.
+2. The matrix is symmetric — every edge lights up two cells.
+3. 2 × n(n-1)/2 = n(n-1) → option 3.
+
+**Trap:** n(n-1)/2 (option 2) counts EDGES, not matrix entries — the question asks for non-zero CELLS, which is double.
 
 </details>
 
@@ -903,10 +1142,16 @@
 
 **Answer:** 4. Best: O(n²), Worst: O(n²)
 
-**Explanation:**
+**What this question is asking:** Selection sort's complexity in best AND worst cases.
 
-* **Selection Sort:** Selection sort has a time complexity of O(n²) in both the best and worst cases because it always performs n(n-1)/2 comparisons, regardless of the input.
-* **Conclusion:** The time complexity of selection sort is O(n²) in both the best and worst cases.
+**The one fact/formula you need:** Selection sort = O(n²) ALWAYS — it performs all n(n-1)/2 comparisons regardless of input order.
+
+**Steps:**
+1. Each pass scans the unsorted part to find the minimum — that scan always happens.
+2. Already-sorted input saves no comparisons (unlike insertion or bubble sort).
+3. Fixed n² work in every case → option 4.
+
+**Trap:** "Best: O(n)" (option 3) describes insertion/bubble sort's already-sorted shortcut — selection sort has NO such luck.
 
 </details>
 
@@ -923,10 +1168,16 @@
 
 **Answer:** 1. Linear
 
-**Explanation:**
+**What this question is asking:** How bubble sort is classified among the given choices.
 
-* **Bubble Sort:** Bubble sort is a linear sorting algorithm because it compares adjacent elements and swaps them if they are in the wrong order, iterating through the list multiple times.
-* **Conclusion:** Bubble sort is a linear sorting algorithm.
+**The one fact/formula you need:** The intended answer: bubble sort works by LINEAR passes comparing ADJACENT elements — that is the "linear" classification here.
+
+**Steps:**
+1. The options are linear / non-linear / logarithmic / exponential — complexity-style labels.
+2. Bubble sort's mechanism is straight sequential sweeps of adjacent pairs.
+3. "Linear" in this question's sense → option 1.
+
+**Trap:** Careful — bubble sort's actual TIME complexity is O(n²), not linear growth. "Linear" here describes its adjacent-comparison mechanism, not its growth rate; do not let this word replace the O(n²) fact in your memory.
 
 </details>
 
@@ -943,10 +1194,16 @@
 
 **Answer:** 1. O(n)
 
-**Explanation:**
+**What this question is asking:** Space complexity of merge sort.
 
-* **Merge Sort:** Merge sort requires additional space proportional to the input size n to store temporary arrays during the merging process.
-* **Conclusion:** The space complexity of merge sort is O(n).
+**The one fact/formula you need:** Merge sort = O(n) extra space — it needs temporary arrays proportional to the input for merging.
+
+**Steps:**
+1. Merging two sorted halves requires a buffer to hold the combined result.
+2. The buffers total about n elements at the deepest recursion level.
+3. O(n) auxiliary space → option 1.
+
+**Trap:** O(1) (option 2) belongs to bubble/insertion/selection sort (in-place); merge sort's whole cost profile includes that O(n) buffer — its trade-off for the O(n log n) guarantee.
 
 </details>
 
@@ -963,10 +1220,16 @@
 
 **Answer:** 3. O(n log n)
 
-**Explanation:**
+**What this question is asking:** Average-case complexity of quick sort.
 
-* **Quick Sort:** In the average case, quick sort has a time complexity of O(n log n) because it divides the array into two subarrays and recursively sorts them.
-* **Conclusion:** The average-case time complexity of quick sort is O(n log n).
+**The one fact/formula you need:** Quick sort average = O(n log n) — good pivot splits keep the recursion about log n levels deep.
+
+**Steps:**
+1. Partitioning costs O(n) per level.
+2. Random pivots balance the splits on average → about log n levels.
+3. n × log n → O(n log n) → option 3.
+
+**Trap:** O(n²) (option 2) is the worst case (e.g., sorted input with a bad pivot choice) — "average case" is what the question asks.
 
 </details>
 
@@ -983,10 +1246,16 @@
 
 **Answer:** 3. Merge sort
 
-**Explanation:**
+**What this question is asking:** Which sort suits linked lists.
 
-* **Merge Sort for Linked Lists:** Merge sort is well-suited for sorting linked lists because it does not require random access to elements and can efficiently divide and merge the list.
-* **Conclusion:** Merge sort is commonly used to sort linked lists.
+**The one fact/formula you need:** Merge sort on linked lists = O(n log n) with NO random access needed — split by counting/mid-finding, merge by relinking pointers.
+
+**Steps:**
+1. Quick sort wants index-based partitioning — awkward on lists.
+2. Bubble/insertion sort are O(n²) anyway.
+3. Merge sort only walks sequentially and rewires pointers → option 3.
+
+**Trap:** Merge sort's O(n) extra space disappears on linked lists — merging just rearranges existing nodes, so it is the ideal list sort.
 
 </details>
 
@@ -1003,10 +1272,16 @@
 
 **Answer:** 3. Insertion sort
 
-**Explanation:**
+**What this question is asking:** The most efficient sort for SMALL data sets.
 
-* **Insertion Sort:** Insertion sort is efficient for small data sets because it has a low overhead and performs well when the number of elements is small.
-* **Conclusion:** Insertion sort is the most efficient sorting algorithm for small data sets.
+**The one fact/formula you need:** Insertion sort wins on small/nearly-sorted data — tiny constants, no recursion overhead, O(n) best case.
+
+**Steps:**
+1. For small n, quadratic growth barely matters; per-operation overhead dominates.
+2. Insertion sort's inner loop is as simple as it gets — in-place, minimal setup.
+3. Even real algorithms (like Timsort) use it for small runs → option 3.
+
+**Trap:** Quick/merge sort asymptote better, but for tiny lists their recursion and buffer overhead make insertion sort the practical champion.
 
 </details>
 
@@ -1023,9 +1298,15 @@
 
 **Answer:** 3. O(n)
 
-**Explanation:**
+**What this question is asking:** Insertion sort's best-case complexity.
 
-* **Insertion Sort Best Case:** In the best case (when the input is already sorted), insertion sort only needs to make n-1 comparisons and no swaps, resulting in a time complexity of O(n).
-* **Conclusion:** The best-case time complexity of insertion sort is O(n).
+**The one fact/formula you need:** Insertion sort best case = O(n) — already-sorted input needs n-1 comparisons and ZERO swaps.
+
+**Steps:**
+1. Each element is already in place: one comparison confirms it, no shifting.
+2. n-1 comparisons total, linear.
+3. O(n) → option 3.
+
+**Trap:** O(n²) (option 1) is the worst/reverse-sorted case — best case is the already-sorted scenario where nothing moves.
 
 </details>

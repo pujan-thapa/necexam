@@ -28,6 +28,7 @@
 - [x] RESUME.md handoff committed (6b113da) — full pause/resume state for the coaching session
 - [x] all commits pushed to origin (github.com/pujan-thapa/necexam) — main in sync with origin/main, working tree clean
 - [x] exam date confirmed: Mon Jan 11, 2027 — study plan extended to 14 days (Dec 29 → Jan 11)
+- [x] interactive exam app built: exam-app.html — real 100-Q timed NEC CBT UI with auto-scoring + score log (browser, no server)
 
 ## User's job (next 14 days)
 - [ ] Day 1 (today): notes/01 + notes/02 -> ch1 MCQ sets

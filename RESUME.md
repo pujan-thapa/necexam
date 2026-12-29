@@ -38,6 +38,9 @@ has zero prior study and targets ≥55/100.
   - **Working tree is fully clean** (`git status` empty); nothing pending.
   - **Whole-pack practice total: 2,023 answers in beginner format** (420 ch1+ch2 +
     298 ch3/ch4/ch7-OS + 153 ch5 + 853 ch7 DSA/DBMS + 299 ch8–10).
+- **NEW: interactive exam app `exam-app.html` exists at repo root** — open in any
+  browser for on-demand real exams: 100-question 120-min CBT-style UI, auto-score
+  /100 + per-chapter breakdown, score log via localStorage (no server).
 
 ## 3. VERIFY + COMMIT PROCEDURE (no longer needed for ch7/ch8–10 — already committed)
 

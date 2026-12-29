@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEC CBT Exam — Computer (100 MCQs · 120 min)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f4f6f8; color: #1f2937; line-height: 1.5; padding: 20px;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  .card {
+    background: #fff; border: 1px solid #d7dbe0; border-radius: 10px;
+    padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,.07);
+  }
+  h1 { font-size: 1.4rem; margin-bottom: 8px; }
+  h2 { font-size: 1.1rem; margin-bottom: 10px; }
+  .muted { color: #6b7280; font-size: .9rem; }
+  .btn {
+    display: inline-block; background: #1d4ed8; color: #fff; border: none;
+    padding: 12px 26px; border-radius: 8px; font-size: 1rem; font-weight: 600;
+    cursor: pointer; transition: background .15s;
+  }
+  .btn:hover { background: #1541a8; }
+  .btn:disabled { background: #9ca3af; cursor: not-allowed; }
+  .hidden { display: none; }
+
+  /* Start screen */
+  .rules li { margin: 4px 0 4px 18px; font-size: .95rem; }
+  .attempts { margin-top: 16px; }
+  .attempts table { width: 100%; border-collapse: collapse; font-size: .9rem; margin-top: 8px; }
+  .attempts th, .attempts td { border: 1px solid #e5e7eb; padding: 6px 10px; text-align: left; }
+  .attempts th { background: #f9fafb; }
+
+  /* Exam screen */
+  .exam-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 12px; gap: 12px; flex-wrap: wrap;
+  }
+  .progress { font-weight: 600; font-size: .95rem; color: #374151; }
+  .timer { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.05rem; color: #1d4ed8; }
+  .timer.warn { color: #b91c1c; }
+  .qtext { font-size: 1.05rem; font-weight: 600; margin-bottom: 14px; }
+  .opts { display: grid; gap: 8px; }
+  .opt {
+    background: #fff; border: 1px solid #d7dbe0; border-radius: 8px;
+    padding: 12px 16px; font-size: .97rem; cursor: pointer; text-align: left;
+    transition: background .12s, border-color .12s;
+  }
+  .opt:hover { background: #f3f6fb; }
+  .opt.selected { border-color: #1d4ed8; background: #eef4ff; font-weight: 600; }
+  .nav { margin-top: 18px; display: flex; justify-content: flex-end; }
+
+  /* Results */
+  .verdict { font-size: 1.2rem; font-weight: 700; padding: 14px 16px; border-radius: 8px; margin-bottom: 14px; }
+  .verdict.fail { background: #fee2e2; color: #991b1b; }
+  .verdict.pass { background: #fef3c7; color: #92400e; }
+  .verdict.target { background: #dcfce7; color: #166534; }
+  .score-big { font-size: 2.2rem; font-weight: 800; margin-bottom: 4px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+  .chap {
+    background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px 12px; font-size: .87rem;
+  }
+  .chap .n { font-weight: 700; font-size: 1rem; }
+  .chap.weak { border-color: #fca5a5; background: #fef2f2; }
+  .rev { border: 1px solid #e5e7eb; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px; background: #fff; }
+  .rev .q { font-weight: 600; margin-bottom: 6px; }
+  .tag { display: inline-block; background: #eef4ff; color: #1d4ed8; border-radius: 4px; padding: 1px 8px; font-size: .75rem; font-weight: 600; margin-right: 6px; }
+  .your-wrong { color: #b91c1c; font-weight: 600; }
+  .your-correct { color: #166534; font-weight: 600; }
+  .unans { color: #6b7280; font-style: italic; }
+  footer { margin-top: 14px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ START SCREEN ============ -->
+  <div id="screen-start" class="card">
+    <h1>NEC CBT Exam — Computer</h1>
+    <p class="muted">Computer Engineering (NEC) license exam practice — full mock test</p>
+    <ul class="rules" style="margin-top:10px">
+      <li><b>100 MCQs</b> (10 from each of the 10 syllabus chapters), <b>4 choices each</b></li>
+      <li><b>120 minutes</b> time limit — countdown runs automatically</li>
+      <li><b>1 mark</b> per question · <b>no negative marking</b></li>
+      <li>Answer all questions — you can change your choice before pressing <b>Next</b></li>
+      <li>No feedback during the exam; you get score + review at the end</li>
+    </ul>
+    <div class="attempts hidden" id="attempts">
+      <h2>Previous attempts</h2>
+      <table id="attempts-table">
+        <thead><tr><th>Date</th><th>Score</th><th>Time taken</th><th>Verdict</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <footer><button class="btn" id="btn-start">Start Exam</button></footer>
+  </div>
+
+  <!-- ============ EXAM SCREEN ============ -->
+  <div id="screen-exam" class="card hidden">
+    <div class="exam-bar">
+      <span class="progress" id="progress"></span>
+      <span class="timer" id="timer"></span>
+    </div>
+    <div class="qtext" id="qtext"></div>
+    <div class="opts" id="opts"></div>
+    <div class="nav"><button class="btn" id="btn-next">Next</button></div>
+  </div>
+
+  <!-- ============ RESULTS SCREEN ============ -->
+  <div id="screen-result" class="card hidden">
+    <h1>Exam Results</h1>
+    <div class="score-big" id="score-big"></div>
+    <div class="verdict" id="verdict"></div>
+    <p class="muted" id="stats"></p>
+    <h2 style="margin-top:14px">Chapter breakdown</h2>
+    <div class="grid" id="chapgrid"></div>
+    <p class="muted" id="weaknote"></p>
+    <h2 style="margin-top:14px">Review — missed questions</h2>
+    <div id="review"></div>
+    <footer>
+      <button class="btn" id="btn-retry">Start New Exam</button>
+      <button class="btn" id="btn-home" style="background:#6b7280">Back to start</button>
+    </footer>
+  </div>
+
+</div>
+
+<script>
+"use strict";
+
+/* ===================== QUESTION BANK (100 Qs, 10 per chapter) ===================== */
+const EXAM_BANK = [
+{"ch": 1, "q": "Energy per unit charge is ______", "opts": ["Power", "Voltage", "Current", "Capacitance"], "ans": 1},
+{"ch": 1, "q": "The dependent sources are of ______kinds.", "opts": ["5", "2", "3", "4"], "ans": 3},
+{"ch": 1, "q": "The circuit in which current has a complete path to flow is called ______circuit.", "opts": ["short", "open", "closed", "open loop"], "ans": 2},
+{"ch": 1, "q": "Voltage source and terminal voltage can be related as ______", "opts": ["terminal voltage is higher than the source emf", "terminal voltage is equal to the source emf", "terminal voltage is always lower than source emf", "terminal voltage cannot exceed source emf"], "ans": 2},
+{"ch": 1, "q": "If a current source is to be neglected, the terminals across the source are ______", "opts": ["replaced by a source resistance", "open circuited", "replaced by a capacitor", "short circuited"], "ans": 1},
+{"ch": 1, "q": "A copper wire of length l and diameter d has potential difference V applied at its two ends. The drift velocity is V. If the diameter of wire is made d/4, then drift velocity becomes ______", "opts": ["V/16", "16V", "V", "V/4"], "ans": 1},
+{"ch": 1, "q": "Kirchhof\u2019s current law can be mathematically stated as ______", "opts": ["\u2211(k=0..n) I = 0", "i\u00b2 \u2211(k=0..n) I = 0", "i \u2211(k=0..n) I = 0", "none of the mentioned"], "ans": 0},
+{"ch": 1, "q": "In a closed loop, the algebraic sum of the potential differences across each circuit element is equal to ______", "opts": ["the sum of the emfs in the loop", "zero", "the product of the emfs in the loop", "the sum of the resistances in the loop"], "ans": 1},
+{"ch": 1, "q": "If the resistances 3\u03a9, 5\u03a9, 7\u03a9, 9\u03a9 are in series, then their equivalent resistance(\u03a9) is?", "opts": ["9", "20", "24", "32"], "ans": 2},
+{"ch": 1, "q": "Determine the current if a 20 coulomb charge passes a point in 0.25 seconds.", "opts": ["10 A", "20 A", "2 A", "80 A"], "ans": 3},
+{"ch": 2, "q": "Hexadecimal can express in one digit what is done by following binary number of binary digits:", "opts": ["One", "Four", "Two", "Eight"], "ans": 1},
+{"ch": 2, "q": "Computer ICs work reliably because they are based on:", "opts": ["Top-button design", "Two-stage design", "System design", "Two-status design"], "ans": 2},
+{"ch": 2, "q": "BCD numbers are useful whenever decimal information is transferred into or out of a digital system:", "opts": ["Decimal", "ASCII", "Binary", "Hexadecimal"], "ans": 0},
+{"ch": 2, "q": "A gate is a logic circuit with one or more input signals but:", "opts": ["Two output signals", "One output signal", "Double output signal", "More than one output signal"], "ans": 1},
+{"ch": 2, "q": "The octal equivalent of 111010 is:", "opts": ["81", "71", "12", "All of the above"], "ans": 1},
+{"ch": 2, "q": "What is the purpose of an instruction register (IR) in a computer system?", "opts": ["To hold the address of the next instruction to be executed", "To hold the current instruction being executed", "To hold the data being processed by the ALU", "To hold the results of ALU operations"], "ans": 1},
+{"ch": 2, "q": "What is the purpose of an ADC (analog-to-digital converter) in an embedded system?", "opts": ["To convert analog signals into digital signals for processing by the system", "To convert digital signals into analog signals for output by the system", "To store the results of arithmetic operations", "To store the instructions being executed"], "ans": 0},
+{"ch": 2, "q": "What is the purpose of a data manipulation instruction in a computer system?", "opts": ["To manipulate data in memory", "To transfer data from one location to another", "To perform arithmetic and logical operations on data", "To process data into useful information"], "ans": 2},
+{"ch": 2, "q": "What is the purpose of a return instruction in a computer system?", "opts": ["To return from a subroutine to the instruction after the call", "To perform arithmetic and logical operations on data", "To transfer data from one location to another", "To process data into useful information"], "ans": 0},
+{"ch": 2, "q": "What is the role of a memory controller?", "opts": ["To store data in the CPU cache", "To manage the transfer of data between main memory and the CPU", "To provide a backup of data in case of a system failure", "To prevent unauthorized access to data"], "ans": 1},
+{"ch": 3, "q": "Which of the following statements is true?", "opts": ["We cannot create any program without using tokens in C", "We can create a program without using tokens in C", "Can use tokens to create a program if necessary", "None of the Above"], "ans": 0},
+{"ch": 3, "q": "Which of the following are examples of formatted input and output functions?", "opts": ["Print()", "Scan()", "Both A & B", "Getch()"], "ans": 2},
+{"ch": 3, "q": "In the program, if we use a switch case:", "opts": ["The default case must be present", "The default case need not be present", "The default case, if used, should be the last case", "All of the Above"], "ans": 2},
+{"ch": 3, "q": "A loop is similar to which of the following?", "opts": ["Switch Case", "Recursion", "If-else", "None of the Above"], "ans": 1},
+{"ch": 3, "q": "Array elements are stored:", "opts": ["Randomly", "Sequentially", "Both", "As Necessary"], "ans": 1},
+{"ch": 3, "q": "Copying a string to another is done by which function?", "opts": ["Strcpy()", "Strcmp()", "Strcat()", "Strcopy()"], "ans": 0},
+{"ch": 3, "q": "A wild pointer is:", "opts": ["Which is wild in nature", "Which has no value", "Which is not initialized", "None of the Above"], "ans": 2},
+{"ch": 3, "q": "User-defined data types can be derived by:", "opts": ["Struct", "Enum", "Typedef", "All of the Above"], "ans": 3},
+{"ch": 3, "q": "Which of the following is correct?", "opts": ["A collection of variables of different data types in the same memory location", "Allows data members which are mutually exclusive to share the same memory", "Can define with many members, only one member can contain a value at a given point in time", "All of the Above"], "ans": 3},
+{"ch": 3, "q": "Which of the following are two ways to access the members of a structure with the help of a structure pointer?", "opts": ["(*) asterisk or indirection operator and (.) dot operator", "(-) asterisk or indirection operator and (.) dot operator", "(+) asterisk or indirection operator and (.) dot operator", "All of the Above"], "ans": 0},
+{"ch": 4, "q": "A time-sharing system implies:", "opts": ["More than one processor in the memory", "More than one program in the memory", "More than one memory in the system", "None of above"], "ans": 1},
+{"ch": 4, "q": "Instruction pipelining has minimum stages:", "opts": ["4", "6", "2", "3"], "ans": 2},
+{"ch": 4, "q": "The effective address is the address of the operand in an instruction of type:", "opts": ["Immediate", "Register", "Indirect", "Computational"], "ans": 3},
+{"ch": 4, "q": "A microprocessor consists of:", "opts": ["Control unit", "ALU", "Program counter", "All of the above"], "ans": 3},
+{"ch": 4, "q": "The next address generator is sometimes called a:", "opts": ["Instruction sequence", "Micro program sequence", "Program sequence", "Translator"], "ans": 2},
+{"ch": 4, "q": "When a subroutine is called, the address of the instruction following the CALL is stored in/on the:", "opts": ["Stack pointer", "Program counter", "Accumulator", "Stack"], "ans": 3},
+{"ch": 4, "q": "A microprocessor is a..... on a chip:", "opts": ["Computer", "ALU", "CPU", "Control unit"], "ans": 2},
+{"ch": 4, "q": "Which parts of the computer are used for calculating and comparing?", "opts": ["Disk unit", "ALU", "Control unit", "Modem"], "ans": 1},
+{"ch": 4, "q": "Microprocessor 8085 can address location up to:", "opts": ["32K", "64K", "128K", "1M"], "ans": 1},
+{"ch": 4, "q": "Micro instructions are stored in:", "opts": ["Computer memory", "Secondary storage", "Primary memory", "Control memory"], "ans": 3},
+{"ch": 5, "q": "______is not true in case of OSI and TCP/IP model.", "opts": ["The OSI Model is a logical and conceptual model that defines how communication needs to be done", "TCP/IP model depends on standard protocols that assigns the network of hosts over the Internet.", "Both OSI and TCP/IP models are protocol independent", "None of these"], "ans": 2},
+{"ch": 5, "q": "Which data link sub-layer carries out data link functions that depend upon the type of medium?", "opts": ["Logical link control", "Media access control", "Network interface control", "Error Control"], "ans": 1},
+{"ch": 5, "q": "Which type of network is an Internet?", "opts": ["LAN", "MAN", "WAN", "All of the above"], "ans": 2},
+{"ch": 5, "q": "In network security, which statement is true in case of IPS?", "opts": ["IPS is a network security technology that examines network traffic flows to detect and prevent vulnerability exploits.", "If an attack is detected, IPS can stop the malicious traffic before it makes it to rest of the network.", "Both of the above", "None of these"], "ans": 2},
+{"ch": 5, "q": "What is Data Encryption Standards (DES) used in network security?", "opts": ["It is symmetric key cryptography", "It uses only one key for encryption and decryption", "It is asymmetric key cryptography", "Both A and B"], "ans": 3},
+{"ch": 5, "q": "In HTTPS, the communication protocol is encrypted using......", "opts": ["Application layer security", "Transport layer security", "Network layer security", "None of these"], "ans": 1},
+{"ch": 5, "q": "A universe of network-accessible information where web resources are identified by URLs and accessible via the Internet is called______.", "opts": ["Local Area Network (LAN)", "Wide Area Network (WAN)", "World Wide Web (WWW)", "Storage Area Network (SAN)"], "ans": 2},
+{"ch": 5, "q": "In web applications, which security is applied in HTTPS?", "opts": ["Application layer security", "Transport layer security", "Network layer security", "None of these"], "ans": 1},
+{"ch": 5, "q": "An ______is a private network that provides controlled access to authorized customers, vendors, partners, or others outside the company.", "opts": ["Internet", "Intranet", "Extranet", "All of the above"], "ans": 2},
+{"ch": 5, "q": "______is not a valid subnet mask in computer networking.", "opts": ["255.0.255.0", "255.255.255.248", "255.255.248.0", "255.0.0.0"], "ans": 0},
+{"ch": 6, "q": "A language is called regular if and only if it can be recognized by which of the following automata?", "opts": ["A Turing machine", "A pushdown automaton", "A finite automaton (DFA/NFA)", "A linear bounded automaton"], "ans": 2},
+{"ch": 6, "q": "Which of the following languages is NOT regular?", "opts": ["All strings over {a,b} containing an even number of a's", "{a^n b^n | n >= 0}", "All strings over {a,b} ending with 'ba'", "The empty language { }"], "ans": 1},
+{"ch": 6, "q": "The class of languages accepted by a nondeterministic finite automaton is:", "opts": ["Same as languages accepted by deterministic finite automata", "Context-free but not regular", "Strictly larger than regular languages", "Recursively enumerable only"], "ans": 0},
+{"ch": 6, "q": "According to the pumping lemma for regular languages, for any regular language L there exists a constant p such that:", "opts": ["Every string in L has length at most p", "Every string in L of length at least p can be split as xyz with |xy| <= p, |y| > 0 and xy^i z in L for all i >= 0", "L must contain at least one string of length p", "L must be finite with at most p strings"], "ans": 1},
+{"ch": 6, "q": "A context-free grammar generates exactly the class of languages accepted by:", "opts": ["Finite automata", "Pushdown automata", "Two-way infinite Turing machines", "Linear bounded automata"], "ans": 1},
+{"ch": 6, "q": "The halting problem for Turing machines is:", "opts": ["Decidable by a Turing machine", "Undecidable (no algorithm can solve it for all inputs)", "Decidable only for deterministic machines", "NP-complete"], "ans": 1},
+{"ch": 6, "q": "In the DDA (Digital Differential Analyzer) line drawing algorithm, the pixel with maximum slope (m > 1) is plotted by:", "opts": ["Incrementing x by 1 and computing y", "Incrementing y by 1 and computing x", "Incrementing both x and y", "Using midpoint substitution only"], "ans": 1},
+{"ch": 6, "q": "Bresenham's line algorithm uses which of the following?", "opts": ["Floating point multiplication", "Trigonometric functions", "Only integer addition, subtraction and decision variable testing", "Square root calculations"], "ans": 2},
+{"ch": 6, "q": "The Cohen-Sutherland line clipping algorithm assigns each endpoint of a line:", "opts": ["A 2-bit region code", "A 3-bit color code", "A 4-bit outcode based on position relative to the clipping window", "A depth value"], "ans": 2},
+{"ch": 6, "q": "Which of the following image formats supports lossless compression and an 8-bit palette of at most 256 colors?", "opts": ["JPEG", "GIF", "BMP (24-bit)", "RAW RGB"], "ans": 1},
+{"ch": 7, "q": "What is the difference between a primitive data type and an abstract data type in programming?", "opts": ["Primitive data types are basic and cannot be changed, while abstract data types can be modified.", "Primitive data types are simple, while abstract data types are complex.", "Primitive data types are defined by the programming language, while abstract data types are defined by the programmer.", "Primitive data types are stored in memory, while abstract data types are stored on disk."], "ans": 2},
+{"ch": 7, "q": "What is a stack in data structures?", "opts": ["A collection of data elements stored in a sequential manner", "A collection of data elements stored in a random manner", "A collection of data elements stored in a hierarchical manner", "A collection of data elements stored in a last-in, first-out (LIFO) manner"], "ans": 3},
+{"ch": 7, "q": "What is the time complexity of inserting an element into a queue?", "opts": ["O(1)", "O(n)", "O(log n)", "O(n log n)"], "ans": 0},
+{"ch": 7, "q": "What are two trees called if they have the same structure and node content?", "opts": ["Synonyms trees", "Joint trees", "Equivalent trees", "Similar trees"], "ans": 2},
+{"ch": 7, "q": "Which of the following is a property of a relational database?", "opts": ["Data is stored in tables", "Data is stored in a hierarchical structure", "Data is stored in a network structure", "Data is stored in a linked list"], "ans": 0},
+{"ch": 7, "q": "What is a stored procedure in SQL?", "opts": ["A precompiled collection of SQL statements that can be executed as a single unit", "A table that stores data", "A table that is used to sort records", "A table that is used to encrypt data"], "ans": 0},
+{"ch": 7, "q": "What is the purpose of the NULLIF function in SQL?", "opts": ["To return NULL if two expressions are equal, otherwise return the first expression", "To group rows that have the same values in specified columns into summary rows", "To encrypt the result set of a SELECT statement", "To delete records from a table"], "ans": 0},
+{"ch": 7, "q": "Virtual memory is:", "opts": ["An extremely large main memory", "An extremely large secondary memory", "An illusion of an extremely large main memory", "A type of memory used in supercomputers"], "ans": 2},
+{"ch": 7, "q": "At a particular time of computation, the value of a counting semaphore is 7. Then 20 P operations and \u2018x\u2019 V operations were completed on this semaphore. If the final value of the semaphore is 5, x will be:", "opts": ["15", "18", "22", "13"], "ans": 1},
+{"ch": 7, "q": "Which of the following is true?", "opts": ["The linkage editor is used to edit programs which have to be later linked together", "The linkage editor links object modules during compiling or assembling", "The linkage editor links object modules and resolves external references between them before loading", "The linkage editor resolves external references between the object modules during execution time"], "ans": 2},
+{"ch": 8, "q": "What are the important characteristics of a good software?", "opts": ["Software is developed or engineered; it is not manufactured in the classical sense.", "Software doesn\u2019t \u201cwear out\u201d.", "Software can be custom built or custom build.", "All mentioned above"], "ans": 3},
+{"ch": 8, "q": "Which of the following is the simplest model of software development life cycle?", "opts": ["Spiral model", "Agile model", "Incremental model", "Waterfall model"], "ans": 3},
+{"ch": 8, "q": "______is not a step of Requirement Engineering?", "opts": ["Requirements elicitation", "Requirements analysis", "Requirements design", "Requirements validation"], "ans": 2},
+{"ch": 8, "q": "Identify the correct functional requirement.", "opts": ["Functionality", "Portability", "Reliability", "None"], "ans": 0},
+{"ch": 8, "q": "Which of the following models will not result in the desired output, when the user participation isn\u2019t involved?", "opts": ["RAD and prototyping", "Spiral and prototyping", "Prototyping and Bighang", "Spiral and RAD"], "ans": 0},
+{"ch": 8, "q": "The ______is also known as ______.", "opts": ["System requirement specification Document, Black box Specification", "Functional Requirement Document, White box Specification", "System requirement specification document, Grey box specification", "None"], "ans": 0},
+{"ch": 8, "q": "______is the major drawback of RAD model.", "opts": ["It requires highly skilled developers/designers.", "It necessitates customer feedbacks.", "It increases the component reusability.", "Both (A) & (C)"], "ans": 3},
+{"ch": 8, "q": "The agile software development model is built based on ______option.", "opts": ["Linear Development", "Incremental Development", "Iterative Development", "Both Incremental and Iterative Development"], "ans": 3},
+{"ch": 8, "q": "______is known as Agile serum methodology.", "opts": ["Project management that emphasizes incremental progress", "Project management that emphasizes decremental progress", "Project management that emphasizes neutral progress", "Project management that emphasizes no progress"], "ans": 0},
+{"ch": 8, "q": "Those engineers who develops the quality software should not ______.", "opts": ["Be dependent on their colleagues", "Maintain integrity and independence in their professional judgment", "Not knowingly accept work that is outside your competence", "Not use your technical skills to misuse other people\u2019s computers"], "ans": 0},
+{"ch": 9, "q": "Intelligence is defined as: ______", "opts": ["The capacity to acquire and apply knowledge.", "The faculty of thought and reason.", "Superior powers of mind.", "All of mentioned above"], "ans": 3},
+{"ch": 9, "q": "______is the father of Artificial Intelligence", "opts": ["Alan Turing", "John McCarthy", "Lady ADA", "Charles Babbage"], "ans": 1},
+{"ch": 9, "q": "In how many categories process of Artificial Intelligence is categorized?", "opts": ["Processes are categorized based on the provided input and gained output.", "Categorized into 3 categories", "Categorized into 4 categories", "Process is not categorized"], "ans": 1},
+{"ch": 9, "q": "Which of the given language is not commonly used for AI?", "opts": ["LISP", "PROLOG", "Python", "PHP"], "ans": 3},
+{"ch": 9, "q": "What is an \u2018agent\u2019?", "opts": ["Perceives its environment through sensors and acting upon that environment through actuators", "Takes input from the surroundings and uses its intelligence and performs the desired operations", "A embedded program controlling line following robot", "All of the mentioned"], "ans": 3},
+{"ch": 9, "q": "The Task Environment of an agent consists of which of the following?", "opts": ["Sensors", "Performance Measures", "Actuators", "All of these"], "ans": 3},
+{"ch": 9, "q": "Consider an Agent \u201cTaxi Driver\u201d What might be the Performance Measure for it?", "opts": ["Comfortable trip", "Roads", "Steering Wheels", "Cameras"], "ans": 0},
+{"ch": 9, "q": "Agent Actuators", "opts": ["Simple reflex agent", "Model-based reflect agent", "Goal-based agent", "Table driven agent"], "ans": 1},
+{"ch": 9, "q": "What is the rule of simple reflex agent?", "opts": ["Simple-action rule", "Condition-action rule", "Both Simple & Condition-action rule", "Utility rules"], "ans": 1},
+{"ch": 9, "q": "Consider an example of poker game, in which a player gets to see only his cards. Which environment is this?", "opts": ["Partially observable", "Fully observable", "Static", "Deterministic"], "ans": 0},
+{"ch": 10, "q": "Who is the father of Economics?", "opts": ["Adam Smith", "Adam Gilchrist", "John Locke", "None of the Above"], "ans": 0},
+{"ch": 10, "q": "The Marginal Cost is", "opts": ["The contribution to income that is foregone by not using a limited resource in its best use", "The cost that has already been incurred by past actions", "Added cost that would result from increasing the rate of output by a single unit", "None of the Above"], "ans": 2},
+{"ch": 10, "q": "Which of the following is a measure of the rate of return on an investment?", "opts": ["Present value", "Future value", "Net present value", "Internal rate of return"], "ans": 3},
+{"ch": 10, "q": "End of period cash flows are", "opts": ["O & M", "Salvages and Revenues", "Overhauls", "All of the Above"], "ans": 3},
+{"ch": 10, "q": "Which of the following best describes the purpose of a minimum attractive rate of return?", "opts": ["To determine the acceptable level of risk for a project", "To calculate the internal rate of return for an investment", "To set the required rate of return for a lender to loan money", "To establish a minimum level of profitability for a company to undertake an investment"], "ans": 3},
+{"ch": 10, "q": "Which of the following statements is not correct regarding the internal rate of return (IRR) method?", "opts": ["Each project has a unique internal rate of return.", "The internal rate of return does not consider the time value of money.", "The internal rate of return is rarely used by firms today because of the ease at which net present value is calculated.", "All of the Above"], "ans": 1},
+{"ch": 10, "q": "The Annual Worth is calculated as", "opts": ["E-R-CR(1%)", "R-E-CR(1%)", "I-E-CR(1%)", "R-I-CR(1%)"], "ans": 1},
+{"ch": 10, "q": "Depreciation is not allowed on which of the following asset types", "opts": ["Trading stock", "Business asset", "Non-business chargeable asset", "All of the Above"], "ans": 3},
+{"ch": 10, "q": "The Accelerated rate of depreciation is calculated by adding", "opts": ["1/3 of its own rate to individual pool of assets", "2/3 of its own rate to individual pool of assets", "1/5 of its own rate to individual pool of assets", "2/5 of its own rate to individual pool of assets"], "ans": 0},
+{"ch": 10, "q": "What is the current VAT rate in Nepal for the fiscal year 2022/23?", "opts": ["10%", "13%", "18%", "22%"], "ans": 1}
+];
+
+const CHAPTER_NAMES = {
+  1: "Basic Electrical", 2: "Digital Logic & Microprocessor", 3: "Programming (C/C++/OOP)",
+  4: "Computer Organization & Embedded", 5: "Networks & Security", 6: "Theory of Computation & Graphics",
+  7: "DSA / DBMS / OS", 8: "Software Engineering & OOAD", 9: "AI & Neural Networks",
+  10: "Project Planning, Economics & Drawings"
+};
+const TOTAL = 100, TIME_LIMIT = 120 * 60; // 120 minutes
+const STORE_KEY = "necExamAttempts";
+
+let order = [];        // bank indices in exam order (shuffled)
+let answers = [];      // selected option index per exam position, null = unanswered
+let current = 0;
+let timerId = null, timeLeft = 0;
+let startTs = 0;
+
+/* ---------- helpers ---------- */
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+function fmtTime(s) {
+  const m = Math.floor(s / 60), r = s % 60;
+  return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+}
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function verdictFor(score) {
+  if (score < 50) return { cls: "fail", text: "❌ Fail — review weak chapters and retake" };
+  if (score <= 54) return { cls: "pass", text: "✅ Pass (barely) — keep improving" };
+  return { cls: "target", text: "🎯 Target met — exam-ready!" };
+}
+
+/* ---------- previous attempts (localStorage) ---------- */
+function loadAttempts() {
+  try { return JSON.parse(localStorage.getItem(STORE_KEY)) || []; }
+  catch (e) { return []; }
+}
+function saveAttempt(rec) {
+  const all = loadAttempts();
+  all.unshift(rec);
+  localStorage.setItem(STORE_KEY, JSON.stringify(all.slice(0, 20)));
+}
+function renderAttempts() {
+  const att = loadAttempts();
+  const box = $("attempts");
+  const tbody = $("attempts-table").querySelector("tbody");
+  tbody.innerHTML = "";
+  if (!att.length) { box.classList.add("hidden"); return; }
+  box.classList.remove("hidden");
+  att.forEach(a => {
+    const v = verdictFor(a.score);
+    const tr = document.createElement("tr");
+    tr.innerHTML = "<td>" + esc(a.date) + "</td><td><b>" + a.score + "</b>/100</td><td>" +
+      esc(a.timeTaken) + "</td><td>" + esc(v.text) + "</td>";
+    tbody.appendChild(tr);
+  });
+}
+
+/* ---------- screens ---------- */
+function show(name) {
+  ["screen-start", "screen-exam", "screen-result"].forEach(id => $(id).classList.add("hidden"));
+  $("screen-" + name).classList.remove("hidden");
+}
+
+/* ---------- exam ---------- */
+function startExam() {
+  order = shuffle(EXAM_BANK.map((_, i) => i));
+  answers = new Array(TOTAL).fill(null);
+  current = 0;
+  timeLeft = TIME_LIMIT;
+  startTs = Date.now();
+  show("exam");
+  renderQuestion();
+  updateTimer();
+  timerId = setInterval(tick, 1000);
+}
+
+function tick() {
+  timeLeft--;
+  if (timeLeft <= 0) { finishExam(true); return; }
+  updateTimer();
+}
+function updateTimer() {
+  const el = $("timer");
+  el.textContent = "⏱ " + fmtTime(timeLeft);
+  el.classList.toggle("warn", timeLeft <= 600); // under 10 min: red
+}
+
+function renderQuestion() {
+  const q = EXAM_BANK[order[current]];
+  $("progress").textContent = "Question " + (current + 1) + " / " + TOTAL +
+    "  ·  " + CHAPTER_NAMES[q.ch];
+  $("qtext").textContent = (current + 1) + ". " + q.q;
+  const box = $("opts");
+  box.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+  q.opts.forEach((opt, i) => {
+    const b = document.createElement("button");
+    b.className = "opt" + (answers[current] === i ? " selected" : "");
+    b.textContent = letters[i] + ".  " + opt;
+    b.onclick = () => { answers[current] = i; renderQuestion(); };
+    box.appendChild(b);
+  });
+  $("btn-next").textContent = (current === TOTAL - 1) ? "Finish & Score" : "Next";
+}
+
+function next() {
+  if (current === TOTAL - 1) { finishExam(false); return; }
+  current++;
+  renderQuestion();
+}
+
+/* ---------- scoring ---------- */
+function finishExam(timedOut) {
+  clearInterval(timerId);
+  timerId = null;
+  const takenSec = timedOut ? TIME_LIMIT : Math.min(TIME_LIMIT, Math.round((Date.now() - startTs) / 1000));
+
+  let score = 0;
+  const chapScore = {}, chapTotal = {};
+  const missed = [];
+  order.forEach((bi, pos) => {
+    const q = EXAM_BANK[bi];
+    chapTotal[q.ch] = (chapTotal[q.ch] || 0) + 1;
+    if (answers[pos] === q.ans) {
+      score++;
+      chapScore[q.ch] = (chapScore[q.ch] || 0) + 1;
+    } else {
+      missed.push({ pos: pos, q: q, given: answers[pos] });
+    }
+  });
+
+  const weak = Object.keys(chapTotal).map(Number)
+    .map(c => ({ ch: c, score: chapScore[c] || 0 }))
+    .sort((a, b) => a.score - b.score)
+    .slice(0, 3);
+
+  // render results
+  $("score-big").textContent = score + " / 100";
+  const v = verdictFor(score);
+  const vEl = $("verdict");
+  vEl.className = "verdict " + v.cls;
+  vEl.textContent = v.text;
+  const answered = answers.filter(a => a !== null).length;
+  $("stats").innerHTML = "Time taken: <b>" + fmtTime(takenSec) + "</b> · Answered: <b>" + answered +
+    "</b>/100 · Unanswered: <b>" + (TOTAL - answered) + "</b>";
+
+  const grid = $("chapgrid");
+  grid.innerHTML = "";
+  for (let c = 1; c <= 10; c++) {
+    const d = document.createElement("div");
+    const isWeak = weak.some(w => w.ch === c);
+    d.className = "chap" + (isWeak ? " weak" : "");
+    d.innerHTML = "<div>Ch " + c + " — " + esc(CHAPTER_NAMES[c]) + "</div>" +
+      "<div class='n'>" + (chapScore[c] || 0) + " / " + (chapTotal[c] || 10) + "</div>";
+    grid.appendChild(d);
+  }
+  $("weaknote").innerHTML = "Top 3 weakest chapters: " + weak.map(w =>
+    "<b>Ch " + w.ch + "</b> (" + CHAPTER_NAMES[w.ch] + ", " + w.score + "/10)").join(" · ");
+
+  const rev = $("review");
+  rev.innerHTML = "";
+  if (!missed.length) {
+    rev.innerHTML = "<p class='muted'>🎉 Perfect score — no missed questions!</p>";
+  }
+  const letters = ["A", "B", "C", "D"];
+  missed.forEach(m => {
+    const d = document.createElement("div");
+    d.className = "rev";
+    const num = m.pos + 1;
+    const given = m.given === null
+      ? "<span class='unans'>Not answered</span>"
+      : "<span class='your-wrong'>" + letters[m.given] + ". " + esc(m.q.opts[m.given]) + "</span>";
+    const right = "<span class='your-correct'>" + letters[m.q.ans] + ". " + esc(m.q.opts[m.q.ans]) + "</span>";
+    d.innerHTML = "<div class='q'><span class='tag'>Ch " + m.q.ch + "</span>Q" + num + ". " + esc(m.q.q) + "</div>" +
+      "<div>Your answer: " + given + "<br>Correct answer: " + right + "</div>";
+    rev.appendChild(d);
+  });
+
+  // persist attempt
+  const now = new Date();
+  const rec = {
+    date: now.toLocaleDateString() + " " + now.toLocaleTimeString(),
+    score: score,
+    timeTaken: fmtTime(takenSec),
+    timedOut: timedOut
+  };
+  saveAttempt(rec);
+  show("result");
+}
+
+/* ---------- wire up ---------- */
+$("btn-start").onclick = () => { renderAttempts(); startExam(); };
+$("btn-next").onclick = next;
+$("btn-retry").onclick = () => { renderAttempts(); startExam(); };
+$("btn-home").onclick = () => { renderAttempts(); show("start"); };
+
+renderAttempts();
+show("start");
+</script>
+</body>
+</html>

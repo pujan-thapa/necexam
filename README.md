@@ -32,7 +32,8 @@ nepal-exam-prep/
 ├── STUDY-PLAN-14DAY.md     ← day-by-day cram plan (zero prior study)
 ├── official-papers/       ← official NEC model question PDF (ACtE)
 ├── notes/                 ← cram notes, chapter by chapter (ch. 1–5, 10-formula-sheet, 11–15)
-└── practice/              ← question banks & past papers
+├── practice/              ← question banks & past papers
+└── exam-app.html          ← NEW interactive exam app: open it in any browser to take a real 100-question timed NEC CBT-style exam (120-min timer, auto-score /100, per-chapter breakdown, score log saved via localStorage)
 ```
 
 ---

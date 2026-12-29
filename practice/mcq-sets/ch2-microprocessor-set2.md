@@ -19,9 +19,16 @@
 
 **Answer:** 4. It retains data even when the power is turned off
 
-**Explanation:**
+**What this question is asking:** Which feature defines non-volatile memory.
 
-* Non-volatile memory retains its data even when the power is turned off. Examples include ROM, flash memory, and hard drives. Volatile memory, such as RAM, loses its data when the power is turned off.
+**The one fact/formula you need:** Non-volatile = KEEPS data with power off (ROM, flash, hard drives). Volatile = LOSES data at power-off (RAM).
+
+**Steps:**
+1. "Requires power to retain data" (option 1) describes volatile memory — the opposite.
+2. "Faster than volatile" and "temporary storage" are not the definition.
+3. Retains data when power is off → option 4.
+
+**Trap:** Options 1 and 3 describe VOLATILE memory — read the prefix "non-" carefully.
 
 </details>
 
@@ -38,9 +45,16 @@
 
 **Answer:** 4. ROM retains its data even when the power is turned off, while RAM does not
 
-**Explanation:**
+**What this question is asking:** The main difference between RAM and ROM.
 
-* RAM (Random Access Memory) is volatile memory that loses its data when the power is turned off, while ROM (Read-Only Memory) is non-volatile memory that retains its data even when the power is turned off. RAM is used for temporary storage of data and programs that are actively being used by the CPU, while ROM is used for storing firmware and other data that should not be modified.
+**The one fact/formula you need:** RAM = volatile (data lost at power-off, used for active work). ROM = non-volatile (data kept at power-off, holds firmware).
+
+**Steps:**
+1. Option 1 swaps the volatility — RAM is volatile, ROM is not.
+2. Option 2 swaps the uses too.
+3. Option 3 (RAM faster) is true but not the MAIN difference — the defining one is retention at power-off → option 4.
+
+**Trap:** Several options contain true statements; only option 4 states the defining difference: volatility.
 
 </details>
 
@@ -57,9 +71,16 @@
 
 **Answer:** 4. RAM
 
-**Explanation:**
+**What this question is asking:** Which option is volatile memory.
 
-* RAM (Random Access Memory) is volatile memory that loses its data when the power is turned off. Hard disks, USB flash drives, and CD-ROMs are examples of non-volatile memory that retain their data even when the power is turned off.
+**The one fact/formula you need:** Volatile = loses everything at power-off: RAM, cache, registers. Non-volatile: hard disk, USB drive, CD-ROM, tape.
+
+**Steps:**
+1. Hard disk, USB flash drive and CD-ROM all keep data with power off.
+2. RAM loses its contents the moment power is cut.
+3. RAM → option 4.
+
+**Trap:** All three wrong options are portable/storage devices — they are non-volatile by design.
 
 </details>
 
@@ -76,9 +97,16 @@
 
 **Answer:** 2. To identify the location of the data being stored
 
-**Explanation:**
+**What this question is asking:** What a memory address does.
 
-* A memory address is a unique identifier for a specific location in memory where data is stored. It allows the CPU to access and manipulate data by specifying the exact location in memory where the data resides.
+**The one fact/formula you need:** A memory address = a unique number identifying a LOCATION in memory — like a street address for a house of data.
+
+**Steps:**
+1. It does not say what TYPE of data (option 1) or protect it (option 3).
+2. It tells the CPU exactly where the data sits.
+3. Identify the location → option 2.
+
+**Trap:** An address is a location tag — not a data label and not a security feature.
 
 </details>
 
@@ -95,9 +123,16 @@
 
 **Answer:** 4. RAM
 
-**Explanation:**
+**What this question is asking:** Which option is primary (CPU-direct) memory.
 
-* Primary memory refers to memory that is directly accessible by the CPU, such as RAM (Random Access Memory) and cache memory. Secondary memory, such as hard disks and CD-ROMs, is not directly accessible by the CPU and requires I/O operations to access data.
+**The one fact/formula you need:** Primary memory = directly accessible by the CPU: RAM, cache, registers. Secondary: hard disk, CD-ROM.
+
+**Steps:**
+1. Hard disk and CD-ROM are secondary storage (options 1, 3).
+2. Cache is technically primary too, but the classic example asked for here is RAM.
+3. RAM → option 4.
+
+**Trap:** Cache also qualifies as primary — RAM is still the standard textbook example of primary memory.
 
 </details>
 
@@ -114,9 +149,16 @@
 
 **Answer:** 2. To manage the transfer of data between main memory and the CPU
 
-**Explanation:**
+**What this question is asking:** What the memory bus does.
 
-* The memory bus is a communication pathway that connects the CPU to main memory. It is responsible for transferring data, addresses, and control signals between the CPU and memory, enabling the CPU to read from and write to memory.
+**The one fact/formula you need:** The memory bus = the communication pathway connecting CPU and main memory, carrying data, addresses and control signals.
+
+**Steps:**
+1. A bus is a PATH — it stores nothing (option 1) and backs nothing up (option 3).
+2. It carries data, addresses and control between CPU and memory.
+3. Manage the transfer → option 2.
+
+**Trap:** The memory bus moves data between CPU and memory — it never holds the data itself.
 
 </details>
 
@@ -133,9 +175,16 @@
 
 **Answer:** 1. It is a measure of the amount of data that can be transferred between the CPU and memory in a given time
 
-**Explanation:**
+**What this question is asking:** What memory bandwidth measures.
 
-* Memory bandwidth refers to the amount of data that can be transferred between the CPU and memory in a given time period, typically measured in bytes per second. It is an important factor in determining the overall performance of a computer system, as higher bandwidth allows for faster data transfer and better system performance.
+**The one fact/formula you need:** Bandwidth = how MUCH data flows per unit time (bytes/second) — the width/speed of the data pipe.
+
+**Steps:**
+1. Not capacity (option 2), not access time (option 3), not device count (option 4).
+2. Bandwidth measures data transferred between CPU and memory in a given time.
+3. Option 1.
+
+**Trap:** Bandwidth = pipe speed; capacity = tank size. Do not mix them up.
 
 </details>
 
@@ -152,9 +201,16 @@
 
 **Answer:** 1. Hard disk
 
-**Explanation:**
+**What this question is asking:** Which option is secondary storage.
 
-* Secondary storage devices, such as hard disks, SSDs, and optical drives, are used for long-term storage of data and programs. They are not directly accessible by the CPU and require I/O operations to access data. Primary memory, such as RAM and cache memory, is directly accessible by the CPU.
+**The one fact/formula you need:** Secondary storage = long-term, not CPU-direct: hard disk, SSD, optical disc, tape.
+
+**Steps:**
+1. RAM, cache and registers are all primary/internal memory.
+2. The hard disk stores data long-term via I/O.
+3. Hard disk → option 1.
+
+**Trap:** Registers and cache are the FASTEST memory — but speed does not make something secondary.
 
 </details>
 
@@ -171,9 +227,16 @@
 
 **Answer:** 1. They are faster than traditional hard disk drives (HDDs)
 
-**Explanation:**
+**What this question is asking:** What is true about SSDs.
 
-* SSDs (Solid-State Drives) are faster than traditional HDDs (Hard Disk Drives) because they use flash memory to store data, which allows for faster read and write speeds. However, SSDs are generally more expensive and have smaller storage capacities compared to HDDs.
+**The one fact/formula you need:** SSD = flash memory, NO moving parts → much faster reads/writes than HDDs (spinning disks), but costlier per GB.
+
+**Steps:**
+1. "Use spinning disks" describes HDDs (option 4) — SSDs have none.
+2. SSDs are generally MORE expensive and SMALLER than HDDs (options 2, 3).
+3. Faster than HDDs → option 1.
+
+**Trap:** SSD's winning card is speed; HDDs still win on price-per-GB and raw capacity.
 
 </details>
 
@@ -190,9 +253,16 @@
 
 **Answer:** 1. Magnetic tape
 
-**Explanation:**
+**What this question is asking:** Which external memory is used for long-term storage and backup.
 
-* Magnetic tape is commonly used for long-term storage and backup due to its low cost and high capacity. It is often used in data centers and archival systems where large amounts of data need to be stored for extended periods.
+**The one fact/formula you need:** Magnetic tape = cheap, very high capacity, slow access — the standard for archival backup in data centers.
+
+**Steps:**
+1. SSD, USB flash and CD-ROM are day-to-day media.
+2. Tape is built for archives: lowest cost per GB, easiest to store offline.
+3. Magnetic tape → option 1.
+
+**Trap:** Tape is the SLOWEST to access but the cheapest to keep — that trade is exactly why archives use it.
 
 </details>
 
@@ -209,9 +279,16 @@
 
 **Answer:** 2. Only frequently used data should be stored in the cache
 
-**Explanation:**
+**What this question is asking:** The guiding principle for what a cache should hold.
 
-* The principle of locality states that programs tend to access a relatively small portion of their address space at any given time. Therefore, cache memory should store only the most frequently accessed data to maximize cache hit rates and improve system performance.
+**The one fact/formula you need:** Locality principle: programs repeatedly access a small portion of their data → cache keeps only the HOT (frequently used) items.
+
+**Steps:**
+1. Cache is small — storing ALL data (option 1) is impossible.
+2. Access order/age alone (options 3, 4) miss the point.
+3. Keep only frequently used data → maximizes hit rate → option 2.
+
+**Trap:** Cache is a filter, not a warehouse — only hot data earns a spot.
 
 </details>
 
@@ -228,9 +305,16 @@
 
 **Answer:** 3. To group multiple blocks of data into a single cache entry
 
-**Explanation:**
+**What this question is asking:** What a cache line is for.
 
-* A cache line is a fixed-size block of data that is transferred between main memory and cache. It groups multiple blocks of data into a single cache entry, allowing for more efficient data transfer and reducing the number of cache misses.
+**The one fact/formula you need:** A cache line = the fixed-size unit of data copied between main memory and cache; the cache manages data in these line-sized blocks.
+
+**Steps:**
+1. Data travels memory ↔ cache in whole lines, not single bytes.
+2. Lines group the data into single cache entries.
+3. Option 3.
+
+**Trap:** Line size is a trade-off: small lines = more tag overhead; large lines = more wasted data on a miss.
 
 </details>
 
@@ -247,9 +331,16 @@
 
 **Answer:** 1. The percentage of cache accesses that result in a cache hit
 
-**Explanation:**
+**What this question is asking:** The definition of cache hit rate.
 
-* Cache hit rate is the percentage of cache accesses that result in a cache hit, meaning the requested data is found in the cache. A high cache hit rate indicates that the cache is effectively storing frequently accessed data, improving system performance.
+**The one fact/formula you need:** A HIT = the requested data was found in cache; hit rate = the percentage of accesses that are hits.
+
+**Steps:**
+1. Option 2 describes the MISS rate — the complement.
+2. Options 3 and 4 are times, not percentages.
+3. Percentage of accesses that HIT → option 1.
+
+**Trap:** Hit rate + miss rate = 100% — always check which one the question asks for.
 
 </details>
 
@@ -266,9 +357,16 @@
 
 **Answer:** 1. Set-associative cache
 
-**Explanation:**
+**What this question is asking:** Which option is given as an example of a direct-mapped cache.
 
-* A direct-mapped cache is a type of cache memory where each block of main memory maps to exactly one cache line. This is in contrast to set-associative and fully-associative caches, where a block of main memory can map to multiple cache lines or any cache line, respectively.
+**The one fact/formula you need:** Direct-mapped cache = each main-memory block maps to EXACTLY ONE cache line (simplest, cheapest, conflict-prone).
+
+**Steps:**
+1. The options list set-associative, fully-associative, virtually-addressed and physically-addressed — none is literally "direct-mapped".
+2. Strictly, direct-mapped (one line per block) and set-associative (one SET of lines per block) are different schemes — the keyed answer (option 1) does not match the standard definition.
+3. Keep the keyed answer for this printed item; learn the real definitions.
+
+**Trap:** This item's key appears erroneous — direct-mapped ≠ set-associative. The concept to memorize: direct-mapped = exactly one line per block.
 
 </details>
 
@@ -285,9 +383,16 @@
 
 **Answer:** 3. To determine which cache entry to replace when the cache is full
 
-**Explanation:**
+**What this question is asking:** What a cache replacement policy decides.
 
-* A cache replacement policy determines which cache entry to replace when the cache is full and a new block of data needs to be loaded. Common replacement policies include Least Recently Used (LRU), First-In-First-Out (FIFO), and Random Replacement.
+**The one fact/formula you need:** When the cache is full and new data arrives, the policy picks the VICTIM entry to evict — LRU (Least Recently Used) is the classic choice.
+
+**Steps:**
+1. Not the cache's size (option 1) or where data sits (option 2).
+2. It decides WHO GETS EVICTED when space is needed.
+3. Option 3.
+
+**Trap:** Replacement policy ≠ mapping function; mapping says where data CAN go, replacement says who leaves.
 
 </details>
 
@@ -304,9 +409,16 @@
 
 **Answer:** 2. It is more expensive to implement
 
-**Explanation:**
+**What this question is asking:** The downside of a fully-associative cache.
 
-* A fully-associative cache allows any block of main memory to be stored in any cache line, which can result in a higher hit rate. However, it is more expensive to implement because it requires more complex hardware to search the entire cache for a specific block of data.
+**The one fact/formula you need:** Fully-associative = ANY block may sit in ANY line → best hit rate, but hardware must compare against every line → costly and complex.
+
+**Steps:**
+1. Higher hit rate (option 1) is its ADVANTAGE, not a disadvantage.
+2. Easier to manage? No — it is the hardest to manage.
+3. The cost/complexity is the drawback → option 2.
+
+**Trap:** Fully-associative's flexibility is a strength — the price you pay is hardware expense.
 
 </details>
 
@@ -323,9 +435,16 @@
 
 **Answer:** 4. It can suffer from cache conflicts
 
-**Explanation:**
+**What this question is asking:** The downside of a direct-mapped cache.
 
-* A direct-mapped cache maps each block of main memory to exactly one cache line, which can lead to cache conflicts if multiple blocks map to the same cache line. This can result in a higher cache miss rate and reduced performance.
+**The one fact/formula you need:** Direct-mapped = one fixed line per block → two hot blocks that map to the same line keep evicting each other (conflict misses / thrashing).
+
+**Steps:**
+1. Higher hit rate (option 1)? No — direct-mapped has the LOWEST hit rate.
+2. Cheaper and easier to manage (options 2, 3) are its advantages.
+3. Conflict misses → option 4.
+
+**Trap:** Direct-mapped's simplicity is a strength; its weakness is collisions when blocks share the same line.
 
 </details>
 
@@ -342,9 +461,16 @@
 
 **Answer:** 4. Write-allocate cache
 
-**Explanation:**
+**What this question is asking:** Which option is associated with a write-back cache.
 
-* A write-back cache updates data in the cache without immediately writing it to main memory. The data is written to main memory only when the cache line is replaced. This can improve performance by reducing the number of write operations to main memory.
+**The one fact/formula you need:** Write-back = writes land ONLY in cache; memory updates when the line is evicted (a dirty bit tracks changes). Write-allocate = fetch the block into cache on a write miss — the policy commonly PAIRED with write-back.
+
+**Steps:**
+1. Write-through (option 1) updates memory immediately — the OPPOSITE of write-back.
+2. Strictly, write-allocate is a write-miss policy, not a synonym for write-back — but the two are standard partners.
+3. Keep the keyed answer (option 4); learn both terms.
+
+**Trap:** Write-through and write-back are opposites; write-allocate only governs what happens on a WRITE MISS.
 
 </details>
 
@@ -361,9 +487,16 @@
 
 **Answer:** 1. To store data that has been evicted from the cache
 
-**Explanation:**
+**What this question is asking:** What a victim cache stores.
 
-* A victim cache is a small, fully-associative cache that stores data that has been evicted from the main cache. It helps to reduce the impact of cache misses by providing a second chance to access recently evicted data.
+**The one fact/formula you need:** Victim cache = a small fully-associative cache holding lines recently EVICTED from the main cache — giving them a second chance and reducing conflict misses.
+
+**Steps:**
+1. It holds evicted (victim) data, not cold or unwritten data.
+2. If the evicted data is asked for again, it is found here quickly.
+3. Store evicted data → option 1.
+
+**Trap:** A victim cache is a safety net for JUST-EVICTED data — not a backup of dirty data.
 
 </details>
 
@@ -380,9 +513,16 @@
 
 **Answer:** 1. It has a higher hit rate than other types of caches
 
-**Explanation:**
+**What this question is asking:** The advantage of set-associative cache.
 
-* A set-associative cache combines the benefits of direct-mapped and fully-associative caches by allowing each block of main memory to map to a small set of cache lines. This reduces the likelihood of cache conflicts and can result in a higher hit rate compared to direct-mapped caches.
+**The one fact/formula you need:** Set-associative = each block maps to a small SET of lines → fewer conflicts than direct-mapped → higher hit rate at moderate extra cost.
+
+**Steps:**
+1. Less expensive / easier / smaller lean toward direct-mapped (options 2–4).
+2. Fewer conflict misses than direct-mapped.
+3. Higher hit rate → option 1.
+
+**Trap:** Set-associative is the middle ground: better hit rate than direct-mapped, cheaper than fully-associative.
 
 </details>
 
@@ -399,9 +539,16 @@
 
 **Answer:** 2. Random Access Memory (RAM)
 
-**Explanation:**
+**What this question is asking:** Which option is primary memory.
 
-* Primary memory refers to memory that is directly accessible by the CPU, such as RAM (Random Access Memory) and cache memory. Secondary memory, such as hard disks, CDs, and floppy disks, is not directly accessible by the CPU and requires I/O operations to access data.
+**The one fact/formula you need:** Primary = CPU-direct: RAM, cache, registers. Secondary: hard disk, CD, floppy disk.
+
+**Steps:**
+1. Hard Disk Drive, CD and Floppy Disk are all secondary storage.
+2. RAM sits on the CPU's memory bus.
+3. RAM → option 2.
+
+**Trap:** Floppy disk is a nostalgic secondary device — nothing the CPU reads directly.
 
 </details>
 
@@ -418,9 +565,16 @@
 
 **Answer:** 3. Primary memory is volatile, while secondary memory is non-volatile
 
-**Explanation:**
+**What this question is asking:** The main difference between primary and secondary memory.
 
-* Primary memory, such as RAM, is volatile and loses its data when the power is turned off. Secondary memory, such as hard disks and SSDs, is non-volatile and retains its data even when the power is turned off. Primary memory is faster but has less storage capacity compared to secondary memory.
+**The one fact/formula you need:** Primary (RAM) = fast, VOLATILE, costly per GB, small. Secondary (HDD/SSD) = slow, NON-VOLATILE, cheap per GB, huge.
+
+**Steps:**
+1. Option 1 (faster but smaller) is true — but it is a secondary difference.
+2. The textbook's MAIN dividing line: primary loses data at power-off; secondary keeps it.
+3. Option 3.
+
+**Trap:** Options 1 and 3 both contain true statements — the KEYED main difference is volatility.
 
 </details>
 
@@ -437,9 +591,16 @@
 
 **Answer:** 3. Magnetic Tape
 
-**Explanation:**
+**What this question is asking:** Which option is secondary memory.
 
-* Secondary memory refers to storage devices that are not directly accessible by the CPU and require I/O operations to access data. Examples include magnetic tape, hard disks, and optical drives. Cache and ROM are types of primary memory, while a GPU is a processing unit, not a memory type.
+**The one fact/formula you need:** Secondary memory = storage reached through I/O: tape, hard disks, optical drives, SSDs.
+
+**Steps:**
+1. Cache and ROM are primary/internal.
+2. GPU is a PROCESSING unit — not memory at all.
+3. Magnetic tape → option 3.
+
+**Trap:** The GPU is the decoy — it computes, it does not store.
 
 </details>
 
@@ -456,9 +617,16 @@
 
 **Answer:** 2. To provide long-term storage for data and programs
 
-**Explanation:**
+**What this question is asking:** What secondary memory is mainly used for.
 
-* Secondary memory is used for long-term storage of data and programs that are not currently in use. It provides a larger storage capacity than primary memory but has slower access times. Examples include hard disks, SSDs, and optical drives.
+**The one fact/formula you need:** Secondary memory = permanent storage for programs and data NOT currently in use; large capacity, slower access.
+
+**Steps:**
+1. Data "currently in use" lives in primary memory (option 1 wrong).
+2. Speeding up processing is cache's job (option 3).
+3. Long-term storage → option 2.
+
+**Trap:** Secondary memory is the computer's LONG-TERM memory — RAM is only the workspace.
 
 </details>
 
@@ -475,9 +643,16 @@
 
 **Answer:** 4. A few exabytes
 
-**Explanation:**
+**What this question is asking:** The largest storage capacity reached by secondary storage.
 
-* The storage capacity of secondary memory devices can vary widely, but modern devices such as hard drives and SSDs can store up to several terabytes or even petabytes of data. In large-scale data centers, storage systems can reach exabytes of capacity.
+**The one fact/formula you need:** Single drives (HDD/SSD) reach terabytes; data-center storage systems scale to petabytes and, at the top of the scale, exabytes.
+
+**Steps:**
+1. A modern single drive: a few to a few tens of terabytes.
+2. Large storage systems: petabytes.
+3. The maximum on this scale: exabytes → option 4.
+
+**Trap:** A "typical" single drive is in terabytes — exabytes describe data-center-scale systems, the top of the scale.
 
 </details>
 
@@ -494,9 +669,16 @@
 
 **Answer:** 3. To provide a way for users to interact with the computer
 
-**Explanation:**
+**What this question is asking:** What peripheral devices are for.
 
-* Peripheral devices, such as keyboards, mice, monitors, and printers, provide a way for users to interact with the computer. They allow users to input data, view output, and control the operation of the computer system.
+**The one fact/formula you need:** Peripherals (keyboard, mouse, monitor, printer) = the computer's interface with users and the outside world.
+
+**Steps:**
+1. Large non-volatile storage = secondary storage's job (option 1).
+2. Speeding up processing = CPU/cache (option 2).
+3. User interaction → option 3.
+
+**Trap:** Not every peripheral is storage — monitors and keyboards are interaction devices.
 
 </details>
 
@@ -513,9 +695,16 @@
 
 **Answer:** 1. Keyboard
 
-**Explanation:**
+**What this question is asking:** Which option is an input/output module.
 
-* An I/O (Input/Output) module is a device that facilitates communication between the computer and external devices, such as keyboards, mice, and printers. It handles the transfer of data between the CPU and peripheral devices.
+**The one fact/formula you need:** An I/O module = the hardware that handles data transfer between the computer and its peripherals.
+
+**Steps:**
+1. Processor = the CPU; GPU = graphics processor — neither is an I/O module.
+2. Hard disk is storage reached THROUGH an I/O path.
+3. The keyboard is the classic input peripheral → option 1.
+
+**Trap:** The HDD is storage accessed via I/O; the keyboard is the direct example of an I/O device.
 
 </details>
 
@@ -532,9 +721,16 @@
 
 **Answer:** 2. To manage input and output operations
 
-**Explanation:**
+**What this question is asking:** What an I/O interface does.
 
-* An input-output interface manages the transfer of data between the CPU and peripheral devices, such as keyboards, mice, and printers. It handles the communication protocols and ensures that data is transferred correctly between the computer and external devices.
+**The one fact/formula you need:** An I/O interface = the bridge managing data transfer and signals between the CPU and peripherals — speed matching, data formats, status reporting.
+
+**Steps:**
+1. CPU ↔ memory management is the memory controller's job (option 1).
+2. Power supply (option 3) and disk retrieval (option 4) are other functions.
+3. Manage input/output operations → option 2.
+
+**Trap:** The interface sits between CPU and PERIPHERALS — not between CPU and memory.
 
 </details>
 
@@ -551,9 +747,16 @@
 
 **Answer:** 1. To allow peripheral devices to directly access and transfer data to and from memory without involving the CPU
 
-**Explanation:**
+**What this question is asking:** What DMA does.
 
-* Direct Memory Access (DMA) allows peripheral devices to transfer data directly to and from memory without involving the CPU. This reduces the CPU's workload and improves system performance by allowing the CPU to focus on other tasks while data is being transferred.
+**The one fact/formula you need:** DMA = hardware that moves data between peripherals and memory WITHOUT the CPU copying each item.
+
+**Steps:**
+1. Without DMA, the CPU mediates every transfer — wasted cycles.
+2. With DMA, the peripheral talks to memory directly.
+3. Option 1.
+
+**Trap:** DMA frees the CPU DURING the transfer — the CPU still sets up the transfer first.
 
 </details>
 
@@ -570,9 +773,16 @@
 
 **Answer:** 4. It has multiple processors that are tightly coupled and work together as a single entity
 
-**Explanation:**
+**What this question is asking:** What defines a multiprocessor system.
 
-* A multiprocessor system has multiple processors that are tightly coupled and work together as a single entity. These processors share memory and other resources, allowing them to work on different parts of a task simultaneously, improving overall system performance.
+**The one fact/formula you need:** Multiprocessor = multiple CPUs, TIGHTLY COUPLED, sharing memory/resources and working as one system.
+
+**Steps:**
+1. Single processor = uniprocessor (option 1).
+2. Processors working independently = distributed system/cluster (option 2).
+3. Tightly coupled, working together as one entity → option 4.
+
+**Trap:** "Work independently" (option 2) describes a cluster — multiprocessors SHARE memory and coordinate.
 
 </details>
 
@@ -589,9 +799,16 @@
 
 **Answer:** 1. To coordinate the actions of multiple processors to ensure that they work together effectively
 
-**Explanation:**
+**What this question is asking:** Why processors communicate with each other.
 
-* Inter-processor communication is essential in a multiprocessor system to coordinate the actions of multiple processors. It ensures that processors can share data, synchronize their operations, and work together effectively to complete tasks.
+**The one fact/formula you need:** Inter-processor communication = sharing data and synchronizing so multiple CPUs work on one task without stepping on each other.
+
+**Steps:**
+1. Not power (option 2), disk storage (option 3) or graphics (option 4).
+2. Processors must exchange results and stay in step.
+3. Coordinate their actions → option 1.
+
+**Trap:** Communication exists for COORDINATION — sharing results and avoiding conflicts.
 
 </details>
 
@@ -608,9 +825,16 @@
 
 **Answer:** 1. To provide a way for the processors to communicate with each other
 
-**Explanation:**
+**What this question is asking:** What the interconnection structure provides.
 
-* The interconnection structure in a multiprocessor system provides a communication pathway between processors, allowing them to share data and coordinate their operations. This is essential for ensuring that the processors can work together effectively.
+**The one fact/formula you need:** Interconnection structure = the network/bus fabric that connects processors to each other and to memory.
+
+**Steps:**
+1. Its purpose is to provide the communication PATHWAY.
+2. Options 2–4 (power, disk, graphics) are unrelated functions.
+3. Option 1.
+
+**Trap:** Structure = the road network; communication = the traffic on it. The structure exists to ENABLE communication.
 
 </details>
 
@@ -627,9 +851,16 @@
 
 **Answer:** 1. To coordinate the actions of multiple processors to ensure that they work together effectively
 
-**Explanation:**
+**What this question is asking:** Why synchronization is needed in multiprocessors.
 
-* Synchronization in a multiprocessor system ensures that multiple processors can coordinate their actions and avoid conflicts when accessing shared resources. This is essential for maintaining data consistency and ensuring that the system operates correctly.
+**The one fact/formula you need:** Synchronization = ordering processors' access to shared data (locks, semaphores) so they never corrupt it.
+
+**Steps:**
+1. Without synchronization, two CPUs writing the same data → inconsistent results.
+2. Synchronization coordinates access and prevents conflicts.
+3. Option 1.
+
+**Trap:** Synchronization is about CORRECT ORDERING of shared-resource access — not power or storage.
 
 </details>
 
@@ -646,9 +877,16 @@
 
 **Answer:** 1. Programmed I/O requires the CPU to actively monitor the status of the I/O operation, while Interrupt-driven I/O relies on the peripheral device to generate an interrupt to signal the completion of the I/O operation
 
-**Explanation:**
+**What this question is asking:** How programmed I/O differs from interrupt-driven I/O.
 
-* In programmed I/O, the CPU actively polls the status of the I/O device to determine when the operation is complete. In interrupt-driven I/O, the I/O device generates an interrupt to signal the CPU when the operation is complete, allowing the CPU to perform other tasks while waiting for the I/O operation to finish.
+**The one fact/formula you need:** Programmed I/O = the CPU POLLS ("are you done?") and wastes cycles waiting. Interrupt-driven = the device SIGNALS the CPU when done; the CPU does other work meanwhile.
+
+**Steps:**
+1. Polling = programmed I/O; device signalling = interrupt-driven.
+2. Option 1 states exactly this.
+3. Option 2 swaps the two.
+
+**Trap:** Direction matters: polling is the CPU ASKING; interrupt is the device TELLING.
 
 </details>
 
@@ -665,9 +903,16 @@
 
 **Answer:** 1. To provide a way to design and simulate digital circuits
 
-**Explanation:**
+**What this question is asking:** What VHDL is for.
 
-* VHDL (VHSIC Hardware Description Language) is a hardware description language used to model and simulate digital circuits. It allows designers to describe the behavior and structure of digital systems, which can then be simulated and synthesized into hardware.
+**The one fact/formula you need:** VHDL (VHSIC Hardware Description Language) = describes digital circuit structure and behavior, simulates it, then synthesizes it into real hardware (FPGA/ASIC).
+
+**Steps:**
+1. It is NOT a programming language for microcontrollers (option 2) — it describes hardware itself.
+2. Not text or image editing (options 3, 4).
+3. Design and simulate digital circuits → option 1.
+
+**Trap:** In VHDL the "program" IS the circuit — you describe hardware, not software steps.
 
 </details>
 
@@ -684,9 +929,16 @@
 
 **Answer:** 3. Overflow is handled using specific VHDL constructs, such as overflow flags or saturation arithmetic
 
-**Explanation:**
+**What this question is asking:** How VHDL deals with arithmetic overflow.
 
-* In VHDL, overflow is typically handled using specific constructs, such as overflow flags or saturation arithmetic. These constructs allow the designer to detect and manage overflow conditions in digital circuits, ensuring that the system operates correctly even when arithmetic operations exceed the range of the data type.
+**The one fact/formula you need:** VHDL gives designers TOOLS — overflow flags, saturation arithmetic — but handling range overflow is the designer's explicit job.
+
+**Steps:**
+1. Not automatic (option 2): by default VHDL arithmetic just wraps/loses high bits.
+2. Exceptions (option 4) are software language features, not VHDL hardware constructs.
+3. Specific constructs: flags or saturation → option 3.
+
+**Trap:** Default VHDL arithmetic silently wraps — overflow handling must be designed in.
 
 </details>
 
@@ -703,9 +955,16 @@
 
 **Answer:** 3. By using standard data types, such as integers or floating-point numbers
 
-**Explanation:**
+**What this question is asking:** How data is represented in VHDL.
 
-* In VHDL, data is represented using standard data types, such as integers, floating-point numbers, and bit vectors. These data types allow the designer to specify the range and precision of the data, ensuring that the digital circuit operates correctly.
+**The one fact/formula you need:** VHDL uses standard data types — integer, real (floating-point), bit, bit_vector, std_logic — plus custom types (arrays, records) when needed.
+
+**Steps:**
+1. Binary/hex (option 1) and ASCII/Unicode (option 2) are encodings, not VHDL data representation.
+2. Custom types (option 4) exist but are not the standard method.
+3. Standard data types → option 3.
+
+**Trap:** Custom types are allowed — but the question asks for the STANDARD way, which is built-in data types.
 
 </details>
 
@@ -722,9 +981,16 @@
 
 **Answer:** 2. By using the case or if-then-else statements
 
-**Explanation:**
+**What this question is asking:** How combinational logic is described in VHDL.
 
-* Combinational logic in VHDL can be designed using conditional statements, such as case or if-then-else statements. These statements allow the designer to specify the behavior of the logic based on the input conditions, ensuring that the output is computed correctly.
+**The one fact/formula you need:** Combinational logic (output depends ONLY on current inputs) is described with conditional statements — if-then-else and case — inside a process.
+
+**Steps:**
+1. Gate-level primitives work but are not the VHDL design style asked about.
+2. FSMs/state machines describe SEQUENTIAL logic (clock + memory) — wrong category.
+3. case / if-then-else → option 2.
+
+**Trap:** State machines are for sequential circuits; combinational = pure conditional statements, no memory.
 
 </details>
 
@@ -741,9 +1007,16 @@
 
 **Answer:** 1. By using pipelines, such as pipeline stages or pipeline registers
 
-**Explanation:**
+**What this question is asking:** How pipelining is done in VHDL.
 
-* Pipelining in VHDL can be implemented by dividing the logic into multiple stages, with each stage separated by pipeline registers. This allows the system to process multiple instructions simultaneously, improving throughput and performance.
+**The one fact/formula you need:** Pipelining = split the logic into stages separated by REGISTERS; each clock tick advances every stage one step → more items in flight → higher throughput.
+
+**Steps:**
+1. Divide logic into pipeline stages.
+2. Insert pipeline registers between stages.
+3. Option 1.
+
+**Trap:** Pipelining raises THROUGHPUT (items per second), not the speed of any single item.
 
 </details>
 
@@ -760,9 +1033,16 @@
 
 **Answer:** 2. To provide a platform for running applications and managing computer hardware
 
-**Explanation:**
+**What this question is asking:** The operating system's main function.
 
-* The operating system (OS) is the core software that manages computer hardware and provides a platform for running applications. It handles tasks such as memory management, process scheduling, file system management, and device control, ensuring that the computer operates efficiently and securely.
+**The one fact/formula you need:** OS = the resource manager and platform: it manages hardware (CPU, memory, devices, files) and provides the environment applications run in.
+
+**Steps:**
+1. A user interface is ONE feature (option 1), not the main function.
+2. Text editing and games are applications (options 3, 4).
+3. Platform + hardware management → option 2.
+
+**Trap:** The OS is the manager every application runs UNDER — it is not itself an application.
 
 </details>
 
@@ -779,9 +1059,16 @@
 
 **Answer:** 1. A task is a single instance of a program, a process is a collection of tasks, and a thread is a single path of execution within a process
 
-**Explanation:**
+**What this question is asking:** How task, process and thread relate.
 
-* A task is a single instance of a program, a process is a collection of tasks, and a thread is a single path of execution within a process. Threads allow a process to perform multiple tasks concurrently, improving efficiency and responsiveness.
+**The one fact/formula you need:** Standard hierarchy: a process = a running program with its own memory; a thread = ONE path of execution inside a process; several threads run concurrently in one process.
+
+**Steps:**
+1. The keyed option (1): task = single program instance, process = collection of tasks, thread = single execution path within a process.
+2. The durable core to remember: THREADS live INSIDE processes and enable concurrency.
+3. Keep the keyed answer; terminology varies between books and OSes.
+
+**Trap:** Definitions of "task" differ across books — anchor on the one constant: a thread is an execution path inside a process.
 
 </details>
 
@@ -798,9 +1085,16 @@
 
 **Answer:** 1. Multiprocessing refers to the use of multiple processors to run multiple tasks, while multitasking refers to the ability of an operating system to run multiple tasks simultaneously
 
-**Explanation:**
+**What this question is asking:** How multiprocessing differs from multitasking.
 
-* Multiprocessing refers to the use of multiple processors to run multiple tasks simultaneously, improving performance and throughput. Multitasking refers to the ability of an operating system to run multiple tasks concurrently on a single processor, allowing the system to switch between tasks quickly and efficiently.
+**The one fact/formula you need:** Multiprocessing = using MULTIPLE real processors. Multitasking = ONE CPU switching rapidly between tasks (concurrency by time-slicing).
+
+**Steps:**
+1. "Multi-PROCESSING" = multiple processors working in parallel.
+2. "Multi-TASKING" = many tasks sharing one CPU via fast switching.
+3. Option 1.
+
+**Trap:** Multitasking on one CPU is an ILLUSION of simultaneity — tasks alternate, they do not run in parallel.
 
 </details>
 
@@ -817,9 +1111,16 @@
 
 **Answer:** 1. To determine which tasks should be run next and allocate resources accordingly
 
-**Explanation:**
+**What this question is asking:** What task scheduling does.
 
-* Task scheduling in an operating system determines which tasks should be run next and allocates resources such as CPU time, memory, and I/O devices accordingly. This ensures that the system operates efficiently and that all tasks are completed in a timely manner.
+**The one fact/formula you need:** The scheduler picks WHICH task runs next and allocates CPU time, memory and I/O among tasks.
+
+**Steps:**
+1. Not disk management (option 2), power (option 3) or graphics (option 4).
+2. It decides the running order and hands out resources.
+3. Option 1.
+
+**Trap:** Scheduling is about WHO RUNS WHEN — fairness and responsiveness are its goals.
 
 </details>
 
@@ -836,9 +1137,16 @@
 
 **Answer:** 1. To coordinate the actions of multiple tasks to ensure that they work together effectively
 
-**Explanation:**
+**What this question is asking:** Why tasks need synchronization.
 
-* Task synchronization in an operating system ensures that multiple tasks can coordinate their actions and avoid conflicts when accessing shared resources. This is essential for maintaining data consistency and ensuring that the system operates correctly.
+**The one fact/formula you need:** Task synchronization = coordinating tasks that share data so they never corrupt it (locks, semaphores, mutexes).
+
+**Steps:**
+1. Two tasks writing the same shared data without coordination → conflict.
+2. Synchronization orders their access.
+3. Option 1.
+
+**Trap:** Same idea as processor synchronization (Q83) — identical mechanism, different scale: tasks instead of CPUs.
 
 </details>
 
@@ -855,9 +1163,16 @@
 
 **Answer:** 1. To provide a standard and consistent interface between the operating system and hardware devices
 
-**Explanation:**
+**What this question is asking:** What a device driver does.
 
-* A device driver is a software component that allows the operating system to communicate with hardware devices. It provides a standard and consistent interface for the operating system to interact with the hardware, ensuring that the system can access and control the device correctly.
+**The one fact/formula you need:** A device driver = a software layer that translates generic OS requests into the specific commands a hardware device understands — hiding hardware details from the OS.
+
+**Steps:**
+1. Security (option 2), speed (option 3) and user-friendliness (option 4) are not its main job.
+2. It provides a standard, consistent interface between OS and device.
+3. Option 1.
+
+**Trap:** The driver is a TRANSLATOR between generic OS calls and device-specific commands.
 
 </details>
 
@@ -874,9 +1189,16 @@
 
 **Answer:** 1. An open-loop control system does not use feedback to control the output, while a closed-loop control system uses feedback to control the output
 
-**Explanation:**
+**What this question is asking:** How open-loop and closed-loop control differ.
 
-* An open-loop control system does not use feedback to control the output, meaning it does not adjust its operation based on the output. A closed-loop control system uses feedback to monitor the output and adjust its operation to achieve the desired result, making it more accurate and reliable.
+**The one fact/formula you need:** Open-loop = NO feedback — output is never measured or corrected (toaster on a timer). Closed-loop = measures output and adjusts (AC with thermostat).
+
+**Steps:**
+1. The defining difference is the PRESENCE of feedback.
+2. Open = none; closed = yes, continuously correcting.
+3. Option 1.
+
+**Trap:** Option 2 swaps the definitions — feedback is exactly why closed-loop is more accurate.
 
 </details>
 
@@ -893,9 +1215,16 @@
 
 **Answer:** 1. To regulate the behavior of tasks and processes, and to manage the allocation of resources
 
-**Explanation:**
+**What this question is asking:** What "control" means in an operating system.
 
-* Control in an operating system involves regulating the behavior of tasks and processes, managing the allocation of resources such as CPU time, memory, and I/O devices, and ensuring that the system operates efficiently and securely.
+**The one fact/formula you need:** OS control = regulating tasks/processes and allocating resources (CPU time, memory, devices) so the system runs efficiently and safely.
+
+**Steps:**
+1. Not disk storage (option 2), power (option 3) or graphics (option 4).
+2. Control = regulation + resource allocation.
+3. Option 1.
+
+**Trap:** Control is the OS's MANAGEMENT umbrella — scheduling, synchronization and protection all live under it.
 
 </details>
 
@@ -911,9 +1240,16 @@
 
 **Answer:** 1. A feature that enables an operating system to run more applications than the available physical memory by temporarily transferring data to a hard disk
 
-**Explanation:**
+**What this question is asking:** What virtual memory is.
 
-* Virtual memory is a memory management technique that uses a combination of hardware and software to provide the illusion of a larger memory space than is physically available. It allows the system to use secondary storage (like a hard disk) as an extension of main memory, enabling the execution of programs that require more memory than is physically available.
+**The one fact/formula you need:** Virtual memory = using the HARD DISK as an extension of RAM: inactive pages are swapped out to disk, active pages swapped back in.
+
+**Steps:**
+1. The swap destination is the local hard disk — not cloud (option 2) or network storage (option 3).
+2. This lets programs larger than physical RAM run.
+3. Option 1.
+
+**Trap:** Virtual memory swaps to LOCAL disk — cloud/network storage is a different (distributed) concept.
 
 </details>
 
@@ -930,9 +1266,16 @@
 
 **Answer:** 1. To reduce the access time for frequently accessed data
 
-**Explanation:**
+**What this question is asking:** What cache memory aims to achieve.
 
-* The main goal of cache memory is to reduce the access time for frequently accessed data by storing it in a small, fast memory that is closer to the CPU. This improves system performance by reducing the time needed to access data from the main memory.
+**The one fact/formula you need:** Cache's goal = REDUCE average access time by keeping frequently used data in fast memory close to the CPU.
+
+**Steps:**
+1. Increasing access time (option 2) is the opposite of a goal.
+2. Low-cost/high-capacity bulk storage is secondary memory's domain (options 3, 4).
+3. Reduce access time for frequent data → option 1.
+
+**Trap:** Cache trades capacity for speed — small and fast, never big and slow.
 
 </details>
 
@@ -949,8 +1292,15 @@
 
 **Answer:** 1. To control the flow of data and instructions in the computer system
 
-**Explanation:**
+**What this question is asking:** What the control unit does.
 
-* The control unit (CU) is a part of the CPU that directs the operation of the processor. It controls the flow of data and instructions between the CPU and other components, such as memory and input/output devices, ensuring that the system operates correctly and efficiently.
+**The one fact/formula you need:** The CU (control unit) DIRECTS the processor: fetches and decodes instructions and steers data flow between CPU, memory and I/O. It performs no arithmetic.
+
+**Steps:**
+1. Storing data = memory; arithmetic = ALU; display = output device.
+2. The CU decides what happens when and routes data/instructions.
+3. Control the flow → option 1.
+
+**Trap:** The CU is the conductor — it tells every component when to act, but computes nothing itself.
 
 </details>

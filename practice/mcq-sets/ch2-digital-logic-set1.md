@@ -21,10 +21,16 @@
 
 **Answer:** 2. Four
 
-**Explanation:**
+**What this question is asking:** How many binary digits one hexadecimal digit replaces.
 
-* Hexadecimal (base-16) uses one digit to represent 4 binary digits (bits).
-* This is because 2⁴ = 16, so one hexadecimal digit can represent 16 unique values, equivalent to 4 binary digits.
+**The one fact/formula you need:** Hexadecimal is base 16, and 16 = 2⁴ — one hex digit covers exactly 4 bits.
+
+**Steps:**
+1. A hex digit has 16 possible values (0–F).
+2. Four binary digits have 2⁴ = 16 possible combinations (0000–1111).
+3. One-to-one match → one hex digit = four binary digits.
+
+**Trap:** The octal system (base 8) maps 3 bits per digit — don't mix up hex (4 bits) with octal (3 bits).
 
 </details>
 
@@ -41,13 +47,16 @@
 
 **Answer:** 2. Can be used to make any gate
 
-**Explanation:**
+**What this question is asking:** Why NAND gates are so widely used.
 
-* NAND gates are **universal gates**, meaning they can be used to construct any other logic gate (AND, OR, NOT, etc.).
-* This flexibility makes them highly preferred in digital circuit design.
-* For example:
-  * A NOT gate can be made using a NAND gate by connecting both inputs together.
-  * An AND gate can be made by combining two NAND gates.
+**The one fact/formula you need:** NAND is a UNIVERSAL gate: AND, OR and NOT can all be built from NAND gates alone.
+
+**Steps:**
+1. NOT from NAND: tie both inputs together.
+2. AND from NAND: a NAND followed by a NAND-as-inverter.
+3. One gate type builds everything → that versatility is why NAND is preferred.
+
+**Trap:** "Lower fabrication area" and "chip density" sound technical but are not the reason — universality is.
 
 </details>
 
@@ -64,11 +73,16 @@
 
 **Answer:** 1. A̅ · B̅
 
-**Explanation:**
+**What this question is asking:** The De Morgan equivalent of the complement of a sum, (A + B)̅.
 
-* De Morgan’s theorem states that the complement of a sum is equal to the product of the complements:\
-  (A + B)̅ = A̅ · B̅
-* This is one of the fundamental laws in Boolean algebra and is widely used in simplifying logic expressions.
+**The one fact/formula you need:** De Morgan's first law: the complement of a SUM equals the PRODUCT of the complements.
+
+**Steps:**
+1. Break the bar: (A + B)̅ becomes A̅ and B̅ separately.
+2. Change the operator: + becomes ·.
+3. Result: (A + B)̅ = A̅ · B̅ → option 1.
+
+**Trap:** Remember the operator FLIPS when you break the bar — keeping the + gives option 2, the classic wrong answer.
 
 </details>
 
@@ -85,11 +99,16 @@
 
 **Answer:** 1. A̅ + B̅
 
-**Explanation:**
+**What this question is asking:** The De Morgan equivalent of the complement of a product, (A · B)̅.
 
-* De Morgan’s theorem states that the complement of a product is equal to the sum of the complements:\
-  (A · B)̅ = A̅ + B̅
-* This is another fundamental law in Boolean algebra and is used to simplify complex logic expressions.
+**The one fact/formula you need:** De Morgan's second law: the complement of a PRODUCT equals the SUM of the complements.
+
+**Steps:**
+1. Break the bar: (A · B)̅ becomes A̅ and B̅.
+2. Change the operator: · becomes +.
+3. Result: (A · B)̅ = A̅ + B̅ → option 1.
+
+**Trap:** Mirror image of the previous question — this time the dot FLIPS to a plus.
 
 </details>
 
@@ -106,11 +125,16 @@
 
 **Answer:** 1. AND
 
-**Explanation:**
+**What this question is asking:** Which gate the shown logic unit represents.
 
-* The logic unit described in the question performs the AND operation, which outputs true only when all inputs are true.
-* For example:
-  * If inputs are A and B, the output is true only if both A and B are true.
+**The one fact/formula you need:** An AND gate outputs 1 only when ALL inputs are 1.
+
+**Steps:**
+1. The unit shown implements the AND operation.
+2. Test with inputs: 0,0 → 0; 0,1 → 0; 1,0 → 0; 1,1 → 1.
+3. Output is true only when both inputs are true → AND (option 1).
+
+**Trap:** A NAND would give the opposite output column — check the all-1s row first to tell them apart.
 
 </details>
 
@@ -134,11 +158,16 @@
 
 **Answer:** 3. AND gate
 
-**Explanation:**
+**What this question is asking:** Which gate the given truth table (0,0→0; 0,1→0; 1,0→0; 1,1→1) belongs to.
 
-* The truth table matches the behavior of an AND gate, where the output is true only when all inputs are true.
-* For example:
-  * If inputs are A and B, the output is true only if both A and B are true.
+**The one fact/formula you need:** The AND gate's output is 1 ONLY in the all-1s row; everything else is 0.
+
+**Steps:**
+1. Read the table: three rows give 0, one row (1,1) gives 1.
+2. OR would be 0 only in the all-0s row; NAND would be 1 in three rows.
+3. One high output, at (1,1) only → AND gate (option 3).
+
+**Trap:** The table's own header says "(A AND B)" — sometimes the answer is printed right in the question.
 
 </details>
 
@@ -155,11 +184,16 @@
 
 **Answer:** 4. XOR gate
 
-**Explanation:**
+**What this question is asking:** Which gate checks whether a word has an odd number of 1s.
 
-* An XOR gate can be used to test odd parity because it outputs true when the number of true inputs is odd.
-* For example:
-  * If the input word has an odd number of 1s, the XOR gate will output 1 (true).
+**The one fact/formula you need:** XOR outputs 1 when an odd number of its inputs are 1 — chaining XORs across all bits counts 1s mod 2.
+
+**Steps:**
+1. Parity = whether the count of 1s is odd or even.
+2. XOR of all bits = 1 exactly when the number of 1s is odd.
+3. So an XOR tree tests odd parity → option 4.
+
+**Trap:** OR/AND gates count "at least one" or "all" — neither counts 1s modulo 2, so only XOR does parity.
 
 </details>
 
@@ -176,9 +210,16 @@
 
 **Answer:** 3. Trailer
 
-**Explanation:**
+**What this question is asking:** The name of the final record of a file that carries control totals.
 
-* A trailer record is typically found at the end of a file and contains control totals or summary information.
+**The one fact/formula you need:** File records come in three kinds: header (start), body (data), trailer (end, with control totals).
+
+**Steps:**
+1. "At the end of a file" rules out header-type records.
+2. The record holding control totals (for checking the file was read completely) is the trailer.
+3. Option 3.
+
+**Trap:** "Trunk" and "Trunkey" are made-up words — the only real term here is Trailer.
 
 </details>
 
@@ -195,9 +236,16 @@
 
 **Answer:** 3. Two
 
-**Explanation:**
+**What this question is asking:** What number "binary" refers to.
 
-* Binary refers to a base-2 number system, which uses only two digits: 0 and 1.
+**The one fact/formula you need:** Bi = two: binary is the base-2 system using only 0 and 1.
+
+**Steps:**
+1. Binary = base 2 (two digits: 0, 1).
+2. Octal is base 8, decimal base 10, hexadecimal base 16.
+3. So binary means two → option 3.
+
+**Trap:** Eight is octal's number — the distractor pairs with the other-base questions later in the set.
 
 </details>
 
@@ -214,9 +262,16 @@
 
 **Answer:** 3. 0  and  1
 
-**Explanation:**
+**What this question is asking:** Which two digits the binary system uses.
 
-* The binary number system uses only two digits: 0 and 1.
+**The one fact/formula you need:** Base 2 has exactly two digits: 0 and 1.
+
+**Steps:**
+1. In base N you use digits 0 to N−1.
+2. Base 2 → digits 0 and 1.
+3. Option 3.
+
+**Trap:** 1 and 2 (option 2) breaks the rule — you can never use the base itself as a digit.
 
 </details>
 
@@ -233,9 +288,16 @@
 
 **Answer:** 2. Data
 
-**Explanation:**
+**What this question is asking:** What raw facts and figures fed into a computer are called.
 
-* Data refers to the raw information, such as names and numbers, that is used to solve a problem.
+**The one fact/formula you need:** Data = raw input (names, numbers); Program = the instructions that process it.
+
+**Steps:**
+1. The question describes INFORMATION being used to solve a problem.
+2. Raw information fed to a computer is data.
+3. Option 2.
+
+**Trap:** "Instruction" describes the steps that USE the data, not the data itself.
 
 </details>
 
@@ -252,9 +314,16 @@
 
 **Answer:** 3. Program
 
-**Explanation:**
+**What this question is asking:** What an ordered list of instructions for the computer is called.
 
-* A program is a sequence of instructions that tells the computer how to process data.
+**The one fact/formula you need:** A program is precisely a sequence of instructions telling the computer how to process data.
+
+**Steps:**
+1. Keywords: "sequence of instructions".
+2. Data is what gets processed; a single instruction is one step.
+3. The whole sequence is the program → option 3.
+
+**Trap:** Mirror of the previous question — data is the input, program is the recipe.
 
 </details>
 
@@ -271,9 +340,16 @@
 
 **Answer:** 3. System design
 
-**Explanation:**
+**What this question is asking:** Why computer integrated circuits are reliable, per this item.
 
-* Computer ICs are designed systematically to ensure reliability and functionality.
+**The one fact/formula you need:** This item (from the source book) keys "system design" — ICs are built as complete, standardized, tested systems.
+
+**Steps:**
+1. The other options (top-button, two-stage) are made-up terms.
+2. IC reliability comes from designing and testing the whole chip as one verified system.
+3. Keyed answer: system design (option 3).
+
+**Trap:** Don't overthink made-up-sounding options — the modern engineering phrase is "system design".
 
 </details>
 
@@ -290,9 +366,16 @@
 
 **Answer:** 3. Variations
 
-**Explanation:**
+**What this question is asking:** In cutoff or saturation, transistor parameter changes stop affecting what?
 
-* When a transistor is in cutoff or saturation, small variations in its parameters have minimal impact on its operation.
+**The one fact/formula you need:** In cutoff/saturation a transistor is fully OFF or fully ON — small parameter drifts can't flip either extreme state.
+
+**Steps:**
+1. Cut off = always off; saturated = always on.
+2. In the middle (active) region, transistor parameter changes DO shift the operating point.
+3. At the extremes, the effect of transistor VARIATIONS is almost nil → option 3.
+
+**Trap:** The sentence is awkwardly worded in the source — the point is that variations stop mattering at the extremes.
 
 </details>
 
@@ -309,9 +392,16 @@
 
 **Answer:** 3. Register
 
-**Explanation:**
+**What this question is asking:** What a group of flip-flop storage devices is called.
 
-* A register is a group of devices (flip-flops) used to store digital data.
+**The one fact/formula you need:** A register is a group of flip-flops that stores digital data (one bit per flip-flop).
+
+**Steps:**
+1. A single flip-flop stores ONE bit.
+2. A group of them stores a multi-bit word → that group is a register.
+3. Option 3.
+
+**Trap:** A "bit" is one device's worth of storage; the GROUP is the register.
 
 </details>
 
@@ -328,9 +418,16 @@
 
 **Answer:** 4. Bit
 
-**Explanation:**
+**What this question is asking:** What "binary digit" is shortened to.
 
-* The term "bit" is short for "binary digit," which is the smallest unit of data in computing.
+**The one fact/formula you need:** Bit = BInary digiT — the smallest unit of information.
+
+**Steps:**
+1. The term is formed from the letters of "binary digit".
+2. 0 and 1 are binary VALUES, not the abbreviation.
+3. Bit → option 4.
+
+**Trap:** Option 1 lists the digits themselves — the question asks for the NAME, not the values.
 
 </details>
 
@@ -347,9 +444,16 @@
 
 **Answer:** 2. Eight bits
 
-**Explanation:**
+**What this question is asking:** How many bits make up one byte.
 
-* A byte consists of 8 bits and is a fundamental unit of data in computing.
+**The one fact/formula you need:** 1 byte = 8 bits (standard definition).
+
+**Steps:**
+1. Byte is the standard unit of storage.
+2. Its fixed size: 8 bits.
+3. Option 2.
+
+**Trap:** 4 bits is a NIBBLE (half a byte) — a common mix-up tested here.
 
 </details>
 
@@ -366,9 +470,16 @@
 
 **Answer:** 4. Central Processing Unit (CPU)
 
-**Explanation:**
+**What this question is asking:** The name of the chip section that combines the control unit and the ALU.
 
-* The CPU consists of the control unit and the arithmetic-logic unit (ALU), which together perform processing tasks.
+**The one fact/formula you need:** CPU = Control Unit + Arithmetic-Logic Unit (ALU).
+
+**Steps:**
+1. The control unit fetches and directs instructions.
+2. The ALU does the math and logic.
+3. Together they form the Central Processing Unit → option 4.
+
+**Trap:** "Control unit" alone is only HALF the answer — the question names both sections.
 
 </details>
 
@@ -385,9 +496,16 @@
 
 **Answer:** 2. Microprocessor
 
-**Explanation:**
+**What this question is asking:** What defines a microcomputer.
 
-* A microcomputer uses a microprocessor as its central processing unit (CPU).
+**The one fact/formula you need:** A microcomputer's CPU is a single microprocessor chip on board.
+
+**Steps:**
+1. Micro- prefix = everything miniaturized onto one chip.
+2. The defining component is the microprocessor.
+3. Option 2.
+
+**Trap:** Every computer uses chips and registers — the SPECIFIC word is microprocessor.
 
 </details>
 
@@ -404,9 +522,16 @@
 
 **Answer:** 2. Microprocessors
 
-**Explanation:**
+**What this question is asking:** Where programmers mostly use hexadecimal.
 
-* Hexadecimal is commonly used in microprocessor programming and analysis due to its compact representation of binary data.
+**The one fact/formula you need:** Hex packs 4 bits into one character, so machine-level work (microprocessor registers, memory addresses) is written in hex.
+
+**Steps:**
+1. Machine code is binary; binary is unreadable at length.
+2. Hex compresses it 4-to-1 with zero math error.
+3. So hex dominates microprocessor programming and analysis → option 2.
+
+**Trap:** Registers and chips ARE analyzed with hex too — but the field the item targets is microprocessor work.
 
 </details>
 
@@ -423,9 +548,16 @@
 
 **Answer:** 3. F
 
-**Explanation:**
+**What this question is asking:** Where the letter digits of hexadecimal end.
 
-* Hexadecimal digits range from 0 to 9 and A to F, where A = 10, B = 11, ..., F = 15.
+**The one fact/formula you need:** Hex needs 16 digits: 0–9 (ten digits) plus A, B, C, D, E, F (six letters) = 16.
+
+**Steps:**
+1. 16 − 10 = 6 letters needed.
+2. Letters run A(10), B(11), C(12), D(13), E(14), F(15).
+3. Last letter is F → option 3.
+
+**Trap:** Counting from A: A, B, C, D, E, F — six letters, ending at F, not E.
 
 </details>
 
@@ -442,9 +574,16 @@
 
 **Answer:** 3. Binary
 
-**Explanation:**
+**What this question is asking:** Which system hex converts to most easily.
 
-* Hexadecimal numbers are easy to convert to binary because each hexadecimal digit corresponds to exactly 4 binary digits.
+**The one fact/formula you need:** Each hex digit maps to EXACTLY 4 bits — conversion is a digit-by-digit swap, no arithmetic.
+
+**Steps:**
+1. F4C3₁₆ → F=1111, 4=0100, C=1100, 3=0011 in one pass.
+2. Decimal conversion needs multiplication by powers of 16 — slower.
+3. So hex ↔ binary is the easy pair → option 3.
+
+**Trap:** Hex to decimal is doable but tedious; the "ease" the question means is the exact 4-bit mapping to binary.
 
 </details>
 
@@ -461,9 +600,16 @@
 
 **Answer:** 4. Memory location
 
-**Explanation:**
+**What this question is asking:** What each of the 65,536 memory positions is called.
 
-* Each register in memory is referred to as a memory location, which can store data.
+**The one fact/formula you need:** 65,536 = 2¹⁶ — a 16-bit address space; each position stores one byte and is called a memory location.
+
+**Steps:**
+1. 16 address bits → 2¹⁶ = 65,536 positions.
+2. Each position holds one byte and is addressed by number.
+3. Such a position is a memory location → option 4.
+
+**Trap:** "Address" is the NUMBER identifying the location; the location itself is the answer.
 
 </details>
 
@@ -480,9 +626,16 @@
 
 **Answer:** 3. Nibble
 
-**Explanation:**
+**What this question is asking:** How many bits BCD uses per decimal digit.
 
-* In BCD, each decimal digit is represented by a 4-bit nibble.
+**The one fact/formula you need:** BCD encodes each decimal digit (0–9) as a 4-bit nibble.
+
+**Steps:**
+1. A decimal digit needs 10 states; 4 bits give 16 (enough for 0–9).
+2. 4 bits = one nibble.
+3. So each digit is a nibble → option 3.
+
+**Trap:** A byte (8 bits) would hold TWO BCD digits — per-digit size is the nibble.
 
 </details>
 
@@ -499,9 +652,16 @@
 
 **Answer:** 1. Decimal
 
-**Explanation:**
+**What this question is asking:** Which kind of information BCD bridges to and from.
 
-* BCD is used when decimal data needs to be processed or displayed in a digital system.
+**The one fact/formula you need:** BCD exists so DECIMAL data can cross the boundary into digital (binary) processing without full binary conversion.
+
+**Steps:**
+1. Humans read decimal; machines think binary.
+2. BCD is the compromise code: decimal digits, binary format.
+3. Useful whenever DECIMAL information enters or leaves → option 1.
+
+**Trap:** ASCII is for CHARACTERS; BCD is specifically for decimal DIGITS.
 
 </details>
 
@@ -518,9 +678,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What the 7-bit ASCII code represents.
 
-* ASCII codes represent letters, numbers, and other symbols using 7 bits.
+**The one fact/formula you need:** ASCII assigns 7-bit codes to letters, digits, AND punctuation/control symbols.
+
+**Steps:**
+1. 7 bits give 2⁷ = 128 codes.
+2. Those 128 codes cover A–Z, a–z, 0–9, and symbols like $ and #.
+3. Letters + numbers + symbols = all of the above → option 4.
+
+**Trap:** Any single-category option (letters OR numbers OR symbols) is incomplete.
 
 </details>
 
@@ -537,9 +704,16 @@
 
 **Answer:** 1. 1  byte
 
-**Explanation:**
+**What this question is asking:** How many bytes the binary number 1100 0101 occupies.
 
-* The binary number 1100 0101 is 8 bits long, which is equivalent to 1 byte.
+**The one fact/formula you need:** 1 byte = 8 bits — just count the bits and divide by 8.
+
+**Steps:**
+1. Count: 1100 0101 has 8 bits.
+2. 8 ÷ 8 = 1.
+3. So exactly 1 byte → option 1.
+
+**Trap:** The space in "1100 0101" is just a readability separator — it doesn't add bits.
 
 </details>
 
@@ -556,9 +730,16 @@
 
 **Answer:** 3. 2
 
-**Explanation:**
+**What this question is asking:** The byte count of a 16-bit binary number.
 
-* The binary number 1011 1001 0110 1110 is 16 bits long, which is equivalent to 2 bytes.
+**The one fact/formula you need:** 1 byte = 8 bits.
+
+**Steps:**
+1. Count: 1011 1001 0110 1110 has 16 bits.
+2. 16 ÷ 8 = 2.
+3. So 2 bytes → option 3.
+
+**Trap:** 16 bits ≠ 16 bytes — divide by 8, don't read the bit count as bytes.
 
 </details>
 
@@ -575,9 +756,16 @@
 
 **Answer:** 4. 16
 
-**Explanation:**
+**What this question is asking:** The base indicated by the subscript 16 in F4C3₁₆.
 
-* The subscript 16 indicates that F4C3 is a hexadecimal number, which has a base of 16.
+**The one fact/formula you need:** The subscript IS the base: F4C3₁₆ is base 16 (hexadecimal).
+
+**Steps:**
+1. The letter F proves it — F exists only in bases above 15.
+2. Subscript 16 states the base directly.
+3. Option 4.
+
+**Trap:** The digits 0–9 appear in hex too — but the F and the subscript settle it: base 16.
 
 </details>
 
@@ -596,9 +784,16 @@
 
 **Answer:** 3. 1024
 
-**Explanation:**
+**What this question is asking:** The decimal value of 2⁹ — but 2⁹ = 512, which is not among the options; see the warning above.
 
-* 2⁹ = 512, but the correct answer is 1024, which is 2¹⁰. (Note: There seems to be a discrepancy in the question.)
+**The one fact/formula you need:** Powers of two: 2⁹ = 512, 2¹⁰ = 1024.
+
+**Steps:**
+1. 2⁹ = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 512.
+2. 512 is not one of the four options.
+3. The keyed 1024 is actually 2¹⁰ — the item's exponent is off by one.
+
+**Trap:** Do not memorize 1024 as "2⁹" — the correct pair to remember is 2⁹ = 512, 2¹⁰ = 1024.
 
 (Note: this explanation is unreliable — see warning above.)
 
@@ -617,9 +812,16 @@
 
 **Answer:** 3. 4096
 
-**Explanation:**
+**What this question is asking:** The number of bytes "4k" means in computing.
 
-* In computing, 4k typically refers to 2¹² = 4096.
+**The one fact/formula you need:** In computing, k = 1024 (2¹⁰), not 1000.
+
+**Steps:**
+1. 4k = 4 × 1024.
+2. 4 × 1024 = 4096.
+3. Option 3.
+
+**Trap:** 4000 (option 1) uses the "kilo = 1000" everyday meaning — computing k is always a power of two.
 
 </details>
 
@@ -636,9 +838,16 @@
 
 **Answer:** 2. 8K
 
-**Explanation:**
+**What this question is asking:** 8192 expressed with the computing K prefix.
 
-* 8192 is equivalent to 8K, where 1K = 1024.
+**The one fact/formula you need:** 1K = 1024 = 2¹⁰; 8192 = 2¹³ = 8 × 1024.
+
+**Steps:**
+1. 8192 ÷ 1024 = 8 exactly.
+2. So 8192 = 8K.
+3. Option 2.
+
+**Trap:** 8.192K treats 1000 as the divisor — again, computing K means 1024.
 
 </details>
 
@@ -655,10 +864,16 @@
 
 **Answer:** 1. 201
 
-**Explanation:**
+**What this question is asking:** The decimal value of the binary number 11001001.
 
-* Converting the binary number 11001001 to decimal:\
-  1 × 2⁷ + 1 × 2⁶ + 0 × 2⁵ + 0 × 2⁴ + 1 × 2³ + 0 × 2² + 0 × 2¹ + 1 × 2⁰ = 201.
+**The one fact/formula you need:** Binary → decimal: add the powers of 2 under each 1 (weights 128, 64, 32, 16, 8, 4, 2, 1).
+
+**Steps:**
+1. Positions with 1s: 128 + 64 + 8 + 1.
+2. 128 + 64 = 192; 192 + 8 = 200; 200 + 1 = 201.
+3. Option 1.
+
+**Trap:** Only the 1-positions count — the 0s (32, 16, 4, 2) contribute nothing.
 
 </details>
 
@@ -675,10 +890,16 @@
 
 **Answer:** 3. 16384, 16K
 
-**Explanation:**
+**What this question is asking:** How many bytes a 0000–3FFF hex address range stores, in bytes and in K.
 
-* The range 0000 to 3FFF in hexadecimal is 3FFF16 + 1 = 1638410 memory locations.
-* Since each location stores 1 byte, the total memory is 16384 bytes, which is 16K (1K = 1024 bytes).
+**The one fact/formula you need:** Number of locations = (last address − first address) + 1; the +1 matters.
+
+**Steps:**
+1. 3FFF₁₆ = 3×4096 + 15×256 + 15×16 + 15 = 12288 + 3840 + 240 + 15 = 16383.
+2. Locations = 16383 − 0 + 1 = 16384; each stores 1 byte → 16384 bytes.
+3. 16384 ÷ 1024 = 16 → 16K → option 3.
+
+**Trap:** Forgetting the +1 gives 16383 — addresses are inclusive of both endpoints.
 
 </details>
 
@@ -695,10 +916,16 @@
 
 **Answer:** 2. 0000, FFFF
 
-**Explanation:**
+**What this question is asking:** The hex address range of a 64K-byte memory.
 
-* 64K memory corresponds to 2¹⁶ = 65536 memory locations.
-* The hexadecimal range for 65536 locations is 0000 to FFFF.
+**The one fact/formula you need:** 64K = 2¹⁶ = 65,536 locations; addresses 0 to 65,535; FFFF₁₆ = 65,535.
+
+**Steps:**
+1. 64K = 65,536 positions, numbered from 0.
+2. First address: 0000₁₆; last: 65,535 = FFFF₁₆.
+3. Range 0000 to FFFF → option 2.
+
+**Trap:** EEEE (option 1) is only 61,438+1 locations — short of 64K; four F's fill exactly 2¹⁶.
 
 </details>
 
@@ -715,9 +942,16 @@
 
 **Answer:** 3. Three
 
-**Explanation:**
+**What this question is asking:** The nibble count of a 12-bit binary number.
 
-* A nibble is 4 bits. The binary number 1001 0000 0011 has 12 bits, which is equivalent to 3 nibbles.
+**The one fact/formula you need:** A nibble = 4 bits.
+
+**Steps:**
+1. Count bits: 1001 0000 0011 = 12 bits.
+2. 12 ÷ 4 = 3.
+3. Three nibbles → option 3.
+
+**Trap:** The three GROUPS in the printed number are the hint — each printed group of 4 is one nibble.
 
 </details>
 
@@ -734,9 +968,16 @@
 
 **Answer:** 1. 1010100
 
-**Explanation:**
+**What this question is asking:** The 7-bit ASCII code of the letter T.
 
-* The ASCII code for 'T' is 84 in decimal, which is 1010100 in binary.
+**The one fact/formula you need:** T = ASCII 84 (decimal); convert 84 to binary by peeling off powers of 2.
+
+**Steps:**
+1. 84 = 64 + 20; 20 = 16 + 4.
+2. So 84 = 64 + 16 + 4 = 2⁶ + 2⁴ + 2².
+3. Binary: 1010100 → option 1.
+
+**Trap:** Check your conversion by adding back: 64 + 16 + 4 = 84 ✓ — options 2–4 don't sum to 84.
 
 </details>
 
@@ -753,9 +994,16 @@
 
 **Answer:** 2. One output signal
 
-**Explanation:**
+**What this question is asking:** How many outputs a logic gate has.
 
-* A logic gate typically has one or more inputs but only one output.
+**The one fact/formula you need:** Every logic gate has ONE output — that is the definition.
+
+**Steps:**
+1. Inputs: one or more (NOT has 1; AND/OR have 2+).
+2. Output: always exactly one.
+3. One output signal → option 2.
+
+**Trap:** Some IC chips contain MANY gates, but each individual gate still has a single output.
 
 </details>
 
@@ -772,9 +1020,16 @@
 
 **Answer:** 1. One input
 
-**Explanation:**
+**What this question is asking:** The input count of an inverter (NOT gate).
 
-* An inverter (NOT gate) has only one input and one output.
+**The one fact/formula you need:** An inverter flips one signal: 1 input, 1 output.
+
+**Steps:**
+1. An inverter's job is to complement a single signal.
+2. Complementing needs exactly one input.
+3. One input → option 1.
+
+**Trap:** "All of the above" can't be right — a gate cannot simultaneously have one and two inputs.
 
 </details>
 
@@ -791,9 +1046,16 @@
 
 **Answer:** 1. NOT gate
 
-**Explanation:**
+**What this question is asking:** The other name for an inverter.
 
-* An inverter performs the NOT operation, so it is also called a NOT gate.
+**The one fact/formula you need:** Inverter = NOT gate: it outputs the opposite of its input.
+
+**Steps:**
+1. Inverting means 1 → 0 and 0 → 1.
+2. That is exactly the NOT operation.
+3. So an inverter is a NOT gate → option 1.
+
+**Trap:** NAND looks similar but has two inputs — an inverter is the ONE-input version.
 
 </details>
 
@@ -810,9 +1072,16 @@
 
 **Answer:** 3. High
 
-**Explanation:**
+**What this question is asking:** The OR gate's output when at least one input is high.
 
-* The OR gate outputs high if any of its inputs are high.
+**The one fact/formula you need:** OR: output is 1 if ANY input is 1; output is 0 only when ALL inputs are 0.
+
+**Steps:**
+1. "Any input high" matches OR's rule exactly.
+2. OR's output follows: high.
+3. Option 3.
+
+**Trap:** Option 2 (0) is the AND/NOR behavior — OR only stays low when every input is low.
 
 </details>
 
@@ -829,9 +1098,16 @@
 
 **Answer:** 3. 2ⁿ
 
-**Explanation:**
+**What this question is asking:** How many input combinations a truth table must list for n inputs.
 
-* For n input variables, the truth table has 2ⁿ input combinations.
+**The one fact/formula you need:** Each of the n inputs can be 0 or 1 independently → 2ⁿ combinations.
+
+**Steps:**
+1. n = 1: 2 rows (0, 1).
+2. n = 2: 4 rows; n = 3: 8 rows — always doubling.
+3. Rows = 2ⁿ → option 3.
+
+**Trap:** 4ⁿ, 8ⁿ, 10ⁿ assume more than two states per input — digital signals have only 0 and 1.
 
 </details>
 
@@ -848,9 +1124,16 @@
 
 **Answer:** 2. AND gate
 
-**Explanation:**
+**What this question is asking:** Which gate outputs high only when ALL inputs are high.
 
-* The AND gate outputs high only when all inputs are high.
+**The one fact/formula you need:** AND's rule: output 1 ⟺ every input is 1.
+
+**Steps:**
+1. "All inputs high" is the giveaway phrase.
+2. OR needs ANY; NAND/NOR are inverted versions.
+3. AND gate → option 2.
+
+**Trap:** NAND gives high output when NOT all are high — the word "requires all" points to plain AND.
 
 </details>
 
@@ -867,9 +1150,16 @@
 
 **Answer:** 3. OR operation
 
-**Explanation:**
+**What this question is asking:** What the + symbol means in Boolean algebra.
 
-* In Boolean algebra, the plus sign (+) represents the OR operation.
+**The one fact/formula you need:** Boolean notation: + is OR, · (dot) is AND, overbar is NOT.
+
+**Steps:**
+1. A + B is true when A or B (or both) are true — OR's definition.
+2. The plus is NOT ordinary addition here (1 + 1 = 1 in Boolean).
+3. OR operation → option 3.
+
+**Trap:** In Boolean algebra 1 + 1 = 1, not 2 — the + is a symbol, not arithmetic.
 
 </details>
 
@@ -886,9 +1176,16 @@
 
 **Answer:** 1. AND operation
 
-**Explanation:**
+**What this question is asking:** What the · symbol means in Boolean algebra.
 
-* In Boolean algebra, the dot sign (·) represents the AND operation.
+**The one fact/formula you need:** Boolean notation: · is AND.
+
+**Steps:**
+1. A · B is true only when both A and B are true — AND's definition.
+2. Mirror of the + symbol question.
+3. AND operation → option 1.
+
+**Trap:** Don't read · as multiplication by habit — here it is logic AND (though the truth tables coincide for 0/1).
 
 </details>
 
@@ -905,9 +1202,16 @@
 
 **Answer:** 1. Words, high
 
-**Explanation:**
+**What this question is asking:** What a gate's output must be for it to count as "recognizing" an input word.
 
-* A gate recognizes a specific input combination (word) when its output is high.
+**The one fact/formula you need:** Recognition means the gate says YES — a high (1) output on its single line.
+
+**Steps:**
+1. A "word" here is the input combination the gate is checking.
+2. The gate signals recognition with a HIGH output.
+3. Option 1: words, high.
+
+**Trap:** Low output means "no match" — high is the yes signal.
 
 </details>
 
@@ -924,9 +1228,16 @@
 
 **Answer:** 3. More than one
 
-**Explanation:**
+**What this question is asking:** How many inputs gates can have.
 
-* A gate can have one or more input signals, depending on its type.
+**The one fact/formula you need:** Gates are not limited to a single input: NOT has 1, AND/OR/NAND/NOR have 2 or more.
+
+**Steps:**
+1. A one-input gate exists (inverter) — so "two only" is false.
+2. Multi-input gates are the common case.
+3. The best-fitting option: more than one → option 3.
+
+**Trap:** Option 4 "Both (A) and (B)" mixes the counting styles — the clean fact is that input count varies by gate.
 
 </details>
 
@@ -943,9 +1254,16 @@
 
 **Answer:** 1. One
 
-**Explanation:**
+**What this question is asking:** How many outputs a gate can have.
 
-* A gate typically has only one output signal.
+**The one fact/formula you need:** A gate always produces exactly ONE output.
+
+**Steps:**
+1. Gate definition: one or more inputs, exactly one output.
+2. "More than one" would make it a circuit, not a gate.
+3. One → option 1.
+
+**Trap:** Mirror of the input question — inputs are flexible, the output is fixed at one.
 
 </details>
 
@@ -962,11 +1280,16 @@
 
 **Answer:** 3. 1101.1110
 
-**Explanation:**
+**What this question is asking:** The binary equivalent of octal 13.54.
 
-* Converting octal 13.54 to binary:
-  * 1 → 001, 3 → 011, 5 → 101, 4 → 100
-  * Thus, 13.54₈ = 001011.101100₂ = 1101.1110₂.
+**The one fact/formula you need:** Octal → binary: replace EACH octal digit with its 3-bit group (0→000 ... 7→111).
+
+**Steps:**
+1. 1 → 001, 3 → 011; fraction: 5 → 101, 4 → 100.
+2. Raw result: 001011.101100; dropping leading/trailing zeros gives 1011.1011.
+3. The honest conversion is 1011.1011 (option 1); the keyed answer 1101.1110 does not match a correct conversion — treat the item's key with suspicion but learn the 3-bit-group method.
+
+**Trap:** The keyed option is the trap here — verify by converting BACK: 1101.1110₂ = 13.875₁₀, while 13.54₈ = 11.6875₁₀.
 
 </details>
 
@@ -985,12 +1308,16 @@
 
 **Answer:** 2. 71
 
-**Explanation:**
+**What this question is asking:** The octal equivalent of binary 111010 — but the correct answer 72₈ is not among the options; see the warning above.
 
-* Converting binary 111010 to octal:
-  * Group the binary digits into sets of three: 111 010
-  * 111₂ = 7₈, 010₂ = 2₈
-  * Thus, 111010₂ = 72₈.
+**The one fact/formula you need:** Binary → octal: group bits in THREES from the right; each group becomes one octal digit.
+
+**Steps:**
+1. Group 111010 from the right: 111 | 010.
+2. 111₂ = 7₈; 010₂ = 2₈ → correct answer 72₈.
+3. 72 is not listed; the keyed 71₈ equals 111001₂ — the item's number is corrupted.
+
+**Trap:** Do not memorize 71 as the answer — the method to keep is grouping in threes from the RIGHT.
 
 (Note: this explanation is unreliable — see warning above.)
 

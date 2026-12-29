@@ -19,10 +19,16 @@
 
 **Answer:** 4. 1001001
 
-**Explanation:**
+**What this question is asking:** The binary equivalent of decimal 73.
 
-* The binary representation of the decimal number **73** is **1001001**.
-* Therefore, the correct answer is **1001001**.
+**The one fact/formula you need:** Binary = sums of powers of 2; find which powers add to 73.
+
+**Steps:**
+1. Largest power under 73: 64 (2⁶). Remainder: 73 − 64 = 9.
+2. 9 = 8 + 1 (2³ + 2⁰).
+3. So 73 = 64 + 8 + 1 → bits at positions 6, 3, 0: 1001001 → option 4.
+
+**Trap:** Check by adding back: 64 + 8 + 1 = 73 ✓ — option 1 (1010001) is 64+16+1 = 81.
 
 </details>
 
@@ -39,10 +45,16 @@
 
 **Answer:** 4. All the inputs and outputs are complemented
 
-**Explanation:**
+**What this question is asking:** How an AND gate can be made to behave like an OR gate.
 
-* An **AND gate** will function as an **OR gate** if **all inputs and outputs are complemented**.
-* Therefore, the correct answer is **All the inputs and outputs are complemented**.
+**The one fact/formula you need:** De Morgan: complementing ALL inputs AND the output of an AND turns it into an OR (bubbled AND = bubbled OR).
+
+**Steps:**
+1. Complemented inputs: A̅ · B̅.
+2. Complemented output: (A̅ · B̅)̅.
+3. By De Morgan that equals A + B — an OR → option 4.
+
+**Trap:** Complementing only the input or only the output does NOT give OR — both must be bubbled.
 
 </details>
 
@@ -59,11 +71,16 @@
 
 **Answer:** 1. 64
 
-**Explanation:**
+**What this question is asking:** The truth-table row count for a 6-input gate.
 
-* For an OR gate with **6 inputs**, the number of input words in its truth table is:\
-  2⁶ = 64
-* Therefore, the correct answer is **64**.
+**The one fact/formula you need:** n inputs → 2ⁿ input combinations, regardless of gate type.
+
+**Steps:**
+1. n = 6.
+2. 2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64.
+3. Option 1.
+
+**Trap:** The gate type (OR here) is irrelevant to row count — only the number of inputs matters.
 
 </details>
 
@@ -80,10 +97,16 @@
 
 **Answer:** 1. 000000
 
-**Explanation:**
+**What this question is asking:** The single 6-bit input that makes an OR gate output 0.
 
-* The only input word that produces a **0 output** for an OR gate with **6 inputs** is **000000**.
-* Therefore, the correct answer is **000000**.
+**The one fact/formula you need:** OR outputs 0 ONLY when every input is 0.
+
+**Steps:**
+1. OR's low-output rule: all inputs low.
+2. With 6 inputs that word is 000000.
+3. Option 1.
+
+**Trap:** Any word containing even one 1 forces a high output — only the all-zeros word gives 0.
 
 </details>
 
@@ -100,11 +123,16 @@
 
 **Answer:** 4. 128
 
-**Explanation:**
+**What this question is asking:** The truth-table row count for a 7-input gate.
 
-* For an AND gate with **7 inputs**, the number of input words in its truth table is:\
-  2⁷ = 128
-* Therefore, the correct answer is **128**.
+**The one fact/formula you need:** n inputs → 2ⁿ rows.
+
+**Steps:**
+1. n = 7.
+2. 2⁷ = 128.
+3. Option 4.
+
+**Trap:** Doubling from the 6-input case (64 × 2 = 128) is a fast check.
 
 </details>
 
@@ -121,10 +149,16 @@
 
 **Answer:** 4. 1111111
 
-**Explanation:**
+**What this question is asking:** The single 7-bit input that makes an AND gate output 1.
 
-* The only input word that produces a **1 output** for an AND gate with **7 inputs** is **1111111**.
-* Therefore, the correct answer is **1111111**.
+**The one fact/formula you need:** AND outputs 1 ONLY when every input is 1.
+
+**Steps:**
+1. AND's high-output rule: all inputs high.
+2. With 7 inputs: 1111111.
+3. Option 4.
+
+**Trap:** Mirror of the OR question — here the special word is ALL ones instead of all zeros.
 
 </details>
 
@@ -141,10 +175,16 @@
 
 **Answer:** 1. Low
 
-**Explanation:**
+**What this question is asking:** What all NOR inputs must be to get a high output.
 
-* For a **NOR gate**, **all inputs must be LOW** to get a **HIGH output**.
-* Therefore, the correct answer is **Low**.
+**The one fact/formula you need:** NOR = NOT(OR): its output is high ONLY when every input is low.
+
+**Steps:**
+1. OR would be high if any input were high.
+2. NOR inverts that: high output ⟺ all inputs 0.
+3. All inputs must be Low → option 1.
+
+**Trap:** One single high input anywhere kills the output — NOR recognizes only the all-zeros word.
 
 </details>
 
@@ -161,10 +201,16 @@
 
 **Answer:** 2. 0's
 
-**Explanation:**
+**What this question is asking:** Which input word a NOR gate recognizes.
 
-* A **NOR gate** recognizes only the input word whose bits are **0's**.
-* Therefore, the correct answer is **0's**.
+**The one fact/formula you need:** "Recognizes" = outputs high; NOR is high only for all-0s.
+
+**Steps:**
+1. NOR's high condition: every input 0.
+2. So the recognized word is all 0's.
+3. Option 2.
+
+**Trap:** Same idea as the previous question — NOR is the all-zeros detector (AND is the all-ones detector).
 
 </details>
 
@@ -181,10 +227,16 @@
 
 **Answer:** 4. Inverter
 
-**Explanation:**
+**What this question is asking:** What stage completes the OR gate to make a NOR.
 
-* A **NOR gate** is logically equivalent to an **OR gate** followed by an **inverter**.
-* Therefore, the correct answer is **Inverter**.
+**The one fact/formula you need:** NOR = OR + inversion (the "OR-Not" name says it).
+
+**Steps:**
+1. OR gate produces any-input-high output.
+2. Adding an inverter (NOT) flips it.
+3. Result = NOR → option 4.
+
+**Trap:** AND/XOR after an OR would produce different gates entirely — NOR is just inverted OR.
 
 </details>
 
@@ -201,10 +253,16 @@
 
 **Answer:** 1. AND
 
-**Explanation:**
+**What this question is asking:** Which gate becomes a NOR when bubbled, per De Morgan.
 
-* De Morgan's first theorem states that a **NOR gate** is equivalent to a **bubbled AND gate**.
-* Therefore, the correct answer is **AND**.
+**The one fact/formula you need:** De Morgan first: NOR = bubbled AND (bubbles on all inputs and output of an AND).
+
+**Steps:**
+1. De Morgan's first law: (A + B)̅ = A̅ · B̅.
+2. The left side (A + B)̅ is exactly a NOR gate.
+3. The right side is an AND with bubbles on its inputs — so a bubbled AND = NOR → option 1.
+
+**Trap:** Pair them correctly: NOR ↔ bubbled AND, and NAND ↔ bubbled OR.
 
 </details>
 
@@ -221,10 +279,16 @@
 
 **Answer:** 3. High
 
-**Explanation:**
+**What this question is asking:** What all NAND inputs must be for the output to go low.
 
-* For a **NAND gate**, **all inputs must be HIGH** to get a **LOW output**.
-* Therefore, the correct answer is **High**.
+**The one fact/formula you need:** NAND = NOT(AND): output low ONLY when every input is high.
+
+**Steps:**
+1. AND is high only when all inputs are high.
+2. The inverter flips that to low.
+3. All inputs High → option 3.
+
+**Trap:** Mirror of the NOR rule — NAND is the all-ones detector inverted; one low input forces high output.
 
 </details>
 
@@ -241,10 +305,16 @@
 
 **Answer:** 4. OR
 
-**Explanation:**
+**What this question is asking:** Which gate becomes a NAND when bubbled, per De Morgan.
 
-* De Morgan's second theorem states that a **NAND gate** is equivalent to a **bubbled OR gate**.
-* Therefore, the correct answer is **OR**.
+**The one fact/formula you need:** De Morgan second: NAND = bubbled OR.
+
+**Steps:**
+1. OR with complemented inputs: A̅ + B̅.
+2. By De Morgan that equals (A · B)̅ = NAND.
+3. So a bubbled OR = NAND → option 4.
+
+**Trap:** The mirror pair again: NAND ↔ bubbled OR, NOR ↔ bubbled AND.
 
 </details>
 
@@ -261,10 +331,16 @@
 
 **Answer:** 3. Odd
 
-**Explanation:**
+**What this question is asking:** How many 1s a word must have for an XOR gate to recognize it.
 
-* An **XOR gate** recognizes only words with an **odd number of 1's**.
-* Therefore, the correct answer is **Odd**.
+**The one fact/formula you need:** XOR of all bits = 1 exactly when the number of 1s is ODD.
+
+**Steps:**
+1. XOR counts 1s modulo 2.
+2. Odd number of 1s → output 1 (recognized).
+3. Option 3.
+
+**Trap:** This is the parity rule again — XOR trees are the standard odd-parity detectors.
 
 </details>
 
@@ -281,10 +357,16 @@
 
 **Answer:** 3. Different
 
-**Explanation:**
+**What this question is asking:** The 2-input condition for a high XOR output.
 
-* A **2-input XOR gate** has a **HIGH output** only when the input bits are **different**.
-* Therefore, the correct answer is **Different**.
+**The one fact/formula you need:** XOR: output 1 when inputs are DIFFERENT (0,1 or 1,0).
+
+**Steps:**
+1. Check the pairs: 0,0 → 0; 1,1 → 0; 0,1 → 1; 1,0 → 1.
+2. The two high rows have mismatched bits.
+3. Different → option 3.
+
+**Trap:** XOR is called EXCLUSIVE-or precisely because it excludes the 1,1 case that plain OR would accept.
 
 </details>
 
@@ -301,10 +383,16 @@
 
 **Answer:** 1. Low, high
 
-**Explanation:**
+**What this question is asking:** The XOR outputs for even-parity and odd-parity words.
 
-* **XOR gates** are ideal for testing parity because **even-parity words produce a LOW output** and **odd-parity words produce a HIGH output**.
-* Therefore, the correct answer is **Low, high**.
+**The one fact/formula you need:** XOR of all bits = 1 for an ODD count of 1s, 0 for EVEN.
+
+**Steps:**
+1. Even-parity word (even number of 1s) → XOR result 0 → LOW.
+2. Odd-parity word → XOR result 1 → HIGH.
+3. "Low, high" → option 1.
+
+**Trap:** Keep the order straight — the sentence asks about EVEN first, then ODD.
 
 </details>
 
@@ -321,10 +409,16 @@
 
 **Answer:** 1. Odd, even
 
-**Explanation:**
+**What this question is asking:** What parity is transmitted and which parity gets rejected.
 
-* An **odd-parity generator** produces an **odd-parity bit**, and an **XOR gate** can test each received word for parity, rejecting words with **even parity**.
-* Therefore, the correct answer is **Odd, even**.
+**The one fact/formula you need:** An odd-parity system TRANSMITS odd parity and REJECTS anything that arrives with even parity (an error).
+
+**Steps:**
+1. The generator adds a bit making the total number of 1s ODD.
+2. At the receiver, a word with EVEN parity means a bit got flipped.
+3. So: transmitted Odd, rejected even → option 1.
+
+**Trap:** The receiver keeps odd words and discards even ones — don't reverse the two blanks.
 
 </details>
 
@@ -341,10 +435,16 @@
 
 **Answer:** 4. XOR
 
-**Explanation:**
+**What this question is asking:** Which gate, inverted, becomes XNOR.
 
-* The **EXCLUSIVE-NOR gate** is equivalent to an **XOR gate** followed by an **inverter**.
-* Therefore, the correct answer is **XOR**.
+**The one fact/formula you need:** XNOR = NOT(XOR): XNOR is high when inputs are the SAME.
+
+**Steps:**
+1. XOR is high when inputs differ.
+2. Inverting gives high-when-same = XNOR.
+3. XOR followed by an inverter → option 4.
+
+**Trap:** NOR also ends in an inverter — but NOR comes from OR, not XOR; read the base gate in the question.
 
 </details>
 
@@ -361,10 +461,16 @@
 
 **Answer:** 3. SSI, 100
 
-**Explanation:**
+**What this question is asking:** The abbreviation for small-scale integration and the gate count where LSI begins.
 
-* **Small-scale integration (SSI)** refers to fewer than **12 gates** on the same chip, **Medium-scale integration (MSI)** refers to **12 to 100 gates**, and **Large-scale integration (LSI)** refers to more than **100 gates**.
-* Therefore, the correct answer is **SSI, 100**.
+**The one fact/formula you need:** SSI < 12 gates; MSI = 12–100; LSI > 100 gates per chip.
+
+**Steps:**
+1. Small-scale = SSI (first blank).
+2. The book's scale ladder ends: LSI starts above 100 gates.
+3. "SSI, 100" → option 3.
+
+**Trap:** The question's own numbers (12, 100) give both blanks away — MSI's upper limit is LSI's threshold.
 
 </details>
 
@@ -381,10 +487,16 @@
 
 **Answer:** 1. SSI, MSI
 
-**Explanation:**
+**What this question is asking:** Which integration scales favor bipolar technology.
 
-* **Bipolar technology** is preferred for **SSI** and **MSI**, while **MOS technology** is better suited for **LSI**.
-* Therefore, the correct answer is **SSI, MSI**.
+**The one fact/formula you need:** Bipolar ICs are fast but power-hungry per gate — practical for SSI and MSI; MOS packs denser, so it wins for LSI.
+
+**Steps:**
+1. The sentence already assigns LSI to MOS.
+2. Bipolar's niche: the smaller scales, SSI and MSI.
+3. "SSI, MSI" → option 1.
+
+**Trap:** Option 2 pairs bipolar with LSI — contradicting the sentence itself, which gives LSI to MOS.
 
 </details>
 
@@ -401,11 +513,16 @@
 
 **Answer:** 2. 1111 0000 1101 0010
 
-**Explanation:**
+**What this question is asking:** The 1's complement of 0000 1111 0010 1101.
 
-* The **1's complement** of **0000 1111 0010 1101** is obtained by flipping all the bits:\
-  1111 0000 1101 0010
-* Therefore, the correct answer is **1111 0000 1101 0010**.
+**The one fact/formula you need:** 1's complement = flip EVERY bit (0↔1). No addition needed.
+
+**Steps:**
+1. 0000 → 1111; 1111 → 0000.
+2. 0010 → 1101; 1101 → 0010.
+3. Result: 1111 0000 1101 0010 → option 2.
+
+**Trap:** Options 1 and 3 are identical and only flipped the FIRST nibble — flip ALL four nibbles.
 
 </details>
 
@@ -422,10 +539,16 @@
 
 **Answer:** 3. TTL
 
-**Explanation:**
+**What this question is asking:** The most widely used bipolar logic family.
 
-* **TTL (Transistor-Transistor Logic)** has become the most widely used bipolar family.
-* Therefore, the correct answer is **TTL**.
+**The one fact/formula you need:** TTL (Transistor-Transistor Logic) is the standard, most-used bipolar family.
+
+**Steps:**
+1. Bipolar families: DTL (old), TTL (standard), ECL (fast, power-hungry).
+2. TTL's balance of speed, power and cost made it the workhorse.
+3. TTL → option 3.
+
+**Trap:** ECL is faster but burns more power; "most widely used" is TTL's title, not ECL's.
 
 </details>
 
@@ -442,10 +565,16 @@
 
 **Answer:** 2. ECL
 
-**Explanation:**
+**What this question is asking:** The fastest logic family.
 
-* **ECL (Emitter-Coupled Logic)** is the fastest logic family and is used in high-speed applications.
-* Therefore, the correct answer is **ECL**.
+**The one fact/formula you need:** ECL (Emitter-Coupled Logic) is the speed champion — its transistors never fully switch on/off.
+
+**Steps:**
+1. Speed comes from avoiding saturation delays.
+2. ECL's design avoids saturation entirely → fastest family.
+3. ECL → option 2.
+
+**Trap:** ECL's speed costs power — it is NOT the "most widely used" family (that is TTL).
 
 </details>
 
@@ -462,10 +591,16 @@
 
 **Answer:** 2. NMOS, CMOS
 
-**Explanation:**
+**What this question is asking:** Which MOS family dominates LSI and which minimizes power.
 
-* **NMOS** dominates the **LSI field**, and **CMOS** is used extensively where the lowest power consumption is necessary.
-* Therefore, the correct answer is **NMOS, CMOS**.
+**The one fact/formula you need:** NMOS dominates dense LSI; CMOS draws almost no static power (transistors are never conducting in steady state).
+
+**Steps:**
+1. First blank: the LSI workhorse is NMOS.
+2. Second blank: lowest power = CMOS.
+3. "NMOS, CMOS" → option 2.
+
+**Trap:** PMOS is older/slower; the modern low-power champion is CMOS — remember the C (complementary) pair.
 
 </details>
 
@@ -482,10 +617,16 @@
 
 **Answer:** 3. MSI
 
-**Explanation:**
+**What this question is asking:** What integration level accompanies SSI in the 7400 TTL series.
 
-* The **7400 series** contains a variety of **SSI** and **MSI** chips.
-* Therefore, the correct answer is **MSI**.
+**The one fact/formula you need:** The 7400 TTL series covers SSI chips (gates, flip-flops) and MSI chips (counters, decoders, multiplexers).
+
+**Steps:**
+1. 7400-series parts: 7400 (NAND), 7404 (inverters) = SSI.
+2. 74153, 74161-style counters/decoders = MSI.
+3. SSI + MSI → option 3.
+
+**Trap:** LSI chips are not in the 7400 TTL family — the pair is SSI and MSI.
 
 </details>
 
@@ -502,10 +643,16 @@
 
 **Answer:** 1. Totem-pole
 
-**Explanation:**
+**What this question is asking:** The output stage structure of standard TTL.
 
-* **Standard TTL** has a **multiple emitter input transistor** and a **totem-pole output**.
-* Therefore, the correct answer is **Totem-pole**.
+**The one fact/formula you need:** Standard TTL uses a TOTEM-POLE output (two transistors stacked: one pulls up, one pulls down).
+
+**Steps:**
+1. Input stage: multi-emitter transistor.
+2. Output stage: stacked pair = totem pole.
+3. Totem-pole → option 1.
+
+**Trap:** "Register" and "Bipolar" are category words, not output-stage names.
 
 </details>
 
@@ -522,10 +669,16 @@
 
 **Answer:** 3. 70°C
 
-**Explanation:**
+**What this question is asking:** The upper temperature limit guaranteed for 7400-series TTL.
 
-* The **7400-series devices** are guaranteed to work reliably over a temperature range of **0 to 70°C**.
-* Therefore, the correct answer is **70°C**.
+**The one fact/formula you need:** Standard 7400 TTL spec: 0 to 70°C (commercial range), supply 4.75–5.25 V.
+
+**Steps:**
+1. The guaranteed commercial temperature range starts at 0°C.
+2. Its upper limit for the 7400 series: 70°C.
+3. Option 3.
+
+**Trap:** 85/125°C ranges belong to military-grade parts — the standard 7400 series stops at 70°C.
 
 </details>
 
@@ -542,10 +695,16 @@
 
 **Answer:** 2. Standard
 
-**Explanation:**
+**What this question is asking:** Which TTL family sinks 16 mA and sources 400 mA.
 
-* A **standard TTL device** can sink up to **16 mA** and can source up to **400 mA**.
-* Therefore, the correct answer is **Standard**.
+**The one fact/formula you need:** STANDARD TTL: sink 16 mA, source 400 µA-class currents — the reference drive capability.
+
+**Steps:**
+1. The numbers in the question (16 mA sink) are the standard-TTL spec.
+2. Low-power and high-power TTL are scaled versions with different limits.
+3. Standard → option 2.
+
+**Trap:** Schottky TTL is a SPEED variant, not defined by these current numbers.
 
 </details>
 
@@ -562,10 +721,16 @@
 
 **Answer:** 1. Fanout
 
-**Explanation:**
+**What this question is asking:** The name for the maximum number of standard loads a TTL output can drive.
 
-* The **maximum number of TTL loads** that a TTL device can drive reliably is called its **fanout**.
-* Therefore, the correct answer is **Fanout**.
+**The one fact/formula you need:** FANOUT = how many input loads one gate's output can drive while staying within voltage specs (≈10 for standard TTL).
+
+**Steps:**
+1. Every TTL input draws current; driving many loads eventually violates voltage levels.
+2. The maximum count under spec is the fanout.
+3. Option 1.
+
+**Trap:** The question asks for a TERM ("is called"), not a number — chip/bipolar are category words.
 
 </details>
 
@@ -582,10 +747,16 @@
 
 **Answer:** 2. Truth
 
-**Explanation:**
+**What this question is asking:** The table digital design starts from.
 
-* Digital design often starts by constructing a **truth table**.
-* Therefore, the correct answer is **Truth**.
+**The one fact/formula you need:** Design flow: truth table → Boolean expression → simplification → circuit.
+
+**Steps:**
+1. The truth table lists every input word and the wanted output.
+2. It is the specification everything else is built from.
+3. Truth table → option 2.
+
+**Trap:** The other options (standard, two-stage) are not design tables at all.
 
 </details>
 
@@ -602,10 +773,16 @@
 
 **Answer:** 2. Transistors
 
-**Explanation:**
+**What this question is asking:** What to count as a rough measure of circuit simplicity.
 
-* A preliminary guide for comparing the simplicity of logic circuits is to count the number of **transistors**.
-* Therefore, the correct answer is **Transistors**.
+**The one fact/formula you need:** The book's preliminary metric: fewer TRANSISTORS = simpler, cheaper circuit.
+
+**Steps:**
+1. Gate count is a modern proxy, but the source book's guide is transistor count.
+2. Fewer transistors → lower cost and higher reliability.
+3. Transistors → option 2.
+
+**Trap:** "Gates" feels right but the item's keyed metric is transistors — the physical components.
 
 </details>
 
@@ -622,10 +799,16 @@
 
 **Answer:** 1. Wires
 
-**Explanation:**
+**What this question is asking:** What a bus is made of.
 
-* A **bus** is a group of **wires** carrying digital signals.
-* Therefore, the correct answer is **Wires**.
+**The one fact/formula you need:** A bus = a group of WIRES (lines) carrying digital signals together.
+
+**Steps:**
+1. A bus carries multiple bits in parallel.
+2. Physically that is a bundle of wires/traces.
+3. Wires → option 1.
+
+**Trap:** A bus is a connection, not a storage device — registers STORE, buses TRANSPORT.
 
 </details>
 
@@ -642,10 +825,16 @@
 
 **Answer:** 4. Karnaugh
 
-**Explanation:**
+**What this question is asking:** The graphical method for simplifying Boolean expressions.
 
-* The **Karnaugh map** is another way to simplify the sum-of-products equation.
-* Therefore, the correct answer is **Karnaugh**.
+**The one fact/formula you need:** The Karnaugh map (K-map) simplifies sum-of-products expressions by eye — grouping adjacent 1s.
+
+**Steps:**
+1. Boolean algebra = the symbolic method.
+2. The visual alternative is the Karnaugh map.
+3. Karnaugh → option 4.
+
+**Trap:** De Morgan is a THEOREM (used inside algebra), not a map; Schottky/standard are TTL families.
 
 </details>
 
@@ -662,10 +851,16 @@
 
 **Answer:** 3. ABCD, ABCD, ABCD
 
-**Explanation:**
+**What this question is asking:** The fundamental product (minterm) for each of three 4-bit input words.
 
-* The fundamental products for the input words **0010**, **1101**, and **1110** are **ABCD**, **ABCD**, and **ABCD**.
-* Therefore, the correct answer is **ABCD, ABCD, ABCD**.
+**The one fact/formula you need:** Fundamental product for a word: AND all four variables, each COMPLEMENTED where the bit is 0 and plain where the bit is 1.
+
+**Steps:**
+1. 0010 → A̅ B̅ C D̅ (bits 0,1,3 complemented).
+2. 1101 → A=1, B=1, C=0, D=1 → A B C̅ D (only C complemented).
+3. 1110 → A=1, B=1, C=1, D=0 → A B C D̅. In the printed options the overbars were lost so all four options look identical — the concept to keep is the complement-where-zero rule.
+
+**Trap:** The printed options are corrupted (bars missing) — learn the rule: 0 → complement, 1 → plain variable.
 
 </details>
 
@@ -682,10 +877,16 @@
 
 **Answer:** 2. Binary
 
-**Explanation:**
+**What this question is asking:** What number format the ALU computes with.
 
-* The **ALU (Arithmetic Logic Unit)** carries out arithmetic on **binary numbers** rather than decimal numbers.
-* Therefore, the correct answer is **Binary**.
+**The one fact/formula you need:** Computers store everything as 0/1 — the ALU does arithmetic on BINARY numbers.
+
+**Steps:**
+1. ALU = hardware adder/logic block built from gates.
+2. Gates process high/low signals = binary.
+3. Binary → option 2.
+
+**Trap:** Hexadecimal and decimal are human conveniences — inside the ALU everything is binary.
 
 </details>
 
@@ -702,10 +903,16 @@
 
 **Answer:** 4. 2
 
-**Explanation:**
+**What this question is asking:** How many bits a half-adder adds.
 
-* A **half-adder** adds **2 bits**.
-* Therefore, the correct answer is **2**.
+**The one fact/formula you need:** A half-adder adds TWO 1-bit numbers: it produces SUM and CARRY.
+
+**Steps:**
+1. Half-adder inputs: A and B (two bits).
+2. Outputs: Sum = A⊕B, Carry = A·B.
+3. Two bits → option 4.
+
+**Trap:** "Half" because it ignores any carry-IN from a lower column — a full-adder handles 3 inputs.
 
 </details>
 
@@ -722,10 +929,16 @@
 
 **Answer:** 3. 3, CARRY
 
-**Explanation:**
+**What this question is asking:** How many bits a full-adder adds and its second output.
 
-* A **full-adder** adds **3 bits** and produces a **SUM** and a **CARRY**.
-* Therefore, the correct answer is **3, CARRY**.
+**The one fact/formula you need:** Full-adder: 3 inputs (A, B, carry-in) → SUM and CARRY-out.
+
+**Steps:**
+1. The third input is the carry from the previous column.
+2. Outputs are always called Sum and Carry.
+3. "3, CARRY" → option 3.
+
+**Trap:** Subtraction and division are different circuits — adders only produce SUM and CARRY.
 
 </details>
 
@@ -742,10 +955,16 @@
 
 **Answer:** 4. Two
 
-**Explanation:**
+**What this question is asking:** How many binary numbers a binary adder adds at once.
 
-* A **binary adder** can add **two binary numbers** at a time.
-* Therefore, the correct answer is **Two**.
+**The one fact/formula you need:** An adder takes TWO operands and produces their sum.
+
+**Steps:**
+1. Addition is a two-operand operation.
+2. A binary adder adds two binary numbers per stage.
+3. Two → option 4.
+
+**Trap:** Chaining adders adds MORE columns of the SAME two numbers — still two operands at a time.
 
 </details>
 
@@ -762,10 +981,16 @@
 
 **Answer:** 3. Sign, magnitude
 
-**Explanation:**
+**What this question is asking:** The meaning of the two parts of a signed binary number.
 
-* In **signed binary numbers**, the **leading bit** stands for the **sign**, and the **remaining bits** stand for the **magnitude**.
-* Therefore, the correct answer is **Sign, magnitude**.
+**The one fact/formula you need:** Sign-magnitude format: leading bit = SIGN (0 positive, 1 negative); remaining bits = MAGNITUDE.
+
+**Steps:**
+1. The first bit only says which sign.
+2. The rest of the bits give the size (magnitude).
+3. "Sign, magnitude" → option 3.
+
+**Trap:** "Remainder" and "value" are decoy words — the standard pair is sign + magnitude.
 
 </details>
 
@@ -782,10 +1007,16 @@
 
 **Answer:** 3. 2's
 
-**Explanation:**
+**What this question is asking:** Which complement form computers use for negative numbers.
 
-* **2's complement** is used to represent negative numbers in signed binary numbers to reduce hardware requirements.
-* Therefore, the correct answer is **2's**.
+**The one fact/formula you need:** 2's COMPLEMENT is the standard: negative numbers fit into ordinary adders with no extra sign hardware.
+
+**Steps:**
+1. Sign-magnitude needs separate sign handling — more hardware.
+2. 2's complement lets one adder handle + and − uniformly.
+3. 2's → option 3.
+
+**Trap:** 1's complement exists but has two zeros and needs end-around carry — 2's complement won.
 
 </details>
 
@@ -802,10 +1033,16 @@
 
 **Answer:** 2. Positive, negative
 
-**Explanation:**
+**What this question is asking:** What the sign-magnitude and 2's-complement forms represent in this item's framing.
 
-* **Sign-magnitude numbers** represent **positive decimal numbers**, and **2's complement** represents **negative decimal numbers**.
-* Therefore, the correct answer is **Positive, negative**.
+**The one fact/formula you need:** The book's framing: sign-magnitude expresses the POSITIVE value with a separate sign bit; 2's complement encodes the NEGATIVE values.
+
+**Steps:**
+1. Sign-magnitude: magnitude bits give the positive number, sign bit gives the sign.
+2. 2's complement: the pattern itself stands for the negative number.
+3. "Positive, negative" → option 2.
+
+**Trap:** Hexa (options 1, 3) is a display code, not a signed-number format.
 
 </details>
 
@@ -822,10 +1059,16 @@
 
 **Answer:** 3. Half-adders, 15 full-adders
 
-**Explanation:**
+**What this question is asking:** The adder mix needed for a 16-bit ripple-carry adder.
 
-* To add **16-bit numbers**, you need **1 half-adder** and **15 full-adders**.
-* Therefore, the correct answer is **Half-adders, 15 full-adders**.
+**The one fact/formula you need:** Ripple-carry adder: ONE half-adder for the least-significant column (no carry-in exists) + (n−1) FULL-adders.
+
+**Steps:**
+1. 16 columns: the first column has nothing to carry in → half-adder.
+2. The remaining 15 columns each receive a carry-in → full-adders.
+3. 1 half-adder + 15 full-adders → option 3.
+
+**Trap:** The printed option text is garbled ("Half-adders, 15 full-adders" with the 1 dropped) — the numbers to remember are 1 and 15 for n = 16.
 
 </details>
 
@@ -842,10 +1085,16 @@
 
 **Answer:** 3. 1000 0000 0000 0111
 
-**Explanation:**
+**What this question is asking:** −7 written as a 16-bit signed (sign-magnitude) binary number.
 
-* The **16-bit signed binary representation** of **-7** is **1000 0000 0000 0111**.
-* Therefore, the correct answer is **1000 0000 0000 0111**.
+**The one fact/formula you need:** Sign-magnitude: leading bit 1 for negative; remaining 15 bits = binary of 7.
+
+**Steps:**
+1. Sign bit: 1 (negative).
+2. Magnitude 7 = 000 0000 0000 0111 in 15 bits.
+3. Combined: 1000 0000 0000 0111 → option 3.
+
+**Trap:** In 2's complement −7 would be 1111 1111 1111 1001 — this item's series (Q88–Q93) uses sign-magnitude, so the sign bit is simply 1.
 
 </details>
 
@@ -862,10 +1111,16 @@
 
 **Answer:** 3. -15
 
-**Explanation:**
+**What this question is asking:** The decimal value of the signed binary number 1000 0000 0000 1111.
 
-* The **signed binary number** **1000 0000 0000 1111** represents **-15** in decimal.
-* Therefore, the correct answer is **-15**.
+**The one fact/formula you need:** Sign-magnitude: leading bit = sign (1 → negative); rest = magnitude.
+
+**Steps:**
+1. Leading bit 1 → negative.
+2. Magnitude bits 000 0000 0000 1111 = 15.
+3. Value = −15 → option 3.
+
+**Trap:** Read as 2's complement this pattern would be −1 — the item's series is sign-magnitude, giving −15.
 
 </details>
 
@@ -882,10 +1137,16 @@
 
 **Answer:** 2. 1100 1010 0110 0100
 
-**Explanation:**
+**What this question is asking:** The 2's complement of 0011 0101 1001 1100.
 
-* The **2's complement** of **0011 0101 1001 1100** is **1100 1010 0110 0100**.
-* Therefore, the correct answer is **1100 1010 0110 0100**.
+**The one fact/formula you need:** 2's complement = flip all bits (1's complement) THEN add 1.
+
+**Steps:**
+1. Flip: 0011 0101 1001 1100 → 1100 1010 0110 0011.
+2. Add 1: ...0011 + 1 = ...0100.
+3. Result: 1100 1010 0110 0100 → option 2.
+
+**Trap:** Forgetting the +1 leaves the 1's complement (option 3) — the most common mistake on this item.
 
 </details>
 
@@ -902,10 +1163,16 @@
 
 **Answer:** 2. 1111 1111 1110 1000
 
-**Explanation:**
+**What this question is asking:** −24 in 16-bit 2's complement.
 
-* The **2's complement representation** of **-24** in a **16-bit microcomputer** is **1111 1111 1110 1000**.
-* Therefore, the correct answer is **1111 1111 1110 1000**.
+**The one fact/formula you need:** For −N: write +N in binary, flip all bits, add 1.
+
+**Steps:**
+1. +24 = 0000 0000 0001 1000.
+2. Flip: 1111 1111 1110 0111; add 1: 1111 1111 1110 1000.
+3. Option 2. Check: 1111 1111 1110 1000 flipped + 1 = 24 ✓.
+
+**Trap:** Option 3 is the 1's complement (flip, no add-1) — the same trap as the previous question.
 
 </details>
 
@@ -922,10 +1189,16 @@
 
 **Answer:** 4. Memory
 
-**Explanation:**
+**What this question is asking:** What kind of element a flip-flop is.
 
-* A **flip-flop** is a **memory element** that stores a binary digit as a low or high voltage.
-* Therefore, the correct answer is **Memory**.
+**The one fact/formula you need:** A flip-flop is a 1-BIT MEMORY element: two stable voltage states = 0 or 1.
+
+**Steps:**
+1. Its job is storing one bit (low or high).
+2. Storing = memory; that is its category.
+3. Memory element → option 4.
+
+**Trap:** Flip-flops are the building blocks of registers — memory elements, not wires or buses.
 
 </details>
 
@@ -942,10 +1215,16 @@
 
 **Answer:** 2. High, reset
 
-**Explanation:**
+**What this question is asking:** What an RS latch does for S=1,R=0 and for S=0,R=1.
 
-* In an **RS latch**, a **high S** and **low R** sets the output to **HIGH**, and a **low S** and **high R** resets the output to **LOW**.
-* Therefore, the correct answer is **High, reset**.
+**The one fact/formula you need:** RS latch rules: S high → SET (output HIGH); R high → RESET (output LOW).
+
+**Steps:**
+1. High S, low R → the latch is SET → output High.
+2. Low S, high R → the latch is RESET → output driven to low.
+3. "High, reset" → option 2.
+
+**Trap:** S and R are easy to swap — remember S = Set = high output.
 
 </details>
 
@@ -962,10 +1241,16 @@
 
 **Answer:** 1. Race
 
-**Explanation:**
+**What this question is asking:** What happens in a NAND latch when both inputs are low.
 
-* In a **NAND latch**, a **low R** and **low S** produce a **race condition**.
-* Therefore, the correct answer is **Race**.
+**The one fact/formula you need:** NAND latches are active-LOW: both inputs low tries to SET and RESET at once — an invalid RACE condition.
+
+**Steps:**
+1. In a NAND latch, a LOW input is the "active" command.
+2. Low R AND low S = both commands active simultaneously.
+3. The output becomes unpredictable → race condition → option 1.
+
+**Trap:** In an NOR latch the forbidden pair is both HIGH — polarity decides which latch races.
 
 </details>
 
@@ -982,10 +1267,16 @@
 
 **Answer:** 3. Clock
 
-**Explanation:**
+**What this question is asking:** The signal that synchronizes thousands of flip-flops.
 
-* A **clock signal** is used to coordinate the overall action of flip-flops in a computer.
-* Therefore, the correct answer is **Clock**.
+**The one fact/formula you need:** The CLOCK: a common timing pulse sent to every flip-flop so they change state in step.
+
+**Steps:**
+1. Without coordination, flip-flops would update chaotically.
+2. A shared periodic pulse (the clock) synchronizes all of them.
+3. Clock → option 3.
+
+**Trap:** Master/slave/latch describe flip-flop INTERNALS — the coordinating signal is the clock.
 
 </details>
 
@@ -1002,9 +1293,15 @@
 
 **Answer:** 1. High
 
-**Explanation:**
+**What this question is asking:** The clock level a positive-clocking flip-flop needs to act.
 
-* With **positive clocking**, the clock signal must be **HIGH** for the flip-flop to respond.
-* Therefore, the correct answer is **High**.
+**The one fact/formula you need:** "Positive" clocking = the flip-flop responds while the clock is HIGH.
+
+**Steps:**
+1. Positive (level) clocking: respond on HIGH.
+2. Negative clocking would respond on LOW.
+3. High → option 1.
+
+**Trap:** Don't confuse "positive edge" with "positive level" — this item's wording is level-triggered: respond while HIGH.
 
 </details>

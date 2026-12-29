@@ -19,10 +19,16 @@
 
 **Answer:** 3. Both positive and negative
 
-**Explanation:**
+**What this question is asking:** Which feedback(s) a Wien bridge oscillator uses to work.
 
-* A **Wien bridge oscillator** uses **both positive and negative feedback** to achieve stable oscillations.
-* Therefore, the correct answer is **Both positive and negative**.
+**The one fact/formula you need:** A Wien bridge oscillator runs on BOTH: positive feedback through the RC bridge sustains the oscillation, while negative feedback in the gain path (a lamp or diodes in real circuits) automatically trims the amplitude so it neither grows nor dies.
+
+**Steps:**
+1. To start and keep oscillating, the loop needs positive feedback (Barkhausen condition).
+2. Pure positive feedback alone would let the amplitude grow until it distorts — so a negative-feedback element gently controls the gain.
+3. Both feedbacks work together → "Both positive and negative".
+
+**Trap:** "Only positive" misses the amplitude-stabilizing half — the tested fact is that both coexist in a Wien oscillator.
 
 </details>
 
@@ -39,10 +45,16 @@
 
 **Answer:** 1. A voltage developed because of mechanical stress
 
-**Explanation:**
+**What this question is asking:** What the piezoelectric effect in a crystal actually is.
 
-* The **piezoelectric effect** in a crystal refers to the generation of a voltage when mechanical stress is applied.
-* Therefore, the correct answer is **A voltage developed because of mechanical stress**.
+**The one fact/formula you need:** Piezoelectric effect: squeeze or bend a crystal (quartz) and a voltage develops across it — and the reverse also works (voltage makes it vibrate).
+
+**Steps:**
+1. Apply mechanical stress (pressure/vibration) to the crystal.
+2. Internal charges shift → a voltage appears across its faces.
+3. Voltage-from-stress is exactly the piezoelectric effect → option 1.
+
+**Trap:** The temperature-related options describe temperature coefficient behavior, not the piezoelectric effect.
 
 </details>
 
@@ -59,10 +71,16 @@
 
 **Answer:** 1. Positive
 
-**Explanation:**
+**What this question is asking:** What the crystal property is called when its frequency drifts with temperature.
 
-* If the crystal frequency increases with temperature, it has a **positive temperature coefficient**.
-* Therefore, the correct answer is **Positive**.
+**The one fact/formula you need:** A "temperature coefficient" describes how a quantity changes as temperature changes; the syllabus fact for crystals is a POSITIVE temperature coefficient (frequency tends to drift upward as temperature rises).
+
+**Steps:**
+1. Heat the crystal → its resonant frequency shifts.
+2. The name for "value change versus temperature change" is temperature coefficient.
+3. Crystals are characterized with a positive coefficient → option 1 (real circuits add temperature-compensation to cancel the drift).
+
+**Trap:** This is a recall item — answer the textbook fact (positive), and note that compensation circuits exist precisely because of this drift.
 
 </details>
 
@@ -79,10 +97,16 @@
 
 **Answer:** 4. High Q
 
-**Explanation:**
+**What this question is asking:** Which crystal property makes its oscillator frequency so stable.
 
-* The **high Q factor** of a crystal ensures very stable frequency generation in a crystal oscillator.
-* Therefore, the correct answer is **High Q**.
+**The one fact/formula you need:** Q factor = quality factor = sharpness of resonance. A crystal's Q is enormous (thousands to tens of thousands), far beyond any LC circuit's.
+
+**Steps:**
+1. High Q means an extremely sharp, well-defined resonant frequency.
+2. Circuit drift and component changes barely move such a sharp resonance.
+3. That is why crystal oscillators are so stable → High Q.
+
+**Trap:** "Low Q" means a broad, wobbly resonance — the opposite of what stability needs.
 
 </details>
 
@@ -99,10 +123,16 @@
 
 **Answer:** 2. Requires no input signal
 
-**Explanation:**
+**What this question is asking:** The one key difference between an oscillator and an amplifier.
 
-* An **oscillator** generates its own output signal without requiring an external input signal, unlike an amplifier.
-* Therefore, the correct answer is **Requires no input signal**.
+**The one fact/formula you need:** An amplifier needs an external input signal to amplify; an oscillator creates its own waveform from DC supply alone — no input signal at all.
+
+**Steps:**
+1. Amplifier: small input signal in → bigger copy out.
+2. Oscillator: nothing is fed in; feedback + amplifier build the waveform from scratch.
+3. The difference is the missing input → "Requires no input signal".
+
+**Trap:** Both need a DC supply (option 3 is wrong) — the differentiator is the input, not the gain.
 
 </details>
 
@@ -119,10 +149,16 @@
 
 **Answer:** 2. Greater than 1
 
-**Explanation:**
+**What this question is asking:** The loop-gain value needed for oscillations to START.
 
-* For an oscillator to start, the gain around the feedback loop must initially be **greater than 1** to build up oscillations.
-* Therefore, the correct answer is **Greater than 1**.
+**The one fact/formula you need:** Barkhausen: the loop gain βA must be greater than 1 at start-up, so tiny electrical noise grows into a full oscillation; it then settles to exactly 1 for steady amplitude.
+
+**Steps:**
+1. At switch-on the loop contains only minute noise.
+2. If βA > 1, each trip around the loop returns a slightly bigger signal → oscillation grows.
+3. Growth continues until amplitude control brings the effective gain to 1.
+
+**Trap:** Exactly 1 at switch-on would keep the oscillation dead — start-up needs > 1 (the "sustained" condition is = 1, a different question).
 
 </details>
 
@@ -139,10 +175,16 @@
 
 **Answer:** 2. One transistor
 
-**Explanation:**
+**What this question is asking:** How many transistors a class A power amplifier uses.
 
-* A **class A power amplifier** typically uses **one transistor** to amplify the entire input signal cycle.
-* Therefore, the correct answer is **One transistor**.
+**The one fact/formula you need:** Class A means the transistor conducts for the FULL 360° of the input cycle — one device handles the entire waveform.
+
+**Steps:**
+1. Class A = continuous conduction over the complete cycle.
+2. A single transistor biased at the middle of its load line does exactly that.
+3. Two-transistor (push-pull) designs belong to class B → class A uses one.
+
+**Trap:** "Two transistors" is the push-pull (class B) arrangement — not class A.
 
 </details>
 
@@ -159,10 +201,16 @@
 
 **Answer:** 3. 25%
 
-**Explanation:**
+**What this question is asking:** The maximum efficiency of a class A power amplifier with a resistance (RC) load.
 
-* The **maximum efficiency** of a resistance-loaded class A power amplifier is **25%**.
-* Therefore, the correct answer is **25%**.
+**The one fact/formula you need:** Textbook number: 25% — with a resistive load, the collector resistor burns a big share of the DC power as heat, capping the useful AC output.
+
+**Steps:**
+1. Efficiency = AC power out / DC power in × 100.
+2. Resistance-loaded class A: the collector resistor wastes power even at full swing.
+3. Theoretical maximum lands at 25% → option 3.
+
+**Trap:** 50% is the TRANSFORMER-coupled class A figure (next question) — don't swap the two.
 
 </details>
 
@@ -179,10 +227,16 @@
 
 **Answer:** 1. 50%
 
-**Explanation:**
+**What this question is asking:** The maximum efficiency of a transformer-coupled class A power amplifier.
 
-* The **maximum efficiency** of a transformer-coupled class A power amplifier is **50%**.
-* Therefore, the correct answer is **50%**.
+**The one fact/formula you need:** The transformer passes AC to the load WITHOUT burning DC power in a collector resistor — so maximum efficiency doubles to 50%.
+
+**Steps:**
+1. In resistance coupling, DC power is wasted in the collector resistor.
+2. Transformer coupling removes that DC loss; the AC output can use the full swing.
+3. Maximum efficiency = 50% → option 1.
+
+**Trap:** Same swap risk as before: resistance-loaded = 25%, transformer-coupled = 50%.
 
 </details>
 
@@ -199,10 +253,16 @@
 
 **Answer:** 2. Large
 
-**Explanation:**
+**What this question is asking:** The size of signals power amplifiers handle versus voltage amplifiers.
 
-* **Power amplifiers** handle **large signals** compared to voltage amplifiers, which handle small signals.
-* Therefore, the correct answer is **Large**.
+**The one fact/formula you need:** Voltage amplifiers amplify SMALL signals (voltage gain only); power amplifiers are the output stage that drives real loads (speakers, antennas) with LARGE voltage and current swings.
+
+**Steps:**
+1. Small signals get boosted first by voltage amplifier stages.
+2. The final stage must deliver real power to the load → big signals.
+3. So power amplifiers handle Large signals.
+
+**Trap:** "Small/very small/Equal" reverses the two stages' jobs — power amps are the big-signal end.
 
 </details>
 
@@ -219,10 +279,16 @@
 
 **Answer:** 2. At the middle
 
-**Explanation:**
+**What this question is asking:** Where class A places its operating point (Q-point) on the DC load line.
 
-* In **class A operation**, the operating point is generally located **at the middle** of the D.C. load line to allow maximum symmetrical swing.
-* Therefore, the correct answer is **At the middle**.
+**The one fact/formula you need:** At the MIDDLE — that gives maximum symmetrical swing, so the output can move equally up and down without clipping.
+
+**Steps:**
+1. Class A conducts the full cycle; the waveform must swing both directions from the Q-point.
+2. A Q-point near cutoff or saturation would clip one direction first.
+3. Middle of the load line = maximum symmetrical swing → option 2.
+
+**Trap:** "In active region" is true but vague — the tested fact is the exact location: the middle.
 
 </details>
 
@@ -239,10 +305,16 @@
 
 **Answer:** 1. Small
 
-**Explanation:**
+**What this question is asking:** Whether power-transistor beta (β) is comparatively small or large.
 
-* A **power amplifier** typically has a **small β** (current gain) because it is designed to handle large currents and power.
-* Therefore, the correct answer is **Small**.
+**The one fact/formula you need:** Power transistors are built to carry large currents and dissipate power — not to provide high gain — so their β is comparatively small.
+
+**Steps:**
+1. General small-signal transistors offer β of 100–300.
+2. Power devices trade gain for current/power handling.
+3. Hence a power amplifier has comparatively Small β.
+
+**Trap:** "Bigger β = better" feels right but this item is about POWER devices, where β is deliberately small.
 
 </details>
 
@@ -259,10 +331,16 @@
 
 **Answer:** 2. Single - ended
 
-**Explanation:**
+**What this question is asking:** The alternative name for a class A power amplifier.
 
-* A **class A power amplifier** is sometimes called a **single-ended amplifier** because it uses a single transistor to amplify the entire input signal cycle.
-* Therefore, the correct answer is **Single - ended**.
+**The one fact/formula you need:** Single-ended — one transistor handles the ENTIRE waveform by itself (its "single end" does all the work).
+
+**Steps:**
+1. Class A = one transistor conducts the full 360°.
+2. A single device handling the whole signal is called single-ended.
+3. Option 2 (push-pull designs get the opposite name).
+
+**Trap:** "Reciprocating / Symmetrical / Differential" are not the textbook name — it is single-ended.
 
 </details>
 
@@ -279,10 +357,16 @@
 
 **Answer:** 3. 0%
 
-**Explanation:**
+**What this question is asking:** The collector efficiency of a class A amplifier when NO input signal is applied.
 
-* When no signal is applied, the **collector efficiency** of a class A power amplifier is **0%** because no useful power is delivered to the load.
-* Therefore, the correct answer is **0%**.
+**The one fact/formula you need:** Efficiency = AC power delivered to load / DC power drawn. No signal → zero AC output, yet the transistor still burns its quiescent DC current.
+
+**Steps:**
+1. No signal applied → AC output power = 0 W.
+2. DC supply current still flows (the Q-point is active) → DC input power > 0.
+3. η = 0 / (DC power) = 0% → option 3.
+
+**Trap:** The circuit is NOT idle in power terms — it still consumes DC, which is exactly why efficiency is 0% rather than something larger.
 
 </details>
 
@@ -299,10 +383,16 @@
 
 **Answer:** 1. 20W
 
-**Explanation:**
+**What this question is asking:** The minimum power rating needed on a transistor delivering up to 10 W of AC output.
 
-* The **minimum power rating** of the transistor should be at least twice the maximum A.C. power output to handle peak power demands.
-* Therefore, the correct answer is **20W**.
+**The one fact/formula you need:** Textbook rule: minimum rating ≈ 2 × the maximum AC power output, to cover peak swings and internal losses.
+
+**Steps:**
+1. Maximum AC output = 10 W.
+2. Minimum rating = 2 × 10 W = 20 W.
+3. Option 1 (20W).
+
+**Trap:** 5 W would cook the transistor; the tested rule is simply double the output power.
 
 </details>
 
@@ -319,10 +409,16 @@
 
 **Answer:** 1. Transformer
 
-**Explanation:**
+**What this question is asking:** Which coupling method costs the most.
 
-* **Transformer coupling** is the most costly due to the complexity and cost of the transformer.
-* Therefore, the correct answer is **Transformer**.
+**The one fact/formula you need:** Transformer coupling needs a real transformer (iron core + copper windings) — heavy, bulky and expensive; RC and direct coupling use cheap resistors, capacitors and wires.
+
+**Steps:**
+1. Direct coupling: just wires — cheapest.
+2. RC coupling: resistors + capacitors — cheap small parts.
+3. Transformer: a dedicated magnetic component per stage → most costly → option 1.
+
+**Trap:** Transformers also add size and weight — that is exactly why they are the pricey choice.
 
 </details>
 
@@ -339,10 +435,16 @@
 
 **Answer:** 2. Cut off
 
-**Explanation:**
+**What this question is asking:** Where a class B amplifier's Q-point sits.
 
-* In a **class B amplifier**, the Q point lies at **cut off** to allow each transistor to conduct for only half of the input signal cycle.
-* Therefore, the correct answer is **Cut off**.
+**The one fact/formula you need:** At cut off — class B biases the transistor exactly at the edge of conduction, so it only conducts when the input signal drives it (for one half-cycle).
+
+**Steps:**
+1. Class B design: each transistor handles only half the waveform.
+2. Bias placed at cut off → zero standing (quiescent) current.
+3. Q-point at cut off → option 2.
+
+**Trap:** Class A's Q-point is at the middle; class B's is at cut off — do not mix the two classes.
 
 </details>
 
@@ -359,10 +461,16 @@
 
 **Answer:** 1. No current flows through the transistor
 
-**Explanation:**
+**What this question is asking:** What happens in a class B amplifier at rest (quiescent = no signal applied).
 
-* In the **quiescent state** of a class B amplifier, **no current flows** through the transistor because the Q point is at cut off.
-* Therefore, the correct answer is **No current flows through the transistor**.
+**The one fact/formula you need:** Q-point at cut off means zero standing current — with no input signal, the transistor passes nothing.
+
+**Steps:**
+1. Quiescent = no signal applied.
+2. Class B Q-point is at cut off → IB = 0 → IC = 0.
+3. No current flows → option 1 (this is why class B wastes no power at idle).
+
+**Trap:** "Half/quarter of maximum current" describes conduction DURING a signal — not the at-rest state.
 
 </details>
 
@@ -379,10 +487,16 @@
 
 **Answer:** 4. 50% to 70%
 
-**Explanation:**
+**What this question is asking:** The maximum-efficiency figure for a class B amplifier.
 
-* The **maximum efficiency** of a class B amplifier is **50% to 70%**, depending on the design and load conditions.
-* Therefore, the correct answer is **50% to 70%**.
+**The one fact/formula you need:** Textbook range: 50% to 70% — ideal push-pull analysis tops out near 78.5%, and practical designs land in the 50–70% band.
+
+**Steps:**
+1. Class B has no quiescent power burn (Q at cut off) → efficiency can be far higher than class A's.
+2. Ideal theoretical peak ≈ 78.5%; real circuits achieve 50–70%.
+3. That range matches option 4.
+
+**Trap:** 25% and 35% are class A numbers — class B is the high-efficiency family.
 
 </details>
 
@@ -399,10 +513,16 @@
 
 **Answer:** 3. Complementary symmetry
 
-**Explanation:**
+**What this question is asking:** Which class B design removes the need for transformers.
 
-* **Complementary symmetry** design is used to avoid the need for a transformer in class B amplifiers.
-* Therefore, the correct answer is **Complementary symmetry**.
+**The one fact/formula you need:** Complementary symmetry: an NPN and a PNP transistor paired together, each handling one half-cycle, directly coupled — no input/output transformers required.
+
+**Steps:**
+1. Classic push-pull needed transformers to split and recombine the signal.
+2. The complementary-symmetry pair (NPN + PNP) does the same job with direct coupling.
+3. No transformer → option 3.
+
+**Trap:** "Matched load / High resistance / Capacitive Model" are not the named design — it is complementary symmetry.
 
 </details>
 
@@ -419,10 +539,16 @@
 
 **Answer:** 1. Effect occurred during switching of transistor after every half cycle
 
-**Explanation:**
+**What this question is asking:** What crossover distortion is.
 
-* **Cross over distortion** occurs during the switching of transistors in a class B amplifier when one transistor turns off and the other turns on.
-* Therefore, the correct answer is **Effect occurred during switching of transistor after every half cycle**.
+**The one fact/formula you need:** It happens at the HAND-OVER between transistors: near the zero-crossing, neither transistor is fully on (each needs about 0.7 V at its base-emitter junction), so a small slice of the waveform gets flattened.
+
+**Steps:**
+1. In class B push-pull, one transistor does the positive half-cycle, the other the negative half.
+2. At the crossing, both are briefly off because of the ~0.7 V turn-on requirement.
+3. The output flattens there → distortion at every half-cycle switch → option 1.
+
+**Trap:** It is a switching hand-over artifact — not something caused by resistors, capacitors or inductors.
 
 </details>
 
@@ -439,10 +565,16 @@
 
 **Answer:** 4. By shifting the Q point above cut off
 
-**Explanation:**
+**What this question is asking:** How to eliminate crossover distortion.
 
-* **Cross over distortion** can be avoided by shifting the Q point slightly above cut off, which is done in class AB amplifiers.
-* Therefore, the correct answer is **By shifting the Q point above cut off**.
+**The one fact/formula you need:** Move the Q-point slightly ABOVE cut off so each transistor is very slightly conducting near zero (this is the class AB trick) — the hand-over then has no dead gap.
+
+**Steps:**
+1. The distortion comes from the dead band at cut off.
+2. Shift Q slightly above cut off → each device stays just barely on through the crossing.
+3. The overlap covers the gap → distortion avoided → option 4.
+
+**Trap:** Adding more R, L or C does not touch the cause (the dead band at zero-crossing) — only the Q-point shift does.
 
 </details>
 
@@ -459,11 +591,16 @@
 
 **Answer:** 2. 60%
 
-**Explanation:**
+**What this question is asking:** The efficiency when load (AC output) power is 300 W and DC input power is 500 W.
 
-* The efficiency is given by:\
-  η = (Load Power)/(DC Power) × 100 = 300/500 × 100 = 60%
-* Therefore, the correct answer is **60%**.
+**The one fact/formula you need:** η = (power out / power in) × 100.
+
+**Steps:**
+1. η = 300/500 × 100.
+2. 300/500 = 0.6.
+3. 0.6 × 100 = 60% → option 2.
+
+**Trap:** Output goes on top, input on the bottom — inverting gives 167%, which is not even an option.
 
 </details>
 
@@ -480,10 +617,16 @@
 
 **Answer:** 3. 180°
 
-**Explanation:**
+**What this question is asking:** The conduction angle of each transistor in a class B push-pull amplifier.
 
-* In a **class B push-pull amplifier**, each transistor conducts for **180°** of the input signal cycle.
-* Therefore, the correct answer is **180°**.
+**The one fact/formula you need:** Conduction angle = how much of the input cycle the transistor conducts; class B = exactly half of the cycle = 180°.
+
+**Steps:**
+1. One full cycle = 360°.
+2. Class B: each transistor handles one half-cycle only.
+3. 360°/2 = 180° → option 3.
+
+**Trap:** Class A conducts 360° and class AB a bit more than 180° — class B is exactly 180°.
 
 </details>
 
@@ -500,10 +643,16 @@
 
 **Answer:** 2. Three layer, two junction device
 
-**Explanation:**
+**What this question is asking:** The structural description of a power transistor.
 
-* A **power transistor** is a **three-layer, two-junction device** (e.g., NPN or PNP).
-* Therefore, the correct answer is **Three layer, two junction device**.
+**The one fact/formula you need:** A power transistor is an ordinary BJT: three layers (emitter, base, collector) with two pn junctions (base-emitter and base-collector).
+
+**Steps:**
+1. All BJTs are three-layer devices.
+2. Two junctions: emitter-base and base-collector.
+3. Three layer, two junction → option 2.
+
+**Trap:** "Four layer, three junction" describes a thyristor (SCR), not a transistor.
 
 </details>
 
@@ -520,10 +669,16 @@
 
 **Answer:** 1. Ic increases
 
-**Explanation:**
+**What this question is asking:** What happens to IC when IB is raised with VCC held constant.
 
-* In a power transistor, increasing the **base current (**IB**)** while keeping Vcc constant causes the **collector current (**IC**)** to increase.
-* Therefore, the correct answer is **Ic increases**.
+**The one fact/formula you need:** IC = β × IB — the collector current follows the base current proportionally.
+
+**Steps:**
+1. IB increases.
+2. IC = β × IB grows by the same factor (β stays fixed for the device).
+3. So Ic increases → option 1.
+
+**Trap:** A constant VCC does not freeze IC — the base current is the control handle.
 
 </details>
 
@@ -540,10 +695,16 @@
 
 **Answer:** 2. BJTs and MOSFETs
 
-**Explanation:**
+**What this question is asking:** Which two device families' advantages the IGBT combines.
 
-* An **IGBT** combines the advantages of **BJTs** (high current handling) and **MOSFETs** (high input impedance).
-* Therefore, the correct answer is **BJTs and MOSFETs**.
+**The one fact/formula you need:** IGBT = MOSFET's insulated gate (very high input impedance, easy voltage drive) + BJT's output stage (low conduction loss, high current and voltage handling).
+
+**Steps:**
+1. From the MOSFET side: voltage-driven gate → almost no drive power needed.
+2. From the BJT side: bipolar conduction → robust power handling.
+3. The IGBT merges both → BJTs and MOSFETs → option 2.
+
+**Trap:** The "SIT" options are distractors — the tested pairing is BJT + MOSFET.
 
 </details>
 
@@ -560,10 +721,16 @@
 
 **Answer:** 1. Positive gate signal
 
-**Explanation:**
+**What this question is asking:** How a GTO (gate turn-off thyristor) is switched ON.
 
-* A **GTO** can be turned on by applying a **positive gate signal**.
-* Therefore, the correct answer is **Positive gate signal**.
+**The one fact/formula you need:** A GTO turns ON with a POSITIVE gate pulse — and (true to its name) turns OFF with a negative gate pulse, no need to wait for the anode current to drop.
+
+**Steps:**
+1. The GTO is a gated, latching switch like an SCR.
+2. A positive signal applied to its gate turns it on.
+3. Turn-OFF uses a negative gate pulse → turning ON = positive gate signal.
+
+**Trap:** Drain/source options are distractors — control happens at the GATE.
 
 </details>
 
@@ -580,10 +747,16 @@
 
 **Answer:** 1. Turn On
 
-**Explanation:**
+**What this question is asking:** Whether an SCR that needs 20 μs to turn on will be triggered by the given pulse train.
 
-* With a pulse train frequency of 2.5 KHz and a mark/space ratio of 1/10, the SCR will **turn on** because the pulse duration is sufficient to trigger the SCR.
-* Therefore, the correct answer is **Turn On**.
+**The one fact/formula you need:** The SCR turns on if the pulse's ON (mark) duration exceeds its turn-on time; period T = 1/f and mark = T × 1/11 when mark:space = 1:10.
+
+**Steps:**
+1. f = 2.5 kHz → T = 1/2500 = 400 μs.
+2. Mark:space = 1:10 → mark = 400 × 1/11 ≈ 36 μs.
+3. 36 μs > 20 μs needed → the pulse lasts long enough → SCR turns on.
+
+**Trap:** Compare the MARK time against the turn-on time — even reading the mark loosely as 40 μs (T/10), it still turns on.
 
 </details>
 
@@ -600,10 +773,16 @@
 
 **Answer:** 2. Drain, source, gate
 
-**Explanation:**
+**What this question is asking:** The names of a power MOSFET's three terminals.
 
-* A **power MOSFET** has three terminals: **Drain**, **Source**, and **Gate**.
-* Therefore, the correct answer is **Drain, source, gate**.
+**The one fact/formula you need:** MOSFET terminals = Drain, Source, Gate — BJT names (collector, emitter, base) never apply to a MOSFET.
+
+**Steps:**
+1. A MOSFET is a field-effect device, not a BJT.
+2. Its terminals: Source (input), Drain (output), Gate (control).
+3. Option 2.
+
+**Trap:** Any option mixing "collector/emitter/base" with MOSFET names is wrong — those are BJT terminals.
 
 </details>
 
@@ -620,10 +799,16 @@
 
 **Answer:** 2. DC switch
 
-**Explanation:**
+**What this question is asking:** What kind of switch a thyristor is called.
 
-* A **thyristor** is primarily used as a **DC switch** because it can control DC power by turning on and off.
-* Therefore, the correct answer is **DC switch**.
+**The one fact/formula you need:** Textbook fact: a thyristor (SCR) is termed a DC switch — once triggered it latches ON and is used to control DC power flow.
+
+**Steps:**
+1. The SCR latches: a gate pulse turns it on and it stays on.
+2. That latching behavior suits switching and controlling DC power.
+3. Hence the tested name: DC switch → option 2.
+
+**Trap:** This is a syllabus recall item — the expected term is "DC switch".
 
 </details>
 
@@ -640,11 +825,16 @@
 
 **Answer:** 3. ω² LC = 1
 
-**Explanation:**
+**What this question is asking:** The resonance condition of a series R-L-C circuit.
 
-* At resonance in a series R-L-C circuit, the condition is:\
-  ω² LC = 1
-* Therefore, the correct answer is ω² LC = 1.
+**The one fact/formula you need:** At resonance the inductive and capacitive reactances are equal: ωL = 1/(ωC).
+
+**Steps:**
+1. Resonance means XL = XC → ωL = 1/(ωC).
+2. Multiply both sides by ωC: ωL × ωC = 1.
+3. That gives ω²LC = 1 → option 3.
+
+**Trap:** Option 1 (ωLC = 1) is missing one ω — derive it (ωL = 1/ωC) instead of eyeballing the options.
 
 </details>
 
@@ -661,8 +851,16 @@
 
 **Answer:** 4. Lagging or leading
 
-**Explanation:**
+**What this question is asking:** The power factor at the half-power points of a series R-L-C circuit.
 
-At the **half-power points** of a series R-L-C circuit, the power factor can be either **lagging** or **leading**, depending on whether the frequency is below or above resonance. Therefore, the correct answer is **Lagging or leading**.
+**The one fact/formula you need:** Below resonance the circuit is capacitive (power factor LEADING); above resonance it is inductive (LAGGING). The two half-power points sit on opposite sides of resonance.
+
+**Steps:**
+1. Half-power points = the two frequencies where power falls to half — one below f₀, one above f₀.
+2. Below resonance: XC > XL → current leads → leading power factor.
+3. Above resonance: XL > XC → current lags → lagging power factor.
+4. So the answer covers both: lagging or leading → option 4.
+
+**Trap:** Unity power factor belongs to resonance itself — the half-power points are NOT the resonance point.
 
 </details>

@@ -19,9 +19,16 @@
 
 **Answer:** 3. Router
 
-**Explanation:**
+**What this question is asking:** Which device connects two DIFFERENT networks.
 
-* A router is used to connect two different networks and route data between them.
+**The one fact/formula you need:** Switch/hub connect devices within ONE network; a router connects DIFFERENT networks together.
+
+**Steps:**
+1. Hub and switch operate inside a single LAN (layer 2).
+2. Connecting network A to network B requires layer-3 routing decisions.
+3. Router.
+
+**Trap:** 'All of the above' (4) — hubs and switches never bridge two different networks; only routers do.
 
 </details>
 
@@ -38,9 +45,16 @@
 
 **Answer:** 1. Intrusion Detection System (IDS)
 
-**Explanation:**
+**What this question is asking:** Security tool that monitors traffic for suspicious activity and issues ALERTS.
 
-* An IDS monitors network traffic for suspicious activity and issues alerts but does not take action to block the activity.
+**The one fact/formula you need:** IDS = detect + alert. IPS = detect + BLOCK.
+
+**Steps:**
+1. The stem says 'issues alerts when such activity is discovered' — no blocking mentioned.
+2. Alert-only behavior is the definition of an Intrusion Detection System.
+3. IDS.
+
+**Trap:** IPS (2) also monitors — but IPS goes further and BLOCKS; the stem stops at 'alerts'.
 
 </details>
 
@@ -57,9 +71,16 @@
 
 **Answer:** 2. ARP
 
-**Explanation:**
+**What this question is asking:** Protocol that maps an IP network address to a hardware MAC address.
 
-* ARP (Address Resolution Protocol) is used to map an IP address to a MAC address.
+**The one fact/formula you need:** ARP (Address Resolution Protocol) resolves IP to MAC on a LAN.
+
+**Steps:**
+1. A device knows the destination IP but needs the MAC to build the frame.
+2. ARP broadcasts 'who has this IP?' and gets the MAC back.
+3. SNMP manages devices; TCP/IP is the suite; PPP is a serial link protocol.
+
+**Trap:** RARP is the reverse (MAC to IP) — not listed; ARP here is IP to MAC.
 
 </details>
 
@@ -76,9 +97,16 @@
 
 **Answer:** 2. Transport layer
 
-**Explanation:**
+**What this question is asking:** Which OSI layer gives error-free, end-to-end (process-to-process) delivery.
 
-* The Transport layer ensures error-free, end-to-end delivery of data between processes on different hosts.
+**The one fact/formula you need:** Transport layer (L4) = end-to-end reliability, process-to-process delivery (TCP).
+
+**Steps:**
+1. 'End-to-end' and 'process-to-process' are transport-layer signatures — lower layers talk host-to-host or hop-to-hop.
+2. Error-free delivery = TCP's job at layer 4.
+3. Transport layer.
+
+**Trap:** Network layer (1) routes host-to-host but does NOT guarantee error-free process-to-process delivery.
 
 </details>
 
@@ -95,9 +123,16 @@
 
 **Answer:** 1. DTE/DCE interface
 
-**Explanation:**
+**What this question is asking:** What the X.25 standard specifies.
 
-* X.25 is a protocol suite that specifies the interface between Data Terminal Equipment (DTE) and Data Circuit-terminating Equipment (DCE).
+**The one fact/formula you need:** X.25 = the interface standard between DTE (your equipment) and DCE (the network's equipment).
+
+**Steps:**
+1. X.25 defines how a Data Terminal Equipment connects to a Data Circuit-terminating Equipment.
+2. It does not define start-stop data formats or dial-up access as its subject.
+3. DTE/DCE interface.
+
+**Trap:** X.25 does run over dial-up lines — but what it SPECIFIES is the DTE/DCE interface, not the access method.
 
 </details>
 
@@ -114,9 +149,16 @@
 
 **Answer:** 2. Router
 
-**Explanation:**
+**What this question is asking:** Which device operates at the HIGHER OSI layer.
 
-* Routers operate at the Network layer (Layer 3) of the OSI model, while switches and bridges operate at the Data Link layer (Layer 2).
+**The one fact/formula you need:** Router = layer 3 (Network); switch and bridge = layer 2 (Data Link).
+
+**Steps:**
+1. Bridge and switch forward using MAC addresses — layer 2.
+2. Router forwards using IP addresses — layer 3, one layer higher.
+3. Highest layer among the options = router.
+
+**Trap:** A gateway (not listed here) would beat all — among switch/bridge/router, the router wins.
 
 </details>
 
@@ -133,9 +175,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** How can a policy-based firewall be implemented.
 
-* Firewalls can be implemented in hardware, software, or a combination of both.
+**The one fact/formula you need:** Firewalls exist as hardware appliances, software on a host, or a combination.
+
+**Steps:**
+1. Dedicated firewall appliances = hardware.
+2. Host-based firewalls (e.g., built into the OS) = software.
+3. Enterprise firewalls usually blend both.
+
+**Trap:** Picking only 'hardware' (1) because firewalls sound like appliances — modern firewalls are frequently software or hybrid.
 
 </details>
 
@@ -152,9 +201,16 @@
 
 **Answer:** 1. Public and private keys for encryption and decryption
 
-**Explanation:**
+**What this question is asking:** What asymmetric cryptography uses.
 
-* Asymmetric cryptography uses a pair of keys: a public key for encryption and a private key for decryption.
+**The one fact/formula you need:** Asymmetric = a PAIR of keys: public key + private key, mathematically linked.
+
+**Steps:**
+1. 'Asymmetric' means the two keys are different — one public, one private.
+2. 'Same key for both' describes SYMMETRIC cryptography.
+3. Public and private keys.
+
+**Trap:** Option 2 is the symmetric definition — the classic swap in crypto MCQs.
 
 </details>
 
@@ -171,9 +227,16 @@
 
 **Answer:** 1. Frame
 
-**Explanation:**
+**What this question is asking:** PDU of the data link layer.
 
-* The Protocol Data Unit (PDU) of the Data Link layer is called a frame.
+**The one fact/formula you need:** Layer PDU names: L2 = FRAME, L3 = PACKET, L4 = SEGMENT.
+
+**Steps:**
+1. The data link layer wraps bits into frames with MAC addressing.
+2. Datagram, message and segment belong to other layers or contexts.
+3. Frame.
+
+**Trap:** Don't mix up the ladder: frame (L2), then packet (L3), then segment (L4).
 
 </details>
 
@@ -190,9 +253,16 @@
 
 **Answer:** 3. Segment
 
-**Explanation:**
+**What this question is asking:** PDU of the transport layer.
 
-* The Protocol Data Unit (PDU) of the Transport layer is called a segment in TCP and a datagram in UDP.
+**The one fact/formula you need:** Transport layer PDU = SEGMENT (TCP's unit); UDP's unit is a datagram.
+
+**Steps:**
+1. The standard exam answer for 'transport PDU' is segment.
+2. UDP's PDU is technically a datagram — which is why 'Both B and C' (4) tempts.
+3. The book keys segment (TCP being the reference transport protocol).
+
+**Trap:** 'Both B and C' (4) is the trap — the book's standard answer is segment; datagram is the UDP special case, not the general label.
 
 </details>
 
@@ -209,9 +279,16 @@
 
 **Answer:** 2. Packet
 
-**Explanation:**
+**What this question is asking:** PDU of the network layer.
 
-* The Protocol Data Unit (PDU) of the Network layer is called a packet.
+**The one fact/formula you need:** Network layer PDU = PACKET (IP's unit).
+
+**Steps:**
+1. Layer 3 encapsulates transport segments into packets with IP addressing.
+2. Frame is layer 2; segment is layer 4.
+3. Packet.
+
+**Trap:** Datagram (3) appears because IP's unit is sometimes called a datagram — but among these options the book wants packet.
 
 </details>
 
@@ -228,9 +305,16 @@
 
 **Answer:** 2. Virtual Private Network (VPN)
 
-**Explanation:**
+**What this question is asking:** Pseudo-private network using public bandwidth with tunneling and security.
 
-* A VPN uses public bandwidth and tunneling protocols to create a secure, private network over a public network.
+**The one fact/formula you need:** VPN = Virtual Private Network: a private tunnel over public infrastructure.
+
+**Steps:**
+1. 'Pseudo private' + 'public bandwidth' + 'tunneling' = the three VPN keywords.
+2. VAN is a value-added service network; VLAN is a logical LAN split; intranet is internal-only.
+3. VPN.
+
+**Trap:** VLAN (3) also 'splits' networks — but logically within one LAN; a VPN tunnels across public networks.
 
 </details>
 
@@ -247,9 +331,16 @@
 
 **Answer:** 2. Network layer
 
-**Explanation:**
+**What this question is asking:** Which OSI layer gets packets from source node to destination node.
 
-* The Network layer is responsible for routing packets from the source node to the destination node.
+**The one fact/formula you need:** Network layer (L3) = routing: choosing the path for packets across nodes.
+
+**Steps:**
+1. Moving packets node-to-node across networks is routing.
+2. Routing is the Network layer's core function.
+3. Network layer.
+
+**Trap:** Data link (3) moves frames between ADJACENT nodes only; getting packets to a REMOTE destination is layer 3.
 
 </details>
 
@@ -266,9 +357,16 @@
 
 **Answer:** 2. 48
 
-**Explanation:**
+**What this question is asking:** How many bits a MAC address has.
 
-* A MAC address is 48 bits long, typically represented as 12 hexadecimal digits.
+**The one fact/formula you need:** MAC address = 48 bits = 6 bytes = 12 hexadecimal digits (e.g., AA:BB:CC:11:22:33).
+
+**Steps:**
+1. 48 bits divided by 8 = 6 bytes.
+2. 6 bytes times 2 hex digits per byte = 12 hex digits — the familiar AA:BB:CC:DD:EE:FF format.
+3. 32 bits would be an IPv4 address; 128 bits an IPv6 address.
+
+**Trap:** Don't confuse with IP: IPv4 = 32 bits (option 1), IPv6 = 128 bits (option 4); MAC = 48.
 
 </details>
 
@@ -285,9 +383,16 @@
 
 **Answer:** 4. Fiber Distributed Data Interface
 
-**Explanation:**
+**What this question is asking:** What FDDI stands for.
 
-* FDDI stands for Fiber Distributed Data Interface, a standard for data transmission in a local area network.
+**The one fact/formula you need:** FDDI = Fiber Distributed Data Interface — a token-passing fiber LAN standard.
+
+**Steps:**
+1. The acronym expands Fiber + Distributed + Data + Interface.
+2. 'Detected' and 'Interchange' variants are distractors.
+3. Fiber Distributed Data Interface.
+
+**Trap:** 'Detected' and 'Interchange' (options 1-3) sound plausible but are fabrications — only 'Interface' is right.
 
 </details>
 
@@ -304,9 +409,16 @@
 
 **Answer:** 3. Both of the above
 
-**Explanation:**
+**What this question is asking:** Which attack can a firewall NOT prevent.
 
-* Firewalls are not effective against DoS or DDoS attacks, which overwhelm the network with traffic.
+**The one fact/formula you need:** Firewalls filter by rules; DoS/DDoS overwhelm by VOLUME of traffic that may look allowed.
+
+**Steps:**
+1. A firewall blocks based on rules — but a DoS flood of 'allowed-looking' packets still arrives.
+2. DDoS is the same problem multiplied across many sources.
+3. Firewalls cannot stop either DoS or DDoS.
+
+**Trap:** Firewalls DO have flood-limit features — but the book's point stands: volume attacks slip through rule-based filtering.
 
 </details>
 
@@ -323,9 +435,16 @@
 
 **Answer:** 2. Same key for both encryption and decryption
 
-**Explanation:**
+**What this question is asking:** What symmetric cryptography uses.
 
-* Symmetric cryptography uses the same key for both encryption and decryption.
+**The one fact/formula you need:** Symmetric = ONE shared key for both encryption and decryption.
+
+**Steps:**
+1. 'Symmetric' = same key both ways.
+2. Public/private pairs describe asymmetric cryptography.
+3. Same key for both encryption and decryption.
+
+**Trap:** Option 1 is the asymmetric definition — the classic swap in crypto MCQs.
 
 </details>
 
@@ -342,9 +461,16 @@
 
 **Answer:** 1. Session layer
 
-**Explanation:**
+**What this question is asking:** Which OSI layer handles dialogue control and token management.
 
-* The Session layer is responsible for dialogue control and token management in the OSI model.
+**The one fact/formula you need:** Session layer (L5) = dialogue control, token management, synchronization.
+
+**Steps:**
+1. The stem lists the session layer's textbook duties verbatim.
+2. Network routes; transport delivers end-to-end; data link frames.
+3. Session layer.
+
+**Trap:** Transport (3) manages flow between HOSTS — dialogue control between APPLICATIONS is session's job.
 
 </details>
 
@@ -361,9 +487,17 @@
 
 **Answer:** 2. Three
 
-**Explanation:**
+**What this question is asking:** How many OSI layers are covered in the X.25 standard.
 
-* X.25 covers the Physical, Data Link, and Network layers of the OSI model.
+**The one fact/formula you need:** X.25 covers the bottom THREE OSI layers: Physical, Data Link, Network.
+
+**Steps:**
+1. X.25 defines the physical interface (L1).
+2. Its link protocol (L2, LAPB) gives reliable hops.
+3. Its packet layer (L3) handles addressing/routing across networks.
+4. Three layers.
+
+**Trap:** X.25 does NOT reach the upper layers — sessions and applications ride on top of it, unstandardized.
 
 </details>
 
@@ -380,9 +514,16 @@
 
 **Answer:** 2. Half Duplex
 
-**Explanation:**
+**What this question is asking:** Which communication mode supports two-way traffic but in only one direction at a time.
 
-* Half Duplex allows two-way communication but only in one direction at a time.
+**The one fact/formula you need:** Half-duplex = both directions possible, one at a time (walkie-talkie). Full-duplex = both simultaneously (phone).
+
+**Steps:**
+1. Simplex: one direction only (broadcast).
+2. Half-duplex: two-way, but one direction at a time — exactly the stem.
+3. 'Duplex' (full) would mean both at once.
+
+**Trap:** Full duplex (3) is the tempting overshoot — 'two-way' alone doesn't mean 'simultaneously'.
 
 </details>
 
@@ -399,9 +540,16 @@
 
 **Answer:** 4. Gateway
 
-**Explanation:**
+**What this question is asking:** Which device uses the highest number of OSI layers.
 
-* Gateways operate at all seven layers of the OSI model, making them the most complex.
+**The one fact/formula you need:** Gateway operates at ALL seven layers; router at 3; switch/bridge at 2.
+
+**Steps:**
+1. Bridge and switch stop at layer 2.
+2. Router goes to layer 3.
+3. A gateway translates across ALL layers — the most complex device.
+
+**Trap:** Router (3) feels like the 'smart' device — but a gateway is smarter still, working up to layer 7.
 
 </details>
 
@@ -418,9 +566,17 @@
 
 **Answer:** 2. 255.255.255.240
 
-**Explanation:**
+**What this question is asking:** Subnet mask of a Class C address with 4 bits of subnetting.
 
-* For a Class C IP address with 4 bits of subnetting, the subnet mask is 255.255.255.240.
+**The one fact/formula you need:** Class C default mask = 255.255.255.0; borrowing 4 subnet bits adds 11110000 = 240 to the last octet.
+
+**Steps:**
+1. Class C default: 255.255.255.0 (/24).
+2. Borrow 4 bits for subnets: last octet becomes 1111 0000.
+3. 11110000 in binary = 128+64+32+16 = 240.
+4. Mask = 255.255.255.240.
+
+**Trap:** 255.255.240.0 (option 1) borrows bits in the THIRD octet — subnet bits always come from the LAST octet first.
 
 </details>
 
@@ -437,9 +593,16 @@
 
 **Answer:** 1. Address Resolution protocol
 
-**Explanation:**
+**What this question is asking:** Which LAN protocol maps a dynamic IP address to a permanent MAC address.
 
-* ARP (Address Resolution Protocol) maps a dynamic IP address to a MAC address.
+**The one fact/formula you need:** ARP (Address Resolution Protocol) resolves a known IP to its MAC address.
+
+**Steps:**
+1. A device with a dynamically assigned IP still needs the MAC to talk on the LAN.
+2. ARP performs exactly that IP-to-MAC mapping.
+3. PPP is a serial link protocol; NAT translates addresses between networks — different jobs.
+
+**Trap:** NAT (3) also 'maps' addresses — but private-to-public between networks, not IP-to-MAC on a LAN.
 
 </details>
 
@@ -456,9 +619,16 @@
 
 **Answer:** 2. CSMA/CD is effective after a collision
 
-**Explanation:**
+**What this question is asking:** When is CSMA/CD effective during transmission.
 
-* CSMA/CD (Carrier Sense Multiple Access with Collision Detection) is effective in detecting and resolving collisions after they occur.
+**The one fact/formula you need:** CSMA/CD = Carrier Sense Multiple Access with Collision DETECTION — it reacts AFTER a collision happens.
+
+**Steps:**
+1. CD means the station listens WHILE transmitting and detects a collision once it occurs.
+2. On detection it jams, waits a random back-off, and retries.
+3. So CSMA/CD is effective after a collision.
+
+**Trap:** CSMA/CA (avoidance, used in Wi-Fi) works BEFORE a collision — don't swap CD and CA.
 
 </details>
 
@@ -475,9 +645,17 @@
 
 **Answer:** 3. VLAN separates an existing physical network into multiple physical networks
 
-**Explanation:**
+**What this question is asking:** Which statement about VLAN is NOT correct.
 
-* VLANs create logical networks within a physical network, but they do not physically separate the network.
+**The one fact/formula you need:** A VLAN is a LOGICAL split of one physical network — it never creates separate physical networks.
+
+**Steps:**
+1. Statement 1: VLAN groups devices logically on a shared physical LAN — true.
+2. Statement 2: VLANs create multiple broadcast domains — true.
+3. Statement 3 claims VLAN separates the network into multiple PHYSICAL networks — false; the split is logical (software).
+4. Statement 4: VLANs reduce security risks by isolating groups — accepted as true.
+
+**Trap:** Statements 1, 2 and 4 all sound right — the lie hides in the word 'physical' in statement 3.
 
 </details>
 
@@ -494,9 +672,16 @@
 
 **Answer:** 1. 1-Persistent CSMA
 
-**Explanation:**
+**What this question is asking:** Which CSMA method has the highest number of collisions.
 
-* 1-Persistent CSMA has the highest number of collisions because devices transmit immediately when the channel is idle.
+**The one fact/formula you need:** 1-Persistent CSMA transmits IMMEDIATELY when the channel is idle — the most aggressive, most collision-prone.
+
+**Steps:**
+1. 1-Persistent: idle channel = send now — simultaneous senders collide the most.
+2. P-Persistent: sends with probability p — fewer collisions.
+3. Non-persistent: waits a random time after busy — fewest collisions.
+
+**Trap:** 'Non-persistent' (3) sounds cautious-smart — but caution REDUCES collisions; aggression causes them.
 
 </details>
 
@@ -513,9 +698,17 @@
 
 **Answer:** 3. 255.255.240.0
 
-**Explanation:**
+**What this question is asking:** Subnet mask for CIDR /20.
 
-* A CIDR notation of /20 corresponds to a subnet mask of 255.255.240.0.
+**The one fact/formula you need:** /20 = 20 leading 1s = 8 + 8 + 4; the third octet becomes 11110000 = 240.
+
+**Steps:**
+1. 20 bits: first octet 255 (8), second octet 255 (8), that leaves 4 bits.
+2. Third octet: 11110000 = 128+64+32+16 = 240.
+3. Fourth octet: all zeros = 0.
+4. Mask = 255.255.240.0.
+
+**Trap:** 255.255.255.0 is /24 — counting the bits carefully beats guessing from the shape.
 
 </details>
 
@@ -532,9 +725,16 @@
 
 **Answer:** 3. Both of the above
 
-**Explanation:**
+**What this question is asking:** Which is a feature of NAT.
 
-* NAT (Network Address Translation) conserves IP address space and enhances security by hiding internal IP addresses.
+**The one fact/formula you need:** NAT conserves public IP space (many hosts share few public IPs) AND hides internal addressing (security).
+
+**Steps:**
+1. Feature 1: many private hosts map to a small number of public IPs — saves address space.
+2. Feature 2: internal IPs never appear outside — external hosts can't target them directly.
+3. Both are genuine NAT features.
+
+**Trap:** NAT is NOT encryption — it hides addresses, but the traffic itself is still readable without TLS/IPSec.
 
 </details>
 
@@ -551,9 +751,16 @@
 
 **Answer:** 1. BGP
 
-**Explanation:**
+**What this question is asking:** Gateway protocol that exchanges routing information BETWEEN autonomous systems.
 
-* BGP (Border Gateway Protocol) is used to exchange routing information between autonomous systems on the Internet.
+**The one fact/formula you need:** BGP (Border Gateway Protocol) = the Internet's inter-AS routing protocol (an EGP).
+
+**Steps:**
+1. 'Between autonomous systems' is the key phrase.
+2. OSPF and RIP work INSIDE a single AS (IGPs).
+3. BGP.
+
+**Trap:** 'Both B and C' (4) — OSPF and RIP are interior protocols; only BGP crosses AS boundaries.
 
 </details>
 
@@ -570,9 +777,16 @@
 
 **Answer:** 2. UDP
 
-**Explanation:**
+**What this question is asking:** Which transport layer protocol doesn't guarantee delivery.
 
-* UDP (User Datagram Protocol) does not guarantee the delivery of packets, unlike TCP.
+**The one fact/formula you need:** TCP = reliable (acknowledgments + retransmissions). UDP = fire-and-forget, no delivery guarantee.
+
+**Steps:**
+1. TCP tracks every segment and retransmits what is lost.
+2. UDP sends datagrams with no acknowledgment — delivery is NOT guaranteed.
+3. UDP.
+
+**Trap:** UDP still CHECKS something (a checksum) — but error detection is not delivery GUARANTEE; no retransmission happens.
 
 </details>
 
@@ -589,9 +803,17 @@
 
 **Answer:** 4. Bandwidth utilization is more in circuit switching than packet switching
 
-**Explanation:**
+**What this question is asking:** Which statement about circuit vs packet switching is NOT true.
 
-* Bandwidth utilization is more efficient in packet switching compared to circuit switching.
+**The one fact/formula you need:** Circuit switching RESERVES a path (bandwidth wasted when silent); packet switching shares links (better utilization).
+
+**Steps:**
+1. Statement 1: circuit switching is connection-oriented, packet switching can be connectionless — true.
+2. Statement 2: in circuit switching, data is processed at the source only — true (intermediate nodes just forward on the reserved path).
+3. Statement 3: packet switching processes data at all intermediate nodes — true (store-and-forward).
+4. Statement 4 claims circuit switching has MORE bandwidth utilization — false; reserved-but-idle bandwidth makes packet switching more efficient.
+
+**Trap:** Statement 4 sounds plausible if you think 'dedicated = efficient' — but idle reserved capacity is exactly WASTED bandwidth.
 
 </details>
 
@@ -608,9 +830,16 @@
 
 **Answer:** 2. DHCP
 
-**Explanation:**
+**What this question is asking:** Server that automatically assigns IP addresses, gateways and other parameters.
 
-* DHCP (Dynamic Host Configuration Protocol) automatically assigns IP addresses and other network parameters to client devices.
+**The one fact/formula you need:** DHCP (Dynamic Host Configuration Protocol) hands out addresses and network settings automatically.
+
+**Steps:**
+1. The stem lists DHCP's exact job: IP, gateway, and other parameters on join.
+2. DNS resolves names; web/proxy servers serve content.
+3. DHCP.
+
+**Trap:** DNS (1) also deals with addresses — but it RESOLVES names to IPs; it does not ASSIGN configuration.
 
 </details>
 
@@ -627,9 +856,16 @@
 
 **Answer:** 1. Authentication
 
-**Explanation:**
+**What this question is asking:** Which happens first: authentication or authorization.
 
-* Authentication happens first to verify the identity of the user, followed by authorization to grant access to resources.
+**The one fact/formula you need:** Authentication (who are you?) comes FIRST; authorization (what may you do?) follows.
+
+**Steps:**
+1. You must first prove identity — password, token, biometric.
+2. Only after identity is verified does the system check permissions.
+3. Authentication first.
+
+**Trap:** 'Simultaneously' (3) feels modern — but logically permissions depend on WHO is authenticated, so order is fixed.
 
 </details>
 
@@ -646,9 +882,16 @@
 
 **Answer:** 3. Phishing
 
-**Explanation:**
+**What this question is asking:** Threat that obtains sensitive information by masquerading as a trustworthy entity.
 
-* Phishing involves masquerading as a trustworthy entity to steal sensitive information.
+**The one fact/formula you need:** Phishing = impersonation of a trusted entity to steal credentials/information.
+
+**Steps:**
+1. 'Masquerading as trustworthy' is phishing's definition.
+2. SPAM is unwanted bulk mail — not necessarily deceptive about identity.
+3. E-mail fraud is broader; the specific masquerade trick is phishing.
+
+**Trap:** SPAM (2) is also annoying e-mail — but spam isn't defined by IMPERSONATING a trusted entity.
 
 </details>
 
@@ -665,9 +908,16 @@
 
 **Answer:** 1. IPSec VPN
 
-**Explanation:**
+**What this question is asking:** Which VPN type lets users connect remotely to an ENTIRE network and all its applications.
 
-* IPSec VPN allows users to connect remotely to an entire network and access all its applications securely.
+**The one fact/formula you need:** IPSec VPN tunnels the WHOLE network (site-to-site or full remote access); SSL/TLS VPN grants access to specific applications.
+
+**Steps:**
+1. 'Entire network and all its applications' = network-level tunneling.
+2. IPSec operates at the network layer and tunnels everything.
+3. SSL VPN would expose only selected apps.
+
+**Trap:** SSL VPN (2) is the popular 'remote access' answer — but it is APPLICATION-scoped; the stem says entire network.
 
 </details>
 
@@ -684,9 +934,16 @@
 
 **Answer:** 2. Mandatory Access Control
 
-**Explanation:**
+**What this question is asking:** Which access control type is the most secure and inflexible.
 
-* Mandatory Access Control (MAC) is the most secure and inflexible access control model, as it enforces strict policies.
+**The one fact/formula you need:** Mandatory Access Control (MAC): the SYSTEM assigns labels/permissions; users cannot change them.
+
+**Steps:**
+1. Discretionary (DAC): owners decide — flexible, less secure.
+2. Role-Based (RBAC): permissions follow roles — flexible.
+3. Mandatory (MAC): strict system-enforced policy (e.g., military classification) — most secure, least flexible.
+
+**Trap:** Role-Based (3) sounds enterprise-standard — but 'inflexible + most secure' describes MAC's rigid labels.
 
 </details>
 
@@ -703,9 +960,17 @@
 
 **Answer:** 2. Both IP and MAC are logical addresses
 
-**Explanation:**
+**What this question is asking:** Which statement about IP and MAC addresses is NOT true.
 
-* MAC addresses are physical addresses, while IP addresses are logical addresses.
+**The one fact/formula you need:** IP = logical address; MAC = physical address — they are NOT both logical.
+
+**Steps:**
+1. Statement 1: both uniquely identify a device — accepted as true.
+2. Statement 2 claims BOTH are logical — false; MAC is the PHYSICAL address.
+3. Statement 3: IP operates on a higher OSI layer than MAC — true (L3 vs L2).
+4. So the untrue statement is 2.
+
+**Trap:** Statement 1 is shaky in real life (hubs have no addresses) — but the book's clear lie is 'both logical'.
 
 </details>
 
@@ -722,9 +987,16 @@
 
 **Answer:** 3. Border Gateway Protocol
 
-**Explanation:**
+**What this question is asking:** Protocol that lets the Internet exchange routing information between autonomous systems.
 
-* BGP (Border Gateway Protocol) is used to exchange routing information between autonomous systems on the Internet.
+**The one fact/formula you need:** BGP (Border Gateway Protocol) = inter-AS gateway/routing protocol.
+
+**Steps:**
+1. Same fact as the earlier BGP question: between ASs = BGP.
+2. OSPF and RIP are intra-AS (interior) protocols.
+3. Border Gateway Protocol.
+
+**Trap:** 'All of the above' (4) — OSPF/RIP never carry inter-AS routes; including them is wrong.
 
 </details>
 
@@ -741,9 +1013,16 @@
 
 **Answer:** 4. SNMP
 
-**Explanation:**
+**What this question is asking:** Which is NOT a remote access protocol.
 
-* SNMP (Simple Network Management Protocol) is used for network management, not remote access.
+**The one fact/formula you need:** SSH and RDP give remote control of a machine; RAS is dial-in remote access; SNMP MANAGES devices.
+
+**Steps:**
+1. SSH: secure remote shell. RDP: remote desktop. RAS: Remote Access Service.
+2. SNMP (Simple Network Management Protocol) monitors/controls devices — a management protocol.
+3. SNMP is the odd one out.
+
+**Trap:** SNMP does access devices remotely — but for MANAGEMENT (reads/writes of MIBs), not for logging into a machine.
 
 </details>
 
@@ -760,9 +1039,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which Windows commands are used in network troubleshooting.
 
-* Ping, Tracert, and Ipconfig are all used for network troubleshooting in Windows.
+**The one fact/formula you need:** Ping, Tracert and Ipconfig are all standard Windows network diagnostics.
+
+**Steps:**
+1. Ping: reachability test. Tracert: path tracing. Ipconfig: IP configuration display.
+2. All three are Windows command-line network tools.
+3. All of the above.
+
+**Trap:** Ipconfig 'only shows settings' — but showing your IP/mask/gateway IS a troubleshooting step.
 
 </details>
 
@@ -779,9 +1065,16 @@
 
 **Answer:** 3. Just like a handwritten signature, a digital signature is unique for every document
 
-**Explanation:**
+**What this question is asking:** Which statement about digital vs handwritten signatures is NOT correct.
 
-* A digital signature is unique to the sender and the document, but it is not the same as a handwritten signature.
+**The one fact/formula you need:** Handwritten signatures look the SAME on every document; digital signatures are UNIQUE per document.
+
+**Steps:**
+1. Statements 1, 2 and 4 are true: digital signatures validate authenticity/integrity, beat handwritten security, and give non-repudiation.
+2. Statement 3's 'just like a handwritten signature' comparison is false — handwriting repeats, digital signatures differ per document.
+3. The incorrect statement is 3.
+
+**Trap:** Non-repudiation (4) sounds exotic — but it IS a digital-signature guarantee; don't discard it.
 
 </details>
 
@@ -798,9 +1091,17 @@
 
 **Answer:** 3. Both IDS and IPS can block malicious traffic if an attack is identified before it spreads to the rest of the network
 
-**Explanation:**
+**What this question is asking:** Which statement about IPS and IDS is INCORRECT.
 
-* IDS (Intrusion Detection System) only detects and alerts about suspicious activity, while IPS (Intrusion Prevention System) can block malicious traffic.
+**The one fact/formula you need:** IDS detects and alerts ONLY; only IPS can BLOCK traffic.
+
+**Steps:**
+1. Statement 1: IDS monitors for malicious activity — true.
+2. Statement 2: IPS controls access to protect systems — true.
+3. Statement 3 claims BOTH can block — false; IDS has no blocking action.
+4. The incorrect statement is 3.
+
+**Trap:** Statement 2 ('IPS controls access') sounds like firewall language — but IPS does gate traffic, so it stays true.
 
 </details>
 
@@ -817,9 +1118,16 @@
 
 **Answer:** 1. Symmetric cryptography
 
-**Explanation:**
+**What this question is asking:** Which cryptography needs an encryption key shared among users.
 
-* Symmetric cryptography requires the same key to be shared among users for encryption and decryption.
+**The one fact/formula you need:** Symmetric cryptography: sender and receiver must share the SAME secret key.
+
+**Steps:**
+1. Symmetric = one key, both directions — it must be shared securely first.
+2. Asymmetric = public/private pair — no shared secret needed.
+3. Symmetric cryptography.
+
+**Trap:** Asymmetric (2) solves the sharing problem — that is its whole point, so it can't be the answer.
 
 </details>
 
@@ -836,9 +1144,16 @@
 
 **Answer:** 1. Before a collision
 
-**Explanation:**
+**What this question is asking:** When is CSMA/CA effective.
 
-* CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance) is effective in avoiding collisions before they occur.
+**The one fact/formula you need:** CSMA/CA = Collision AVOIDANCE — it acts BEFORE a collision can happen (unlike CD, which detects after).
+
+**Steps:**
+1. CA senses the channel and waits/reserves before transmitting.
+2. Its goal: prevent collisions from occurring at all (used in Wi-Fi).
+3. Effective before a collision.
+
+**Trap:** Do not swap CD and CA — Detection reacts AFTER; Avoidance prevents BEFORE.
 
 </details>
 
@@ -855,9 +1170,17 @@
 
 **Answer:** 2. 255.255.255.128
 
-**Explanation:**
+**What this question is asking:** Subnet mask for CIDR /25.
 
-* A CIDR notation of /25 corresponds to a subnet mask of 255.255.255.128.
+**The one fact/formula you need:** /25 = 25 leading 1s = 8 + 8 + 8 + 1; the last octet becomes 10000000 = 128.
+
+**Steps:**
+1. 25 bits: first three octets fully 1s = 255.255.255.
+2. One bit left in the last octet: 10000000.
+3. 10000000 = 128.
+4. Mask = 255.255.255.128.
+
+**Trap:** The stem's '(125)' is a typo for /25 — compute from the bit count, not the parenthetical.
 
 </details>
 
@@ -874,9 +1197,16 @@
 
 **Answer:** 4. Both B and C
 
-**Explanation:**
+**What this question is asking:** Routing protocol family for exchanging routes WITHIN an autonomous system.
 
-* OSPF (Open Shortest Path First) and RIP (Routing Information Protocol) are used for routing within an autonomous system.
+**The one fact/formula you need:** OSPF and RIP are Interior Gateway Protocols (IGPs) — they route INSIDE one AS; BGP routes BETWEEN ASs.
+
+**Steps:**
+1. 'Within an autonomous system' = interior routing.
+2. OSPF (link-state) and RIP (distance-vector) are both IGPs.
+3. Both B and C.
+
+**Trap:** BGP (1) is the famous routing protocol — but it is EXterior; the stem says within.
 
 </details>
 
@@ -893,9 +1223,16 @@
 
 **Answer:** 1. Flow control
 
-**Explanation:**
+**What this question is asking:** Which mechanism prevents the RECEIVER's data from being overwhelmed.
 
-* Flow control prevents the receiver from being overwhelmed by regulating the rate of data transmission.
+**The one fact/formula you need:** Flow control = sender adjusts its rate so the RECEIVER can keep up (end-to-end).
+
+**Steps:**
+1. Flow control matches transmission speed to receiver capacity.
+2. Congestion control protects the NETWORK from overload, not the receiver.
+3. Flow control.
+
+**Trap:** Congestion control (2) is the near-miss — it protects routers/links; the stem says RECEIVER.
 
 </details>
 
@@ -912,9 +1249,16 @@
 
 **Answer:** 2. Congestion control
 
-**Explanation:**
+**What this question is asking:** Which mechanism controls the entry of packets into the network to avoid congestive collapse.
 
-* Congestion control manages the flow of data packets to prevent network congestion and ensure efficient use of network resources.
+**The one fact/formula you need:** Congestion control = regulates how much data enters the network, preventing collapse under overload.
+
+**Steps:**
+1. The stem describes NETWORK-wide protection, not one receiver.
+2. Flow control is receiver-focused; congestion control is network-focused.
+3. Congestion control.
+
+**Trap:** 'Both' (3) is tempting — but the stem's 'entry into the network' and 'congestive collapse' are congestion-control signatures.
 
 </details>
 
@@ -931,9 +1275,16 @@
 
 **Answer:** 2. Asymmetric cryptography
 
-**Explanation:**
+**What this question is asking:** RSA algorithm is used for which kind of cryptography.
 
-* RSA is an asymmetric cryptography algorithm that uses a pair of public and private keys.
+**The one fact/formula you need:** RSA = asymmetric cryptography: a public key to encrypt/verify, a private key to decrypt/sign.
+
+**Steps:**
+1. RSA uses a mathematically linked key PAIR.
+2. Symmetric algorithms (DES, AES) use one shared key.
+3. Asymmetric cryptography.
+
+**Trap:** AES is the symmetric giant — RSA's key pair is what makes it asymmetric.
 
 </details>
 
@@ -950,9 +1301,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** A digital signature validates what of a message or document.
 
-* A digital signature ensures authenticity, message integrity, and non-repudiation of the signed document.
+**The one fact/formula you need:** Digital signatures provide authenticity, integrity AND non-repudiation — all three.
+
+**Steps:**
+1. Authenticity: proves who signed (private key only the signer holds).
+2. Integrity: the signature covers the document's hash — any change breaks it.
+3. Non-repudiation: the signer cannot later deny signing.
+4. All of the above.
+
+**Trap:** People often stop at 'integrity' — but the private-key binding also gives authentication and non-repudiation.
 
 </details>
 
@@ -969,9 +1328,16 @@
 
 **Answer:** 1. Authentication
 
-**Explanation:**
+**What this question is asking:** Process that verifies the identity of a user wanting to access the system.
 
-* Authentication is the process of verifying the identity of a user before granting access to a system.
+**The one fact/formula you need:** Authentication = verifying WHO you are (password, token, biometric).
+
+**Steps:**
+1. Verifying identity is authentication's definition.
+2. Authorization comes AFTER, deciding what you may do.
+3. Authentication.
+
+**Trap:** Integrity (3) protects data from alteration — it says nothing about user identity.
 
 </details>
 
@@ -988,9 +1354,16 @@
 
 **Answer:** 3. Integrity
 
-**Explanation:**
+**What this question is asking:** What ensures a message has not been tampered with during transmission.
 
-* Integrity ensures that a message has not been altered or tampered with during transmission.
+**The one fact/formula you need:** Integrity = the data is unchanged; typically verified with a hash/checksum.
+
+**Steps:**
+1. 'Not tampered with or altered' is the integrity definition.
+2. Authentication proves identity; non-repudiation prevents denial.
+3. Integrity.
+
+**Trap:** Authentication (1) also 'verifies' — but it verifies WHO, not WHETHER the content changed.
 
 </details>
 
@@ -1007,8 +1380,15 @@
 
 **Answer:** 2. Non-repudiation
 
-**Explanation:**
+**What this question is asking:** Which digital-signature feature stops a party from denying their signature.
 
-* Non-repudiation ensures that a party cannot deny the authenticity of their signature on a document.
+**The one fact/formula you need:** Non-repudiation = the signer cannot later claim 'I didn't sign it' (only their private key could produce it).
+
+**Steps:**
+1. The stem describes denial-proofing — non-repudiation.
+2. Authentication proves identity at signing time; integrity protects content.
+3. Non-repudiation.
+
+**Trap:** Authentication (1) is close — but it confirms identity AT signing; non-repudiation blocks DENIAL LATER.
 
 </details>

@@ -19,9 +19,16 @@
 
 **Answer:** 3. Both OSI and TCP/IP models are protocol independent
 
-**Explanation:**
+**What this question is asking:** Which statement about the OSI and TCP/IP models is NOT true.
 
-* The OSI model is a conceptual framework, while the TCP/IP model is based on standard protocols. The OSI model is protocol-independent, but the TCP/IP model is protocol-dependent.
+**The one fact/formula you need:** OSI = a conceptual reference model, protocol-INDEPENDENT. TCP/IP = built on and depends on real protocols (TCP, IP), so it is protocol-DEPENDENT.
+
+**Steps:**
+1. Statement 1: OSI is a logical/conceptual model — TRUE, that is exactly what a reference model is.
+2. Statement 2: TCP/IP depends on standard protocols — TRUE, the model IS the protocol suite.
+3. Statement 3 claims BOTH are protocol-independent — false for TCP/IP, so this is the 'not true' statement.
+
+**Trap:** 'None of these' (4) tempts if both statements look fine — but statement 3's word 'both' is the lie: TCP/IP is protocol-dependent.
 
 </details>
 
@@ -38,9 +45,16 @@
 
 **Answer:** 2. Verify the IP address configuration on the workstation
 
-**Explanation:**
+**What this question is asking:** First troubleshooting step when a newly installed PC cannot communicate on the LAN.
 
-* The first step in troubleshooting network connectivity issues is to verify the IP address configuration, as incorrect settings can prevent communication.
+**The one fact/formula you need:** New-install failures are usually configuration, not hardware — verify the IP address configuration (address, mask, gateway) before touching drivers or cables.
+
+**Steps:**
+1. A fresh install most often fails because the IP settings are missing or wrong (no static IP, no DHCP lease).
+2. Verifying IP configuration is the cheapest, fastest check — if it is wrong, fix it and you are done.
+3. Only escalate to NIC driver / cable checks if the configuration is correct.
+
+**Trap:** 'All of the above' (4) is tempting — but the question asks for the FIRST action, and the book's order is IP config first, hardware later.
 
 </details>
 
@@ -57,9 +71,16 @@
 
 **Answer:** 4. Chkdsk
 
-**Explanation:**
+**What this question is asking:** Which command is NOT used for network troubleshooting.
 
-* Chkdsk is a command used to check the file system and disk for errors, not for network troubleshooting.
+**The one fact/formula you need:** Ping, Tracert and Ipconfig are network tools; Chkdsk checks the DISK and file system for errors.
+
+**Steps:**
+1. Ping tests reachability; Tracert traces the path hop by hop; Ipconfig shows the IP configuration — all network diagnostics.
+2. Chkdsk = 'check disk' — it repairs file-system errors and never touches the network stack.
+3. So Chkdsk is the odd one out.
+
+**Trap:** All four sound like system commands — but only Chkdsk works on storage, not on the network.
 
 </details>
 
@@ -76,9 +97,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which commands are used in network troubleshooting.
 
-* Netstat, Nslookup, and Tracert are all commonly used commands for network troubleshooting.
+**The one fact/formula you need:** Netstat (connections/ports), Nslookup (DNS lookups) and Tracert (path to destination) are all network diagnostics.
+
+**Steps:**
+1. Netstat displays active connections, routing tables and interfaces.
+2. Nslookup queries DNS records — it verifies name resolution, a common failure point.
+3. Tracert lists every router (hop) between you and the destination.
+4. All three are standard troubleshooting commands.
+
+**Trap:** 'Nslookup only does DNS' — wrong; DNS resolution failures ARE network problems, so Nslookup counts as a network tool.
 
 </details>
 
@@ -95,9 +124,16 @@
 
 **Answer:** 1. DNS Server
 
-**Explanation:**
+**What this question is asking:** Which server maintains a directory that translates domain names into IP addresses.
 
-* The DNS (Domain Name System) server is responsible for translating domain names into IP addresses.
+**The one fact/formula you need:** DNS = the Internet's phone book: domain name → IP address.
+
+**Steps:**
+1. Humans type www.example.com; the network needs an IP such as 93.158.136.164.
+2. The directory performing that name-to-IP translation is the DNS server.
+3. DHCP assigns IPs, web servers host sites, database servers store data — none translate names.
+
+**Trap:** DHCP (2) also handles IP addresses — but it ASSIGNS them dynamically; it does not translate NAMES to IPs.
 
 </details>
 
@@ -114,9 +150,16 @@
 
 **Answer:** 2. Media access control
 
-**Explanation:**
+**What this question is asking:** Which data link sub-layer performs functions that depend on the type of medium.
 
-* The Media Access Control (MAC) sub-layer is responsible for controlling access to the physical medium.
+**The one fact/formula you need:** The data link layer splits into LLC (medium-INDEPENDENT logic) and MAC (medium-DEPENDENT access to the physical medium).
+
+**Steps:**
+1. IEEE 802 splits layer 2 in two: LLC on top, MAC below.
+2. MAC handles how devices actually access the medium — Ethernet and Wi-Fi have different MAC rules.
+3. 'Depends upon the type of medium' = MAC.
+
+**Trap:** LLC (1) is the opposite — it is deliberately designed to be INDEPENDENT of the medium.
 
 </details>
 
@@ -133,9 +176,16 @@
 
 **Answer:** 2. Modem
 
-**Explanation:**
+**What this question is asking:** Device that performs modulation and demodulation for an Internet connection.
 
-* A modem (modulator-demodulator) is used to convert digital data to analog signals for transmission over telephone lines and vice versa.
+**The one fact/formula you need:** MODEM = MODulator-DEModulator: converts digital data to analog signals and back.
+
+**Steps:**
+1. Computers speak digital; telephone-line style transmission carries analog.
+2. The modem MODULATES digital-to-analog for sending and DEMODULATES analog-to-digital for receiving.
+3. Repeaters only regenerate signals; transceivers combine transmit+receive — neither modulates.
+
+**Trap:** 'Trans receiver' (1) sounds technical, but the modem's name literally encodes its job: MO-DEM.
 
 </details>
 
@@ -152,9 +202,16 @@
 
 **Answer:** 2. Web-pages
 
-**Explanation:**
+**What this question is asking:** A website is a collection of what.
 
-* A website is a collection of web pages that are linked together and hosted on a web server.
+**The one fact/formula you need:** A website = a collection of linked WEB PAGES hosted on a web server.
+
+**Steps:**
+1. Sites are built from HTML pages linked together under one domain.
+2. 'Components of internet' is far too broad; 'web links' merely connect the pages.
+3. The collection itself is made of web pages.
+
+**Trap:** 'Web links' (3) — links connect pages, but a site is a collection of PAGES, not of links.
 
 </details>
 
@@ -171,9 +228,17 @@
 
 **Answer:** 3. Protocol name, DNS name, File name
 
-**Explanation:**
+**What this question is asking:** Correct order of the parts when building a URL.
 
-* The correct order for forming URLs is Protocol name (e.g., http), DNS name (e.g., [www.example.com](http://www.example.com)), and File name (e.g., index.html).
+**The one fact/formula you need:** URL structure = protocol :// DNS name (host) / file name — e.g., http://www.example.com/index.html.
+
+**Steps:**
+1. First the protocol name: http or https.
+2. Then the DNS name of the server: www.example.com.
+3. Finally the file name: index.html.
+4. Protocol, then DNS name, then file name.
+
+**Trap:** Options 1 and 4 are identical ('Protocol, File, DNS') — both put the file name before the host, which is backwards.
 
 </details>
 
@@ -190,9 +255,16 @@
 
 **Answer:** 3. Both of the above
 
-**Explanation:**
+**What this question is asking:** In what respects does a MAN lie between LAN and WAN.
 
-* A Metropolitan Area Network (MAN) covers a larger area than a Local Area Network (LAN) but smaller than a Wide Area Network (WAN), and it typically offers higher data transfer rates than a WAN.
+**The one fact/formula you need:** LAN < MAN < WAN in area coverage, and LAN > MAN > WAN in typical data rate — MAN is 'in between' on both.
+
+**Steps:**
+1. Coverage: LAN (one building) < MAN (one city) < WAN (country/world) — yes, in between.
+2. Speed: LAN is the fastest class, WAN the slowest per link; MAN sits between them.
+3. Both area and rate place MAN in the middle.
+
+**Trap:** 'Area coverage' (1) is the safe half-answer — the book counts the speed ordering too, so 'Both' is the key.
 
 </details>
 
@@ -209,9 +281,16 @@
 
 **Answer:** 3. WAN
 
-**Explanation:**
+**What this question is asking:** What type of network the Internet is.
 
-* The Internet is a global network, which falls under the category of a Wide Area Network (WAN).
+**The one fact/formula you need:** WAN = network spanning large geographic areas; the Internet connects the whole world.
+
+**Steps:**
+1. LAN = one building/campus; MAN = one city.
+2. The Internet spans continents with no size limit.
+3. That is the definition of a WAN.
+
+**Trap:** 'All of the above' (4) — LANs and MANs exist INSIDE the Internet, but as a whole it is classified as a WAN.
 
 </details>
 
@@ -228,9 +307,16 @@
 
 **Answer:** 1. Twisted pair cable
 
-**Explanation:**
+**What this question is asking:** Most commonly used network medium for a small LAN.
 
-* Twisted pair cables are widely used in small local area networks (LANs) due to their cost-effectiveness and ease of installation.
+**The one fact/formula you need:** Twisted pair (Cat5e/Cat6) is cheap, flexible and fast enough for LANs — the default choice.
+
+**Steps:**
+1. Coaxial cable and optical fiber cost more and are harder to install.
+2. Twisted pair delivers 100 Mbps to 1 Gbps at the lowest cost.
+3. Standard small-LAN cabling = twisted pair.
+
+**Trap:** Optical fiber (3) is the FASTEST — but the question asks MOST COMMONLY USED, not best.
 
 </details>
 
@@ -247,9 +333,16 @@
 
 **Answer:** 1. MAC address
 
-**Explanation:**
+**What this question is asking:** What address a Network Interface Card has.
 
-* A Network Interface Card (NIC) has a unique MAC (Media Access Control) address, which is used for identification on the network.
+**The one fact/formula you need:** Every NIC carries a burned-in MAC address (48-bit physical address); IP address and mask are assigned by software/network, not stored on the card.
+
+**Steps:**
+1. The NIC's hardware identity on the local link is its MAC address.
+2. IP address and subnet mask come from configuration (DHCP or admin), not from the card.
+3. So the NIC 'has' a MAC address.
+
+**Trap:** 'All of the above' (4) — a working machine uses all three, but only the MAC address physically lives on the card.
 
 </details>
 
@@ -266,9 +359,16 @@
 
 **Answer:** 3. Both of the above
 
-**Explanation:**
+**What this question is asking:** Whether computers on a network and on the Internet need IP addresses.
 
-* An IP address is required for any device to communicate on a network or the Internet.
+**The one fact/formula you need:** IP addressing is required for ANY communication on an IP network — local or global.
+
+**Steps:**
+1. On a LAN, devices address each other by IP — required.
+2. On the Internet, every device needs a routable IP to be reached — required.
+3. Both statements are true.
+
+**Trap:** Thinking only Internet-connected computers need IPs — wrong; even a small LAN needs IPs for its devices.
 
 </details>
 
@@ -285,9 +385,16 @@
 
 **Answer:** 4. Both A and B
 
-**Explanation:**
+**What this question is asking:** Which statements about IP are FALSE.
 
-* IP is not an "Internet path"; it is a unique address assigned to devices for communication. Not every computer must have an IP address if it is not connected to a network.
+**The one fact/formula you need:** IP is an addressing scheme (not a 'path'), and an IP address is only needed when a device communicates on a network.
+
+**Steps:**
+1. Statement 1: 'IP is an Internet path' — false; IP is the Internet PROTOCOL/addressing, not a route.
+2. Statement 2: 'Every computer must have an IP address' — false; a computer not communicating on a network needs none.
+3. Both 1 and 2 are false, so 'Both A and B' is the answer.
+
+**Trap:** Statement 3 (IP is a unique address) is the TRUE one — do not pick it; the question asks for the FALSE statements.
 
 </details>
 
@@ -304,9 +411,16 @@
 
 **Answer:** 1. Star topology
 
-**Explanation:**
+**What this question is asking:** Most commonly used topology for a LAN.
 
-* The star topology is the most commonly used topology in LANs because it is easy to set up and manage.
+**The one fact/formula you need:** Modern LANs are physically STAR — every device connects to a central switch.
+
+**Steps:**
+1. Star: all nodes hang off one central device — easy to add, remove and troubleshoot a single link.
+2. Bus, ring and tree are older or rarer designs in today's LANs.
+3. Default LAN topology = star.
+
+**Trap:** Bus (3) was common with old coaxial Ethernet — today the switch-based star dominates.
 
 </details>
 
@@ -323,9 +437,16 @@
 
 **Answer:** 3. Both of the above
 
-**Explanation:**
+**What this question is asking:** Which statements about IPS are true.
 
-* An Intrusion Prevention System (IPS) monitors network traffic for malicious activity and can take action to block or prevent attacks.
+**The one fact/formula you need:** IPS examines traffic flows to detect exploits AND actively blocks malicious traffic.
+
+**Steps:**
+1. Statement 1: IPS inspects flows to detect and prevent vulnerability exploits — true.
+2. Statement 2: on detection, IPS stops the traffic before it reaches the rest of the network — true; that is its 'prevention' part.
+3. Both true.
+
+**Trap:** Do not confuse with IDS, which only ALERTS — IPS's defining feature is acting on what it finds.
 
 </details>
 
@@ -342,9 +463,17 @@
 
 **Answer:** 3. IDS are designed to identify suspicious attacks and to take the corrective action to block them.
 
-**Explanation:**
+**What this question is asking:** Which statement about IDS and IPS is FALSE.
 
-* IDS (Intrusion Detection System) only detects and alerts about suspicious activity, while IPS (Intrusion Prevention System) can take action to block attacks.
+**The one fact/formula you need:** IDS = detect + alert only. IPS = detect + BLOCK.
+
+**Steps:**
+1. Statement 1: IDS monitors for malicious activity or policy violations — true.
+2. Statement 2: IPS controls access to protect systems — true.
+3. Statement 3 claims IDS takes corrective action to BLOCK attacks — false; blocking is IPS's job, IDS only raises alerts.
+4. Statement 4: IPS can stop malicious traffic — true. The false one is statement 3.
+
+**Trap:** Statements 1, 2 and 4 are all standard IDS/IPS definitions — the trap is giving IDS blocking power it does not have.
 
 </details>
 
@@ -361,9 +490,17 @@
 
 **Answer:** 3. Peer-to-peer network is more expensive than client server network.
 
-**Explanation:**
+**What this question is asking:** Which statement about peer-to-peer networks is FALSE.
 
-* Peer-to-peer networks are generally less expensive to set up and maintain compared to client-server networks.
+**The one fact/formula you need:** P2P networks are CHEAPER than client-server networks — no dedicated server hardware needed.
+
+**Steps:**
+1. Statement 1: every node acts as both server and client — true for P2P.
+2. Statement 2: P2P is easier to set up — true, no server to install.
+3. Statement 3 claims P2P is MORE expensive than client-server — false; client-server costs more (server + admin).
+4. Statement 4: workstations share files equally — true in small P2P setups. The false one is 3.
+
+**Trap:** 'Easier to setup' (2) feels suspicious in a 'false' question — but it is TRUE; P2P's cost advantage is the lie.
 
 </details>
 
@@ -380,9 +517,16 @@
 
 **Answer:** 2. Mesh topology
 
-**Explanation:**
+**What this question is asking:** Most reliable network topology.
 
-* Mesh topology is the most reliable because it provides multiple paths for data transmission, ensuring redundancy.
+**The one fact/formula you need:** Mesh = multiple paths between nodes — if one link fails, traffic takes another route.
+
+**Steps:**
+1. Reliability comes from redundancy: extra paths keep data flowing after a failure.
+2. Bus has one shared cable (one break kills everything); ring and tree have single points of failure.
+3. Mesh offers the most redundancy.
+
+**Trap:** Star (not even listed) is the most COMMON; mesh is the most RELIABLE — different questions.
 
 </details>
 
@@ -399,9 +543,16 @@
 
 **Answer:** 3. Router
 
-**Explanation:**
+**What this question is asking:** Which networking device performs Network Address Translation (NAT).
 
-* Routers are capable of performing Network Address Translation (NAT), which allows multiple devices on a local network to share a single public IP address.
+**The one fact/formula you need:** NAT rewrites private IP addresses to a public IP as traffic leaves the LAN — done by routers.
+
+**Steps:**
+1. NAT works on IP addresses, at the network layer.
+2. Bridges and switches operate on MAC addresses (layer 2) and cannot translate IPs.
+3. Routers connect networks and perform NAT.
+
+**Trap:** 'All of the above' (4) — switches/bridges never see enough IP context to translate; only routers do NAT.
 
 </details>
 
@@ -418,9 +569,16 @@
 
 **Answer:** 4. Both A and B
 
-**Explanation:**
+**What this question is asking:** What is true about DES (Data Encryption Standard).
 
-* DES is a symmetric key cryptography algorithm, meaning it uses the same key for both encryption and decryption.
+**The one fact/formula you need:** DES = symmetric-key cryptography using ONE shared key for both encryption and decryption.
+
+**Steps:**
+1. Statement 1: DES is symmetric key cryptography — true.
+2. Statement 2: it uses only one key for encryption and decryption — true (that is what 'symmetric' means).
+3. Statement 3 (asymmetric) is false; statements 1 and 2 are both true.
+
+**Trap:** Option 3 (asymmetric) is the classic swap — RSA is asymmetric; DES is symmetric.
 
 </details>
 
@@ -437,9 +595,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which statement about IP and MAC addresses is true (per the book).
 
-* IP addresses are logical and can be changed, while MAC addresses are physical and generally fixed.
+**The one fact/formula you need:** IP = logical (changeable) address; MAC = physical (burned-in) address; communicating devices need both.
+
+**Steps:**
+1. Statement 1: devices need an IP and a MAC to communicate on a network — the book treats this as true.
+2. Statement 2: IP is logical, MAC is physical — true.
+3. Statement 3: IP can change, MAC never changes — the book's textbook view (MAC is burned in at manufacture).
+4. All three accepted.
+
+**Trap:** In real life MAC addresses CAN be spoofed/changed — but for the exam the book's fixed-MAC view stands; pick 4.
 
 </details>
 
@@ -456,9 +622,16 @@
 
 **Answer:** 3. Optical fiber
 
-**Explanation:**
+**What this question is asking:** Which medium is used for the Internet backbone (the information highway).
 
-* Optical fiber is widely used for internet backbones due to its high bandwidth and long-distance capabilities.
+**The one fact/formula you need:** Optical fiber carries enormous bandwidth over long distances with minimal loss — the backbone medium.
+
+**Steps:**
+1. Backbones need extreme capacity: terabits per second over thousands of km.
+2. Coax and microwave links cannot match fiber's capacity and distance.
+3. Internet backbone = optical fiber.
+
+**Trap:** Wireless microwave (1) IS used for some long-haul links — but the backbone's workhorse is fiber.
 
 </details>
 
@@ -475,9 +648,16 @@
 
 **Answer:** 3. Presentation layer
 
-**Explanation:**
+**What this question is asking:** Which OSI layer makes data understandable and usable by the receiver.
 
-* The Presentation layer is responsible for translating data into a format that the application layer can understand.
+**The one fact/formula you need:** Presentation layer (L6) = translation, encryption, compression — it formats data so the application can understand it.
+
+**Steps:**
+1. The question describes making data intelligible to the receiving software.
+2. That formatting/translation job belongs to the Presentation layer.
+3. Transport moves data reliably; session manages dialogues; application IS the consumer.
+
+**Trap:** Application layer (4) is tempting — but it CONSUMES the data; the Presentation layer is what makes it understandable.
 
 </details>
 
@@ -494,9 +674,16 @@
 
 **Answer:** 2. UDP
 
-**Explanation:**
+**What this question is asking:** Which protocol suits streaming: constant flow, bulk data, speed over reliability.
 
-* UDP (User Datagram Protocol) is preferred for streaming applications because it provides faster data transmission without the overhead of error checking and retransmission.
+**The one fact/formula you need:** TCP = reliable, connection-oriented (slow, retransmits). UDP = fast, no delivery guarantees.
+
+**Steps:**
+1. Streaming video tolerates lost frames — a dropped packet is better than a retransmission delay.
+2. Speed and constant flow matter more than reliability, so UDP wins.
+3. FTP is a file-transfer application; ARP maps IP to MAC — neither fits.
+
+**Trap:** TCP (1) feels 'safer' because it is reliable — but for streaming, reliability's retransmission delays are exactly what you DON'T want.
 
 </details>
 
@@ -513,9 +700,16 @@
 
 **Answer:** 2. Transport layer security
 
-**Explanation:**
+**What this question is asking:** Where HTTPS applies its encryption.
 
-* HTTPS uses SSL/TLS (Secure Sockets Layer/Transport Layer Security) to encrypt communication at the transport layer.
+**The one fact/formula you need:** HTTPS = HTTP over TLS/SSL, which operates at the Transport layer.
+
+**Steps:**
+1. HTTPS wraps HTTP inside an encrypted TLS session.
+2. TLS sits between the application data and the network — i.e., at the transport layer.
+3. So HTTPS security = Transport layer security.
+
+**Trap:** 'Application layer security' (1) — HTTP is an application protocol, but the ENCRYPTION (TLS) happens at the transport layer.
 
 </details>
 
@@ -532,9 +726,16 @@
 
 **Answer:** 2. Phishing
 
-**Explanation:**
+**What this question is asking:** Attack that obtains sensitive information by disguising as a trustworthy entity.
 
-* Phishing is a type of malware attack where attackers disguise themselves as trustworthy entities to steal sensitive information.
+**The one fact/formula you need:** Phishing = impersonating a trusted entity (bank, employer) via fake emails/sites to steal credentials.
+
+**Steps:**
+1. The disguise trick — 'I am your bank, confirm your password' — is phishing's signature move.
+2. A Trojan is malicious SOFTWARE hidden in a good-looking program; a logic bomb waits for a trigger condition.
+3. Disguising as trustworthy to extract information = phishing.
+
+**Trap:** Trojan horse (1) also 'disguises' — but it disguises as desirable SOFTWARE to install; phishing disguises as a TRUSTED ENTITY to steal information.
 
 </details>
 
@@ -551,9 +752,16 @@
 
 **Answer:** 2. Trojan
 
-**Explanation:**
+**What this question is asking:** Which malware does NOT replicate itself yet is still destructive.
 
-* A Trojan does not replicate itself but can still cause significant damage by providing unauthorized access to a system.
+**The one fact/formula you need:** Worms self-replicate across networks; viruses attach to hosts and spread; Trojans never replicate — they just do damage.
+
+**Steps:**
+1. Worm (3): replicates itself — excluded.
+2. Virus (1): spreads by infecting files — the book treats it as self-replicating.
+3. Trojan (2): hides inside useful-looking software, never copies itself, yet can steal data or open back doors.
+
+**Trap:** 'Both B and C' (4) — worms DO replicate, so C cannot be part of the answer.
 
 </details>
 
@@ -570,9 +778,16 @@
 
 **Answer:** 3. Firewall
 
-**Explanation:**
+**What this question is asking:** Device that monitors traffic and permits/blocks packets based on security rules.
 
-* A firewall is a network security device that monitors and controls incoming and outgoing network traffic based on predefined security rules.
+**The one fact/formula you need:** Firewall = filter between networks: every packet is checked against a rule set.
+
+**Steps:**
+1. The description — monitor in/out traffic, permit or block by rules — is the firewall definition.
+2. Routers forward packets; switches connect devices within a LAN — neither filters by security policy.
+3. Firewall.
+
+**Trap:** Router (1) does connect networks and has basic ACLs — but 'permits or blocks based on a security rule set' is the firewall's defining job.
 
 </details>
 
@@ -589,9 +804,17 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which items count as computer-related threats.
 
-* Phishing, spyware, and Trojan horses are all types of computer-related threats.
+**The one fact/formula you need:** Phishing, spyware and Trojan horses are all computer-related threat categories.
+
+**Steps:**
+1. Phishing: tricking users into revealing information.
+2. Spyware: software that monitors users without consent.
+3. Trojan horse: malicious code hidden in attractive software.
+4. All three are threats.
+
+**Trap:** If you only recall 'malware' meaning viruses/worms, you may doubt spyware — spyware IS a threat category.
 
 </details>
 
@@ -608,9 +831,16 @@
 
 **Answer:** 3. World Wide Web (WWW)
 
-**Explanation:**
+**What this question is asking:** Universe of network-accessible information identified by URLs, accessed via the Internet.
 
-* The World Wide Web (WWW) is a system of interlinked hypertext documents accessed via the Internet.
+**The one fact/formula you need:** World Wide Web (WWW) = interlinked hypertext documents accessed over the Internet.
+
+**Steps:**
+1. The keywords 'URLs' and 'web resources' point to the Web, not to a network type.
+2. LAN/WAN/SAN are network or storage categories — none is a universe of information.
+3. WWW.
+
+**Trap:** Don't confuse WWW with the Internet — the Internet is the infrastructure; the Web is the information living on it.
 
 </details>
 
@@ -627,9 +857,16 @@
 
 **Answer:** 2. Public Area Network
 
-**Explanation:**
+**What this question is asking:** Which option is NOT a real network type.
 
-* "Public Area Network" is not a recognized network type.
+**The one fact/formula you need:** Real types: PAN, LAN, MAN, WAN — 'Public Area Network' does not exist.
+
+**Steps:**
+1. Metropolitan (MAN), Wireless LAN (WLAN) and Personal (PAN) are all standard types.
+2. 'Public Area Network' appears in no textbook — it is a made-up name.
+3. Not a network type.
+
+**Trap:** Public networks DO exist (e.g., public Wi-Fi) — but 'Public Area Network' as a category name is the fake.
 
 </details>
 
@@ -646,9 +883,16 @@
 
 **Answer:** 4. Intranet
 
-**Explanation:**
+**What this question is asking:** Private enterprise network for employees to communicate and collaborate securely.
 
-* An intranet is a private network used within an organization to facilitate communication and collaboration.
+**The one fact/formula you need:** Intranet = private internal network using Internet technologies, for an organization's own staff.
+
+**Steps:**
+1. Keywords: 'private enterprise', 'organization's employees', 'secure'.
+2. Extranet extends access OUTSIDE to partners/customers — the opposite direction.
+3. Private internal network = intranet.
+
+**Trap:** Extranet (3) is one letter away — but it serves EXTERNAL partners, not internal employees.
 
 </details>
 
@@ -665,9 +909,16 @@
 
 **Answer:** 4. Phishing
 
-**Explanation:**
+**What this question is asking:** Which threat obtains sensitive information by disguising as a trustworthy entity.
 
-* Phishing attacks involve tricking users into revealing sensitive information by pretending to be a trustworthy entity.
+**The one fact/formula you need:** Phishing = impersonation of a trusted entity to steal information (social engineering).
+
+**Steps:**
+1. Virus, Trojan and worms are malicious CODE that runs on your machine.
+2. This threat works by pretending to be trustworthy to get you to reveal information.
+3. That is phishing.
+
+**Trap:** Trojan (2) disguises as software — phishing disguises as a PERSON/organization. The stem says 'trustworthy entity'.
 
 </details>
 
@@ -684,9 +935,16 @@
 
 **Answer:** 1. Optical Fiber
 
-**Explanation:**
+**What this question is asking:** Which medium has the highest data transmission speed.
 
-* Optical fiber has the highest data transmission speed due to its ability to carry large amounts of data over long distances with minimal loss.
+**The one fact/formula you need:** Optical fiber transmits with light — the highest speed and lowest loss of any listed medium.
+
+**Steps:**
+1. Fiber carries terabits per second with minimal attenuation.
+2. Satellite and microwave suffer delay and weather/loss issues; coax is older and slower.
+3. Highest speed = optical fiber.
+
+**Trap:** Satellite (2) covers huge distances — but distance is not speed; fiber wins on raw throughput.
 
 </details>
 
@@ -703,9 +961,17 @@
 
 **Answer:** 3. Just like a handwritten signature, a digital signature is unique for every document.
 
-**Explanation:**
+**What this question is asking:** Which statement about digital signatures is FALSE.
 
-* A digital signature is unique to the sender and the document, but it is not the same as a handwritten signature.
+**The one fact/formula you need:** A handwritten signature looks the SAME on every document; a digital signature is UNIQUE per document (it covers the document's hash).
+
+**Steps:**
+1. Statement 1: digital signatures validate authenticity and integrity — true.
+2. Statement 2: far more secure than handwritten — true (cryptographic, not visual).
+3. Statement 3 says 'JUST LIKE a handwritten signature' it is unique per document — the comparison is false: handwriting is identical across documents, while each digital signature differs per document.
+4. Statements 1 and 2 true; the false comparison is statement 3.
+
+**Trap:** The uniqueness claim itself is fine — the trap is the words 'just like a handwritten signature'; handwritten signatures are NOT unique per document.
 
 </details>
 
@@ -722,9 +988,16 @@
 
 **Answer:** 2. Transport layer security
 
-**Explanation:**
+**What this question is asking:** Which security is applied in HTTPS.
 
-* HTTPS uses SSL/TLS (Secure Sockets Layer/Transport Layer Security) to encrypt communication at the transport layer.
+**The one fact/formula you need:** HTTPS = HTTP + TLS/SSL encryption at the Transport layer.
+
+**Steps:**
+1. Same fact as the earlier HTTPS question: the encryption layer is TLS.
+2. TLS operates at the transport layer of the TCP/IP stack.
+3. Transport layer security.
+
+**Trap:** HTTP lives at the application layer — but HTTPS's SECURITY (TLS) is applied at the transport layer.
 
 </details>
 
@@ -741,9 +1014,16 @@
 
 **Answer:** 1. Electronic Transaction Act, 2063
 
-**Explanation:**
+**What this question is asking:** Which prevailing law in Nepal deals with cybercrime.
 
-* The Electronic Transaction Act, 2063, is the primary law in Nepal that deals with cybercrime and electronic transactions.
+**The one fact/formula you need:** Nepal's cyber law = Electronic Transaction Act (ET Act), 2063 (2008 in the BS calendar).
+
+**Steps:**
+1. The Criminal Act (2074) covers general crimes; the Copyright Act (2059) covers intellectual property.
+2. The Right to Information Act (2064) covers citizens' access to government information.
+3. Cybercrime and electronic transactions = Electronic Transaction Act, 2063.
+
+**Trap:** Right to Information Act (4) sounds related to 'information' — but it is about accessing government records, not cybercrime.
 
 </details>
 
@@ -760,9 +1040,16 @@
 
 **Answer:** 3. Presentation layer
 
-**Explanation:**
+**What this question is asking:** Which OSI layer ensures the receiver can understand and use the data.
 
-* The Presentation layer is responsible for translating data into a format that the application layer can understand.
+**The one fact/formula you need:** Presentation layer (L6) formats, encrypts and compresses data so the application can use it.
+
+**Steps:**
+1. Understanding/using data = translation and formatting.
+2. That is the Presentation layer's job in the OSI stack.
+3. Option 3.
+
+**Trap:** Transport (1) delivers data correctly — but 'understandable format' is Presentation's domain.
 
 </details>
 
@@ -779,9 +1066,16 @@
 
 **Answer:** 2. Intrusion Prevention System (IPS)
 
-**Explanation:**
+**What this question is asking:** Security tool that monitors for harmful activity AND takes corrective action to block it.
 
-* An Intrusion Prevention System (IPS) actively monitors and blocks harmful activity on a network.
+**The one fact/formula you need:** IDS detects and alerts; IPS detects AND BLOCKS.
+
+**Steps:**
+1. The stem's key words: 'takes corrective action to block'.
+2. IDS only warns — it has no blocking action.
+3. Monitor + block = Intrusion Prevention System.
+
+**Trap:** IDS (1) is the near-miss — 'detection' sounds right, but only IPS acts to stop traffic.
 
 </details>
 
@@ -798,9 +1092,17 @@
 
 **Answer:** 3. DoS attack is faster as compared to DDoS.
 
-**Explanation:**
+**What this question is asking:** Which statement about DoS and DDoS attacks is FALSE.
 
-* DDoS attacks are typically more powerful and faster than DoS attacks because they involve multiple machines.
+**The one fact/formula you need:** DDoS = many machines attacking one target, so it is far MORE powerful than a single-machine DoS.
+
+**Steps:**
+1. Statement 1: both overload a server — true.
+2. Statement 2: DDoS floods from several machines — true.
+3. Statement 3 claims DoS is FASTER/more powerful than DDoS — false; many attackers overwhelm far more than one.
+4. The false statement is 3.
+
+**Trap:** 'None of these' (4) — statement 3 is plainly backwards; DDoS is the stronger attack.
 
 </details>
 
@@ -817,9 +1119,16 @@
 
 **Answer:** 3. Digital signature, like handwritten signature, becomes unique for each document.
 
-**Explanation:**
+**What this question is asking:** Which digital-signature statement is FALSE.
 
-* A digital signature is unique to the sender and the document, but it is not the same as a handwritten signature.
+**The one fact/formula you need:** Handwritten signatures repeat across documents; digital signatures are unique per document — so 'like a handwritten signature' is the false part.
+
+**Steps:**
+1. Statements 1 and 2 are standard true facts about digital signatures.
+2. Statement 3's comparison to handwriting is wrong — handwriting is the SAME on every document.
+3. False statement = 3.
+
+**Trap:** Same trap as before: the uniqueness idea is true; the 'like handwritten' comparison is the lie.
 
 </details>
 
@@ -836,9 +1145,17 @@
 
 **Answer:** 4. Both B and C
 
-**Explanation:**
+**What this question is asking:** Which command checks network connectivity between host and server.
 
-* Both PING and TRACERT are used to check network connectivity and diagnose network issues.
+**The one fact/formula you need:** PING tests reachability; TRACERT maps the path — both used for connectivity checks.
+
+**Steps:**
+1. PING sends echo requests and waits for replies — the basic connectivity test.
+2. TRACERT shows each hop, revealing WHERE connectivity breaks.
+3. IPCONFIG only displays local configuration — it tests nothing.
+4. Both PING and TRACERT qualify.
+
+**Trap:** IPCONFIG (1) shows your IP setup but does not TEST the connection to anything.
 
 </details>
 
@@ -855,9 +1172,16 @@
 
 **Answer:** 3. Extranet
 
-**Explanation:**
+**What this question is asking:** Private network giving controlled access to external customers, vendors or partners.
 
-* An extranet is a private network that allows controlled access to external users, such as customers or partners.
+**The one fact/formula you need:** Extranet = intranet extended with controlled access for OUTSIDE authorized users.
+
+**Steps:**
+1. Intranet is internal-only — it excludes outsiders.
+2. The Internet is public — no controlled company access.
+3. Controlled external access = extranet.
+
+**Trap:** Intranet (2) is the mirror image — internal employees; extranet is the external-partner version.
 
 </details>
 
@@ -874,9 +1198,16 @@
 
 **Answer:** 2. Peer to Peer Network
 
-**Explanation:**
+**What this question is asking:** Network where PCs link to share files and common devices like printers.
 
-* In a peer-to-peer network, devices share resources directly without the need for a central server.
+**The one fact/formula you need:** Peer-to-peer = devices share resources directly, no central server.
+
+**Steps:**
+1. The stem describes equal PCs sharing files and printers — no server mentioned.
+2. Client-server requires a dedicated server managing resources.
+3. Direct PC-to-PC sharing = peer-to-peer.
+
+**Trap:** 'Both of the above' (3) — a client-server network CAN share printers too, but the stem's 'PCs linked together to share' describes P2P.
 
 </details>
 
@@ -893,9 +1224,16 @@
 
 **Answer:** 4. Tape Drive
 
-**Explanation:**
+**What this question is asking:** Which is NOT a network device.
 
-* A tape drive is a storage device and is not used for networking purposes.
+**The one fact/formula you need:** Hub, bridge and router move data between machines; a tape drive is STORAGE.
+
+**Steps:**
+1. Hub: repeats signals to all ports. Bridge: joins segments. Router: forwards between networks.
+2. Tape drive: stores backups on magnetic tape — no networking role.
+3. Not a network device.
+
+**Trap:** Tape drives ARE used in network backup setups — but as STORAGE, not as a networking device.
 
 </details>
 
@@ -912,9 +1250,16 @@
 
 **Answer:** 3. Trojan
 
-**Explanation:**
+**What this question is asking:** Malicious code that disguises itself as desirable software but can take control of the computer.
 
-* A Trojan disguises itself as legitimate software but can take control of a computer and perform malicious actions.
+**The one fact/formula you need:** Trojan = malware hidden inside attractive/useful-looking software; it does not replicate.
+
+**Steps:**
+1. Virus and worm spread by replicating/infecting — the stem says 'disguises as desirable code'.
+2. Phishing is social engineering, not code on your machine.
+3. Disguised malicious code = Trojan.
+
+**Trap:** Virus (1) also hides in files — but a virus REPLICATES; a Trojan only waits to be installed and executed.
 
 </details>
 
@@ -931,9 +1276,16 @@
 
 **Answer:** 3. Logic bomb
 
-**Explanation:**
+**What this question is asking:** Code inserted into a system that triggers a malicious function when conditions are met.
 
-* A logic bomb is a piece of code that executes a malicious function when certain conditions are met.
+**The one fact/formula you need:** Logic bomb = dormant malicious code with a trigger condition (date, event).
+
+**Steps:**
+1. The stem's keywords: 'intentionally inserted', 'when specified conditions are met'.
+2. Worms replicate automatically; Trojans disguise as software — neither waits for a trigger.
+3. Condition-triggered malicious code = logic bomb.
+
+**Trap:** Trojan horse (2, misspelled 'Torjan' in the options) runs its payload when EXECUTED — a logic bomb waits for a CONDITION like a date or file event.
 
 </details>
 
@@ -950,8 +1302,16 @@
 
 **Answer:** 1. 255.0.255.0
 
-**Explanation:**
+**What this question is asking:** Which is NOT a valid subnet mask.
 
-* A valid subnet mask must have contiguous 1s followed by contiguous 0s. 255.0.255.0 is not a valid subnet mask.
+**The one fact/formula you need:** A valid subnet mask = contiguous 1s followed by contiguous 0s in binary — no mixing.
+
+**Steps:**
+1. 255.0.255.0 = 11111111.00000000.11111111.00000000 — 1s and 0s ALTERNATE, not contiguous → invalid.
+2. 255.255.255.248 = /29 (29 contiguous 1s) — valid.
+3. 255.255.248.0 = /21 — valid; 255.0.0.0 = /8 — valid.
+4. Only 255.0.255.0 breaks the contiguity rule.
+
+**Trap:** 255.0.255.0 'looks patterned' (255, 0, 255, 0) — but valid masks must be one unbroken block of 1s; a 0 between 1s is illegal.
 
 </details>

@@ -19,11 +19,16 @@
 
 **Answer:** 1. B.S. 2055/11/27
 
-**Explanation:**
+**What this question is asking:** When the Nepal Engineering Council Act, 2055 was promulgated by His Majesty the King.
 
-* The Nepal Engineering Council (NEC) was established under the Nepal Engineering Council Act, 2055.
-* The Act was promulgated by His Majesty the King on B.S. 2055/11/27.
-* This date marks the official formation of the NEC.
+**The one fact/formula you need:** The Act was promulgated on B.S. 2055/11/27.
+
+**Steps:**
+1. The council was formed under the Nepal Engineering Council Act, 2055.
+2. The promulgation date is B.S. 2055/11/27.
+3. The answer is option 1.
+
+**Trap:** The year appears as 2056 in Q17 (establishment date) — promulgation of the ACT is 2055/11/27.
 
 </details>
 
@@ -40,11 +45,16 @@
 
 **Answer:** 2. Nepal Engineering Council
 
-**Explanation:**
+**What this question is asking:** Which body holds statutory authority for norms and standards of engineering education and profession in Nepal.
 
-* The Nepal Engineering Council (NEC) is the statutory body responsible for planning, formulating norms and standards, and monitoring engineering education and the engineering profession in Nepal.
-* It ensures the coordinated and integrated development of engineering education and the profession.
-* The other organizations listed do not have this specific mandate.
+**The one fact/formula you need:** The Nepal Engineering Council holds that statutory authority.
+
+**Steps:**
+1. Planning, norms, monitoring, and coordinated development are NEC's mandate.
+2. The Association, airline, and electricity bodies lack this authority.
+3. The answer is Nepal Engineering Council, option 2.
+
+**Trap:** Nepal Engineer's Association sounds official but is not the statutory body.
 
 </details>
 
@@ -61,11 +71,16 @@
 
 **Answer:** 2. Nepal Engineering Council
 
-**Explanation:**
+**What this question is asking:** Registration with which body is required to perform engineering business.
 
-* According to the Nepal Engineering Council Act, only individuals registered with the Nepal Engineering Council (NEC) are authorized to perform engineering-related work.
-* This ensures that only qualified and certified engineers are engaged in engineering activities.
-* The other organizations listed do not have the authority to regulate engineering practice.
+**The one fact/formula you need:** Only persons registered with the Nepal Engineering Council may perform engineering work.
+
+**Steps:**
+1. The NEC Act requires registration for engineering practice.
+2. Unregistered persons are not authorized.
+3. The answer is Nepal Engineering Council, option 2.
+
+**Trap:** Same organization list as Q2 — the registration authority is the Council again.
 
 </details>
 
@@ -82,11 +97,16 @@
 
 **Answer:** 1. Can be punished as it would be against the Law of Land.
 
-**Explanation:**
+**What this question is asking:** What happens if engineers working across sectors are not registered with NEC.
 
-* The Nepal Engineering Council Act mandates that all engineers must be registered with the NEC to practice engineering.
-* Failure to register is a violation of the law, and individuals can face legal consequences, including punishment.
-* The other options do not accurately reflect the legal requirements.
+**The one fact/formula you need:** Unregistered practice violates the law and can be punished.
+
+**Steps:**
+1. The Act mandates registration for all engineers.
+2. Practice without registration is against the law.
+3. The answer is Can be punished, option 1.
+
+**Trap:** Might be punished (option 3) hedges — the book's position is a flat legal consequence.
 
 </details>
 
@@ -103,11 +123,16 @@
 
 **Answer:** 2. Not Responsible
 
-**Explanation:**
+**What this question is asking:** Whether NEC is responsible for registering graduates of programs not inspected and approved by NEC.
 
-* The Nepal Engineering Council (NEC) is responsible for registering engineers only if they have completed their studies from programs that have been inspected, monitored, and approved by the NEC.
-* If an engineering program has not been approved by the NEC, the council is not responsible for registering its graduates.
-* This ensures that only qualified engineers from accredited programs are registered.
+**The one fact/formula you need:** NEC registers engineers only from programs inspected, monitored, and approved by NEC.
+
+**Steps:**
+1. Approval by NEC is a precondition for registering graduates.
+2. Graduates of unapproved programs cannot be registered.
+3. The answer is Not Responsible, option 2.
+
+**Trap:** The double-negative stem (not responsible + unless and until) is easy to misread as responsible.
 
 </details>
 
@@ -124,11 +149,16 @@
 
 **Answer:** 4. Poverty Elimination
 
-**Explanation:**
+**What this question is asking:** Which is NOT part of NEC's professional code of conduct.
 
-* The professional code of conduct for engineers registered with the Nepal Engineering Council includes discipline, honesty, politeness, confidentiality, and non-discrimination.
-* Poverty elimination, while a noble goal, is not part of the professional code of conduct for engineers.
-* The other options are all part of the ethical standards expected of engineers.
+**The one fact/formula you need:** The code covers discipline, honesty, politeness, confidentiality, and non-discrimination — not poverty elimination.
+
+**Steps:**
+1. Discipline, honesty, politeness, confidentiality, and non-discrimination are code items.
+2. Poverty elimination, however noble, is not in the code.
+3. The answer is Poverty Elimination, option 4.
+
+**Trap:** All other options are genuine code items — poverty elimination is the invented one.
 
 </details>
 
@@ -145,11 +175,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which is part of NEC's professional code of conduct.
 
-* The professional code of conduct for engineers registered with the Nepal Engineering Council includes personal responsibility, professional work, discipline, and honesty.
-* Engineers are expected to adhere to these ethical standards in their professional practice.
-* All the options listed are part of the code of conduct.
+**The one fact/formula you need:** Personal responsibility, professional work, and discipline and honesty are all in the code.
+
+**Steps:**
+1. Personal responsibility and professional work are code items.
+2. Discipline and honesty also belong to the code.
+3. All apply — the answer is All of the above, option 4.
+
+**Trap:** Each item alone seems partial; the code includes all listed items.
 
 </details>
 
@@ -166,11 +201,16 @@
 
 **Answer:** 2. No Discrimination
 
-**Explanation:**
+**What this question is asking:** What should be made against customers on grounds of religion, race, sex, or caste.
 
-* Engineers are expected to practice non-discrimination in their professional work.
-* Discrimination based on religion, race, sex, caste, or any other grounds is strictly prohibited.
-* The other options do not align with the ethical standards of the Nepal Engineering Council.
+**The one fact/formula you need:** No discrimination should be made.
+
+**Steps:**
+1. Engineers must apply skills without discrimination.
+2. Discrimination on those grounds is prohibited.
+3. The answer is No Discrimination, option 2.
+
+**Trap:** The stem's grammar invites reading Discrimination as the answer — the code forbids it.
 
 </details>
 
@@ -187,11 +227,16 @@
 
 **Answer:** 1. Must be personally responsible
 
-**Explanation:**
+**What this question is asking:** What individuals must be for works performed in their engineering profession.
 
-* Engineers are required to take personal responsibility for all work performed in connection with their engineering profession.
-* This ensures accountability and adherence to professional standards.
-* The other options do not reflect the ethical responsibilities of engineers.
+**The one fact/formula you need:** Individuals must be personally responsible for all such works.
+
+**Steps:**
+1. Accountability for professional work is required.
+2. Personal responsibility is the code's demand.
+3. The answer is Must be personally responsible, option 1.
+
+**Trap:** Options 2-3 negate or neutralize responsibility — the code demands personal accountability.
 
 </details>
 
@@ -208,11 +253,16 @@
 
 **Answer:** 2. Name, Designation and NEC Registration Number
 
-**Explanation:**
+**What this question is asking:** What details engineers must include when signing engineering documents.
 
-* When signing engineering documents, engineers must include their name, designation, and NEC registration number.
-* This ensures that the work is traceable to a registered and qualified engineer.
-* The other options do not meet the requirements for professional documentation.
+**The one fact/formula you need:** Name, designation, and NEC registration number.
+
+**Steps:**
+1. Signing designs, maps, and estimates requires identification.
+2. The required trio is name, designation, and NEC registration number.
+3. The answer is option 2.
+
+**Trap:** Phone numbers and college roll numbers appear in distractors — the registration NUMBER is what matters.
 
 </details>
 
@@ -229,11 +279,16 @@
 
 **Answer:** 2. Nepal Engineering Council
 
-**Explanation:**
+**What this question is asking:** Which body aims to mobilize engineering resources in a systematic and scientific manner.
 
-* The Nepal Engineering Council (NEC) aims to make the engineering profession effective by mobilizing resources in a systematic and scientific manner.
-* This includes setting standards, regulating engineering education, and ensuring professional conduct.
-* The other organizations listed do not have this specific objective.
+**The one fact/formula you need:** That objective belongs to the Nepal Engineering Council.
+
+**Steps:**
+1. Mobilizing the profession's resources systematically is NEC's aim.
+2. Nursing, airline, and electricity bodies have different mandates.
+3. The answer is Nepal Engineering Council, option 2.
+
+**Trap:** Nepal Nursing Council (option 1) is the near-twin distractor among councils.
 
 </details>
 
@@ -250,11 +305,16 @@
 
 **Answer:** 2. Provide unemployment allowances for all engineers who are jobless.
 
-**Explanation:**
+**What this question is asking:** Which is NOT a duty of the Nepal Engineering Council.
 
-* The Nepal Engineering Council (NEC) is responsible for setting norms, monitoring education quality, and enforcing ethical standards.
-* Providing unemployment allowances is not within the scope of the NEC's duties.
-* The other options are part of the NEC's responsibilities.
+**The one fact/formula you need:** NEC duties include norms, monitoring, and enforcing ethics — not unemployment allowances.
+
+**Steps:**
+1. Canceling registrations and setting norms are genuine duties.
+2. Monitoring education quality is also a duty.
+3. Providing unemployment allowances is not NEC's job — option 2.
+
+**Trap:** Unemployment allowance sounds like welfare-policy work — entirely outside NEC's scope.
 
 </details>
 
@@ -271,10 +331,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which is a duty of the Nepal Engineering Council.
 
-* The Nepal Engineering Council (NEC) is responsible for granting approval to engineering colleges, setting educational standards, and enforcing ethical conduct.
-* All the options listed are part of the NEC's duties and responsibilities.
+**The one fact/formula you need:** Granting approvals to colleges, setting norms, and canceling registrations are all NEC duties.
+
+**Steps:**
+1. Approving engineering colleges meeting norms is a duty.
+2. Setting norms and canceling registrations for violations are duties too.
+3. All apply — the answer is All of the above, option 4.
+
+**Trap:** Every listed item is genuine — the check is knowing all three, not eliminating one.
 
 </details>
 
@@ -291,11 +357,16 @@
 
 **Answer:** 3. One year
 
-**Explanation:**
+**What this question is asking:** After what period of canceled registration can a person re-register.
 
-* If an engineer's registration is canceled due to a violation of the code of ethics, they must wait for one year before they can re-register.
-* This waiting period ensures that the engineer has had time to reflect on their actions and demonstrate a commitment to ethical behavior.
-* The other options do not align with the NEC's regulations.
+**The one fact/formula you need:** The waiting period is one year.
+
+**Steps:**
+1. Cancellation for ethics violations triggers a waiting period.
+2. The period before re-registration is one year.
+3. The answer is One year, option 3.
+
+**Trap:** Three months and three years are distractors bracketing the correct one-year figure.
 
 </details>
 
@@ -312,11 +383,16 @@
 
 **Answer:** 2. Can remove
 
-**Explanation:**
+**What this question is asking:** Whether NEC can remove a name from the register when an engineer violates the code.
 
-* The Nepal Engineering Council (NEC) has the authority to remove an engineer's name from the register if they violate the professional code of conduct.
-* This action is taken after following due procedures to ensure fairness and transparency.
-* The other options do not reflect the NEC's authority in this matter.
+**The one fact/formula you need:** Yes — NEC can remove names after fulfilling due procedures.
+
+**Steps:**
+1. NEC has authority to remove violators' names.
+2. Removal follows prescribed procedures.
+3. The answer is Can remove, option 2.
+
+**Trap:** Can't remove (option 1) understates NEC's enforcement authority — it definitely can remove.
 
 </details>
 
@@ -333,11 +409,16 @@
 
 **Answer:** 1. To regulate the engineering profession by certifying and licensing engineers.
 
-**Explanation:**
+**What this question is asking:** What the primary role of NEC is.
 
-* The primary role of the Nepal Engineering Council (NEC) is to regulate the engineering profession by certifying and licensing engineers.
-* This ensures that only qualified individuals practice engineering, maintaining high standards of safety and professionalism.
-* The other options are not within the scope of the NEC's responsibilities.
+**The one fact/formula you need:** NEC regulates the engineering profession by certifying and licensing engineers.
+
+**Steps:**
+1. Certification and licensing keep practice qualified.
+2. Financial support and project management are outside its role.
+3. The answer is option 1.
+
+**Trap:** Managing construction projects (option 3) confuses regulation with execution.
 
 </details>
 
@@ -354,11 +435,16 @@
 
 **Answer:** 1. 2056 B.S.
 
-**Explanation:**
+**What this question is asking:** When the Nepal Engineering Council was established.
 
-* The Nepal Engineering Council (NEC) was established in 2056 B.S. under the Nepal Engineering Council Act, 2055.
-* This act was promulgated to professionalize and regulate engineering practices in Nepal.
-* The other dates do not correspond to the establishment of the NEC.
+**The one fact/formula you need:** Per this book, establishment is dated 2056 B.S., under the Act of 2055.
+
+**Steps:**
+1. The Act was promulgated in 2055; establishment follows at 2056 B.S.
+2. The other dates have no correspondence to NEC.
+3. The answer is 2056 B.S., option 1.
+
+**Trap:** Q1 keys the ACT year as 2055 while this keys ESTABLISHMENT as 2056 — act vs establishment, two different dates.
 
 </details>
 
@@ -375,11 +461,16 @@
 
 **Answer:** 3. Providing unemployment allowances to engineers.
 
-**Explanation:**
+**What this question is asking:** Which is NOT a responsibility of NEC.
 
-* The Nepal Engineering Council (NEC) is responsible for accrediting engineering programs, regulating engineering practices, and developing policies and standards.
-* Providing unemployment allowances is not within the NEC's responsibilities.
-* The other options are part of the NEC's duties.
+**The one fact/formula you need:** Accreditation, regulation, and policy development are NEC responsibilities — unemployment allowances are not.
+
+**Steps:**
+1. Program accreditation, practice regulation, and policy standards are genuine.
+2. Unemployment allowances are outside NEC's duties.
+3. The answer is option 3.
+
+**Trap:** Repeats Q12's exclusion in new wording — allowances are the non-duty both times.
 
 </details>
 
@@ -396,11 +487,16 @@
 
 **Answer:** 1. To maintain a high standard of engineering practice and ensure public safety.
 
-**Explanation:**
+**What this question is asking:** What the main objective of NEC is.
 
-* The main objective of the Nepal Engineering Council (NEC) is to maintain high standards of engineering practice and ensure public safety.
-* This is achieved through the regulation of engineers and engineering education in Nepal.
-* The other options are not part of the NEC's objectives.
+**The one fact/formula you need:** Maintaining high standards of engineering practice and ensuring public safety.
+
+**Steps:**
+1. High practice standards protect the public.
+2. Financial aid and tourism promotion are unrelated objectives.
+3. The answer is option 1.
+
+**Trap:** Managing infrastructure (option 3) is execution work, not the Council's objective.
 
 </details>
 
@@ -417,11 +513,16 @@
 
 **Answer:** 1. Professional Engineer (P.Eng.)
 
-**Explanation:**
+**What this question is asking:** Which is a category of engineer registration under NEC.
 
-* The Nepal Engineering Council (NEC) registers engineers under categories such as Professional Engineer (P.Eng.) and General Engineer.
-* Professional Engineers are those with advanced experience and qualifications.
-* The other options are not recognized categories of registration under the NEC.
+**The one fact/formula you need:** Professional Engineer (P.Eng.) is a registration category.
+
+**Steps:**
+1. NEC registers Professional Engineers (and General Engineers).
+2. Junior, intern, and trainee are not registration categories.
+3. The answer is Professional Engineer, option 1.
+
+**Trap:** Trainee and junior engineer sound like real tiers — the recognized categories are Professional and General.
 
 </details>
 
@@ -438,11 +539,16 @@
 
 **Answer:** 3. 4 years
 
-**Explanation:**
+**What this question is asking:** What the tenure of NEC members is.
 
-* The members of the Nepal Engineering Council (NEC) serve a tenure of 4 years.
-* This ensures continuity and stability in the council's operations.
-* The other options do not match the tenure specified in the NEC Act.
+**The one fact/formula you need:** Members serve a tenure of 4 years.
+
+**Steps:**
+1. Tenure provides continuity for council operations.
+2. The specified period is 4 years.
+3. The answer is 4 years, option 3.
+
+**Trap:** 2, 3, and 5 years bracket the correct 4 — lock in the Act's figure.
 
 </details>
 
@@ -459,11 +565,16 @@
 
 **Answer:** 3. 4
 
-**Explanation:**
+**What this question is asking:** What is the minimum number of meetings NEC must hold per year.
 
-* The Nepal Engineering Council (NEC) is required to hold a minimum of 4 meetings per year.
-* This ensures regular oversight and decision-making within the council.
-* The other options do not meet the minimum requirement.
+**The one fact/formula you need:** The minimum is 4 meetings per year.
+
+**Steps:**
+1. Regular meetings ensure oversight and decisions.
+2. The required minimum is 4.
+3. The answer is 4, option 3.
+
+**Trap:** Same numeric spread as Q21 — meetings minimum is also 4; don't conflate with tenure or fees.
 
 </details>
 
@@ -480,11 +591,16 @@
 
 **Answer:** 3. At least 50% of members present.
 
-**Explanation:**
+**What this question is asking:** What quorum is required for an NEC meeting.
 
-* A quorum of at least 50% of the members must be present for a Nepal Engineering Council (NEC) meeting to proceed.
-* This ensures that decisions are made with adequate representation.
-* The other options do not meet the quorum requirement.
+**The one fact/formula you need:** At least 50% of members must be present.
+
+**Steps:**
+1. Quorum ensures adequate representation in decisions.
+2. The requirement is at least 50% of members.
+3. The answer is option 3.
+
+**Trap:** 30%, 40%, and 60% surround the standard majority figure — NEC's bar is 50%.
 
 </details>
 
@@ -501,11 +617,16 @@
 
 **Answer:** 1. Fine of up to Rs. 10,000 and/or imprisonment of up to 3 months.
 
-**Explanation:**
+**What this question is asking:** What the penalty is for practicing engineering without registration in Nepal.
 
-* Practicing engineering without registration in Nepal can result in a fine of up to Rs. 10,000 and/or imprisonment of up to 3 months.
-* This penalty is enforced to ensure that only qualified and registered engineers practice engineering.
-* The other options do not match the penalties specified in the NEC Act.
+**The one fact/formula you need:** Fine up to Rs. 10,000 and/or imprisonment up to 3 months.
+
+**Steps:**
+1. Unregistered practice is punishable under the Act.
+2. The stated penalty is Rs. 10,000 fine and/or 3 months.
+3. The answer is option 1.
+
+**Trap:** The escalating options (20k/6mo, 30k/1yr, 50k/2yr) tempt bigger numbers — the book's figure is the smallest.
 
 </details>
 
@@ -522,11 +643,16 @@
 
 **Answer:** 2. NPR 5,000
 
-**Explanation:**
+**What this question is asking:** What the registration fee for a General Engineer is.
 
-* The registration fee for a General Engineer under the Nepal Engineering Council (NEC) is NPR 5,000.
-* This fee is required for engineers with a recognized degree in engineering to register with the NEC.
-* The other options do not match the registration fee for General Engineers.
+**The one fact/formula you need:** The fee is NPR 5,000.
+
+**Steps:**
+1. General Engineers register with a recognized degree.
+2. The fee is NPR 5,000.
+3. The answer is NPR 5,000, option 2.
+
+**Trap:** Fee facts cluster in Q25-Q29 — General Engineer registration is 5,000, not the renewal 10,000.
 
 </details>
 
@@ -543,11 +669,16 @@
 
 **Answer:** 4. 5 years
 
-**Explanation:**
+**What this question is asking:** What the validation period for Professional Engineer registration is.
 
-* The validation period for a Professional Engineer (P.Eng.) registration under the Nepal Engineering Council (NEC) is 5 years.
-* After this period, the registration must be renewed to continue practicing as a Professional Engineer.
-* The other options do not match the validation period specified in the NEC Regulations.
+**The one fact/formula you need:** The validation period is 5 years.
+
+**Steps:**
+1. P.Eng. registration must be renewed after validation.
+2. The period is 5 years.
+3. The answer is 5 years, option 4.
+
+**Trap:** 2-4 years surround it; P.Eng. validation is the longest at 5 years (Foreign Engineer is only 2).
 
 </details>
 
@@ -564,11 +695,16 @@
 
 **Answer:** 2. NPR 10,000
 
-**Explanation:**
+**What this question is asking:** What the renewal fee for Professional Engineer registration is.
 
-* The renewal fee for a Professional Engineer (P.Eng.) registration under the Nepal Engineering Council (NEC) is NPR 10,000.
-* This fee must be paid every 5 years to maintain the registration.
-* The other options do not match the renewal fee specified in the NEC Regulations.
+**The one fact/formula you need:** The renewal fee is NPR 10,000.
+
+**Steps:**
+1. Renewal every 5 years maintains the registration.
+2. The fee is NPR 10,000.
+3. The answer is NPR 10,000, option 2.
+
+**Trap:** Do not confuse with Q25's 5,000 registration fee — renewal is 10,000.
 
 </details>
 
@@ -585,11 +721,16 @@
 
 **Answer:** 3. NPR 30,000
 
-**Explanation:**
+**What this question is asking:** What the registration fee for a Foreign Engineer is.
 
-* The registration fee for a Foreign Engineer under the Nepal Engineering Council (NEC) is NPR 30,000.
-* This fee is required for foreign engineers with a minimum BE degree and 10 years of experience to register with the NEC.
-* The other options do not match the registration fee for Foreign Engineers.
+**The one fact/formula you need:** The fee is NPR 30,000.
+
+**Steps:**
+1. Foreign engineers need a minimum BE degree and 10 years of experience.
+2. The registration fee is NPR 30,000.
+3. The answer is NPR 30,000, option 3.
+
+**Trap:** Foreign registration is the most expensive at 30,000 — not 10,000 or 20,000.
 
 </details>
 
@@ -606,11 +747,16 @@
 
 **Answer:** 2. 2 years
 
-**Explanation:**
+**What this question is asking:** What the validation period for Foreign Engineer registration is.
 
-* The validation period for a Foreign Engineer registration under the Nepal Engineering Council (NEC) is 2 years.
-* After this period, the registration can be renewed for an additional year upon the employer's request.
-* The other options do not match the validation period specified in the NEC Regulations.
+**The one fact/formula you need:** The validation period is 2 years.
+
+**Steps:**
+1. After 2 years, renewal for an additional year is possible on employer request.
+2. The stated period is 2 years.
+3. The answer is 2 years, option 2.
+
+**Trap:** Foreign Engineer validation (2 years) is shorter than P.Eng.'s 5 years — different registration, different period.
 
 </details>
 
@@ -627,10 +773,15 @@
 
 **Answer:** 1. To accredit engineering programs and ensure they meet national and international standards.
 
-**Explanation:**
+**What this question is asking:** What NEC's primary purpose regarding engineering education is.
 
-* The primary purpose of the Nepal Engineering Council (NEC) in relation to engineering education is to accredit engineering programs and ensure they meet national and international standards.
-* This ensures that graduates are well-prepared to practice engineering professionally.
-* The other options are not part of the NEC's responsibilities.
+**The one fact/formula you need:** Accrediting engineering programs to national and international standards.
+
+**Steps:**
+1. Accreditation keeps programs up to standard.
+2. Scholarships, college management, and entrance exams are outside its purpose.
+3. The answer is option 1.
+
+**Trap:** Entrance exams (option 4) feel education-related but are conducted elsewhere — NEC only accredits.
 
 </details>

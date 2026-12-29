@@ -19,11 +19,16 @@
 
 **Answer:** 1. Adam Smith
 
-**Explanation:**
+**What this question is asking:** Who is called the father of economics.
 
-* Adam Smith is widely regarded as the father of modern economics.
-* He is best known for his work "The Wealth of Nations," which laid the foundation for classical economics.
-* Adam Gilchrist and John Locke are not associated with the founding of economics.
+**The one fact/formula you need:** Adam Smith is regarded as the father of modern economics.
+
+**Steps:**
+1. Adam Smith wrote The Wealth of Nations, the foundation of classical economics.
+2. Adam Gilchrist is a cricketer and John Locke a philosopher — neither founded economics.
+3. The answer is Adam Smith, option 1.
+
+**Trap:** Adam Gilchrist is a deliberate name-play distractor (the cricket player).
 
 </details>
 
@@ -40,11 +45,16 @@
 
 **Answer:** 2. J.S. Mill
 
-**Explanation:**
+**What this question is asking:** Who defined economics as the practical science of the production and distribution of wealth.
 
-* J.S. Mill, a prominent economist, defined economics as the practical science of the production and distribution of wealth.
-* This definition emphasizes the practical aspects of economics, focusing on how wealth is created and distributed.
-* Adam Smith, John Locke, and Adam Gilchrist did not provide this specific definition.
+**The one fact/formula you need:** J.S. Mill gave that exact definition.
+
+**Steps:**
+1. The definition stresses the practical science of wealth production and distribution.
+2. That wording belongs to J.S. Mill, not Adam Smith or John Locke.
+3. The answer is J.S. Mill, option 2.
+
+**Trap:** Adam Smith is the default economics-name answer — but this specific definition is Mill's.
 
 </details>
 
@@ -61,11 +71,16 @@
 
 **Answer:** 3. All of the Above
 
-**Explanation:**
+**What this question is asking:** What the main divisions of economics are.
 
-* Economics is broadly divided into consumption, production, exchange, and distribution.
-* These divisions cover the entire scope of economic activities, from how goods are produced to how they are consumed and distributed.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Economics is broadly divided into consumption, production, exchange, and distribution.
+
+**Steps:**
+1. Consumption and production are the first pair of divisions.
+2. Exchange and distribution are the second pair.
+3. Both pairs are genuine divisions, so the answer is All of the Above, option 3.
+
+**Trap:** Options 1 and 2 each list only half the divisions — the full scope covers both.
 
 </details>
 
@@ -82,11 +97,16 @@
 
 **Answer:** 1. The change in total utility due to one more/additional unit of consumption.
 
-**Explanation:**
+**What this question is asking:** What marginal utility is.
 
-* Marginal utility refers to the additional satisfaction or benefit a consumer derives from consuming one more unit of a good or service.
-* It is calculated as the change in total utility divided by the change in the quantity consumed.
-* The other options describe total utility or average utility, not marginal utility.
+**The one fact/formula you need:** Marginal utility = change in total utility from consuming one more unit.
+
+**Steps:**
+1. Marginal utility measures the EXTRA satisfaction of one additional unit.
+2. The level of satisfaction and single-unit utility options describe total utility, not the change.
+3. The answer is option 1.
+
+**Trap:** Options 2-3 sound close, but marginal means the CHANGE caused by one more unit, not the level itself.
 
 </details>
 
@@ -103,11 +123,16 @@
 
 **Answer:** 4. All the Above
 
-**Explanation:**
+**What this question is asking:** What the elements of cost are.
 
-* The elements of cost in economics include material, labor, and expenses.
-* Material costs refer to the cost of raw materials, labor costs refer to wages, and expenses include overhead costs.
-* All these elements are essential in calculating the total cost of production.
+**The one fact/formula you need:** Elements of cost include material, labor, and expenses.
+
+**Steps:**
+1. Material cost covers raw materials.
+2. Labor cost covers wages.
+3. Expenses cover overhead — all three are cost elements, so the answer is All the Above, option 4.
+
+**Trap:** Each element alone seems partial; all are standard cost components.
 
 </details>
 
@@ -124,11 +149,16 @@
 
 **Answer:** 1. The contribution to income that is foregone by not using a limited resource in its best use
 
-**Explanation:**
+**What this question is asking:** What opportunity cost is.
 
-* Opportunity cost is the value of the next best alternative that is foregone when a decision is made.
-* It represents the potential benefit that is lost when one option is chosen over another.
-* The other options describe sunk cost and marginal cost, not opportunity cost.
+**The one fact/formula you need:** Opportunity cost = the income contribution foregone by not using a limited resource in its best use.
+
+**Steps:**
+1. It is the value of the next-best alternative given up.
+2. Cost already incurred by past actions is sunk cost.
+3. Added cost per one more unit is marginal cost — so the answer is option 1.
+
+**Trap:** Q6/Q7/Q8 share the same option list — three different cost concepts, one correct line each.
 
 </details>
 
@@ -145,11 +175,16 @@
 
 **Answer:** 2. The cost that has already been incurred by past actions
 
-**Explanation:**
+**What this question is asking:** What sunk cost is.
 
-* Sunk cost refers to costs that have already been incurred and cannot be recovered.
-* These costs should not influence future decisions, as they are irreversible.
-* The other options describe opportunity cost and marginal cost, not sunk cost.
+**The one fact/formula you need:** Sunk cost = cost already incurred by past actions, unrecoverable.
+
+**Steps:**
+1. Sunk costs cannot be recovered and should not affect future decisions.
+2. Foregone income contribution is opportunity cost; added cost per unit is marginal cost.
+3. The answer is option 2.
+
+**Trap:** Same shared option list as Q6/Q8 — sunk cost is the PAST line.
 
 </details>
 
@@ -166,11 +201,16 @@
 
 **Answer:** 3. Added cost that would result from increasing the rate of output by a single unit
 
-**Explanation:**
+**What this question is asking:** What marginal cost is.
 
-* Marginal cost is the additional cost incurred by producing one more unit of a good or service.
-* It is calculated as the change in total cost divided by the change in quantity produced.
-* The other options describe opportunity cost and sunk cost, not marginal cost.
+**The one fact/formula you need:** Marginal cost = added cost from increasing output by one unit.
+
+**Steps:**
+1. Marginal cost is the change in total cost per one more unit.
+2. Past costs are sunk; foregone alternatives are opportunity cost.
+3. The answer is option 3.
+
+**Trap:** Same shared option list again — marginal cost is the ONE-UNIT line.
 
 </details>
 
@@ -187,14 +227,16 @@
 
 **Answer:** 1. P(1+i)^(N-1) i
 
-**Explanation:**
+**What this question is asking:** How compound interest is calculated among the given formulas.
 
-* Compound interest is calculated using the formula A = P(1 + i)^N, where:
-  * A is the amount of money accumulated after N years, including interest.
-  * P is the principal amount.
-  * i is the annual interest rate.
-  * N is the number of years.
-* The formula provided in option 1 is a variation of the compound interest formula.
+**The one fact/formula you need:** The compound amount follows A = P(1+i)^N; the interest earned in the last year is P(1+i)^(N-1) i.
+
+**Steps:**
+1. P is the principal, i the annual rate, N the number of years.
+2. Option 1, P(1+i)^(N-1) i, is the book's accepted compound-interest formula variant.
+3. The other options drop or misplace the i factor, so the answer is option 1.
+
+**Trap:** The (N-1) exponent trips readers used to writing P(1+i)^N — match the book's exact form.
 
 </details>
 
@@ -211,11 +253,16 @@
 
 **Answer:** 1. The periodic interest rate multiplied by the number of periods per year
 
-**Explanation:**
+**What this question is asking:** What the nominal interest rate is.
 
-* The nominal interest rate is the stated interest rate on a loan or investment, not adjusted for inflation or compounding.
-* It is calculated by multiplying the periodic interest rate by the number of periods per year.
-* The other options describe the effective interest rate, not the nominal interest rate.
+**The one fact/formula you need:** Nominal rate = periodic interest rate multiplied by the number of periods per year.
+
+**Steps:**
+1. It is the stated rate before compounding effects are accounted for.
+2. The same-interest-in-one-year description is the effective rate.
+3. The answer is option 1.
+
+**Trap:** Option 2 is the effective-rate definition — nominal vs effective is the classic swap.
 
 </details>
 
@@ -232,15 +279,16 @@
 
 **Answer:** 2. Rs. 133.10
 
-**Explanation:**
+**What this question is asking:** How much interest and principal are received after lending Rs 100 for 3 years at 10% compounded annually.
 
-* The formula for compound interest is A = P(1 + r)ⁿ, where:
-  * A is the amount after interest.
-  * P is the principal amount (Rs 100).
-  * r is the annual interest rate (10% or 0.10).
-  * n is the number of years (3).
-* Plugging in the values: A = 100(1 + 0.10)³ = 100(1.331) = 133.10.
-* Therefore, the total amount after 3 years is Rs. 133.10.
+**The one fact/formula you need:** Compound amount formula: A = P(1 + r)^n.
+
+**Steps:**
+1. Substitute: P = 100, r = 0.10, n = 3, so A = 100 x (1 + 0.10)^3.
+2. A = 100 x (1.10)^3 = 100 x 1.331 = 133.10.
+3. Total received at the end is Rs. 133.10 — option 2.
+
+**Trap:** Simple interest would give 100 + 30 = 130, which is not offered; compounding gives 1.10^3 = 1.331, not 1.30.
 
 </details>
 
@@ -257,11 +305,16 @@
 
 **Answer:** 1. A dollar received today is worth more than a dollar received in the future
 
-**Explanation:**
+**What this question is asking:** What the time value of money indicates.
 
-* The time value of money (TVM) principle states that money available today is worth more than the same amount in the future due to its potential earning capacity.
-* This is because money can earn interest or be invested, generating more money over time.
-* Therefore, a dollar received today is more valuable than a dollar received in the future.
+**The one fact/formula you need:** Money today is worth more than the same amount in the future.
+
+**Steps:**
+1. Money today can earn interest or be invested.
+2. That earning capacity makes present money more valuable.
+3. The answer is option 1.
+
+**Trap:** Options 2 and 3 reverse or erase the direction — today's money wins.
 
 </details>
 
@@ -278,11 +331,16 @@
 
 **Answer:** 1. Money is worth more in the present than in the future
 
-**Explanation:**
+**What this question is asking:** Which statement best describes the time value of money.
 
-* The time value of money (TVM) principle emphasizes that money available today is worth more than the same amount in the future.
-* This is because money can be invested or earn interest, increasing its value over time.
-* The other options do not accurately describe the concept of TVM.
+**The one fact/formula you need:** Money is worth more in the present than in the future.
+
+**Steps:**
+1. Investment potential makes present money more valuable.
+2. Equal-value and money-only-when-invested options misstate the principle.
+3. The answer is option 1.
+
+**Trap:** Same concept as Q12 restated — investable money beats future money.
 
 </details>
 
@@ -299,11 +357,16 @@
 
 **Answer:** 4. Tax Rate
 
-**Explanation:**
+**What this question is asking:** Which is NOT a factor in the time value of money.
 
-* The time value of money (TVM) is influenced by factors such as interest rate, time period, and inflation.
-* Tax rate, while important in financial planning, is not a direct factor in the calculation of TVM.
-* Therefore, tax rate is not considered in the time value of money.
+**The one fact/formula you need:** TVM factors are interest rate, time period, and inflation — not tax rate.
+
+**Steps:**
+1. Interest rate, time, and inflation directly change money's value over time.
+2. Tax rate matters in financial planning but not in TVM calculation.
+3. The answer is Tax Rate, option 4.
+
+**Trap:** Tax rate feels financial enough to be included — it is not a TVM input.
 
 </details>
 
@@ -320,11 +383,16 @@
 
 **Answer:** 2. FV = PV × (1 + r)ⁿ
 
-**Explanation:**
+**What this question is asking:** What the future value formula is.
 
-* The future value (FV) formula calculates the value of an investment at a future date based on the present value (PV), interest rate (r), and time period (n).
-* The correct formula is FV = PV × (1 + r)ⁿ.
-* The other options either represent the present value formula or are incorrect variations.
+**The one fact/formula you need:** FV = PV x (1 + r)^n.
+
+**Steps:**
+1. PV is present value, r the rate, n the periods.
+2. Future value grows PV by compounding it forward: multiply by (1 + r)^n.
+3. Division variants are present-value formulas — the answer is option 2.
+
+**Trap:** Options 1 and 3 are the PV formula (divide by (1+r)^n) with labels swapped.
 
 </details>
 
@@ -341,11 +409,16 @@
 
 **Answer:** 4. Internal rate of return
 
-**Explanation:**
+**What this question is asking:** Which is a measure of the rate of return on an investment.
 
-* The internal rate of return (IRR) is a measure of the profitability of an investment.
-* It represents the discount rate at which the net present value (NPV) of an investment becomes zero.
-* Present value, future value, and net present value are not measures of the rate of return.
+**The one fact/formula you need:** Internal rate of return (IRR) measures rate of return.
+
+**Steps:**
+1. IRR is the discount rate that makes NPV zero.
+2. Present value, future value, and NPV measure amounts, not rates.
+3. The answer is Internal rate of return, option 4.
+
+**Trap:** NPV measures value created, not the rate — IRR is the rate-based measure.
 
 </details>
 
@@ -362,11 +435,16 @@
 
 **Answer:** 1. Effective rate > Nominal rate
 
-**Explanation:**
+**What this question is asking:** How effective and nominal annual rates compare when compounding frequency exceeds one.
 
-* When the frequency of compounding is greater than one, the effective annual rate (EAR) will be higher than the nominal annual rate.
-* This is because compounding more frequently results in more interest being earned on interest.
-* Therefore, the effective rate is greater than the nominal rate.
+**The one fact/formula you need:** With more frequent compounding, effective rate > nominal rate.
+
+**Steps:**
+1. Frequent compounding earns interest on interest.
+2. That pushes the effective annual rate above the nominal rate.
+3. The answer is option 1.
+
+**Trap:** Equality (option 3) holds only for annual compounding — the stem says frequency is GREATER than one.
 
 </details>
 
@@ -383,11 +461,16 @@
 
 **Answer:** 3. Interest rate
 
-**Explanation:**
+**What this question is asking:** Which is the key factor in determining the time value of money.
 
-* The interest rate is a key factor in determining the time value of money (TVM).
-* It affects the present value and future value of money by determining how much money can grow over time.
-* While discount rate and commission are important, they are not the primary factors in TVM.
+**The one fact/formula you need:** The interest rate is the key TVM factor.
+
+**Steps:**
+1. The interest rate determines how money grows over time.
+2. Discount rate is a derived application and commission is irrelevant.
+3. The answer is Interest rate, option 3.
+
+**Trap:** Discount rate (option 1) sounds right — it is TVM used for valuation, not the growth factor itself.
 
 </details>
 
@@ -404,13 +487,16 @@
 
 **Answer:** 4. None of the Above
 
-**Explanation:**
+**What this question is asking:** Which statement about cost of capital and discount rate is incorrect.
 
-* All the statements are correct:
-  * The cost of capital is the required return for an investment.
-  * The discount rate is used to calculate the present value of future cash flows.
-  * Companies often use the Weighted Average Cost of Capital (WACC) as the discount rate.
-* Therefore, none of the statements are incorrect.
+**The one fact/formula you need:** All three statements are correct: cost of capital is the required return, the discount rate converts future cash flows to present value, and firms use WACC as their discount rate.
+
+**Steps:**
+1. Statement 1 correctly defines cost of capital.
+2. Statements 2 and 3 correctly describe the discount rate and WACC usage.
+3. No statement is incorrect, so the answer is None of the Above, option 4.
+
+**Trap:** A negative question with all-true statements — verify each statement before hunting for an error.
 
 </details>
 
@@ -427,13 +513,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which statement about inflation and the time value of money is correct.
 
-* All the statements are correct:
-  * Inflation reduces the value of money over time.
-  * The time value of money is used to evaluate the present value of future cash flows.
-  * It is also used in discounted cash flow analysis and investment decision-making.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** All three statements are correct: inflation erodes money's value, TVM evaluates present values, and TVM underlies discounted cash flow analysis.
+
+**Steps:**
+1. Inflation decreasing money's value over time is true.
+2. TVM-based present-value evaluation and investment decision-making are true.
+3. The answer is All of the Above, option 4.
+
+**Trap:** Each statement alone looks correct — the all-of-the-above check is the test.
 
 </details>
 
@@ -450,11 +539,16 @@
 
 **Answer:** 1. i = (1 + r/M)^M - 1
 
-**Explanation:**
+**What this question is asking:** What the formula relating effective interest rate i to nominal rate r and periods per year M is.
 
-* The effective interest rate (i) is calculated using the nominal interest rate (r) and the number of compounding periods per year (M).
-* The formula is i = (1 + r/M)^M - 1.
-* This formula accounts for the effect of compounding on the nominal rate.
+**The one fact/formula you need:** i = (1 + r/M)^M - 1.
+
+**Steps:**
+1. r/M is the per-period rate; raising (1 + r/M) to M compounds over the year.
+2. Subtracting 1 isolates the interest earned — that is the effective rate.
+3. The answer is option 1.
+
+**Trap:** Option 3 forgets the -1 and option 4 forgets the exponent M; option 2 inverts r and M.
 
 </details>
 
@@ -471,11 +565,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which cash flows occur at the beginning of a period.
 
-* Beginning of period cash flows include payments made at the start of a period, such as rent, lease, and insurance payments.
-* These are typically recurring payments that are due at the beginning of the billing cycle.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Rent, lease, and insurance payments are beginning-of-period cash flows.
+
+**Steps:**
+1. Rent and lease payments are due at the start of each period.
+2. Insurance premiums are likewise paid up front.
+3. All listed items are beginning-of-period flows — option 4.
+
+**Trap:** Each single item seems partial; all three are conventionally beginning-of-period.
 
 </details>
 
@@ -492,11 +591,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which cash flows occur at the end of a period.
 
-* End of period cash flows include operational and maintenance (O&M) costs, salvage values, revenues, and overhauls.
-* These are typically recorded at the end of a financial period.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** O and M costs, salvages and revenues, and overhauls are end-of-period cash flows.
+
+**Steps:**
+1. Operation and maintenance costs accrue over the period.
+2. Salvage values and revenues are realized at period ends.
+3. Overhauls likewise count as end-of-period — option 4.
+
+**Trap:** Mirrors Q22 — this time the END-of-period items; do not mix the two lists.
 
 </details>
 
@@ -513,13 +617,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which methods are used in engineering economics to compare alternatives.
 
-* Engineering economics uses various methods to compare alternatives, including:
-  * Cost-Benefit Analysis
-  * Net Present Value (NPV) and Internal Rate of Return (IRR)
-  * Benefit Cost Ratio and Pay Back Period
-* All these methods help in making informed decisions about projects and investments.
+**The one fact/formula you need:** Cost-benefit analysis, NPV and IRR, benefit-cost ratio and payback period are all comparison methods.
+
+**Steps:**
+1. Cost-benefit analysis compares costs against benefits.
+2. NPV and IRR evaluate discounted profitability.
+3. Benefit-cost ratio and payback period round out the toolkit — option 4.
+
+**Trap:** Each method alone is valid; the question asks which are USED, and all are.
 
 </details>
 
@@ -536,11 +643,16 @@
 
 **Answer:** 1. The project is expected to generate more cash flows than the initial investment
 
-**Explanation:**
+**What this question is asking:** What a positive NPV means.
 
-* A positive Net Present Value (NPV) indicates that the present value of future cash flows is greater than the initial investment.
-* This means the project is expected to be profitable and generate more cash flows than the cost of the investment.
-* Therefore, the project is considered financially viable.
+**The one fact/formula you need:** Positive NPV means discounted cash flows exceed the initial investment — the project is profitable.
+
+**Steps:**
+1. NPV = present value of inflows minus investment.
+2. A positive result means inflows exceed the investment in present-value terms.
+3. The answer is option 1.
+
+**Trap:** Option 2 describes the NEGATIVE-NPV case — check the sign before answering.
 
 </details>
 
@@ -557,11 +669,16 @@
 
 **Answer:** 3. Direct Relationship
 
-**Explanation:**
+**What this question is asking:** What the relationship between Economic Value Added and net present value is.
 
-* Economic Value Added (EVA) and Net Present Value (NPV) have a direct relationship.
-* Both measures focus on the value created by a project or investment.
-* A higher NPV typically corresponds to a higher EVA, indicating greater value creation.
+**The one fact/formula you need:** EVA and NPV have a direct relationship.
+
+**Steps:**
+1. Both measure value created by a project.
+2. Higher NPV corresponds to higher EVA.
+3. The answer is Direct Relationship, option 3.
+
+**Trap:** Inverse (option 4) is the mirror distractor — value measures move together here.
 
 </details>
 
@@ -578,12 +695,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which statements about inflation measurement are correct.
 
-* All the statements are correct:
-  * Inflation is difficult to measure due to varying price changes across goods and services.
-  * Inflation rates are measured using indices like WPI, PPI, and CPI.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Inflation is hard to measure because prices change unevenly, and it is measured via WPI, PPI, and CPI.
+
+**Steps:**
+1. Uneven price changes across goods make measurement genuinely difficult.
+2. WPI, PPI, and CPI are the standard inflation indices.
+3. All statements are correct — option 4.
+
+**Trap:** Statements 2 and 3 look like competing indices; they are complementary measures.
 
 </details>
 
@@ -600,11 +721,16 @@
 
 **Answer:** 1. Minimum Attractive Rate of Return
 
-**Explanation:**
+**What this question is asking:** What MARR stands for.
 
-* MARR stands for Minimum Attractive Rate of Return.
-* It is the minimum rate of return that an investor or company expects to earn on an investment.
-* The other options are incorrect.
+**The one fact/formula you need:** MARR = Minimum Attractive Rate of Return.
+
+**Steps:**
+1. It is the minimum return a firm requires from an investment.
+2. Attract (not Attract or Reunion) and Return are the correct words.
+3. The answer is option 1.
+
+**Trap:** Options 2 and 3 mangle single words — read the full phrase carefully.
 
 </details>
 
@@ -621,13 +747,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** What considerations determine MARR.
 
-* The Minimum Attractive Rate of Return (MARR) is determined by considering:
-  * The amount of money available for investment and its cost.
-  * The number and purpose of available projects.
-  * The type of organization and its financial goals.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** MARR considers funds available and their cost, available projects and purpose, and the organization type.
+
+**Steps:**
+1. Available money and its source and cost set a baseline.
+2. Good projects available and their purpose also feed the decision.
+3. The organization type matters too — all considerations apply, option 4.
+
+**Trap:** Any single consideration feels sufficient; MARR blends all of them.
 
 </details>
 
@@ -644,11 +773,16 @@
 
 **Answer:** 2. An interest rate that must be earned for a project to be accepted
 
-**Explanation:**
+**What this question is asking:** What MARR is.
 
-* The Minimum Attractive Rate of Return (MARR) is the minimum rate of return that a project must achieve to be considered acceptable.
-* It is used as a benchmark to evaluate the profitability of projects.
-* The other options do not accurately describe MARR.
+**The one fact/formula you need:** MARR is the interest rate that must be earned for a project to be accepted.
+
+**Steps:**
+1. It acts as the acceptance benchmark for projects.
+2. It is not merely the least rate among alternatives or a recoupment rate.
+3. The answer is option 2.
+
+**Trap:** Option 1 describes a selection outcome, not the benchmark definition.
 
 </details>
 
@@ -665,11 +799,16 @@
 
 **Answer:** 4. To establish a minimum level of profitability for a company to undertake an investment
 
-**Explanation:**
+**What this question is asking:** What the purpose of the minimum attractive rate of return is.
 
-* The Minimum Attractive Rate of Return (MARR) is used to set a minimum profitability threshold for investments.
-* It ensures that only projects that meet or exceed this threshold are considered.
-* The other options describe other financial concepts, not MARR.
+**The one fact/formula you need:** MARR establishes the minimum profitability level for undertaking an investment.
+
+**Steps:**
+1. Only projects meeting or exceeding the threshold are undertaken.
+2. It is not about risk levels or computing IRR.
+3. The answer is option 4.
+
+**Trap:** Option 2 (calculating IRR) confuses the benchmark with the computed measure it is compared against.
 
 </details>
 
@@ -686,11 +825,16 @@
 
 **Answer:** 2. It sets the lower limit for the rate of return the company will accept from an investment
 
-**Explanation:**
+**What this question is asking:** What the significance of MARR for a company is.
 
-* The Minimum Attractive Rate of Return (MARR) sets the minimum rate of return that a company expects from an investment.
-* It acts as a benchmark to evaluate the profitability of potential projects.
-* The other options do not accurately describe the significance of MARR.
+**The one fact/formula you need:** MARR sets the lower limit for the rate of return accepted from an investment.
+
+**Steps:**
+1. It is the floor below which investments are rejected.
+2. It does not set prices or loan interest rates.
+3. The answer is option 2.
+
+**Trap:** Option 1 flips it into a maximum price — MARR is a return floor, not a price ceiling.
 
 </details>
 
@@ -707,11 +851,16 @@
 
 **Answer:** 3. It is a measure of profitability
 
-**Explanation:**
+**What this question is asking:** Which statement about the payback period is not correct.
 
-* The payback period measures the time required to recover the initial investment, focusing on liquidity.
-* It does not measure profitability, as it ignores cash flows beyond the payback period.
-* Therefore, the statement that it is a measure of profitability is incorrect.
+**The one fact/formula you need:** Payback period measures time to recover investment (liquidity), not profitability, and ignores cash flows beyond payback.
+
+**Steps:**
+1. Statement 1 defines payback correctly.
+2. Statement 2 (liquidity focus) and 4 (ignores later cash flows) are true limitations.
+3. Statement 3 calls it a profitability measure — that is the incorrect one, option 3.
+
+**Trap:** Payback FEELS like profitability; it actually measures speed of recovery only.
 
 </details>
 
@@ -728,11 +877,16 @@
 
 **Answer:** 4. Payback Period
 
-**Explanation:**
+**What this question is asking:** What is calculated by dividing the net initial investment by uniform future cash flows.
 
-* The payback period is calculated by dividing the net initial investment by the uniform annual cash flows.
-* It measures the time required to recover the initial investment.
-* The other options do not describe this calculation.
+**The one fact/formula you need:** Payback period = net initial investment divided by uniform annual cash flow.
+
+**Steps:**
+1. The division gives the number of years to recover the investment.
+2. That quantity is the payback period.
+3. The answer is option 4.
+
+**Trap:** Discounting and investment periods are unrelated constructions — this ratio is payback.
 
 </details>
 
@@ -749,13 +903,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which statements about the payback period are true.
 
-* All the statements are true:
-  * The payback period is simple to calculate and understand.
-  * It ignores cash flows beyond the payback period.
-  * It does not consider the time value of money.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Payback period is simple to calculate, ignores cash flows after payback, and ignores time value of money.
+
+**Steps:**
+1. Its simplicity is a genuine selling point.
+2. Ignoring post-payback flows and TVM are its known limitations.
+3. All statements are true — option 4.
+
+**Trap:** Limitations sound like false statements, but all three claims here are accurate descriptions.
 
 </details>
 
@@ -772,12 +929,16 @@
 
 **Answer:** 3. Both A and B
 
-**Explanation:**
+**What this question is asking:** Which are demerits of the payback period.
 
-* The payback period has several demerits:
-  * It ignores the time value of money.
-  * It does not consider cash flows beyond the payback period.
-* Therefore, both options A and B are correct.
+**The one fact/formula you need:** Ignoring TVM and ignoring cash flows beyond payback are both demerits.
+
+**Steps:**
+1. No discounting means money's time value is lost.
+2. Cash flows after payback are cut off from the evaluation.
+3. Both A and B are demerits — option 3. Liquidity focus is a feature, not a demerit.
+
+**Trap:** Option 4 (focus on liquidity) is an advantage here, not a demerit — pick the demerit pair.
 
 </details>
 
@@ -794,11 +955,16 @@
 
 **Answer:** 1. Accept the Project
 
-**Explanation:**
+**What this question is asking:** Whether to accept a project when the calculated payback period is less than the standard payback period.
 
-* If the calculated payback period is less than the standard payback period, the project is considered acceptable.
-* This indicates that the initial investment will be recovered within the desired timeframe.
-* Therefore, the project should be accepted.
+**The one fact/formula you need:** Calculated payback below the standard means faster recovery — accept.
+
+**Steps:**
+1. A shorter payback means investment recovers sooner than required.
+2. Meeting the standard favorably means acceptance.
+3. The answer is Accept the Project, option 1.
+
+**Trap:** Do not flip the comparison — LESS time than standard is GOOD for payback.
 
 </details>
 
@@ -815,11 +981,16 @@
 
 **Answer:** 3. Rate at which discounted cash inflow is equal to the discounted cash outflow
 
-**Explanation:**
+**What this question is asking:** What the internal rate of return is.
 
-* The Internal Rate of Return (IRR) is the discount rate at which the Net Present Value (NPV) of a project becomes zero.
-* At this rate, the discounted cash inflows equal the discounted cash outflows.
-* Therefore, the correct answer is option 3.
+**The one fact/formula you need:** IRR is the rate at which discounted cash inflow equals discounted cash outflow (NPV = 0).
+
+**Steps:**
+1. At IRR, net present value becomes zero.
+2. That means discounted inflows exactly balance discounted outflows.
+3. The answer is option 3.
+
+**Trap:** More-than or less-than options (1-2) would mean nonzero NPV — IRR is the balance point.
 
 </details>
 
@@ -836,11 +1007,16 @@
 
 **Answer:** 2. The internal rate of return does not consider the time value of money.
 
-**Explanation:**
+**What this question is asking:** Which statement about the IRR method is not correct.
 
-* The Internal Rate of Return (IRR) method does consider the time value of money.
-* It calculates the discount rate at which the NPV of a project becomes zero.
-* Therefore, the statement that IRR does not consider the time value of money is incorrect.
+**The one fact/formula you need:** IRR does consider the time value of money.
+
+**Steps:**
+1. Statement 1 (unique IRR per project) is standard teaching.
+2. Statement 3 (IRR rarer than NPV due to ease of NPV) is accepted.
+3. Statement 2 claims IRR ignores TVM — flatly wrong, option 2.
+
+**Trap:** IRR discounts cash flows, so claiming it ignores time value is the false statement.
 
 </details>
 
@@ -857,11 +1033,16 @@
 
 **Answer:** 2. To evaluate the profitability of a project or investment
 
-**Explanation:**
+**What this question is asking:** What the rate of return is used for in financial analysis.
 
-* The interest rate of return is used to evaluate the profitability of a project or investment.
-* It helps in determining whether the expected returns justify the investment.
-* The other options describe other financial concepts, not the interest rate of return.
+**The one fact/formula you need:** Rate of return evaluates profitability of a project or investment.
+
+**Steps:**
+1. It shows whether expected returns justify the investment.
+2. It is not used to set loan rates or asset prices.
+3. The answer is option 2.
+
+**Trap:** Minimum-acceptable-return framing (option 1) describes MARR, not rate of return usage.
 
 </details>
 
@@ -878,13 +1059,16 @@
 
 **Answer:** 4. Both A and B
 
-**Explanation:**
+**What this question is asking:** In what the rate of return is an important factor.
 
-* The interest rate of return is important in:
-  * Determining the value of a stock.
-  * Deciding whether to invest in a company.
-* It is not directly related to setting the minimum interest rate on loans.
-* Therefore, both options A and B are correct.
+**The one fact/formula you need:** It matters for determining stock value and deciding whether to invest in a company.
+
+**Steps:**
+1. Stock valuation and investment decisions both hinge on returns.
+2. Setting loan interest rates is unrelated here.
+3. The answer is Both A and B, option 4.
+
+**Trap:** Option 3 is the excluded item — A and B are the relevant uses.
 
 </details>
 
@@ -901,11 +1085,16 @@
 
 **Answer:** 2. The rate of return generated by a project or investment compared to the market rate of return
 
-**Explanation:**
+**What this question is asking:** What the external rate of return refers to.
 
-* The External Rate of Return (ERR) compares the rate of return of a project or investment to the market rate of return.
-* It helps in assessing the performance of the investment relative to the market.
-* The other options do not accurately describe ERR.
+**The one fact/formula you need:** ERR compares a project's rate of return to the market rate of return.
+
+**Steps:**
+1. ERR benchmarks project returns against market returns.
+2. Cost of capital, inflation, and government benchmarks are different comparators.
+3. The answer is option 2.
+
+**Trap:** Cost of capital (option 1) sounds like the external benchmark — the book's ERR is market-rate comparison.
 
 </details>
 
@@ -922,11 +1111,16 @@
 
 **Answer:** 3. Both of the Above
 
-**Explanation:**
+**What this question is asking:** What break-even analysis identifies.
 
-* Break-even analysis identifies the point at which total revenue equals total costs.
-* At this point, no profit or loss is incurred.
-* Therefore, both options 1 and 2 are correct.
+**The one fact/formula you need:** Break-even is the point where revenue equals cost — no profit, no loss.
+
+**Steps:**
+1. Revenue equal to cost is the defining condition.
+2. At that point profit and loss are both zero.
+3. Both descriptions are correct — option 3.
+
+**Trap:** Each description alone is half the definition; both together are the full break-even picture.
 
 </details>
 
@@ -943,11 +1137,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which are equivalent worth methods.
 
-* Equivalent worth methods include Present Worth, Future Worth, and Annual Worth.
-* These methods are used to compare the value of cash flows over time.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Present worth, future worth, and annual worth are the equivalent worth methods.
+
+**Steps:**
+1. Each method converts cash flows to a common time basis.
+2. Present, future, and annual worth are the three standard forms.
+3. All apply — option 4.
+
+**Trap:** Any single one seems like the answer; the methods are three interchangeable equivalents.
 
 </details>
 
@@ -964,11 +1163,16 @@
 
 **Answer:** 1. FW(i%) = ∑(k=0..N) Fk (1+i)^(N-k)
 
-**Explanation:**
+**What this question is asking:** What the future worth formula is.
 
-* The future worth (FW) is calculated by summing the future values of all cash flows, discounted at the interest rate (i).
-* The correct formula is FW(i%) = ∑(k=0..N) Fk (1+i)^(N-k).
-* The other options are incorrect variations of the formula.
+**The one fact/formula you need:** FW(i%) = sum over k=0..N of Fk x (1+i)^(N-k).
+
+**Steps:**
+1. Each cash flow Fk is compounded forward to time N using (1+i) raised to (N-k).
+2. Summing those compounded values gives the future worth.
+3. The minus-sign and inverted-exponent variants are wrong — option 1.
+
+**Trap:** Option 3 inverts the exponent to (k-N), discounting instead of compounding — check exponent direction.
 
 </details>
 
@@ -985,11 +1189,16 @@
 
 **Answer:** 2. R-E-CR(1%)
 
-**Explanation:**
+**What this question is asking:** How annual worth is calculated.
 
-* The Annual Worth (AW) is calculated by subtracting expenses (E) and capital recovery (CR) from revenues (R).
-* The formula is AW = R - E - CR(1%).
-* This formula helps in determining the net annual benefit of a project or investment.
+**The one fact/formula you need:** Annual worth = R - E - CR: revenues minus expenses minus capital recovery.
+
+**Steps:**
+1. R (revenues) is the income side.
+2. E (expenses) and CR (capital recovery) are subtracted.
+3. The formula is R - E - CR, option 2.
+
+**Trap:** Options 1 and 3 swap or mislabel the terms — revenue comes first, costs get subtracted.
 
 </details>
 
@@ -1006,11 +1215,16 @@
 
 **Answer:** 1. Decrease in the value of assets due to their use in production process or reduction in market value or obsolescence
 
-**Explanation:**
+**What this question is asking:** What depreciation is.
 
-* Depreciation refers to the decrease in the value of an asset over time due to wear and tear, usage, or obsolescence.
-* It is a non-cash expense that is recorded to reflect the reduction in the asset's value.
-* Possession of assets over liabilities is not related to depreciation.
+**The one fact/formula you need:** Depreciation is the decrease in an asset's value due to use, market-value reduction, or obsolescence.
+
+**Steps:**
+1. Wear through use, market decline, and obsolescence all reduce asset value.
+2. Possession of assets over liabilities is a balance-sheet relation, not depreciation.
+3. The answer is option 1.
+
+**Trap:** Option 2 mixes in accounting jargon — depreciation is about value DECLINE, not asset-vs-liability.
 
 </details>
 
@@ -1027,11 +1241,16 @@
 
 **Answer:** 2. To calculate net profit
 
-**Explanation:**
+**What this question is asking:** What the main objective of depreciation is.
 
-* The main objective of depreciation is to allocate the cost of an asset over its useful life, which helps in calculating the net profit accurately.
-* While depreciation can reduce taxable income, its primary purpose is not tax reduction.
-* Showing previous profit is not the main objective of depreciation.
+**The one fact/formula you need:** Depreciation allocates asset cost over useful life so net profit can be calculated accurately.
+
+**Steps:**
+1. Spreading asset cost across its life yields accurate profit figures.
+2. Tax reduction is a side effect, not the main objective.
+3. The answer is To calculate net profit, option 2.
+
+**Trap:** Reducing tax (option 1) feels like the goal — it is a consequence; accuracy of profit is the aim.
 
 </details>
 
@@ -1048,11 +1267,16 @@
 
 **Answer:** 3. Wear and Tear
 
-**Explanation:**
+**What this question is asking:** What depreciation is generally generated due to.
 
-* Depreciation is primarily caused by the wear and tear of an asset due to its use in the production process.
-* While a decrease in the value of assets and capital can occur, they are not the primary reasons for depreciation.
-* Therefore, wear and tear is the main cause of depreciation.
+**The one fact/formula you need:** Per this book, wear and tear is the primary cause.
+
+**Steps:**
+1. Use in production wears assets down.
+2. Value and capital decreases are consequences rather than causes.
+3. The answer is Wear and Tear, option 3.
+
+**Trap:** All of the Above (option 4) tempts — the book singles out wear and tear as the cause.
 
 </details>
 
@@ -1069,16 +1293,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** What the main purposes of depreciation are.
 
-* Depreciation serves multiple purposes, including:
-  * Replacement of assets.
-  * Exact pricing of products.
-  * Preventing the consumption of capital.
-  * Reducing tax liability.
-  * Directing investment towards intended areas.
-  * Providing a source of finance.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Purposes include asset replacement, exact pricing, preventing capital consumption, reducing tax liability, directing investment, and providing finance.
+
+**Steps:**
+1. Replacement and pricing purposes come first.
+2. Capital protection, tax reduction, investment direction, and finance sources also count.
+3. All listed purposes apply — option 4.
+
+**Trap:** Each option lists a subset; depreciation's purposes genuinely span all of them.
 
 </details>
 
@@ -1095,11 +1319,16 @@
 
 **Answer:** 3. Both of the Above
 
-**Explanation:**
+**What this question is asking:** What the types of depreciation are.
 
-* Depreciation can be classified into tax depreciation and economic depreciation.
-* Tax depreciation is used for tax purposes, while economic depreciation reflects the actual decrease in the value of an asset.
-* Therefore, both types are valid.
+**The one fact/formula you need:** Tax depreciation and economic depreciation are both recognized types.
+
+**Steps:**
+1. Tax depreciation serves tax computation.
+2. Economic depreciation reflects actual value decrease.
+3. Both are valid types — option 3.
+
+**Trap:** Each type alone seems partial; the classification includes both.
 
 </details>
 
@@ -1116,11 +1345,16 @@
 
 **Answer:** 1. Income tax act, 2002
 
-**Explanation:**
+**What this question is asking:** Which act prescribes the depreciation rates Nepal exercises.
 
-* Nepal follows the depreciation rates prescribed by the Income Tax Act, 2002.
-* This act outlines the rules and rates for calculating depreciation for tax purposes.
-* The other options are incorrect as they refer to different years.
+**The one fact/formula you need:** Per this book, the Income Tax Act, 2002 prescribes Nepal's depreciation rates.
+
+**Steps:**
+1. The act sets rules and rates for tax depreciation.
+2. The book's answer is Income tax act, 2002.
+3. The answer is option 1.
+
+**Trap:** Later years (2003-2005) are pure year-distractors — memorize the book's year.
 
 </details>
 
@@ -1137,11 +1371,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** On which asset types depreciation is not allowed.
 
-* Depreciation is not allowed on trading stock, business assets, or non-business chargeable assets.
-* These assets are either not subject to depreciation or are treated differently under tax laws.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Per this book, depreciation is not allowed on trading stock, business assets, or non-business chargeable assets.
+
+**Steps:**
+1. Trading stock is treated differently under tax law.
+2. Business and non-business chargeable assets are also excluded per the book.
+3. The answer is All of the Above, option 4.
+
+**Trap:** Business assets sound depreciable in general — answer per this book's rule and note the tension.
 
 </details>
 
@@ -1158,11 +1397,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** What the depreciation pool types are.
 
-* Depreciation pools are categories used to group assets with similar useful lives.
-* The pools include Pool A, Pool B, Pool C, Pool D, and Pool E.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Depreciation pools include Pool A, B, C, D, and E.
+
+**Steps:**
+1. Pools group assets by useful-life category.
+2. Pools A and B, pools C and D, and pool E all exist.
+3. The answer is All of the Above, option 4.
+
+**Trap:** Each option lists a subset of pools — all five pools are recognized.
 
 </details>
 
@@ -1179,11 +1423,16 @@
 
 **Answer:** 2. Pool B
 
-**Explanation:**
+**What this question is asking:** Which pool furniture and fixture, office equipment, and computers fall into.
 
-* Furniture, fixtures, office equipment, and computers are typically classified under Pool B for depreciation purposes.
-* This pool has a specific depreciation rate as per the Income Tax Act.
-* Therefore, the correct answer is Pool B.
+**The one fact/formula you need:** Furniture, fixtures, office equipment, and computers are Pool B.
+
+**Steps:**
+1. These are office-type assets grouped together.
+2. The Income Tax Act classifies them under Pool B.
+3. The answer is Pool B, option 2.
+
+**Trap:** Pool letters recur across Q55-Q56 — furniture goes to B, vehicles to C; do not swap.
 
 </details>
 
@@ -1200,11 +1449,16 @@
 
 **Answer:** 3. Pool C
 
-**Explanation:**
+**What this question is asking:** Which pool automobiles, bus, and mini bus fall into.
 
-* Automobiles, buses, and minibuses are typically classified under Pool C for depreciation purposes.
-* This pool has a specific depreciation rate as per the Income Tax Act.
-* Therefore, the correct answer is Pool C.
+**The one fact/formula you need:** Automobiles, buses, and minibuses are Pool C.
+
+**Steps:**
+1. Vehicle-type assets are grouped separately.
+2. The Income Tax Act places them in Pool C.
+3. The answer is Pool C, option 3.
+
+**Trap:** Adjacent to Q55 — vehicles are C, not B; keep the pool-letter mapping straight.
 
 </details>
 
@@ -1221,11 +1475,16 @@
 
 **Answer:** 1. 5 %
 
-**Explanation:**
+**What this question is asking:** What the Pool A depreciation rate is per Income Tax Act 2058.
 
-* As per the Income Tax Act 2058, the depreciation rate for Pool A is 5%.
-* This rate applies to assets with a long useful life, such as buildings.
-* Therefore, the correct answer is 5%.
+**The one fact/formula you need:** Pool A rate = 5%.
+
+**Steps:**
+1. Pool A covers long-lived assets such as buildings.
+2. Its prescribed rate is 5%.
+3. The answer is 5%, option 1.
+
+**Trap:** Rates 5/10/15/20 repeat across Q57-Q60 in different order — memorize Pool A = 5%.
 
 </details>
 
@@ -1242,11 +1501,16 @@
 
 **Answer:** 3. 25 %
 
-**Explanation:**
+**What this question is asking:** What the Pool B depreciation rate is per Income Tax Act 2058.
 
-* As per the Income Tax Act 2058, the depreciation rate for Pool B is 25%.
-* This rate applies to assets such as furniture, fixtures, and office equipment.
-* Therefore, the correct answer is 25%.
+**The one fact/formula you need:** Pool B rate = 25%.
+
+**Steps:**
+1. Pool B covers furniture, fixtures, and office equipment.
+2. Its prescribed rate is 25%.
+3. The answer is 25%, option 3.
+
+**Trap:** 25% is the highest of the four pools — do not default to the smaller percentages.
 
 </details>
 
@@ -1263,11 +1527,16 @@
 
 **Answer:** 4. 20 %
 
-**Explanation:**
+**What this question is asking:** What the Pool C depreciation rate is per Income Tax Act 2058.
 
-* As per the Income Tax Act 2058, the depreciation rate for Pool C is 20%.
-* This rate applies to assets such as automobiles, buses, and minibuses.
-* Therefore, the correct answer is 20%.
+**The one fact/formula you need:** Pool C rate = 20%.
+
+**Steps:**
+1. Pool C covers automobiles, buses, and minibuses.
+2. Its prescribed rate is 20%.
+3. The answer is 20%, option 4.
+
+**Trap:** Pool C = vehicles = 20%, not the 15% that applies to Pool D machinery.
 
 </details>
 
@@ -1284,11 +1553,16 @@
 
 **Answer:** 3. 15 %
 
-**Explanation:**
+**What this question is asking:** What the Pool D depreciation rate is per Income Tax Act 2058.
 
-* As per the Income Tax Act 2058, the depreciation rate for Pool D is 15%.
-* This rate applies to assets such as machinery and equipment.
-* Therefore, the correct answer is 15%.
+**The one fact/formula you need:** Pool D rate = 15%.
+
+**Steps:**
+1. Pool D covers machinery and equipment.
+2. Its prescribed rate is 15%.
+3. The answer is 15%, option 3.
+
+**Trap:** Same option list as Q57/Q59 — Pool D sits at 15%, between A's 5% and C's 20%.
 
 </details>
 
@@ -1305,11 +1579,16 @@
 
 **Answer:** 1. 1/3 of its own rate to individual pool of assets
 
-**Explanation:**
+**What this question is asking:** By what fraction the accelerated rate of depreciation adds to a pool's own rate.
 
-* The accelerated rate of depreciation is calculated by adding 1/3 of the standard depreciation rate to the individual pool of assets.
-* This allows for faster depreciation of assets, reducing taxable income in the early years of an asset's life.
-* Therefore, the correct answer is 1/3 of its own rate.
+**The one fact/formula you need:** The accelerated rate adds 1/3 of the pool's own rate.
+
+**Steps:**
+1. Accelerated depreciation speeds up write-off in early years.
+2. The added portion is 1/3 of the standard rate.
+3. The answer is 1/3, option 1.
+
+**Trap:** 2/3 and 2/5 fractions are distractors — the book's figure is 1/3.
 
 </details>
 
@@ -1326,11 +1605,16 @@
 
 **Answer:** 2. No
 
-**Explanation:**
+**What this question is asking:** Whether depreciation can be claimed on all depreciable assets.
 
-* Depreciation can only be claimed on assets that are used for business purposes and have a determinable useful life.
-* Assets such as land or trading stock are not depreciable.
-* Therefore, the correct answer is No.
+**The one fact/formula you need:** Per this book, no — claims require business use and determinable useful life.
+
+**Steps:**
+1. Assets like land or trading stock are not depreciable.
+2. Only qualifying business assets with useful life can claim.
+3. The answer is No, option 2.
+
+**Trap:** The word depreciable in the stem tempts a Yes — the book's answer is No for the listed exclusions.
 
 </details>
 
@@ -1347,11 +1631,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** What criteria must be fulfilled to claim depreciation for tax purposes.
 
-* To claim depreciation for tax purposes, the asset must be owned by the taxpayer, used during the income year, and be a fixed asset used for income production.
-* All these criteria must be met to qualify for depreciation.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Ownership by the claimant, use during the income year, and fixed-asset status used for income production — all required.
+
+**Steps:**
+1. The asset must be owned by the person claiming.
+2. It must be used during the income year.
+3. It must be a fixed asset producing income — all criteria apply, option 4.
+
+**Trap:** Any single criterion seems sufficient; tax law requires the full set.
 
 </details>
 
@@ -1368,11 +1657,16 @@
 
 **Answer:** 3. 30%
 
-**Explanation:**
+**What this question is asking:** What Nepal's corporate tax rate is for fiscal year 2022/23.
 
-* The current corporate tax rate in Nepal for the fiscal year 2022/23 is 30%.
-* This rate applies to the taxable income of corporations and businesses.
-* Therefore, the correct answer is 30%.
+**The one fact/formula you need:** Per this book, the rate is 30%.
+
+**Steps:**
+1. The rate applies to corporations' taxable income.
+2. The book's stated figure for 2022/23 is 30%.
+3. The answer is 30%, option 3.
+
+**Trap:** Nepal's general corporate rate is often quoted as 25% elsewhere — answer per this book's 30%.
 
 </details>
 
@@ -1389,11 +1683,16 @@
 
 **Answer:** 4. All of the Above
 
-**Explanation:**
+**What this question is asking:** Which entities are subject to corporate tax in Nepal.
 
-* Public limited companies, private limited companies, and partnerships are all subject to corporate tax in Nepal.
-* These entities are required to pay tax on their taxable income as per the Income Tax Act.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Public limited companies, private limited companies, and partnerships are all covered.
+
+**Steps:**
+1. Both company forms pay tax on taxable income.
+2. Partnerships are included per the book.
+3. The answer is All of the Above, option 4.
+
+**Trap:** Partnerships feel outside corporate tax — the book includes them.
 
 </details>
 
@@ -1410,11 +1709,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which expenses can be deducted from taxable income in Nepal.
 
-* Expenses such as salary and wages, rent and utilities, and depreciation and amortization can be deducted from a company's taxable income in Nepal.
-* These deductions help in reducing the taxable income and, consequently, the tax liability.
-* Therefore, all the options are correct.
+**The one fact/formula you need:** Salary and wages, rent and utilities, and depreciation and amortization are all deductible.
+
+**Steps:**
+1. Operating expenses like salaries, rent, and utilities deduct.
+2. Depreciation and amortization also reduce taxable income.
+3. The answer is All of the above, option 4.
+
+**Trap:** Each category alone seems partial — all are legitimate deductions.
 
 </details>
 
@@ -1431,11 +1735,16 @@
 
 **Answer:** 2. 1% of the tax due per month
 
-**Explanation:**
+**What this question is asking:** What the penalty for late filing of corporate tax returns in Nepal is.
 
-* The penalty for late filing of corporate tax returns in Nepal is 1% of the tax due per month.
-* This penalty is imposed to encourage timely filing of tax returns.
-* Therefore, the correct answer is 1% of the tax due per month.
+**The one fact/formula you need:** Per this book, the penalty is 1% of the tax due per month.
+
+**Steps:**
+1. The penalty encourages timely filing.
+2. The book's figure is 1% of tax due per month.
+3. The answer is option 2.
+
+**Trap:** Real-world rates differ across years — lock in this book's stated 1%-per-month figure.
 
 </details>
 
@@ -1452,10 +1761,15 @@
 
 **Answer:** 2. 13%
 
-**Explanation:**
+**What this question is asking:** What Nepal's VAT rate is for fiscal year 2022/23.
 
-* The current VAT rate in Nepal for the fiscal year 2022/23 is 13%.
-* This rate applies to the supply of goods and services in Nepal.
-* Therefore, the correct answer is 13%.
+**The one fact/formula you need:** The VAT rate is 13%.
+
+**Steps:**
+1. VAT applies to supplies of goods and services in Nepal.
+2. The rate for 2022/23 is 13%.
+3. The answer is 13%, option 2.
+
+**Trap:** 13% sits between distractors 10% and 18% — the Nepal VAT figure is specifically 13%.
 
 </details>

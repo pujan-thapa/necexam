@@ -18,10 +18,16 @@
 
 **Answer:** 4. All of mentioned above
 
-**Explanation:**
+**What this question is asking:** How intelligence is defined.
 
-* Intelligence involves the ability to acquire knowledge, think, reason, and solve problems.
-* It also includes superior mental capabilities and the ability to apply knowledge in various situations.
+**The one fact/formula you need:** Intelligence = capacity to acquire and apply knowledge, faculty of thought and reason, superior powers of mind.
+
+**Steps:**
+1. Acquiring and applying knowledge is the first listed definition.
+2. Thought, reason, and superior mental powers are equally part of the definition.
+3. All three descriptions count, so the answer is option 4.
+
+**Trap:** Each option alone is a valid facet of intelligence; the trap is picking only the most familiar one.
 
 </details>
 
@@ -37,10 +43,16 @@
 
 **Answer:** 4. All of mentioned above
 
-**Explanation:**
+**What this question is asking:** What abilities AI has, given it simulates human intelligence by machines.
 
-* AI is designed to mimic human intelligence, which includes problem-solving, rational decision-making, and acting in ways that resemble human behavior.
-* These abilities collectively define the scope of AI.
+**The one fact/formula you need:** AI aims to solve problems, act rationally, and act like humans.
+
+**Steps:**
+1. Problem solving is a core AI ability.
+2. Acting rationally (sensibly given information) is another.
+3. Acting like humans covers human-simulation approaches — all apply, so option 4.
+
+**Trap:** Act rationally and act like humans come from different classic definitions (rational agent vs Turing test) — both are in scope.
 
 </details>
 
@@ -56,11 +68,16 @@
 
 **Answer:** 4. All of the mentioned above
 
-**Explanation:**
+**What this question is asking:** What the central principle of AI includes.
 
-* AI involves reasoning, knowledge representation, planning, learning, and communication.
-* It also includes perception and the ability to interact with the environment.
-* These principles collectively form the foundation of AI.
+**The one fact/formula you need:** AI principles: reasoning, knowledge, planning, learning, communication, perception, and making intelligent machines.
+
+**Steps:**
+1. Reasoning, knowledge, planning, learning, and communication are central AI components.
+2. Perception and object manipulation are also included.
+3. The science-and-engineering definition rounds out the list — all mentioned, so option 4.
+
+**Trap:** Options 1 and 2 list components while option 3 gives the field definition — all three belong together.
 
 </details>
 
@@ -77,10 +94,16 @@
 
 **Answer:** 1. Making a machine Intelligent
 
-**Explanation:**
+**What this question is asking:** What AI is about.
 
-* AI focuses on creating systems that can perform tasks that typically require human intelligence, such as learning, reasoning, and problem-solving.
-* The goal is to make machines intelligent, not to transfer human intelligence into machines.
+**The one fact/formula you need:** AI is about making a machine intelligent — building systems that perform tasks requiring human intelligence.
+
+**Steps:**
+1. AI creates machines that learn, reason, and solve problems.
+2. It does not transfer a human's own intelligence into a machine.
+3. Games on computers are one application, not the definition — so the answer is option 1.
+
+**Trap:** Putting your intelligence in a machine (option 2) confuses AI with knowledge engineering by hand.
 
 </details>
 
@@ -97,10 +120,16 @@
 
 **Answer:** 3. Artificial Intelligence is a field that aims to develop intelligent machines
 
-**Explanation:**
+**What this question is asking:** What artificial intelligence is.
 
-* AI is a branch of computer science that focuses on creating machines capable of performing tasks that require human intelligence.
-* The primary goal is to develop intelligent machines, not to enhance human intelligence or focus solely on data mining or security.
+**The one fact/formula you need:** AI is the field of computer science that aims to develop intelligent machines.
+
+**Steps:**
+1. AI is a branch of computer science focused on machines performing intelligence-requiring tasks.
+2. Its goal is intelligent machines, not enhancing humans, data mining, or security.
+3. The matching description is option 3.
+
+**Trap:** Data collection (option 2) is a means AI uses, not AI's aim.
 
 </details>
 
@@ -117,10 +146,16 @@
 
 **Answer:** 2. John McCarthy
 
-**Explanation:**
+**What this question is asking:** Who is the father of artificial intelligence.
 
-* John McCarthy is widely recognized as the father of Artificial Intelligence.
-* He coined the term "Artificial Intelligence" in 1956 and made significant contributions to the field.
+**The one fact/formula you need:** John McCarthy coined the term Artificial Intelligence in 1956.
+
+**Steps:**
+1. McCarthy named the field at the 1956 Dartmouth conference.
+2. Turing and Babbage are computing pioneers but not the field's namer.
+3. Lady Ada (Lovelace) predates the term — the father of AI is John McCarthy, option 2.
+
+**Trap:** Alan Turing is the classic AI-adjacent distractor — his work seeded AI, but McCarthy named it.
 
 </details>
 
@@ -136,10 +171,16 @@
 
 **Answer:** 2. Intelligent
 
-**Explanation:**
+**What this question is asking:** What a machine is called if it changes its course of action based on the external environment on its own.
 
-* An intelligent machine can adapt its behavior based on changes in the environment.
-* This ability to learn and make decisions autonomously is a hallmark of intelligence.
+**The one fact/formula you need:** Adapting behavior to environmental changes autonomously is the hallmark of an intelligent machine.
+
+**Steps:**
+1. Changing course based on the environment shows autonomous adaptation.
+2. Learning and deciding on its own is intelligence, not ideality or mobility.
+3. The answer is intelligent, option 2.
+
+**Trap:** Mobile (option 4) confuses physical movement with intelligent adaptation.
 
 </details>
 
@@ -156,10 +197,16 @@
 
 **Answer:** 3. Machine Learning
 
-**Explanation:**
+**What this question is asking:** Which is a branch of artificial intelligence.
 
-* Machine Learning is a subset of AI that focuses on the development of algorithms that allow computers to learn from and make predictions based on data.
-* It is one of the core branches of AI.
+**The one fact/formula you need:** Machine learning is the core branch of AI: algorithms that learn from and predict from data.
+
+**Steps:**
+1. Machine learning is the subset of AI where computers learn from data.
+2. Network architecture is a design topic, and full stack developer is a job role.
+3. The AI branch is machine learning, option 3.
+
+**Trap:** Network architecture sounds AI-ish (neural networks), but it is an engineering topic, not an AI branch.
 
 </details>
 
@@ -176,10 +223,16 @@
 
 **Answer:** 3. To solve real-world problems
 
-**Explanation:**
+**What this question is asking:** What the goal of an AI is.
 
-* The primary goal of AI is to develop systems that can solve real-world problems efficiently.
-* AI aims to mimic human intelligence to address practical challenges.
+**The one fact/formula you need:** AI's goal is to solve real-world problems efficiently.
+
+**Steps:**
+1. AI mimics intelligence to address practical challenges.
+2. Extracting scientific causes and explaining intelligence types are side activities, not the goal.
+3. The goal is solving real-world problems, option 3.
+
+**Trap:** Solving artificial problems (option 2) plays on the word artificial — the problems solved are real-world ones.
 
 </details>
 
@@ -196,10 +249,16 @@
 
 **Answer:** 4. Language understanding and problem-solving (Text analytics and NLP)
 
-**Explanation:**
+**What this question is asking:** Which is an application of AI.
 
-* Natural Language Processing (NLP) is a key application of AI that involves understanding and generating human language.
-* NLP enables machines to interact with humans in a natural way, solving problems related to language understanding.
+**The one fact/formula you need:** NLP — language understanding and problem-solving (text analytics) — is a key AI application.
+
+**Steps:**
+1. NLP enables machines to understand and generate human language.
+2. Exploiting vulnerabilities and website creation are security/web tasks, not AI applications.
+3. Cloud deployment is operations — the AI application is option 4.
+
+**Trap:** Deploying apps on cloud (option 3) is DevOps work, unrelated to AI capabilities.
 
 </details>
 
@@ -216,10 +275,16 @@
 
 **Answer:** 2. Categorized into 3 categories
 
-**Explanation:**
+**What this question is asking:** Into how many categories the AI process is categorized.
 
-* The processes in AI are generally categorized into **3 main types**: supervised learning, unsupervised learning, and reinforcement learning.
-* These categories are based on how the AI system learns from data.
+**The one fact/formula you need:** AI learning processes are categorized into 3: supervised, unsupervised, and reinforcement learning.
+
+**Steps:**
+1. The categorization is by how the system learns from data.
+2. The three types are supervised, unsupervised, and reinforcement learning.
+3. The count is 3, so the answer is option 2.
+
+**Trap:** Option 1 describes categorization basis rather than a count; the question wants the number — 3.
 
 </details>
 
@@ -236,10 +301,16 @@
 
 **Answer:** 4. Both A and C
 
-**Explanation:**
+**What this question is asking:** Based on which parameters artificial intelligence is categorized.
 
-* AI is categorized based on **functionality** (e.g., reactive machines, limited memory, theory of mind, self-awareness).
-* It is also categorized based on **capability** (e.g., narrow AI, general AI, super AI).
+**The one fact/formula you need:** AI is categorized by functionality (reactive, limited memory, theory of mind, self-awareness) and capability (narrow, general, super).
+
+**Steps:**
+1. Functionality-based categories track types of AI awareness.
+2. Capability-based categories track scope of intelligence.
+3. Durability is irrelevant, so the answer is option 4 (A and C).
+
+**Trap:** Durability (option 2) is pure noise; both functionality and capability are real categorization axes.
 
 </details>
 
@@ -256,10 +327,16 @@
 
 **Answer:** 3. Containerization
 
-**Explanation:**
+**What this question is asking:** Which is NOT an application of artificial intelligence.
 
-* **Containerization** is a technology used in software development and deployment, such as Docker.
-* It is not directly related to AI, unlike computer vision, NLP, and image recognition.
+**The one fact/formula you need:** Containerization (e.g. Docker) is a deployment technology, not an AI application.
+
+**Steps:**
+1. Computer vision, NLP, and image recognition are all AI applications.
+2. Containerization packages software for deployment — unrelated to AI.
+3. The non-AI item is containerization, option 3.
+
+**Trap:** Containerization sounds modern and technical, tempting readers who skim for buzzwords.
 
 </details>
 
@@ -276,11 +353,16 @@
 
 **Answer:** 4. All of the mentioned above
 
-**Explanation:**
+**What this question is asking:** Which are challenges of AI.
 
-* AI faces several challenges, including the **black box problem** (lack of transparency in decision-making).
-* **Algorithm bias** (biased outcomes due to biased data).
-* **High computing power requirements** for training and running AI models.
+**The one fact/formula you need:** AI challenges include the black box problem, algorithm bias, and high computing power requirements.
+
+**Steps:**
+1. Black box: decisions lack transparency.
+2. Bias: biased data yields biased outcomes.
+3. Training demands heavy computing — all three are challenges, so option 4.
+
+**Trap:** Each challenge looks plausible alone; the question tests whether you know all three are recognized.
 
 </details>
 
@@ -297,10 +379,16 @@
 
 **Answer:** 1. Myth
 
-**Explanation:**
+**What this question is asking:** Whether the statement AI will take over the jobs is true or a myth.
 
-* While AI will automate certain tasks, it is unlikely to completely take over jobs.
-* Instead, it will transform the nature of work, creating new opportunities and requiring humans to adapt.
+**The one fact/formula you need:** AI automates tasks and transforms work rather than completely taking over jobs.
+
+**Steps:**
+1. AI will automate certain tasks, not all jobs.
+2. Work is transformed, creating new opportunities that humans adapt to.
+3. So the takeover claim is a myth, option 1.
+
+**Trap:** May be myth or fact (option 3) hedges — the textbook position is a flat myth about job takeover.
 
 </details>
 
@@ -317,10 +405,16 @@
 
 **Answer:** 4. All of mentioned above
 
-**Explanation:**
+**What this question is asking:** Which are open-source AI software platforms.
 
-* **Acumos AI**, **ClearML**, and **H2O.ai** are all open-source AI platforms.
-* They provide tools for developing and deploying AI models.
+**The one fact/formula you need:** Acumos AI, ClearML, and H2O.ai are all open-source AI platforms.
+
+**Steps:**
+1. Acumos AI helps build and deploy AI models as open source.
+2. ClearML automates ML experiment management.
+3. H2O.ai provides open-source machine learning tools — all three qualify, so option 4.
+
+**Trap:** H2O.ai feels commercial, but it has a well-known open-source core.
 
 </details>
 
@@ -337,10 +431,16 @@
 
 **Answer:** 4. PHP
 
-**Explanation:**
+**What this question is asking:** Which language is NOT commonly used for AI.
 
-* **LISP**, **PROLOG**, and **Python** are commonly used in AI development.
-* **PHP** is primarily used for web development and is not commonly associated with AI.
+**The one fact/formula you need:** LISP, PROLOG, and Python are the classic AI languages; PHP is a web language.
+
+**Steps:**
+1. LISP and PROLOG are historical AI programming languages.
+2. Python is today's dominant AI language.
+3. PHP is built for web pages, not AI — the answer is option 4.
+
+**Trap:** PHP appears in plenty of software, but its domain is web development, not AI.
 
 </details>
 
@@ -357,10 +457,16 @@
 
 **Answer:** 1. Agent
 
-**Explanation:**
+**What this question is asking:** What is anything that perceives its environment through sensors and acts upon it through actuators.
 
-* An **agent** in AI is an entity that perceives its environment through sensors and acts upon it through actuators to achieve specific goals.
-* This definition aligns with the concept of an intelligent agent.
+**The one fact/formula you need:** That is the definition of an agent.
+
+**Steps:**
+1. Sensors bring percepts in; actuators carry actions out.
+2. An entity doing both to achieve goals is an agent.
+3. Perceptor is only the sensing part and robotic arm is hardware — the answer is agent, option 1.
+
+**Trap:** Perceptor (option 3) is half an agent — it senses but does not act.
 
 </details>
 
@@ -377,10 +483,16 @@
 
 **Answer:** 2. Agent function
 
-**Explanation:**
+**What this question is asking:** What maps from percept histories to actions, f: P* to A.
 
-* The **agent function** maps percept histories (sequences of percepts) to actions.
-* This function defines the behavior of the agent based on its perception of the environment.
+**The one fact/formula you need:** The agent function maps percept sequences to actions.
+
+**Steps:**
+1. P* is the set of all percept histories; A is the set of actions.
+2. A mapping from one to the other defines the agent function.
+3. Sensors and actuators are hardware, not mappings — the answer is option 2.
+
+**Trap:** The arrow notation hides that this is a mathematical function, not a device.
 
 </details>
 
@@ -397,10 +509,16 @@
 
 **Answer:** 4. Agent Program
 
-**Explanation:**
+**What this question is asking:** What runs on the physical architecture to produce the agent function f.
 
-* The **agent program** runs on the physical architecture to implement the agent function f: P^* → A.
-* It determines how the agent behaves based on its percepts.
+**The one fact/formula you need:** The agent program runs on the architecture to implement the agent function.
+
+**Steps:**
+1. The agent function is abstract; something must implement it.
+2. The agent program executes on the physical architecture.
+3. Actuators and environments are not programs — the answer is agent program, option 4.
+
+**Trap:** Function vs program: the function is the abstract mapping, the program is its implementation.
 
 </details>
 
@@ -417,10 +535,16 @@
 
 **Answer:** 2. Rational Agent
 
-**Explanation:**
+**What this question is asking:** What should select an action expected to maximize its performance measure, given the percept sequence and built-in knowledge.
 
-* A **rational agent** selects actions that maximize its performance measure.
-* It uses percept sequences and built-in knowledge to make optimal decisions.
+**The one fact/formula you need:** That is the definition of a rational agent.
+
+**Steps:**
+1. Maximizing the performance measure is rationality.
+2. Using percepts plus built-in knowledge is how the agent decides.
+3. Any agent acts; only the rational one acts to maximize — the answer is rational agent, option 2.
+
+**Trap:** Plain agent (option 1) acts too, but without the maximize guarantee.
 
 </details>
 
@@ -437,10 +561,16 @@
 
 **Answer:** 4. All of the mentioned
 
-**Explanation:**
+**What this question is asking:** What an agent is.
 
-* An **agent** perceives its environment through sensors and acts upon it through actuators.
-* It uses intelligence to perform operations and can be implemented as an embedded program, such as in a line-following robot.
+**The one fact/formula you need:** An agent perceives through sensors, acts through actuators, uses intelligence, and can be an embedded program.
+
+**Steps:**
+1. Sensing and acting describe the agent's loop.
+2. Using intelligence for desired operations is part of the description.
+3. An embedded program (like a line-following robot) is a concrete agent — all fit, so option 4.
+
+**Trap:** The line-following robot example (option 3) feels too specific, but it is a valid agent instance.
 
 </details>
 
@@ -457,10 +587,16 @@
 
 **Answer:** 4. Agent function
 
-**Explanation:**
+**What this question is asking:** What best describes an agent's behavior.
 
-* The behavior of an agent is best described by its **agent function**, which maps percept sequences to actions.
-* This function defines how the agent responds to its environment.
+**The one fact/formula you need:** The agent function — mapping percept sequences to actions — best describes agent behavior.
+
+**Steps:**
+1. Perception sequences are inputs, not a description of behavior.
+2. Sensors and actuators are hardware components.
+3. The mapping function itself defines behavior — the answer is agent function, option 4.
+
+**Trap:** Sensors and actuators (option 3) enable behavior but do not define what the agent does.
 
 </details>
 
@@ -476,10 +612,16 @@
 
 **Answer:** 4. Architecture and Program
 
-**Explanation:**
+**What this question is asking:** What an agent is composed of.
 
-* An agent is composed of both **architecture** (the physical hardware) and **program** (the software that implements the agent function).
-* Together, they define the agent's structure and behavior.
+**The one fact/formula you need:** An agent = architecture (hardware) + agent program (software implementing the function).
+
+**Steps:**
+1. The architecture is the physical implementation platform.
+2. The program computes the agent function on it.
+3. Together they form the agent's structure — the answer is architecture and program, option 4.
+
+**Trap:** Agent function alone (option 2) is the abstract mapping; the composed agent needs hardware plus program.
 
 </details>
 
@@ -496,10 +638,16 @@
 
 **Answer:** 1. True
 
-**Explanation:**
+**What this question is asking:** Whether a rational agent forever does the right thing.
 
-* A **rational agent** is designed to always select actions that maximize its performance measure.
-* It consistently does the "right thing" based on its knowledge and percepts.
+**The one fact/formula you need:** A rational agent consistently selects actions that maximize its performance measure.
+
+**Steps:**
+1. Rationality means always choosing the action expected to be best.
+2. Given its knowledge and percepts, that is doing the right thing.
+3. Per the textbook framing, the statement is true — option 1.
+
+**Trap:** Strictly, rationality maximizes EXPECTED performance, not guaranteed outcomes — but the textbook answer here is true.
 
 </details>
 
@@ -516,10 +664,16 @@
 
 **Answer:** 1. True
 
-**Explanation:**
+**What this question is asking:** Whether performance measures are fixed for all agents.
 
-* Performance measures vary depending on the agent's goals and environment.
-* Different agents may have different criteria for success.
+**The one fact/formula you need:** Performance measures vary by agent goal and environment.
+
+**Steps:**
+1. Each agent has its own criterion of success.
+2. A taxi agent and a chess agent are measured differently.
+3. So performance measures are not fixed — the statement is true, option 1.
+
+**Trap:** The double negative (not fixed + statement true) is easy to misread as false.
 
 </details>
 
@@ -536,10 +690,16 @@
 
 **Answer:** 4. All of these
 
-**Explanation:**
+**What this question is asking:** What the task environment of an agent consists of.
 
-* The **task environment** includes sensors, performance measures, and actuators.
-* These components define how the agent interacts with and evaluates its environment.
+**The one fact/formula you need:** The task environment is described by sensors, actuators, performance measure, and environment.
+
+**Steps:**
+1. Sensors feed percepts; actuators emit actions.
+2. The performance measure judges success.
+3. All listed elements define the task environment, so option 4.
+
+**Trap:** People remember PEAS partially; performance measure is as much a part as sensors and actuators.
 
 </details>
 
@@ -556,10 +716,16 @@
 
 **Answer:** 4. All of these
 
-**Explanation:**
+**What this question is asking:** On what does an agent's rationality at any given time depend.
 
-* Rationality depends on the agent's possible actions, its knowledge of the environment, and the performance measure.
-* These factors collectively determine the agent's decision-making process.
+**The one fact/formula you need:** Rationality depends on the agent's built-in knowledge, possible actions, and the performance measure.
+
+**Steps:**
+1. The actions available limit what can be chosen.
+2. Previous knowledge of the environment informs choices.
+3. The performance measure defines success — all three factors apply, so option 4.
+
+**Trap:** Knowledge-only (option 2) is the common partial answer; actions and the measure matter equally.
 
 </details>
 
@@ -576,10 +742,16 @@
 
 **Answer:** 2. Problem and Solution
 
-**Explanation:**
+**What this question is asking:** What the act of task environment and rational agents in AI is (the stem is garbled).
 
-* The task environment and rational agents in AI involve identifying problems and finding solutions.
-* Rational agents aim to solve problems within their environment.
+**The one fact/formula you need:** Task environments frame problems and rational agents find solutions within them.
+
+**Steps:**
+1. The stem is garbled, but it pairs task environment with rational agents.
+2. The environment poses problems; the rational agent works toward solutions.
+3. The pair is problem and solution, option 2.
+
+**Trap:** Observation-heavy options (1, 3, 4) describe sensing, not the problem-solving framing the key wants.
 
 </details>
 
@@ -596,10 +768,16 @@
 
 **Answer:** 3. Performance, Environment, Actuators, Sensors
 
-**Explanation:**
+**What this question is asking:** What PEAS stands for in task environment.
 
-* **PEAS** stands for **Performance, Environment, Actuators, Sensors**.
-* It is a framework used to define the task environment of an agent.
+**The one fact/formula you need:** PEAS = Performance, Environment, Actuators, Sensors.
+
+**Steps:**
+1. P is performance measure, E is the environment.
+2. A are actuators, S are sensors.
+3. The other expansions mix wrong words, so the answer is option 3.
+
+**Trap:** Evolvement and Entertainment are invented; the E in PEAS is Environment and P is Performance.
 
 </details>
 
@@ -616,10 +794,16 @@
 
 **Answer:** 2. Environment Generator
 
-**Explanation:**
+**What this question is asking:** What is used to select a particular environment when running an agent.
 
-* An **environment generator** is used to create or select a specific environment for the agent to operate in.
-* It allows for controlled testing and simulation of the agent's behavior.
+**The one fact/formula you need:** An environment generator creates or selects the environment for the agent.
+
+**Steps:**
+1. The generator sets up the environment the agent runs in.
+2. It enables controlled testing and simulation.
+3. Environment creator is not the standard term — the answer is environment generator, option 2.
+
+**Trap:** Creator (option 1) sounds equivalent, but the book's term is environment generator.
 
 </details>
 
@@ -636,10 +820,16 @@
 
 **Answer:** 1. Comfortable trip
 
-**Explanation:**
+**What this question is asking:** What a plausible performance measure is for a taxi driver agent.
 
-* For a **taxi driver agent**, the performance measure would likely focus on providing a comfortable and efficient trip for passengers.
-* Other options like roads, steering wheels, and cameras are part of the environment, not the performance measure.
+**The one fact/formula you need:** Performance measures judge success criteria — for a taxi agent, safe, comfortable trips count.
+
+**Steps:**
+1. A performance measure states what a good outcome looks like.
+2. A comfortable trip is such a criterion.
+3. Roads, steering wheels, and cameras are environment/sensor hardware, not measures — the answer is option 1.
+
+**Trap:** Cameras (option 4) are sensors and roads (option 2) are environment — classic PEAS-category confusion.
 
 </details>
 
@@ -656,10 +846,16 @@
 
 **Answer:** 4. Both B and C
 
-**Explanation:**
+**What this question is asking:** What the environment of a medical diagnosis system agent is.
 
-* The environment for a **medical diagnosis system** includes **patients** and the **hospital** setting.
-* These are the contexts in which the system operates.
+**The one fact/formula you need:** The environment is what the agent operates in — patients and the hospital setting.
+
+**Steps:**
+1. The patient population is the operating context.
+2. The hospital setting is also part of it.
+3. Healthy patients (option 1) are too narrow — the answer is patients and hospital, option 4.
+
+**Trap:** Healthy patients excludes sick ones, which are exactly who a diagnosis system serves.
 
 </details>
 
@@ -676,10 +872,16 @@
 
 **Answer:** 3. Camera
 
-**Explanation:**
+**What this question is asking:** What the sensors of a part-picking robot are.
 
-* A **part-picking robot** would likely use **cameras** as sensors to identify and locate parts.
-* Bins and arms are part of the robot's physical structure, not sensors.
+**The one fact/formula you need:** Sensors perceive — cameras let the robot identify and locate parts.
+
+**Steps:**
+1. A camera provides visual perception of parts.
+2. Bins hold parts and arms act — both are structure, not sensing.
+3. The sensor is the camera, option 3.
+
+**Trap:** Joined arms (option 2) are actuators — they act, they do not perceive.
 
 </details>
 
@@ -696,10 +898,16 @@
 
 **Answer:** 3. 2
 
-**Explanation:**
+**What this question is asking:** How many types of observing environments exist in AI.
 
-* There are **two types** of observing environments in AI: **fully observable** and **partially observable**.
-* This classification depends on whether the agent can perceive the entire state of the environment.
+**The one fact/formula you need:** Two: fully observable and partially observable.
+
+**Steps:**
+1. Fully observable means sensors access the complete state.
+2. Partially observable means they do not.
+3. No third observing type is standard, so the count is 2 — option 3.
+
+**Trap:** The options list numbers (1, 4, 2, 3) out of order — option 3 holds the value 2.
 
 </details>
 
@@ -716,10 +924,16 @@
 
 **Answer:** 2. 5
 
-**Explanation:**
+**What this question is asking:** How many basic types/structures of agents exist in AI.
 
-* There are **five basic types** of agents in AI: simple reflex agents, model-based reflex agents, goal-based agents, utility-based agents, and learning agents.
-* These types differ in their complexity and decision-making processes.
+**The one fact/formula you need:** Five: simple reflex, model-based reflex, goal-based, utility-based, and learning agents.
+
+**Steps:**
+1. List them: simple reflex, model-based, goal-based, utility-based, learning.
+2. Count them: five types.
+3. The answer is 5, option 2.
+
+**Trap:** Options again order numbers oddly; the value 5 sits under option 2.
 
 </details>
 
@@ -752,10 +966,16 @@ Environment
 
 **Answer:** 4. Table driven agent
 
-**Explanation:**
+**What this question is asking:** Which agent type is shown by the figure: an agent with a LOOK-UP TABLE mapping percepts to actions.
 
-* The agent uses a **look-up table** to map percepts to actions, which is characteristic of a **table-driven agent**.
-* This type of agent relies on pre-defined mappings rather than complex reasoning.
+**The one fact/formula you need:** An agent driven by a look-up table of percept-action pairs is a table-driven agent.
+
+**Steps:**
+1. The figure shows knowledge stored as a key-value look-up table.
+2. Percept1 maps to action1, percept2 to action2 — pre-defined mappings.
+3. No reasoning or state is involved, so the type is table driven agent, option 4.
+
+**Trap:** Simple reflex agents also map conditions to actions, but via condition-action rules, not a stored table.
 
 </details>
 
@@ -786,10 +1006,16 @@ Environment
 
 **Answer:** 1. Simple reflex agent
 
-**Explanation:**
+**What this question is asking:** Which agent type is shown by the figure: an agent using condition-action rules.
 
-* The agent uses **condition-action rules** to directly map percepts to actions, which is characteristic of a **simple reflex agent**.
-* This type of agent does not maintain an internal model of the world.
+**The one fact/formula you need:** Condition-action rules with no internal state define a simple reflex agent.
+
+**Steps:**
+1. The figure shows condition-action rules as the agent's knowledge.
+2. No state or model of the world is maintained.
+3. That is a simple reflex agent, option 1.
+
+**Trap:** Model-based agents also use rules plus state — the missing internal state here rules that out.
 
 </details>
 
@@ -810,10 +1036,16 @@ Agent Actuators
 
 **Answer:** 2. Model-based reflect agent
 
-**Explanation:**
+**What this question is asking:** Which agent type is shown by the figure: state plus how the world evolves and what my actions do, with condition-action rules.
 
-* The agent maintains an internal **state** and uses it to track how the world evolves, which is characteristic of a **model-based reflex agent**.
-* This type of agent can handle partially observable environments.
+**The one fact/formula you need:** Maintaining a state of how the world evolves defines a model-based reflex agent.
+
+**Steps:**
+1. The figure includes a State and evolution knowledge.
+2. The agent tracks how the world changes over time.
+3. That internal model marks it as a model-based reflex agent, option 2.
+
+**Trap:** The condition-action rules also appear in simple reflex agents — the STATE is the distinguishing feature.
 
 </details>
 
@@ -834,10 +1066,16 @@ Agent Goals Actuators
 
 **Answer:** 3. Goal-based agent
 
-**Explanation:**
+**What this question is asking:** Which agent type is shown by the figure: state, evolution knowledge, plus Goals.
 
-* The agent considers **goals** and evaluates the outcomes of its actions, which is characteristic of a **goal-based agent**.
-* This type of agent aims to achieve specific objectives.
+**The one fact/formula you need:** Choosing actions by whether they achieve goals defines a goal-based agent.
+
+**Steps:**
+1. The figure includes Goals alongside state knowledge.
+2. What it will be like if I do action A feeds goal evaluation.
+3. The added Goals component marks it as goal-based, option 3.
+
+**Trap:** Model-based knowledge is present too, but the new Goals element upgrades it to goal-based.
 
 </details>
 
@@ -862,10 +1100,16 @@ Actuators
 
 **Answer:** 1. Utility-based agent
 
-**Explanation:**
+**What this question is asking:** Which agent type is shown by the figure: state, evolution knowledge, and how happy the agent will be in a state.
 
-* The agent evaluates actions based on a **utility function**, which measures how "happy" it will be in a given state.
-* This is characteristic of a **utility-based agent**.
+**The one fact/formula you need:** Ranking states by how happy the agent will be uses a utility function — a utility-based agent.
+
+**Steps:**
+1. The figure asks how happy I will be in such a state.
+2. That is a utility function scoring states.
+3. Goal-based agents ask will I reach the goal; happiness scoring means utility-based, option 1.
+
+**Trap:** The figure even labels Utility — the trap is not noticing it versus the Goals of Q40.
 
 </details>
 
@@ -886,10 +1130,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 4. Learning agents
 
-**Explanation:**
+**What this question is asking:** Which agent type is shown by the figure: performance standard, critic, learning element, and problem generator.
 
-* The agent includes a **learning element** and a **critic** to improve its performance over time, which is characteristic of a **learning agent**.
-* This type of agent adapts based on feedback and experience.
+**The one fact/formula you need:** Critic + learning element + problem generator define a learning agent.
+
+**Steps:**
+1. The critic gives feedback on the performance standard.
+2. The learning element acquires knowledge; the problem generator explores.
+3. Those four components are the learning agent structure, option 4.
+
+**Trap:** Utility-based agents score happiness; the presence of a LEARNING element and problem generator is the giveaway here.
 
 </details>
 
@@ -906,10 +1156,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 4. Utility based agent
 
-**Explanation:**
+**What this question is asking:** Which agent deals with happy and unhappy states.
 
-* A **utility-based agent** evaluates states based on a utility function, which measures how "happy" or "unhappy" the agent is in a given state.
-* This allows the agent to make decisions that maximize its overall happiness.
+**The one fact/formula you need:** Utility-based agents score states with a utility function measuring happiness.
+
+**Steps:**
+1. Happy and unhappy states are utility scores.
+2. Reflex, goal-based, and table-driven agents do not score states this way.
+3. The answer is utility based agent, option 4.
+
+**Trap:** Goal-based agents care about reaching goals, not about how happy a state is.
 
 </details>
 
@@ -926,10 +1182,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 3. Learning agent
 
-**Explanation:**
+**What this question is asking:** In which agent the problem generator is present.
 
-* A **learning agent** includes a **problem generator** to explore new actions and improve its performance over time.
-* This component helps the agent learn from its environment.
+**The one fact/formula you need:** The problem generator is a component of the learning agent — it suggests exploratory actions.
+
+**Steps:**
+1. Exploring new actions drives learning.
+2. The problem generator belongs to the learning agent's structure.
+3. Observing and reflex agents lack it — the answer is learning agent, option 3.
+
+**Trap:** Observing agent (option 1) sounds active, but the problem generator is specifically a learning-agent component.
 
 </details>
 
@@ -946,10 +1208,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 2. Condition-action rule
 
-**Explanation:**
+**What this question is asking:** What rule a simple reflex agent uses.
 
-* A **simple reflex agent** operates using **condition-action rules**, which directly map percepts to actions.
-* These rules are pre-defined and do not involve complex reasoning.
+**The one fact/formula you need:** Simple reflex agents operate on condition-action rules.
+
+**Steps:**
+1. If condition then action rules map percepts directly to actions.
+2. No reasoning or state is involved.
+3. Simple-action and utility rules are not the term — the answer is condition-action rule, option 2.
+
+**Trap:** The agent is called simple reflex, but its rules are called CONDITION-action — wording mismatch is the trap.
 
 </details>
 
@@ -966,10 +1234,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 2. Current perception
 
-**Explanation:**
+**What this question is asking:** What a simple reflex agent's action depends on completely.
 
-* A **simple reflex agent** bases its actions solely on the **current perception** of the environment.
-* It does not consider past perceptions or future consequences.
+**The one fact/formula you need:** A simple reflex agent acts solely on the current perception.
+
+**Steps:**
+1. It has no memory of past percepts.
+2. It ignores future consequences and goal functions.
+3. Actions depend only on the current perception, option 2.
+
+**Trap:** Perception history (option 1) belongs to model-based agents — the simple reflex agent forgets everything.
 
 </details>
 
@@ -986,10 +1260,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 3. Both A and B
 
-**Explanation:**
+**What this question is asking:** What kind of agent architecture an agent can use (per this book).
 
-* An agent can use both **relaxed** and **relational** architectures depending on the task and environment.
-* These architectures provide flexibility in how the agent processes information and makes decisions.
+**The one fact/formula you need:** Per this book, both relaxed and relational architectures are usable.
+
+**Steps:**
+1. The book lists relaxed and relational as agent architectures.
+2. Both provide flexibility in processing information.
+3. Neither is excluded, so the answer is option 3.
+
+**Trap:** Relaxed and relational are not standard AIMA terms — answer per this book's framing, not external memory.
 
 </details>
 
@@ -1006,10 +1286,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 2. Fully observable
 
-**Explanation:**
+**What this question is asking:** What the task environment is called when sensors give access to the complete state at each point in time.
 
-* If an agent's sensors provide complete access to the environment's state at all times, the environment is **fully observable**.
-* This means the agent has all the information it needs to make decisions.
+**The one fact/formula you need:** Complete state access at all times = fully observable environment.
+
+**Steps:**
+1. Full state access every moment is the definition of full observability.
+2. Partially observable would mean gaps in information.
+3. Static and deterministic describe other properties — the answer is fully observable, option 2.
+
+**Trap:** Static (option 3) tempts readers, but the question is about OBSERVATION completeness, not time.
 
 </details>
 
@@ -1026,10 +1312,16 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 2. Fully observable
 
-**Explanation:**
+**What this question is asking:** What environment type a chess game with the whole board visible is.
 
-* In a **chess game**, the player can see the entire board, making the environment **fully observable**.
-* The player has complete information about the game state at all times.
+**The one fact/formula you need:** Seeing the entire board state gives complete information — fully observable.
+
+**Steps:**
+1. Chess with a visible board exposes the full state.
+2. No hidden information exists for the players.
+3. The environment is fully observable, option 2.
+
+**Trap:** Chess is deterministic and sequential too, but the question highlights SEEING the whole board — observability.
 
 </details>
 
@@ -1046,9 +1338,15 @@ Critic feedback Learning element learning goals Problem generator Acquiring know
 
 **Answer:** 1. Partially observable
 
-**Explanation:**
+**What this question is asking:** What environment type a poker game where a player sees only their own cards is.
 
-* In a **poker game**, a player can only see their own cards, making the environment **partially observable**.
-* The player does not have complete information about the game state.
+**The one fact/formula you need:** Hidden opponents' cards mean incomplete information — partially observable.
+
+**Steps:**
+1. The player cannot see other players' cards.
+2. The full state is not accessible.
+3. The environment is partially observable, option 1.
+
+**Trap:** Poker is also stochastic, but the stem stresses only-my-cards visibility — the observability axis.
 
 </details>

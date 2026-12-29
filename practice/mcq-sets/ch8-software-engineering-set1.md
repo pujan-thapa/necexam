@@ -19,9 +19,16 @@
 
 **Answer:** 4. All mentioned above
 
-**Explanation:**
+**What this question is asking:** Which characteristics qualify software as good software.
 
-* A good software has several important characteristics. It is developed or engineered, not manufactured in the classical sense. Software doesn’t wear out like physical products, and it can be custom-built to meet specific needs. Therefore, all the options mentioned are correct.
+**The one fact/formula you need:** Good software is engineered (not manufactured), does not wear out, and can be custom-built.
+
+**Steps:**
+1. Software is developed or engineered, not mass-produced in the classical sense.
+2. It does not wear out like hardware, and it can be custom-built to suit specific needs.
+3. All three statements are standard properties of good software, so option 4 (all mentioned above) is the answer.
+
+**Trap:** Option 3's wording (custom built or custom build) looks garbled but it is a genuine characteristic from the textbook definition.
 
 </details>
 
@@ -38,9 +45,16 @@
 
 **Answer:** 1. System software
 
-**Explanation:**
+**What this question is asking:** Which software category compilers and editors belong to.
 
-* Compilers and editors are examples of system software. System software is designed to provide a platform for other software and manage the hardware resources of the computer. Examples include operating systems, compilers, and device drivers.
+**The one fact/formula you need:** System software provides a platform for other software and manages hardware resources.
+
+**Steps:**
+1. Compilers translate code and editors support program creation; both serve the computing platform rather than end-user tasks.
+2. Operating systems, compilers, and device drivers are classic examples of system software.
+3. Application, scientific, and bespoke software all serve user tasks instead, so the answer is option 1.
+
+**Trap:** An editor feels like an application to users, but by classification compilers and editors are system software.
 
 </details>
 
@@ -55,9 +69,16 @@
 
 **Answer:** 1. True
 
-**Explanation:**
+**What this question is asking:** Whether software engineering is defined as a systematic, disciplined, quantifiable approach to developing, operating and maintaining software.
 
-* Software Engineering is indeed defined as a systematic, disciplined, and quantifiable approach for the development, operation, and maintenance of software. It involves applying engineering principles to software development to ensure quality, reliability, and maintainability.
+**The one fact/formula you need:** IEEE definition: software engineering = systematic, disciplined, quantifiable approach to software development, operation, and maintenance.
+
+**Steps:**
+1. The statement matches the standard IEEE definition word for word.
+2. Applying engineering discipline to software brings quality, reliability, and maintainability.
+3. The statement is true, so the answer is option 1.
+
+**Trap:** Quantifiable is the word people drop when reciting the definition, but it is genuinely part of it.
 
 </details>
 
@@ -74,9 +95,16 @@
 
 **Answer:** 1. Rapid Application Development.
 
-**Explanation:**
+**What this question is asking:** What RAD stands for as a software process model.
 
-* RAD stands for Rapid Application Development. It is a software development methodology that focuses on rapid prototyping and iterative development with minimal planning. The goal is to produce high-quality software quickly.
+**The one fact/formula you need:** RAD = Rapid Application Development.
+
+**Steps:**
+1. RAD is a process model centered on rapid prototyping and iterative delivery with minimal planning.
+2. Options 2, 3 and 4 are invented expansions (Relative/Recent Application Design, Recent Application Development).
+3. The correct expansion is Rapid Application Development, option 1.
+
+**Trap:** Options 2 and 4 mix real words into fake expansions; only Rapid Application Development is the real term.
 
 </details>
 
@@ -93,9 +121,16 @@
 
 **Answer:** 4. All mentioned above
 
-**Explanation:**
+**What this question is asking:** Which activities are contained in Software Project Management (SPM).
 
-* Software Project Management (SPM) involves a number of activities, including project planning, scope management, and project estimation. These activities are essential for the successful completion of a software project.
+**The one fact/formula you need:** SPM covers planning, scope management, estimation, scheduling, risk tracking, and monitoring.
+
+**Steps:**
+1. SPM activities include project planning, scope management, and project estimation among others.
+2. None of the three listed items is excluded from SPM.
+3. All listed activities belong, so the answer is option 4.
+
+**Trap:** Estimation feels like a separate task from planning, but both are core SPM activities.
 
 </details>
 
@@ -112,9 +147,16 @@
 
 **Answer:** 4. Algorithm for software implementation.
 
-**Explanation:**
+**What this question is asking:** Which item is NOT defined in a good Software Requirement Specification (SRS) document.
 
-* A good Software Requirement Specification (SRS) document typically includes functional requirements, nonfunctional requirements, and goals of implementation. However, it does not include the algorithm for software implementation, as that is part of the design and development phase.
+**The one fact/formula you need:** An SRS states WHAT the system should do (requirements), never HOW (implementation details like algorithms).
+
+**Steps:**
+1. A good SRS contains functional requirements, nonfunctional requirements, and goals of implementation.
+2. An algorithm for implementation belongs to the design and development phase, not to requirements.
+3. The item not defined in an SRS is the algorithm, option 4.
+
+**Trap:** Goals of implementation sounds like design work, but an SRS legitimately carries goals and constraints; algorithms never appear in it.
 
 </details>
 
@@ -131,9 +173,16 @@
 
 **Answer:** 4. Waterfall model
 
-**Explanation:**
+**What this question is asking:** Which is the simplest model of the software development life cycle.
 
-* The Waterfall model is the simplest model of the software development life cycle. It is a linear and sequential approach where each phase must be completed before the next phase begins. It is easy to understand and manage, but it lacks flexibility.
+**The one fact/formula you need:** The waterfall model is a strictly linear, sequential model — the simplest SDLC structure.
+
+**Steps:**
+1. Waterfall completes each phase before the next begins, with no loops or iterations.
+2. Spiral, agile, and incremental models all involve repeated cycles, making them more complex.
+3. The simplest model is waterfall, option 4.
+
+**Trap:** Waterfall looks too simple to be a real answer, but its strict linearity is exactly why it is called the simplest model.
 
 </details>
 
@@ -150,9 +199,16 @@
 
 **Answer:** 4. System Analysis
 
-**Explanation:**
+**What this question is asking:** Which activity understands product limitations, existing-system problems or changes, and the project's impact on the organization and personnel.
 
-* System Analysis involves understanding the limitations of the software product, identifying system-related problems, and addressing the impact of the project on the organization and personnel. It is a critical step in the software development process to ensure that the system meets the needs of the users.
+**The one fact/formula you need:** System analysis is the study and understanding of the existing system before building the new one.
+
+**Steps:**
+1. Understanding limitations, learning system-related problems, and identifying impacts on organization and personnel are analysis activities.
+2. Feasibility study only judges whether a project is viable, and requirement elicitation only collects user needs.
+3. The described activities match system analysis, option 4.
+
+**Trap:** Feasibility study (option 2) overlaps in spirit, but the listed tasks — problems, changes, impacts — are the content of system analysis.
 
 </details>
 
@@ -169,9 +225,16 @@
 
 **Answer:** 1. Architectural design
 
-**Explanation:**
+**What this question is asking:** Which design view identifies the software as a system of many interacting components.
 
-* Architectural design identifies the software as a system with many components interacting with each other. It focuses on the overall structure of the system, including the relationships between components, and provides a high-level view of the system.
+**The one fact/formula you need:** Architectural design gives the high-level structure: how components fit together and interact.
+
+**Steps:**
+1. Architecture defines the overall system structure and the relationships among its components.
+2. Low-level design details the internals of individual components, and blueprint design is not a standard term.
+3. The interacting-components view is architectural design, option 1.
+
+**Trap:** Option 4 (both B and C) dangles — low-level design zooms into parts, not the whole system's structure.
 
 </details>
 
@@ -188,9 +251,16 @@
 
 **Answer:** 2. Programs + documentation + operating procedures
 
-**Explanation:**
+**What this question is asking:** What a software product consists of.
 
-* Software consists of programs, documentation, and operating procedures. Programs are the executable code, documentation provides information about the software, and operating procedures describe how to use and maintain the software.
+**The one fact/formula you need:** Software = programs + documentation + operating procedures (not code alone).
+
+**Steps:**
+1. Software is not just executable code; documentation explains and supports it.
+2. Operating procedures describe how to use and maintain the software.
+3. The complete combination is programs + documentation + operating procedures, option 2.
+
+**Trap:** Only code (option 4) is the classic wrong pick — documentation is part of the software product.
 
 </details>
 
@@ -207,9 +277,16 @@
 
 **Answer:** 2. Risk management
 
-**Explanation:**
+**What this question is asking:** Which is the most important feature of the spiral model.
 
-* The spiral model is known for its emphasis on risk management. It involves iterative development and continuous risk assessment throughout the project lifecycle, making it suitable for large and complex projects.
+**The one fact/formula you need:** The spiral model is risk-driven: risk analysis is performed continuously in every iteration.
+
+**Steps:**
+1. The spiral's defining feature is continuous risk assessment across the project lifecycle.
+2. Code, quality, and efficiency management exist in other models too — none distinguishes the spiral.
+3. The most important feature is risk management, option 2.
+
+**Trap:** All four options end in management and sound plausible; only risk management makes the spiral a spiral.
 
 </details>
 
@@ -226,9 +303,16 @@
 
 **Answer:** 1. Unambiguous
 
-**Explanation:**
+**What this question is asking:** What property an SRS has when every requirement has only one interpretation.
 
-* An SRS is said to be unambiguous if every requirement has only one interpretation. This ensures that all stakeholders have a clear and consistent understanding of the requirements.
+**The one fact/formula you need:** Unambiguous = each requirement has exactly one interpretation.
+
+**Steps:**
+1. One interpretation per requirement is the definition of unambiguity.
+2. Consistency means requirements do not conflict with each other; verifiable means they can be tested.
+3. Single interpretation means the SRS is unambiguous, option 1.
+
+**Trap:** Consistent (option 2) is close — but consistency is about requirements not conflicting, not about having a single reading.
 
 </details>
 
@@ -245,9 +329,16 @@
 
 **Answer:** 3. Requirements design
 
-**Explanation:**
+**What this question is asking:** Which item is NOT a step of requirement engineering.
 
-* Requirement Engineering involves several steps, including requirements elicitation, analysis, and validation. However, requirements design is not a step in Requirement Engineering; it is part of the design phase.
+**The one fact/formula you need:** Requirement engineering = elicitation, analysis, specification, validation and management; design is a separate phase.
+
+**Steps:**
+1. Elicitation, analysis, and validation are all genuine requirement-engineering steps.
+2. Requirements design is not part of requirement engineering — design belongs to the design phase.
+3. The step that is not part of requirement engineering is requirements design, option 3.
+
+**Trap:** Requirements design sounds like a legit compound term, but requirement engineering stops at specification and validation.
 
 </details>
 
@@ -264,9 +355,16 @@
 
 **Answer:** 2. Software testing lifecycle
 
-**Explanation:**
+**What this question is asking:** Which lifecycle contains test case design, test execution, defect tracking, and maintenance.
 
-* The Software Testing Life Cycle (STLC) includes phases such as test case design, test execution, defect tracking, and maintenance. These phases ensure that the software is thoroughly tested and defects are managed effectively.
+**The one fact/formula you need:** These phases make up the software testing lifecycle (STLC).
+
+**Steps:**
+1. All four listed phases are testing activities rather than development phases.
+2. The lifecycle that spans test case design through defect tracking and maintenance is the STLC.
+3. The answer is the software testing lifecycle, option 2.
+
+**Trap:** The software development lifecycle also includes testing — but the phase names listed here are STLC's own phases.
 
 </details>
 
@@ -283,9 +381,16 @@
 
 **Answer:** 2. Coding
 
-**Explanation:**
+**What this question is asking:** Which is NOT a phase of the software testing life cycle (STLC).
 
-* Coding is not a phase of the Software Testing Life Cycle (STLC). The STLC includes phases like test planning, test case design, test execution, defect tracking, and test closure.
+**The one fact/formula you need:** STLC phases: test planning, requirement analysis, test case design, execution, defect tracking, test closure — coding is not among them.
+
+**Steps:**
+1. Test planning, requirement analysis, and test closure are genuine STLC phases.
+2. Coding belongs to the development lifecycle, not to testing.
+3. The incorrect phase is coding, option 2.
+
+**Trap:** Testers read code, but Coding as a named phase belongs to the SDLC, not the STLC.
 
 </details>
 
@@ -302,9 +407,16 @@
 
 **Answer:** 1. Rapid Application Development, RAD should be completed in < 90 days
 
-**Explanation:**
+**What this question is asking:** What RAD stands for and when the RAD model should be completed.
 
-* RAD stands for Rapid Application Development, and it is typically completed in less than 90 days. The focus is on rapid prototyping and iterative development to deliver software quickly.
+**The one fact/formula you need:** RAD = Rapid Application Development, and it should be completed in less than 90 days.
+
+**Steps:**
+1. The correct expansion is Rapid Application Development, which eliminates options 2 and 4.
+2. RAD's premise is speed: short iterations and completion within 90 days.
+3. The correct combination is option 1.
+
+**Trap:** The distractors flip one word each (Recent/Relative, greater-than 90 days); the 90-day direction is the part people misremember.
 
 </details>
 
@@ -321,9 +433,16 @@
 
 **Answer:** 3. Preliminary Investigation and Analysis
 
-**Explanation:**
+**What this question is asking:** Which is the first step of the software development life cycle.
 
-* The first step of the Software Development Life Cycle (SDLC) is Preliminary Investigation and Analysis. This phase involves understanding the problem, defining the scope, and gathering requirements.
+**The one fact/formula you need:** SDLC begins with preliminary investigation and analysis (understanding the problem and gathering requirements).
+
+**Steps:**
+1. The SDLC order is preliminary investigation and analysis, then design, coding, testing, and maintenance.
+2. Coding, testing, and maintenance all come later in the cycle.
+3. The first step is preliminary investigation and analysis, option 3.
+
+**Trap:** People jump straight to requirements or design, but the textbook first phase is preliminary investigation and analysis.
 
 </details>
 
@@ -340,9 +459,16 @@
 
 **Answer:** 1. Functionality
 
-**Explanation:**
+**What this question is asking:** Which of the listed items is a functional requirement.
 
-* Functional requirements describe what the system should do, such as specific behaviors or functions. Portability and reliability are non-functional requirements.
+**The one fact/formula you need:** Functional requirements describe WHAT the system does (functionality); how well it does it is non-functional.
+
+**Steps:**
+1. Functionality describes system behavior — a functional requirement.
+2. Portability and reliability describe how well the system behaves — non-functional requirements.
+3. The functional requirement is functionality, option 1.
+
+**Trap:** Reliability sounds functional, but it is a quality attribute, hence non-functional.
 
 </details>
 
@@ -359,9 +485,16 @@
 
 **Answer:** 2. 5
 
-**Explanation:**
+**What this question is asking:** How many phases the RAD lifecycle model contains.
 
-* The RAD lifecycle model consists of five phases: Requirements Planning, User Design, Construction, Cutover, and Maintenance.
+**The one fact/formula you need:** RAD has 5 phases: requirements planning, user design, construction, cutover, maintenance.
+
+**Steps:**
+1. List them: requirements planning, user design, construction, cutover, maintenance.
+2. Count them: five phases.
+3. The answer is 5, option 2.
+
+**Trap:** Do not confuse RAD with the 6-7 phase SDLC or with waterfall's phase count; RAD is specifically 5.
 
 </details>
 
@@ -378,9 +511,16 @@
 
 **Answer:** 4. Accommodating changes
 
-**Explanation:**
+**What this question is asking:** For what reason the waterfall model is not suitable.
 
-* The waterfall model is not suitable for projects where frequent changes are expected. It is a linear and sequential approach, making it difficult to accommodate changes once the project has moved to the next phase.
+**The one fact/formula you need:** Waterfall cannot go back — once a phase ends, accommodating changes is difficult.
+
+**Steps:**
+1. Waterfall is linear: each phase completes before the next one starts.
+2. When changes are needed mid-project, redoing earlier phases is costly, so the model is unsuitable for accommodating changes.
+3. Options 1-3 describe project sizes, not the stated reason, so the answer is option 4.
+
+**Trap:** Options 1-3 are project-size distractors; the real weakness is that waterfall cannot accommodate changes.
 
 </details>
 
@@ -391,15 +531,24 @@
 3. Incremental Model
 4. All of the above
 
+> ⚠️ BROKEN QUESTION — do not memorize the answer. The stem asks which model does NOT relate to the evolutionary process model, yet concurrent, WinWin spiral, and incremental are all evolutionary process models — the explanation itself says all three ARE related, while the key is All of the above. Concept tested: **evolutionary process models = incremental, spiral (WinWin), and concurrent — all iterate and refine**. Exam tactic: flag in Pass 1; in Pass 2, recognize all three as evolutionary and move on within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which model does NOT relate to the evolutionary process model.
 
-* The Concurrent Development Model, WINWIN Spiral Model, and Incremental Model are all related to the Evolutionary Process Model. They all involve iterative development and continuous refinement.
+**The one fact/formula you need:** Concurrent, WinWin spiral, and incremental development are ALL evolutionary process models.
+
+**Steps:**
+1. Check each option: concurrent, WinWin spiral, and incremental all involve iterative development and continuous refinement.
+2. Since all three relate to evolutionary processes, the key All of the above (implying none relates) contradicts the explanation and the facts — the question is broken (see the warning note above).
+3. Do not memorize the key; the honest reading is that no listed option fails to relate to evolutionary processes.
+
+**Trap:** Trust the facts over the key: all three named models are evolutionary — flag in Pass 1 and skip the contradiction in Pass 2.
 
 </details>
 
@@ -416,9 +565,16 @@
 
 **Answer:** 2. V-model
 
-**Explanation:**
+**What this question is asking:** Which model is also known as the verification and validation model.
 
-* The V-model is also known as the Verification and Validation Model. It emphasizes the importance of testing and validation at each stage of the development process.
+**The one fact/formula you need:** The V-model is the verification and validation model — each development phase is paired with a testing phase.
+
+**Steps:**
+1. The V shape pairs each development stage with a matching test stage (requirements with acceptance, design with integration, and so on).
+2. Boehm's model is the spiral, RAD is rapid cycles, and extreme programming is iterative agility — none is called V&V.
+3. The model known as verification and validation is the V-model, option 2.
+
+**Trap:** Boehm model (option 1) is the spiral — a plausible-sounding distractor for the V-model.
 
 </details>
 
@@ -435,9 +591,16 @@
 
 **Answer:** 1. RAD and prototyping
 
-**Explanation:**
+**What this question is asking:** Which pair of models will not produce the desired output when user participation is missing.
 
-* RAD (Rapid Application Development) and prototyping models heavily rely on user participation to gather feedback and refine the product. Without user involvement, these models may not produce the desired output.
+**The one fact/formula you need:** RAD and prototyping depend heavily on continuous user feedback.
+
+**Steps:**
+1. RAD refines through user feedback in its iterations, and prototyping refines through user reviews.
+2. Without users, neither model can converge on the desired product.
+3. The pair that needs users is RAD and prototyping, option 1.
+
+**Trap:** Spiral also involves stakeholder input, which makes option 4 tempting, but the textbook pairing here is RAD and prototyping.
 
 </details>
 
@@ -454,9 +617,16 @@
 
 **Answer:** 1. Radial, angular
 
-**Explanation:**
+**What this question is asking:** What the two dimensions of the spiral model are.
 
-* The spiral model has two dimensions: radial (representing the cumulative cost of the project) and angular (representing the progress made in the current iteration).
+**The one fact/formula you need:** Spiral dimensions: radial = cumulative project cost; angular = progress made in the current iteration.
+
+**Steps:**
+1. The radial coordinate represents the cumulative cost of the project.
+2. The angular coordinate represents progress through the current iteration's cycle.
+3. The two dimensions are radial and angular, option 1.
+
+**Trap:** Diagonal and triangular options are geometric noise; the real axes are radial and angular.
 
 </details>
 
@@ -467,15 +637,24 @@
 3. Software designing
 4. Software evolution
 
+> ⚠️ BROKEN QUESTION — do not memorize the answer. The key marks software verification as NOT recommended, but the explanation itself calls verification critical and all four options are standard software engineering practices — none is non-recommended. Concept tested: **software process best practices include verification, validation, design, and evolution — all recommended**. Exam tactic: flag in Pass 1; in Pass 2, treat it as a free guess and move on within 60 seconds.
+
 <details>
 
 <summary>Show me the answer</summary>
 
 **Answer:** 1. Software verification
 
-**Explanation:**
+**What this question is asking:** Which practice is NOT recommended for software processes.
 
-* Software verification is a critical part of the software engineering process. It ensures that the software meets the specified requirements. The other options (testing, designing, and evolution) are also essential parts of the software process.
+**The one fact/formula you need:** Verification, testing and validation, designing, and software evolution are ALL recommended software engineering practices.
+
+**Steps:**
+1. Verification ensures the software meets requirements — the old explanation itself calls it critical.
+2. Testing and validation, designing, and evolution are equally standard practices; none is non-recommended.
+3. No option is actually non-recommended, yet the key marks software verification — the question is broken (see the warning note above).
+
+**Trap:** Do not memorize verification is bad — verification is core software engineering; flag and move on.
 
 </details>
 
@@ -492,9 +671,16 @@
 
 **Answer:** 3. Diagonal prototype
 
-**Explanation:**
+**What this question is asking:** Which is NOT a recognized type of prototyping model.
 
-* The diagonal prototype is not a recognized type of prototyping model. The correct types include vertical, horizontal, and domain prototypes.
+**The one fact/formula you need:** Recognized prototype types are vertical, horizontal, and domain prototypes (per this book).
+
+**Steps:**
+1. Vertical and horizontal prototypes are real scope-based prototype types.
+2. Domain prototypes are also recognized in the literature.
+3. The unrecognized type is the diagonal prototype, option 3.
+
+**Trap:** Diagonal sounds geometrically plausible, but no such prototype type exists.
 
 </details>
 
@@ -511,9 +697,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which of these is an advantage of the iterative model.
 
-* The iterative model offers several advantages, including being simpler to manage, dividing the workload into smaller iterations, and allowing for early revenue generation through incremental releases.
+**The one fact/formula you need:** Iterative development gives simpler management, divided workload, and early revenue from incremental releases.
+
+**Steps:**
+1. Iterations make a project simpler to manage than one big build.
+2. Workload is divided across iterations, and early releases generate revenue earlier.
+3. All three are advantages, so the answer is option 4.
+
+**Trap:** Early revenue generation sounds like a waterfall benefit, but iterative releases actually deliver value earlier than a big-bang launch.
 
 </details>
 
@@ -530,9 +723,16 @@
 
 **Answer:** 3. Every loop
 
-**Explanation:**
+**What this question is asking:** When risk analysis is performed in the spiral model.
 
-* In the spiral model, risk analysis is performed in every loop or iteration. This continuous risk assessment helps in identifying and mitigating risks throughout the project lifecycle.
+**The one fact/formula you need:** Risk analysis is performed in every loop of the spiral.
+
+**Steps:**
+1. Each spiral loop follows plan, risk analysis, engineer, and evaluate.
+2. Risk analysis is not a one-time event — it repeats with every iteration.
+3. It is performed every loop, option 3.
+
+**Trap:** Only in the first loop sounds safer, but the whole point of the spiral is continuous risk reassessment.
 
 </details>
 
@@ -549,9 +749,16 @@
 
 **Answer:** 1. System requirement specification Document, Black box Specification
 
-**Explanation:**
+**What this question is asking:** What else the system requirements specification document is called.
 
-* The System Requirement Specification (SRS) document is also known as the Black Box Specification. It describes the system's functionality without detailing the internal workings.
+**The one fact/formula you need:** The SRS is a black box specification: it describes external behavior without internal details.
+
+**Steps:**
+1. Black box means behavior visible from outside, with no internal logic shown.
+2. The SRS lists exactly that — external functionality of the system.
+3. White box specification describes internals, the opposite, so the answer is option 1.
+
+**Trap:** White box (option 2) is the mirror-image distractor — it reveals internal logic, which an SRS deliberately avoids.
 
 </details>
 
@@ -568,9 +775,16 @@
 
 **Answer:** 1. Big-bang
 
-**Explanation:**
+**What this question is asking:** Which is NOT a type of incremental testing approach.
 
-* The big-bang approach is not a type of incremental testing. Incremental testing approaches include top-down, bottom-up, and functional incrementation, where testing is done in small increments.
+**The one fact/formula you need:** Incremental testing includes top-down, bottom-up, and functional incrementation; big-bang tests everything at once.
+
+**Steps:**
+1. Top-down and functional incrementation build and test the system in slices.
+2. Big-bang integrates and tests all modules simultaneously — the opposite of incremental.
+3. The non-incremental approach is big-bang, option 1.
+
+**Trap:** Big-bang is a real testing approach, just not an incremental one — read the question as asking for the non-incremental type.
 
 </details>
 
@@ -587,9 +801,16 @@
 
 **Answer:** 3. Abolishing the project planning and testing
 
-**Explanation:**
+**What this question is asking:** Which option does NOT apply to the agile software development model.
 
-* Agile software development emphasizes continuous planning, testing, and integration. Abolishing project planning and testing is not aligned with agile principles.
+**The one fact/formula you need:** Agile keeps continuous planning and testing; it never abolishes them.
+
+**Steps:**
+1. Agile values working software through continuous iteration, planning, and testing.
+2. Abolishing project planning and testing contradicts agile principles outright.
+3. The option that does not apply is abolishing the project planning and testing, option 3.
+
+**Trap:** Agile's less-documentation stance gets misread as no planning — agile plans every iteration and tests continuously.
 
 </details>
 
@@ -606,9 +827,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** Which activities are involved in the system planning and designing phase of the SDLC.
 
-* System planning and designing phase in SDLC involves activities like parallel run (testing the new system alongside the old one), sizing (estimating the system's capacity), and specification freeze (finalizing the requirements).
+**The one fact/formula you need:** Per this book, that phase includes parallel run, sizing, and specification freeze.
+
+**Steps:**
+1. Parallel run tests the new system alongside the old one.
+2. Sizing estimates the system's capacity, and specification freeze finalizes requirements.
+3. All three belong to the phase, so the answer is option 4.
+
+**Trap:** Parallel run feels like an implementation or testing activity, but this book lists it under planning and design.
 
 </details>
 
@@ -624,9 +852,16 @@
 
 **Answer:** 3. System Analysis
 
-**Explanation:**
+**What this question is asking:** What the study of an existing system is called.
 
-* System Analysis involves studying an existing system to understand its components, processes, and limitations. It is a critical step in the software development process.
+**The one fact/formula you need:** System analysis = studying the existing system to understand its components, processes, and limitations.
+
+**Steps:**
+1. Studying the existing system before replacing it is analysis work.
+2. A feasibility study judges viability, and system design creates the new system.
+3. The study of the existing system is system analysis, option 3.
+
+**Trap:** Feasibility study (option 2) also looks at the current situation, but its job is a go/no-go decision, not understanding the system.
 
 </details>
 
@@ -643,9 +878,16 @@
 
 **Answer:** 4. Both (A) & (C)
 
-**Explanation:**
+**What this question is asking:** What the major drawback of the RAD model is.
 
-* The major drawbacks of the RAD model include the need for highly skilled developers/designers and the increased component reusability, which can lead to complexity in managing reusable components.
+**The one fact/formula you need:** The key pairs the need for highly skilled developers with component reusability as RAD's drawbacks (per this book).
+
+**Steps:**
+1. RAD requires highly skilled designers and developers — a genuine drawback.
+2. This book also counts increased component reusability as a drawback, because managing many reusable components adds complexity.
+3. The key combines both, so the answer is option 4.
+
+**Trap:** Reusability is usually taught as an advantage of RAD — this key treats it as a drawback (management complexity), so answer per the key and note the tension.
 
 </details>
 
@@ -661,9 +903,16 @@
 
 **Answer:** 4. All of the above
 
-**Explanation:**
+**What this question is asking:** What software model selection is based on.
 
-* The selection of a software development model is based on various factors, including project requirements, the development team and users, and the type of project and associated risks.
+**The one fact/formula you need:** Model selection depends on requirements, the development team and users, and project type with associated risk.
+
+**Steps:**
+1. Requirements determine which processes fit the product.
+2. Team experience and user availability shape which model is workable.
+3. Project type and risk level also drive the choice, so all factors apply — option 4.
+
+**Trap:** People pick only project risk, but the textbook basis includes all three listed factors.
 
 </details>
 
@@ -680,9 +929,16 @@
 
 **Answer:** 3. Both RAD & Prototyping Model facilitates reusability of components
 
-**Explanation:**
+**What this question is asking:** Which model(s) facilitate reusability of components.
 
-* Both the RAD (Rapid Application Development) and Prototyping models facilitate the reusability of components. They emphasize iterative development and the use of existing components to speed up the development process.
+**The one fact/formula you need:** Both RAD and prototyping models rely on reusing existing components to build quickly.
+
+**Steps:**
+1. RAD's speed comes from assembling reusable components.
+2. Prototyping reuses components to build prototypes quickly.
+3. Both models facilitate reusability, so the answer is option 3.
+
+**Trap:** Option 4 denies prototyping's reusability — wrong; both RAD and prototyping are reuse-driven.
 
 </details>
 
@@ -699,9 +955,16 @@
 
 **Answer:** 3. Spiral & Prototyping
 
-**Explanation:**
+**What this question is asking:** Which models do NOT require defining all requirements at the earliest point in the lifecycle.
 
-* The Spiral and Prototyping models do not require defining all requirements at the earliest stages of the lifecycle. They allow for iterative refinement of requirements based on feedback and evolving needs.
+**The one fact/formula you need:** Spiral and prototyping refine requirements iteratively — early full specification is not needed.
+
+**Steps:**
+1. Prototyping discovers requirements by showing users working mock-ups.
+2. Spiral refines requirements through risk-driven iterations of each loop.
+3. Neither model fixes all requirements up front, so the answer is option 3.
+
+**Trap:** The V-model demands complete early requirements, so option 1 (RAD and V-model) is wrong on the V-model half.
 
 </details>
 
@@ -718,9 +981,16 @@
 
 **Answer:** 4. Both (B) and (C)
 
-**Explanation:**
+**What this question is asking:** Which model a company deploying an advanced version of existing software should prefer.
 
-* For deploying an advanced version of existing software, both the Iterative Enhancement and RAD (Rapid Application Development) models are suitable. They allow for incremental updates and rapid development.
+**The one fact/formula you need:** Iterative enhancement and RAD both fit upgrading existing software — incrementally and rapidly.
+
+**Steps:**
+1. Iterative enhancement adds capability to the existing product release by release.
+2. RAD delivers advanced versions rapidly through short iterations.
+3. Both suit upgrades, so the answer is option 4 (B and C).
+
+**Trap:** The Boehm model targets risk-driven new development, not a straightforward upgrade of existing software.
 
 </details>
 
@@ -737,9 +1007,16 @@
 
 **Answer:** 4. Both Incremental and Iterative Development
 
-**Explanation:**
+**What this question is asking:** What the agile software development model is built on.
 
-* Agile software development is built on both incremental and iterative development. It focuses on delivering small, functional increments of the product in short iterations.
+**The one fact/formula you need:** Agile combines incremental delivery with iterative development.
+
+**Steps:**
+1. Agile delivers the product in small working increments.
+2. Each increment is produced through short iterations.
+3. Agile is both incremental and iterative, so the answer is option 4.
+
+**Trap:** Picking only iterative (option 3) misses the incremental half — agile is explicitly both.
 
 </details>
 
@@ -756,9 +1033,16 @@
 
 **Answer:** 1. Based on the iterations that occurred within the activities.
 
-**Explanation:**
+**What this question is asking:** On what basis plan-driven development differs from agile software development (the stem is garbled in the source).
 
-* Plan-driven development differs from agile development based on the iterations that occur within the activities. Plan-driven development follows a linear approach, while agile development is iterative and flexible.
+**The one fact/formula you need:** Plan-driven development follows a linear approach where iterations occur within each activity.
+
+**Steps:**
+1. The stem is garbled, but it contrasts plan-driven with agile software development.
+2. Plan-driven proceeds linearly, with iterations occurring inside each activity rather than across the whole project.
+3. The distinguishing basis per the key is the iterations occurring within the activities, option 1.
+
+**Trap:** Option 3 (interleaved specification, design, testing, implementation) actually describes agile — it is a distractor here, not the plan-driven trait.
 
 </details>
 
@@ -775,9 +1059,16 @@
 
 **Answer:** 1. Assumption, Association, Learning
 
-**Explanation:**
+**What this question is asking:** Which framework activities are carried out in Adaptive Software Development (ASD).
 
-* Adaptive Software Development (ASD) involves framework activities such as Assumption (speculating on requirements), Association (collaborating with stakeholders), and Learning (adapting based on feedback).
+**The one fact/formula you need:** ASD's framework activities are speculating on assumptions, collaborating (association), and learning.
+
+**Steps:**
+1. ASD replaces predict-and-plan with speculative, collaborative cycles.
+2. The book phrases these as assumption, association, and learning.
+3. The ASD framework is option 1.
+
+**Trap:** Plan, code, test (option 4) is the generic waterfall trio — ASD explicitly avoids heavy upfront planning.
 
 </details>
 
@@ -794,9 +1085,16 @@
 
 **Answer:** 4. Reverse and Reengineering
 
-**Explanation:**
+**What this question is asking:** Which technique is involved in certifying the sustained development of legacy systems.
 
-* Reverse and Reengineering techniques are used to sustain the development of legacy systems. Reverse engineering involves understanding the existing system, while reengineering involves improving or modernizing it.
+**The one fact/formula you need:** Legacy systems are sustained through reverse engineering (understand) plus reengineering (improve).
+
+**Steps:**
+1. Reverse engineering recovers design from existing code to understand the legacy system.
+2. Reengineering then modernizes and improves it.
+3. Sustaining legacy systems uses both techniques, so the answer is option 4.
+
+**Trap:** Forward engineering builds new systems from scratch — the wrong direction for existing legacy code.
 
 </details>
 
@@ -813,9 +1111,16 @@
 
 **Answer:** 1. Between 100-200
 
-**Explanation:**
+**What this question is asking:** For what size of programming exercise the Build and Fix model is suitable.
 
-* The Build & Fix Model is suitable for small programming exercises with a limited number of lines of code (LOC), typically between 100-200. It is not suitable for larger projects due to its lack of structure.
+**The one fact/formula you need:** Build and Fix suits only tiny programs — roughly 100 to 200 lines of code.
+
+**Steps:**
+1. Build and Fix has no phases or reviews, so it is usable only for trivial code.
+2. The suitable size range is 100-200 LOC.
+3. Larger ranges (options 2-4) collapse without structure, so the answer is option 1.
+
+**Trap:** Do not pick a bigger range just because more code needs more process — build-and-fix breaks down past roughly 200 LOC.
 
 </details>
 
@@ -832,9 +1137,16 @@
 
 **Answer:** 3. Business needs
 
-**Explanation:**
+**What this question is asking:** Which of the listed items is a functional requirement.
 
-* Functional requirements describe what the system should do, such as specific behaviors or functions. Business needs are a type of functional requirement, while maintainability, portability, and reliability are non-functional requirements.
+**The one fact/formula you need:** Functional requirements cover what the system does (business needs and features); quality attributes are non-functional.
+
+**Steps:**
+1. Maintainability, portability, and reliability are quality attributes — non-functional.
+2. Business needs describe the required functions and behaviors — functional.
+3. The functional requirement is business needs, option 3.
+
+**Trap:** Reliability sounds like a feature, but it is a non-functional quality attribute.
 
 </details>
 
@@ -851,9 +1163,16 @@
 
 **Answer:** 1. Project management that emphasizes incremental progress
 
-**Explanation:**
+**What this question is asking:** Which description matches the agile methodology (the source word serum is a typo).
 
-* Agile methodology emphasizes incremental progress, where the project is divided into small, manageable increments that are developed and delivered iteratively.
+**The one fact/formula you need:** Agile methodology emphasizes incremental progress through small delivered increments.
+
+**Steps:**
+1. Agile splits a project into small increments developed and delivered iteratively.
+2. Progress is incremental — each release adds working software.
+3. The agile description is project management emphasizing incremental progress, option 1.
+
+**Trap:** Decremental, neutral, and no progress (options 2-4) are nonsense distractors; agile's signature is incremental delivery.
 
 </details>
 
@@ -870,9 +1189,16 @@
 
 **Answer:** 1. Computer-Aided Software Engineering
 
-**Explanation:**
+**What this question is asking:** What CASE stands for.
 
-* CASE stands for Computer-Aided Software Engineering. It refers to the use of software tools to assist in the development and maintenance of software systems.
+**The one fact/formula you need:** CASE = Computer-Aided Software Engineering.
+
+**Steps:**
+1. CASE refers to software tools that assist development and maintenance.
+2. The correct expansion is Computer-Aided Software Engineering.
+3. Options 2 and 3 are invented expansions, so the answer is option 1.
+
+**Trap:** Option 2 swaps Computer for Control — a classic acronym trap.
 
 </details>
 
@@ -889,9 +1215,16 @@
 
 **Answer:** 2. Maintainability & functionality
 
-**Explanation:**
+**What this question is asking:** Which is an important attribute of good software.
 
-* Good software should be both maintainable (easy to update and modify) and functional (meeting the intended requirements). These are key attributes of high-quality software.
+**The one fact/formula you need:** Good software combines maintainability with functionality (among other attributes).
+
+**Steps:**
+1. Good software must do its job — functionality.
+2. It must also be easy to update and modify — maintainability.
+3. The option covering both is maintainability and functionality, option 2.
+
+**Trap:** Options 3 and 4 each give only half the answer; the key wants both attributes together.
 
 </details>
 
@@ -908,9 +1241,16 @@
 
 **Answer:** 1. Barry Boehm
 
-**Explanation:**
+**What this question is asking:** Who founded the spiral model.
 
-* Barry Boehm is the founder of the spiral model, which is a risk-driven software development process model.
+**The one fact/formula you need:** Barry Boehm proposed the spiral (risk-driven) model.
+
+**Steps:**
+1. The spiral model is a risk-driven software development process.
+2. Barry Boehm is its founder.
+3. Pressman and Booch are famous SE figures but not the spiral's creator, so the answer is option 1.
+
+**Trap:** Pressman wrote the standard SE textbook and Booch pioneered UML — both are plausible distractors for Boehm.
 
 </details>
 
@@ -927,9 +1267,16 @@
 
 **Answer:** 4. All of the mentioned
 
-**Explanation:**
+**What this question is asking:** Which values suit the Manifesto for Agile Software Development.
 
-* The Manifesto for Agile Software Development emphasizes customer collaboration, individuals and interactions, and working software. These are core principles of agile development.
+**The one fact/formula you need:** The agile manifesto values individuals and interactions, working software, customer collaboration, and responding to change.
+
+**Steps:**
+1. The manifesto lists individuals and interactions, working software, and customer collaboration among its four values.
+2. All three listed options are genuine manifesto values.
+3. All of them apply, so the answer is option 4.
+
+**Trap:** Each option alone is correct — the trap is picking just one instead of all of the mentioned.
 
 </details>
 
@@ -946,8 +1293,15 @@
 
 **Answer:** 1. Be dependent on their colleagues
 
-**Explanation:**
+**What this question is asking:** What engineers who develop quality software should NOT do.
 
-* Software engineers should maintain integrity and independence in their professional judgment, avoid accepting work outside their competence, and not misuse technical skills. However, collaboration and teamwork are essential in software development.
+**The one fact/formula you need:** Engineers must keep integrity and independent professional judgment, stay within competence, and never misuse skills — dependence on colleagues is what must be avoided.
+
+**Steps:**
+1. Options 2, 3, and 4 are professional duties engineers must uphold — integrity, competence limits, and no misuse.
+2. The stem asks what engineers should NOT do.
+3. Being dependent on their colleagues is the odd one — independence in judgment is required (collaboration itself is fine), so the answer is option 1.
+
+**Trap:** Do not read dependent as collaborate — teamwork is encouraged; what must not happen is dependence that replaces independent judgment.
 
 </details>
